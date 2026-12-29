@@ -1,15 +1,15 @@
-# Test report, version 1.2.0
+# Test report, version 1.3.0
 
 Every result below comes from a run that was carried out. The raw output is in [`test-results`](test-results).
 
 | Suite | Environment | Result |
 |---|---|---|
-| Unit and integration (`tests/GrammarMaster.Tests`) | Linux, .NET 10.0.16 | 231 passed, 0 failed |
-| Unit and integration | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52532270175) | 231 passed, 0 failed |
-| User interface (`tests/GrammarMaster.UiTests`) | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52532270175) | 95 passed, 0 failed |
-| User interface | Wine 9.0, software rendering, **with no network interface available** | 99 passed, 0 failed (three parts; two checks run in every part) |
-| Installer (`tests/installer/test-installer.sh`) | Wine 9.0, new prefix | 23 passed, 0 failed, once with 1.0.0 and once with 1.1.0 as the earlier release |
-| Installer (`tests/installer/test-installer.ps1`) | [Windows Server 2025](https://github.com/shafiur2000/GrammarMaster/actions/runs/52533749190) | 17 passed, 0 failed, once with 1.0.0 and once with 1.1.0 as the earlier release |
+| Unit and integration (`tests/GrammarMaster.Tests`) | Linux, .NET 10.0.16 | 305 passed, 0 failed |
+| Unit and integration | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52597643213) | 305 passed, 0 failed |
+| User interface (`tests/GrammarMaster.UiTests`) | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52597643213) | 103 passed, 0 failed |
+| User interface | Wine 9.0, software rendering | 107 passed, 0 failed (three parts; two checks run in every part) |
+| Installer (`tests/installer/test-installer.sh`) | Wine 9.0, new prefix | 23 passed, 0 failed, with 1.2.0 as the earlier release |
+| Installer (`tests/installer/test-installer.ps1`) | [Windows Server 2025](https://github.com/shafiur2000/GrammarMaster/actions/runs/52595460241) | 17 passed, 0 failed, each with 1.0.0, 1.1.0, and 1.2.0 as the earlier release |
 
 **Not tested: a Windows 11 desktop PC.** The Windows runs used GitHub's server edition, which shares its build number with Windows 11 24H2. Also not tested: SmartScreen, a real printer, a real microphone and human speech, high-DPI monitors, Narrator, and whether the Bangla explanations and the Spanish and Chinese notes are well worded: no fluent speaker has read them.
 
@@ -29,10 +29,10 @@ Every result below comes from a run that was carried out. The raw output is in [
 | J. Backup and restore | Round trip, damaged and foreign files, failed backup, daily limit |
 | K. Performance | See below |
 | L. Memory | Managed memory stayed level after 138 more page openings. Process: about 413 MB under Wine, 258 MB on Windows Server 2025 |
-| M. Offline | The UI suite ran in a network namespace without any network. A test confirms that only the local model bridge can open connections, and only to this computer |
+| M. Offline | In 1.2.0, the UI suite ran in a network namespace without any network; this was not repeated for 1.3.0, which adds no connection. A test confirms that only the local model bridge can open connections, and only to this computer |
 | N. Security | Hostile search text, oversized answers, malformed packs, non-loopback addresses |
 | O. Installer | Silent install, start, refusal while the app is open, uninstall that keeps progress |
-| P. Upgrade and migration | From the released 1.0.0 and 1.1.0, on Windows and under Wine: opens, keeps progress, makes a backup, has the new lessons. Under Wine also: Installed over an older version with an old progress file: notes and bookmarks kept, backup made, lessons updated, obsolete file removed. A failed migration rolls back |
+| P. Upgrade and migration | From the released 1.0.0, 1.1.0, and 1.2.0, on Windows and under Wine: opens, keeps progress, makes a backup, has the new lessons. Under Wine also: Installed over an older version with an old progress file: notes and bookmarks kept, backup made, lessons updated, obsolete file removed. A failed migration rolls back |
 | Q. Speech | On Windows, a built-in voice spoke a sentence into a sound file, and Windows recognized every word of it. The pages themselves were tested with a stand-in for voice and microphone |
 | R. Printing | Every lesson was laid out for paper. Lessons, worksheets, and reports were drawn as pictures and looked at. No printer was used |
 | S. Reminder | On Windows, the app created the task, Task Scheduler opened the reminder window, closing it did not open the app, and uninstalling removed the task |
@@ -45,10 +45,10 @@ The Wine script uses silent mode; the Windows script clicks through the pages.
 
 | Tests | Where | Result |
 |---|---|---|
-| Phone interface (`tests/GrammarMaster.MobileTests/test.js`) | Chrome, at the sizes of a small phone, a phone, a phone held sideways, and a tablet; dark theme; 175% text | 490 passed, 0 failed |
-| The app on emulators | Android 14, with Google's services | 332 passed, 0 failed |
-| | Android 15, without Google's services | 329 passed, 0 failed |
-| | Android 16, without Google's services | 331 passed, 0 failed |
+| Phone interface (`tests/GrammarMaster.MobileTests/test.js`) | Chrome, at the sizes of a small phone, a phone, a phone held sideways, and a tablet; dark theme; 175% text | 572 checks: 570 passed and 2 failed in the last complete run, because the test read the page too early; after that correction, the group passed six times |
+| The app on emulators | Android 14, with Google's services | Run in progress when this was written. Earlier builds of 1.3.0 failed 2 checks: a tense in Verb forms did not open its lesson |
+| | Android 15, without Google's services | 394 passed, 0 failed (the build before the double tap fix) |
+| | Android 16, without Google's services | 393 passed, 0 failed (the build before the double tap fix) |
 | ARM build, the kind that people install | Emulators with Android 14, 15, and 16 and Google's services, which translate ARM code (15 and 16: an earlier build of the same version) | Starts and shows the first page |
 | Emulators with Android 10 and 12, whose WebView was never updated | | The app cannot run there and says how to update the WebView |
 
@@ -64,6 +64,8 @@ These tests found, and led to fixes for, a start that failed when Android create
 
 ## Measurements
 
+One save of an unfinished exam with 50 questions, on Windows Server 2025: 152 ms if the file is opened each time, 8 ms the way the app does it. With 60,000 stored answers, the data for the Home page loads in less than 3 seconds; this is the limit of the test, not a measurement.
+
 The last three rows were measured for 1.0.0. These figures come from the build machine and are not a forecast for your computer.
 
 | Action | Time |
@@ -74,6 +76,11 @@ The last three rows were measured for 1.0.0. These figures come from the build m
 | Statistics over 10,000 answers | 88 ms |
 
 ## Problems that testing found and that were fixed
+
+In 1.3.0:
+
+- **A word tapped twice quickly in a "Word order" question stopped the page on the phone.** The fault was already in 1.2.0. It appeared as a rare failure under load and was first mistaken for a slow test. A deliberate double tap now runs in every test.
+- Saving after every answer took 84 to 90 ms on Windows. A first fix, based on a wrong explanation, changed nothing; keeping the file open did.
 
 In 1.2.0:
 

@@ -1,235 +1,309 @@
-Unit and integration tests, version 1.2.0, Linux, .NET 10.0.16
+Unit and integration tests, version 1.3.0, Linux, .NET 10.0.16
 
-PASS  BanglaTests.Corrections_found_in_the_lessons_own_mistakes_are_all_explained  (884 ms)
-PASS  BanglaTests.Every_kind_of_correction_message_has_a_Bangla_explanation  (7 ms)
-PASS  BanglaTests.Every_lesson_title_introduction_and_section_uses_Bangla_script  (1 ms)
-PASS  BanglaTests.Every_stored_question_has_its_own_Bangla_explanation_or_that_of_its_rule  (5 ms)
-PASS  BanglaTests.Everything_in_the_course_has_a_Bangla_explanation  (3 ms)
-PASS  BanglaTests.The_database_returns_the_same_explanations  (39 ms)
-PASS  ContentTests.All_question_formats_are_present  (6 ms)
-PASS  ContentTests.Business_section_has_its_lessons  (< 1 ms)
-PASS  ContentTests.Every_answer_key_is_graded_correct  (47 ms)
-PASS  ContentTests.Every_distractor_is_graded_wrong  (5 ms)
-PASS  ContentTests.Every_lesson_has_ten_questions  (292 ms)
-PASS  ContentTests.Every_lesson_has_the_required_elements  (1 ms)
-PASS  ContentTests.Every_level_has_lessons_and_questions  (5 ms)
-PASS  ContentTests.Every_question_explains_its_answer  (1 ms)
-PASS  ContentTests.Ids_are_unique  (1 ms)
-PASS  ContentTests.Index_covers_81_sections_and_every_link_resolves  (1 ms)
-PASS  ContentTests.Json_round_trip_is_lossless  (144 ms)
-PASS  ContentTests.Passages_have_gradable_questions_from_real_lessons  (1 ms)
-PASS  ContentTests.Prerequisites_are_never_above_the_lesson_and_have_no_cycles  (2 ms)
-PASS  ContentTests.Question_level_matches_its_lesson  (1 ms)
-PASS  ContentTests.Shipped_pack_has_no_validation_errors_or_warnings  (79 ms)
-PASS  ContentTests.Source_files_compile_to_the_shipped_pack  (1 s)
-PASS  ContentTests.Translations_cover_the_same_terms_in_each_language  (1 ms)
-PASS  ContentTests.Validator_catches_broken_content(kind: "answer")  (108 ms)
-PASS  ContentTests.Validator_catches_broken_content(kind: "duplicate")  (70 ms)
-PASS  ContentTests.Validator_catches_broken_content(kind: "explanation")  (221 ms)
-PASS  ContentTests.Validator_catches_broken_content(kind: "level")  (71 ms)
-PASS  ContentTests.Validator_catches_broken_content(kind: "prerequisite")  (82 ms)
-PASS  ContentTests.Validator_catches_broken_practice_material(kind: "explained twice")  (118 ms)
-PASS  ContentTests.Validator_catches_broken_practice_material(kind: "explanation")  (106 ms)
-PASS  ContentTests.Validator_catches_broken_practice_material(kind: "passage")  (85 ms)
-PASS  ContentTests.Validator_catches_broken_practice_material(kind: "task")  (175 ms)
-PASS  ContentTests.Validator_catches_broken_practice_material(kind: "translation")  (97 ms)
-PASS  ContentTests.Writing_models_respect_their_word_limits  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "I am living here since 2012.", good: "I have been living here since 2012.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "I must finish this until Friday.", good: "I must finish this by Friday.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "I slept during eight hours.", good: "I slept for eight hours.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "I would appreciate if you could help.", good: "I would appreciate it if you could help.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "I'll call you when I will get home.", good: "I'll call you when I get home.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "One of my friends live in Paris.", good: "One of my friends lives in Paris.")  (1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "The car costs twenty thousands dollars.", good: "The car costs twenty thousand dollars.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "The problem was dealt quickly.", good: "The problem was dealt with quickly.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "We apologize the delay.", good: "We apologize for the delay.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "What means this word?", good: "What does this word mean?")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "When I arrived, she can to swim.", good: "When I arrived, she can swim.")  (< 1 ms)
-PASS  CorrectorTests.Common_patterns_are_fixed(bad: "Would you like go with us?", good: "Would you like to go with us?")  (< 1 ms)
-PASS  CorrectorTests.Correct_curriculum_sentences_are_left_alone  (1 s)
-PASS  CorrectorTests.Corrections_are_stable_when_repeated  (4 ms)
-PASS  CorrectorTests.Every_rule_links_to_a_real_lesson  (542 ms)
-PASS  CorrectorTests.Fixes(bad: "He go to school every day.", good: "He goes to school every day.")  (< 1 ms)
-PASS  CorrectorTests.Fixes(bad: "I am agree with you.", good: "I agree with you.")  (< 1 ms)
-PASS  CorrectorTests.Fixes(bad: "I have seen him yesterday.", good: "I saw him yesterday.")  (1 ms)
-PASS  CorrectorTests.Fixes(bad: "Many informations is wrong.", good: "Much information is wrong.")  (< 1 ms)
-PASS  CorrectorTests.Fixes(bad: "She don't like coffee.", good: "She doesn't like coffee.")  (< 1 ms)
-PASS  CorrectorTests.Fixes(bad: "She is a honest person.", good: "She is an honest person.")  (< 1 ms)
-PASS  CorrectorTests.Most_curriculum_mistakes_are_found  (421 ms)
-PASS  CorrectorTests.Pattern_table_links_to_real_lessons  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "Do you know when he will arrive?")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "He is afraid that it may rain.")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "I didn't go because he was too busy.")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "I don't have some of the books that you need.")  (1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "I was told that the shop was closed.")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "It being a cold day, we lit the fire.")  (1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "It is a two-day course.")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "She has a red car and a small house.")  (1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "They are looking forward, not back.")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "This is what we believe is the best plan.")  (1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "We are doing everything we can to help.")  (1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "We offer a 5% discount.")  (< 1 ms)
-PASS  CorrectorTests.Similar_correct_sentences_stay_untouched(good: "Which of these two songs is better?")  (< 1 ms)
-PASS  CorrectorTests.Style_advice_never_changes_the_text  (1 ms)
-PASS  DataHomeTests.Automatic_backups_are_daily_and_limited  (238 ms)
-PASS  DataHomeTests.Backup_and_restore_round_trip  (26 ms)
-PASS  DataHomeTests.Bad_backup_files_are_refused_and_nothing_changes  (33 ms)
-PASS  DataHomeTests.Content_update_keeps_progress  (670 ms)
-PASS  DataHomeTests.Damaged_lesson_database_is_reinstalled  (16 ms)
-PASS  DataHomeTests.Damaged_progress_file_is_replaced_by_the_latest_backup  (31 ms)
-PASS  DataHomeTests.Damaged_progress_without_backup_starts_fresh_and_keeps_the_file  (10 ms)
-PASS  DataHomeTests.Failed_backup_keeps_the_older_backup  (13 ms)
-PASS  DatabaseTests.Database_from_a_newer_version_is_refused  (23 ms)
-PASS  DatabaseTests.Failed_migration_leaves_the_database_as_it_was  (13 ms)
-PASS  DatabaseTests.Foreign_keys_are_enforced  (25 ms)
-PASS  DatabaseTests.Old_user_database_is_upgraded_without_loss  (45 ms)
-PASS  DatabaseTests.Required_tables_exist  (8 ms)
-PASS  DatabaseTests.Shipped_database_is_sound_and_matches_the_json  (80 ms)
-PASS  DatabaseTests.Topics_survive_the_database_unchanged  (709 ms)
-PASS  GeneratorTests.Every_template_over_many_seeds_is_valid_and_answerable  (159 ms)
-PASS  GeneratorTests.Generated_sets_do_not_repeat_and_respect_the_filter  (25 ms)
-PASS  GeneratorTests.Same_seed_gives_the_same_question  (4 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "don't", given: "don’t", ok: True)  (< 1 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "goes", given: "", ok: False)  (2 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "goes", given: "go", ok: False)  (< 1 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "goes", given: null, ok: False)  (< 1 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "is not", given: "isn't", ok: True)  (< 1 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "is", given: " IS ", ok: True)  (< 1 ms)
-PASS  GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "is", given: "is", ok: True)  (< 1 ms)
-PASS  GradingTests.Hostile_and_huge_answers_are_just_wrong  (102 ms)
-PASS  GradingTests.Matching_gives_partial_credit  (< 1 ms)
-PASS  GradingTests.Punctuation_questions_do_look_at_punctuation  (< 1 ms)
-PASS  GradingTests.Session_scores_and_never_divides_by_zero  (< 1 ms)
-PASS  ImportTests.Importing_twice_does_not_duplicate  (261 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "")  (16 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "[]")  (26 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "\0\x01")  (21 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "null")  (23 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "{\"packId\":\"x\",\"topics\":[null]}")  (29 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "{\"topics\":null}")  (29 ms)
-PASS  ImportTests.Malformed_files_are_refused(text: "{}")  (16 ms)
-PASS  ImportTests.Pack_cannot_replace_built_in_lessons  (75 ms)
-PASS  ImportTests.Pack_with_one_bad_question_changes_nothing  (199 ms)
-PASS  ImportTests.Valid_pack_is_added_searchable_and_survives_a_content_update  (904 ms)
-PASS  LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "null")  (2 ms)
-PASS  LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "{\"Active\":\"../x\",\"Learners\":[{\"Id\":\"../x\"···)  (23 ms)
-PASS  LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "{broken")  (6 ms)
-PASS  LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "{}")  (1 ms)
-PASS  LearnerTests.Learners_have_separate_progress_and_shared_lessons  (226 ms)
-PASS  LearnerTests.Names_are_checked_and_never_used_as_paths  (2 ms)
-PASS  LearnerTests.Removing_a_learner_keeps_the_files  (9 ms)
-PASS  LearningTests.Failure_resets_the_interval_and_ease_has_a_floor  (< 1 ms)
-PASS  LearningTests.Good_reviews_lengthen_the_interval  (2 ms)
-PASS  LearningTests.Interval_never_exceeds_a_year  (< 1 ms)
-PASS  LearningTests.Mastery_needs_evidence_and_favors_recent_answers  (< 1 ms)
-PASS  LearningTests.Placement_picks_the_first_level_not_passed(passed: 0, expected: "A1")  (< 1 ms)
-PASS  LearningTests.Placement_picks_the_first_level_not_passed(passed: 1, expected: "A2")  (< 1 ms)
-PASS  LearningTests.Placement_picks_the_first_level_not_passed(passed: 3, expected: "B2")  (17 ms)
-PASS  LearningTests.Placement_picks_the_first_level_not_passed(passed: 5, expected: "C2")  (1 ms)
-PASS  LearningTests.Placement_picks_the_first_level_not_passed(passed: 6, expected: "C2")  (< 1 ms)
-PASS  LearningTests.Streak_counts_back_from_today_or_yesterday  (< 1 ms)
-PASS  MorphologyTests.Ing(v: "begin", e: "beginning")  (< 1 ms)
-PASS  MorphologyTests.Ing(v: "lie", e: "lying")  (< 1 ms)
-PASS  MorphologyTests.Ing(v: "make", e: "making")  (< 1 ms)
-PASS  MorphologyTests.Ing(v: "open", e: "opening")  (< 1 ms)
-PASS  MorphologyTests.Ing(v: "run", e: "running")  (< 1 ms)
-PASS  MorphologyTests.Ing(v: "see", e: "seeing")  (< 1 ms)
-PASS  MorphologyTests.Irregular_lemmas_round_trip  (< 1 ms)
-PASS  MorphologyTests.Past(v: "fix", e: "fixed")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "go", e: "went")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "play", e: "played")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "prefer", e: "preferred")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "stop", e: "stopped")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "travel", e: "traveled")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "try", e: "tried")  (< 1 ms)
-PASS  MorphologyTests.Past(v: "visit", e: "visited")  (< 1 ms)
-PASS  MorphologyTests.Plural(n: "box", e: "boxes")  (< 1 ms)
-PASS  MorphologyTests.Plural(n: "child", e: "children")  (< 1 ms)
-PASS  MorphologyTests.Plural(n: "city", e: "cities")  (< 1 ms)
-PASS  MorphologyTests.Plural(n: "day", e: "days")  (< 1 ms)
-PASS  MorphologyTests.Plural(n: "knife", e: "knives")  (< 1 ms)
-PASS  MorphologyTests.Plural(n: "photo", e: "photos")  (< 1 ms)
-PASS  MorphologyTests.Third(v: "carry", e: "carries")  (< 1 ms)
-PASS  MorphologyTests.Third(v: "have", e: "has")  (< 1 ms)
-PASS  MorphologyTests.Third(v: "say", e: "says")  (< 1 ms)
-PASS  MorphologyTests.Third(v: "watch", e: "watches")  (< 1 ms)
-PASS  MorphologyTests.Vowel_sound(w: "European", e: False)  (< 1 ms)
-PASS  MorphologyTests.Vowel_sound(w: "apple", e: True)  (< 1 ms)
-PASS  MorphologyTests.Vowel_sound(w: "honest", e: True)  (< 1 ms)
-PASS  MorphologyTests.Vowel_sound(w: "hour", e: True)  (2 ms)
-PASS  MorphologyTests.Vowel_sound(w: "house", e: False)  (< 1 ms)
-PASS  MorphologyTests.Vowel_sound(w: "one", e: False)  (< 1 ms)
-PASS  MorphologyTests.Vowel_sound(w: "university", e: False)  (< 1 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "   ")  (< 1 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "")  (< 1 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "(((((")  (< 1 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "???")  (19 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "\0\0")  (< 1 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "a")  (8 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "你好，世界")  (< 1 ms)
-PASS  NlpTests.Odd_input_does_not_crash(s: "🙂🙂")  (6 ms)
-PASS  NlpTests.Passive_and_relative_clause_are_found  (4 ms)
-PASS  NlpTests.Random_input_does_not_crash  (1 s)
-PASS  NlpTests.Structure_and_purpose(s: "Because it was late, we went home.", structure: "Complex", purpose: "Declarative")  (2 ms)
-PASS  NlpTests.Structure_and_purpose(s: "Close the door.", structure: "Simple", purpose: "Imperative")  (9 ms)
-PASS  NlpTests.Structure_and_purpose(s: "Dogs bark.", structure: "Simple", purpose: "Declarative")  (16 ms)
-PASS  NlpTests.Structure_and_purpose(s: "I called, but nobody answered.", structure: "Compound", purpose: "Declarative")  (73 ms)
-PASS  NlpTests.Structure_and_purpose(s: "Where do you live?", structure: "Simple", purpose: "Interrogative")  (1 ms)
-PASS  NlpTests.Very_long_text_finishes  (324 ms)
-PASS  NlpTests.Word_offsets_match_the_text  (100 ms)
-PASS  OfflineTests.Absent_model_is_reported_as_absent  (385 ms)
-PASS  OfflineTests.Local_model_accepts_loopback(a: "http://127.0.0.1:11434")  (< 1 ms)
-PASS  OfflineTests.Local_model_accepts_loopback(a: "http://[::1]:11434")  (2 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "file:///etc/passwd")  (< 1 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://127.0.0.1.example.com")  (< 1 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://127.0.0.1@example.com")  (< 1 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://192.168.1.4:11434")  (< 1 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://example.com")  (< 1 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "https://127.0.0.1")  (< 1 ms)
-PASS  OfflineTests.Local_model_refuses_everything_but_this_computer(a: "nonsense")  (< 1 ms)
-PASS  OfflineTests.No_other_source_file_uses_the_network  (54 ms)
-PASS  OfflineTests.Present_model_is_used_only_through_its_api  (285 ms)
-PASS  OwnLessonTests.Draft_becomes_a_lesson_and_back  (1 ms)
-PASS  OwnLessonTests.Own_lessons_are_saved_searchable_kept_by_updates_and_removable  (165 ms)
-PASS  OwnLessonTests.Question_problems_are_explained(line: "", part: "at least one question")  (< 1 ms)
-PASS  OwnLessonTests.Question_problems_are_explained(line: "Which? | *a | *b", part: "exactly one")  (< 1 ms)
-PASS  OwnLessonTests.Question_problems_are_explained(line: "Which? | *a | A", part: "different")  (10 ms)
-PASS  OwnLessonTests.Question_problems_are_explained(line: "Which? | *a", part: "wrong choice")  (< 1 ms)
-PASS  OwnLessonTests.Question_problems_are_explained(line: "Which? | a | b", part: "exactly one")  (< 1 ms)
-PASS  OwnLessonTests.Question_problems_are_explained(line: "Which?", part: "write the question")  (290 ms)
-PASS  PerformanceTests.Large_history_stays_usable  (1 s)
-PASS  PerformanceTests.Repeated_analysis_does_not_leak  (529 ms)
-PASS  PerformanceTests.Start_search_and_questions_are_fast  (676 ms)
-PASS  PracticeStoreTests.Dictation_sentences_are_short_and_complete  (10 ms)
-PASS  PracticeStoreTests.Drafts_survive_restart_and_reset  (48 ms)
-PASS  PracticeStoreTests.Practice_material_is_readable  (20 ms)
-PASS  PracticeStoreTests.Reviews_are_saved_changed_and_removed  (17 ms)
-PASS  SearchTests.Filters_and_pages  (31 ms)
-PASS  SearchTests.Finds(q: "gerund", part: "erund")  (2 ms)
-PASS  SearchTests.Finds(q: "oxford comma", part: "omma")  (64 ms)
-PASS  SearchTests.Finds(q: "present perfect", part: "resent perfect")  (1 ms)
-PASS  SearchTests.Finds(q: "presnt perfct", part: "erfect")  (26 ms)
-PASS  SearchTests.Finds(q: "who whom", part: "hom")  (5 ms)
-PASS  SearchTests.Questions_respect_all_filters  (43 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "")  (< 1 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "%")  (< 1 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "'; DELETE FROM GrammarTopics;--")  (7 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "*")  (2 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "NEAR(")  (2 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "\"")  (24 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "a OR")  (7 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "title:x")  (14 ms)
-PASS  SearchTests.Special_characters_are_harmless(q: "🙂")  (< 1 ms)
-PASS  UserStoreTests.History_stays_readable_after_its_question_is_removed  (26 ms)
-PASS  UserStoreTests.Overruled_answer_counts_as_correct  (93 ms)
-PASS  UserStoreTests.Parallel_writes_are_all_kept  (201 ms)
-PASS  UserStoreTests.Reset_keeps_notes_bookmarks_and_settings  (25 ms)
-PASS  UserStoreTests.Results_drive_mastery_reviews_and_mistakes  (52 ms)
-PASS  UserStoreTests.Text_is_stored_literally  (29 ms)
-PASS  WordCheckTests.Marks_each_word(want: "Go home.", typed: "", shown: "-Go -home")  (< 1 ms)
-PASS  WordCheckTests.Marks_each_word(want: "He left.", typed: "He he left", shown: "+He he left")  (< 1 ms)
-PASS  WordCheckTests.Marks_each_word(want: "I can't go, Ana.", typed: "i can’t go ana", shown: "I can't go Ana")  (< 1 ms)
-PASS  WordCheckTests.Marks_each_word(want: "She has two cats.", typed: "She have cats", shown: "She has<have -two cats")  (1 ms)
-PASS  WordCheckTests.Scores  (< 1 ms)
-
-231 passed, 0 failed
+  Passed GrammarMaster.Tests.CardTests.A_round_starts_with_the_longest_overdue_card_and_adds_a_few_new_ones [33 ms]
+  Passed GrammarMaster.Tests.CardTests.Known_cards_come_back_later_and_forgotten_cards_soon [119 ms]
+  Passed GrammarMaster.Tests.SearchTests.Finds(q: "oxford comma", part: "omma") [18 ms]
+  Passed GrammarMaster.Tests.SearchTests.Finds(q: "gerund", part: "erund") [1 ms]
+  Passed GrammarMaster.Tests.SearchTests.Finds(q: "present perfect", part: "resent perfect") [< 1 ms]
+  Passed GrammarMaster.Tests.SearchTests.Finds(q: "presnt perfct", part: "erfect") [18 ms]
+  Passed GrammarMaster.Tests.SearchTests.Finds(q: "who whom", part: "hom") [< 1 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "\"") [65 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "title:x") [2 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "NEAR(") [1 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "*") [< 1 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "a OR") [11 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "%") [< 1 ms]
+  Passed GrammarMaster.Tests.BanglaTests.The_database_returns_the_same_explanations [307 ms]
+  Passed GrammarMaster.Tests.BanglaTests.Every_lesson_title_introduction_and_section_uses_Bangla_script [2 ms]
+  Passed GrammarMaster.Tests.BanglaTests.Every_kind_of_correction_message_has_a_Bangla_explanation [6 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "'; DELETE FROM GrammarTopics;--") [10 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "🙂") [1 ms]
+  Passed GrammarMaster.Tests.BanglaTests.Every_stored_question_has_its_own_Bangla_explanation_or_that_of_its_rule [3 ms]
+  Passed GrammarMaster.Tests.SearchTests.Special_characters_are_harmless(q: "") [< 1 ms]
+  Passed GrammarMaster.Tests.SearchTests.Questions_respect_all_filters [20 ms]
+  Passed GrammarMaster.Tests.SearchTests.Filters_and_pages [6 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Shipped_database_is_sound_and_matches_the_json [67 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Topics_survive_the_database_unchanged [331 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Foreign_keys_are_enforced [19 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Old_user_database_is_upgraded_without_loss [51 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Required_tables_exist [1 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Failed_migration_leaves_the_database_as_it_was [7 ms]
+  Passed GrammarMaster.Tests.DatabaseTests.Database_from_a_newer_version_is_refused [23 ms]
+  Passed GrammarMaster.Tests.PracticeStoreTests.Practice_material_is_readable [34 ms]
+  Passed GrammarMaster.Tests.PracticeStoreTests.Reviews_are_saved_changed_and_removed [40 ms]
+  Passed GrammarMaster.Tests.PracticeStoreTests.Drafts_survive_restart_and_reset [57 ms]
+  Passed GrammarMaster.Tests.PracticeStoreTests.Dictation_sentences_are_short_and_complete [29 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "Would you like go with us?", good: "Would you like to go with us?") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "One of my friends live in Paris.", good: "One of my friends lives in Paris.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "We apologize the delay.", good: "We apologize for the delay.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "What means this word?", good: "What does this word mean?") [4 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "The problem was dealt quickly.", good: "The problem was dealt with quickly.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "I am living here since 2012.", good: "I have been living here since 2012.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "When I arrived, she can to swim.", good: "When I arrived, she can swim.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "I slept during eight hours.", good: "I slept for eight hours.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "The car costs twenty thousands dollars.", good: "The car costs twenty thousand dollars.") [8 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "I would appreciate if you could help.", good: "I would appreciate it if you could help.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "I'll call you when I will get home.", good: "I'll call you when I get home.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Common_patterns_are_fixed(bad: "I must finish this until Friday.", good: "I must finish this by Friday.") [< 1 ms]
+  Passed GrammarMaster.Tests.DataHomeTests.Automatic_backups_are_daily_and_limited [389 ms]
+  Passed GrammarMaster.Tests.DataHomeTests.Damaged_progress_file_is_replaced_by_the_latest_backup [50 ms]
+  Passed GrammarMaster.Tests.BanglaTests.Corrections_found_in_the_lessons_own_mistakes_are_all_explained [1 s]
+  Passed GrammarMaster.Tests.BanglaTests.Everything_in_the_course_has_a_Bangla_explanation [8 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "travel", e: "traveled") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "try", e: "tried") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "go", e: "went") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "prefer", e: "preferred") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "stop", e: "stopped") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "fix", e: "fixed") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "visit", e: "visited") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Past(v: "play", e: "played") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Ing(v: "open", e: "opening") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Ing(v: "begin", e: "beginning") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Ing(v: "run", e: "running") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Ing(v: "make", e: "making") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Ing(v: "lie", e: "lying") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Ing(v: "see", e: "seeing") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Plural(n: "child", e: "children") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Plural(n: "box", e: "boxes") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Plural(n: "city", e: "cities") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Plural(n: "knife", e: "knives") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Plural(n: "day", e: "days") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Plural(n: "photo", e: "photos") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Third(v: "carry", e: "carries") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Third(v: "say", e: "says") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Third(v: "have", e: "has") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Third(v: "watch", e: "watches") [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "hour", e: True) [2 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "apple", e: True) [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "honest", e: True) [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "university", e: False) [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "European", e: False) [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "house", e: False) [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Vowel_sound(w: "one", e: False) [< 1 ms]
+  Passed GrammarMaster.Tests.MorphologyTests.Irregular_lemmas_round_trip [1 ms]
+  Passed GrammarMaster.Tests.ContentTests.Every_lesson_has_ten_questions [< 1 ms]
+  Passed GrammarMaster.Tests.ContentTests.Every_level_has_lessons_and_questions [1 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_practice_material(kind: "task") [83 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_practice_material(kind: "explained twice") [100 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Every_rule_links_to_a_real_lesson [693 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "It being a cold day, we lit the fire.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "I don't have some of the books that you need.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "Do you know when he will arrive?") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "He is afraid that it may rain.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "We are doing everything we can to help.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "They are looking forward, not back.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "We offer a 5% discount.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "This is what we believe is the best plan.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "I was told that the shop was closed.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "Which of these two songs is better?") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "It is a two-day course.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "She has a red car and a small house.") [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Similar_correct_sentences_stay_untouched(good: "I didn't go because he was too busy.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Pattern_table_links_to_real_lessons [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Fixes(bad: "She is a honest person.", good: "She is an honest person.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Fixes(bad: "I have seen him yesterday.", good: "I saw him yesterday.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Fixes(bad: "He go to school every day.", good: "He goes to school every day.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Fixes(bad: "Many informations is wrong.", good: "Much information is wrong.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Fixes(bad: "I am agree with you.", good: "I agree with you.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Fixes(bad: "She don't like coffee.", good: "She doesn't like coffee.") [< 1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Style_advice_never_changes_the_text [1 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Corrections_are_stable_when_repeated [4 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_practice_material(kind: "translation") [83 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_practice_material(kind: "passage") [84 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_practice_material(kind: "explanation") [289 ms]
+  Passed GrammarMaster.Tests.ContentTests.Every_lesson_has_the_required_elements [2 ms]
+  Passed GrammarMaster.Tests.ContentTests.Prerequisites_are_never_above_the_lesson_and_have_no_cycles [6 ms]
+  Passed GrammarMaster.Tests.DataHomeTests.Content_update_keeps_progress [1 s]
+  Passed GrammarMaster.Tests.DataHomeTests.Damaged_lesson_database_is_reinstalled [18 ms]
+  Passed GrammarMaster.Tests.DataHomeTests.Damaged_progress_without_backup_starts_fresh_and_keeps_the_file [11 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Most_curriculum_mistakes_are_found [666 ms]
+  Passed GrammarMaster.Tests.DataHomeTests.Bad_backup_files_are_refused_and_nothing_changes [38 ms]
+  Passed GrammarMaster.Tests.DataHomeTests.Failed_backup_keeps_the_older_backup [19 ms]
+  Passed GrammarMaster.Tests.LargeHistoryTests.The_home_page_data_stays_fast_with_a_very_long_history [2 s]
+  Passed GrammarMaster.Tests.DataHomeTests.Backup_and_restore_round_trip [44 ms]
+  Passed GrammarMaster.Tests.LearningTests.Placement_picks_the_first_level_not_passed(passed: 3, expected: "B2") [9 ms]
+  Passed GrammarMaster.Tests.LearningTests.Placement_picks_the_first_level_not_passed(passed: 5, expected: "C2") [1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Placement_picks_the_first_level_not_passed(passed: 0, expected: "A1") [< 1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Placement_picks_the_first_level_not_passed(passed: 1, expected: "A2") [< 1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Placement_picks_the_first_level_not_passed(passed: 6, expected: "C2") [< 1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Mastery_needs_evidence_and_favors_recent_answers [2 ms]
+  Passed GrammarMaster.Tests.LearningTests.Failure_resets_the_interval_and_ease_has_a_floor [< 1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Good_reviews_lengthen_the_interval [1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Interval_never_exceeds_a_year [< 1 ms]
+  Passed GrammarMaster.Tests.LearningTests.Streak_counts_back_from_today_or_yesterday [< 1 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Question_problems_are_explained(line: "Which?", part: "write the question") [3 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Question_problems_are_explained(line: "Which? | *a | A", part: "different") [< 1 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Question_problems_are_explained(line: "Which? | *a", part: "wrong choice") [< 1 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Question_problems_are_explained(line: "", part: "at least one question") [< 1 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Question_problems_are_explained(line: "Which? | a | b", part: "exactly one") [< 1 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Question_problems_are_explained(line: "Which? | *a | *b", part: "exactly one") [< 1 ms]
+  Passed GrammarMaster.Tests.LargeHistoryTests.A_backup_can_be_made_and_restored_while_the_file_is_kept_open [47 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Own_lessons_are_saved_searchable_kept_by_updates_and_removable [44 ms]
+  Passed GrammarMaster.Tests.OwnLessonTests.Draft_becomes_a_lesson_and_back [1 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "{}") [27 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "{\"index\":0,\"answers\":[null]}") [28 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "{\"title\":\"x\",\"kind\":\"Exam\",\"questions\":["···) [21 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "{\"title\":\"x\",\"kind\":\"Exam\",\"questions\":["···) [19 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "{") [38 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "[]") [24 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "null") [25 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_damaged_entry_is_not_opened(body: "") [24 ms]
+  Passed GrammarMaster.Tests.LargeHistoryTests.Saving_after_every_answer_is_quick_and_does_not_fill_the_disk [263 ms]
+  Passed GrammarMaster.Tests.GradingTests.Punctuation_questions_do_look_at_punctuation [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "goes", given: "", ok: False) [116 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "is", given: " IS ", ok: True) [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "goes", given: "go", ok: False) [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "don't", given: "don’t", ok: True) [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "goes", given: null, ok: False) [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "is", given: "is", ok: True) [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Fill_in_answers_ignore_case_space_and_apostrophe_style(key: "is not", given: "isn't", ok: True) [< 1 ms]
+  Passed GrammarMaster.Tests.GradingTests.Session_scores_and_never_divides_by_zero [1 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.Only_the_latest_are_kept [187 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.A_test_that_was_left_comes_back_complete [40 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.Saving_again_replaces_the_entry_and_finishing_removes_it [20 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.Reset_removes_them_and_backups_contain_them [22 ms]
+  Passed GrammarMaster.Tests.GradingTests.Hostile_and_huge_answers_are_just_wrong [139 ms]
+  Passed GrammarMaster.Tests.GradingTests.Matching_gives_partial_credit [1 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "{\"packId\":\"x\",\"topics\":[null]}") [17 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "{\"topics\":null}") [13 ms]
+  Passed GrammarMaster.Tests.UnfinishedTestTests.Data_of_version_1_2_is_kept_when_the_new_tables_are_added [42 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "[]") [12 ms]
+  Passed GrammarMaster.Tests.LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "{\"Active\":\"../x\",\"Learners\":[{\"Id\":\"../x\"···) [13 ms]
+  Passed GrammarMaster.Tests.LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "null") [1 ms]
+  Passed GrammarMaster.Tests.LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "{broken") [1 ms]
+  Passed GrammarMaster.Tests.LearnerTests.Damaged_list_is_rebuilt_from_the_folders(json: "{}") [4 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "\0\x01") [12 ms]
+  Passed GrammarMaster.Tests.LearnerTests.Removing_a_learner_keeps_the_files [2 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "null") [15 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "") [18 ms]
+  Passed GrammarMaster.Tests.ImportTests.Malformed_files_are_refused(text: "{}") [20 ms]
+  Passed GrammarMaster.Tests.ContentTests.Source_files_compile_to_the_shipped_pack [1 s]
+  Passed GrammarMaster.Tests.LearnerTests.Learners_have_separate_progress_and_shared_lessons [86 ms]
+  Passed GrammarMaster.Tests.LearnerTests.Names_are_checked_and_never_used_as_paths [3 ms]
+  Passed GrammarMaster.Tests.NlpTests.Structure_and_purpose(s: "I called, but nobody answered.", structure: "Compound", purpose: "Declarative") [15 ms]
+  Passed GrammarMaster.Tests.NlpTests.Structure_and_purpose(s: "Where do you live?", structure: "Simple", purpose: "Interrogative") [1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Structure_and_purpose(s: "Dogs bark.", structure: "Simple", purpose: "Declarative") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Structure_and_purpose(s: "Because it was late, we went home.", structure: "Complex", purpose: "Declarative") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Structure_and_purpose(s: "Close the door.", structure: "Simple", purpose: "Imperative") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "🙂🙂") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "???") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "\0\0") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "(((((") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "   ") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "你好，世界") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Odd_input_does_not_crash(s: "a") [< 1 ms]
+  Passed GrammarMaster.Tests.NlpTests.Word_offsets_match_the_text [2 ms]
+  Passed GrammarMaster.Tests.NlpTests.Passive_and_relative_clause_are_found [4 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_content(kind: "explanation") [160 ms]
+  Passed GrammarMaster.Tests.ImportTests.Importing_twice_does_not_duplicate [177 ms]
+  Passed GrammarMaster.Tests.ImportTests.Pack_cannot_replace_built_in_lessons [125 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_content(kind: "answer") [155 ms]
+  Passed GrammarMaster.Tests.NlpTests.Very_long_text_finishes [388 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_content(kind: "duplicate") [317 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_content(kind: "level") [182 ms]
+  Passed GrammarMaster.Tests.ContentTests.Validator_catches_broken_content(kind: "prerequisite") [87 ms]
+  Passed GrammarMaster.Tests.ContentTests.Shipped_pack_has_no_validation_errors_or_warnings [101 ms]
+  Passed GrammarMaster.Tests.ContentTests.Every_question_explains_its_answer [2 ms]
+  Passed GrammarMaster.Tests.ContentTests.Json_round_trip_is_lossless [66 ms]
+  Passed GrammarMaster.Tests.ContentTests.Passages_have_gradable_questions_from_real_lessons [1 ms]
+  Passed GrammarMaster.Tests.ContentTests.Index_covers_81_sections_and_every_link_resolves [2 ms]
+  Passed GrammarMaster.Tests.ContentTests.Question_level_matches_its_lesson [2 ms]
+  Passed GrammarMaster.Tests.ContentTests.All_question_formats_are_present [26 ms]
+  Passed GrammarMaster.Tests.ContentTests.Translations_cover_the_same_terms_in_each_language [2 ms]
+  Passed GrammarMaster.Tests.ContentTests.Every_distractor_is_graded_wrong [11 ms]
+  Passed GrammarMaster.Tests.ContentTests.Writing_models_respect_their_word_limits [< 1 ms]
+  Passed GrammarMaster.Tests.ContentTests.Business_section_has_its_lessons [< 1 ms]
+  Passed GrammarMaster.Tests.ContentTests.Ids_are_unique [3 ms]
+  Passed GrammarMaster.Tests.ContentTests.Every_answer_key_is_graded_correct [79 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "https://127.0.0.1") [1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://example.com") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "nonsense") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "file:///etc/passwd") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://127.0.0.1.example.com") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://127.0.0.1@example.com") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_refuses_everything_but_this_computer(a: "http://192.168.1.4:11434") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Absent_model_is_reported_as_absent [53 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Present_model_is_used_only_through_its_api [84 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_accepts_loopback(a: "http://[::1]:11434") [3 ms]
+  Passed GrammarMaster.Tests.OfflineTests.Local_model_accepts_loopback(a: "http://127.0.0.1:11434") [< 1 ms]
+  Passed GrammarMaster.Tests.OfflineTests.No_other_source_file_uses_the_network [18 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Short_forms(verb: "come", tense: "Future with will", subject: "he", expected: "He'll come | He won't come | Will he come?") [5 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Short_forms(verb: "leave", tense: "Past perfect", subject: "we", expected: "We'd left | We hadn't left | Had we left?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Short_forms(verb: "work", tense: "Present continuous", subject: "I", expected: "I'm working | I'm not working | Am I working?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Short_forms(verb: "go", tense: "Present simple", subject: "she", expected: "She goes | She doesn't go | Does she go?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Short_forms(verb: "see", tense: "Present perfect", subject: "they", expected: "They've seen | They haven't seen | Have they seen?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Short_forms(verb: "be", tense: "Past simple", subject: "they", expected: "They were | They weren't | Were they?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "to") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "go!") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "123") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "<b>go</b>") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "a b c d e f") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "x") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "   ") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "যাওয়া") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Text_that_is_no_verb_is_refused(s: "") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "give up", tense: "Past perfect", subject: "they", expected: "They had given up | They had not given up | Had th"···) [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "go", tense: "Present simple", subject: "she", expected: "She goes | She does not go | Does she go?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "have", tense: "Present simple", subject: "he", expected: "He has | He does not have | Does he have?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "be", tense: "Present continuous", subject: "he", expected: "He is being | He is not being | Is he being?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "was", tense: "Past simple", subject: "you", expected: "You were | You were not | Were you?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "be", tense: "Future with will", subject: "it", expected: "It will be | It will not be | Will it be?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "do", tense: "Present simple", subject: "it", expected: "It does | It does not do | Does it do?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "stop", tense: "Past continuous", subject: "I", expected: "I was stopping | I was not stopping | Was I stoppi"···) [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "have", tense: "Present perfect", subject: "he", expected: "He has had | He has not had | Has he had?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "be", tense: "Present simple", subject: "I", expected: "I am | I am not | Am I?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "went", tense: "Past simple", subject: "they", expected: "They went | They did not go | Did they go?") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "study", tense: "Future perfect continuous", subject: "we", expected: "We will have been studying | We will not have been"···) [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Statement_negative_and_question(verb: "write", tense: "Present perfect continuous", subject: "she", expected: "She has been writing | She has not been writing | "···) [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "To Travel", expected: "travel travels traveled traveled traveling") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "preferred", expected: "prefer prefers preferred preferred preferring") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "visited", expected: "visit visits visited visited visiting") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "undergo", expected: "undergo undergoes underwent undergone undergoing") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "read", expected: "read reads read read reading") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "played", expected: "play plays played played playing") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "misheard", expected: "mishear mishears misheard misheard mishearing") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "lying", expected: "lie lies lay lain lying") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "return", expected: "return returns returned returned returning") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "tries", expected: "try tries tried tried trying") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "panicking", expected: "panic panics panicked panicked panicking") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "agreed", expected: "agree agrees agreed agreed agreeing") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "rewrote", expected: "rewrite rewrites rewrote rewritten rewriting") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "fixes", expected: "fix fixes fixed fixed fixing") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "dying", expected: "die dies died died dying") [1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Any_form_finds_the_principal_parts(given: "relay", expected: "relay relays relayed relayed relaying") [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Every_tense_has_a_lesson [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Modal_verbs_are_recognized [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Forms_of_common_verbs_lead_back_to_the_verb [16 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Long_text_is_refused [< 1 ms]
+  Passed GrammarMaster.Tests.ImportTests.Valid_pack_is_added_searchable_and_survives_a_content_update [1 s]
+  Passed GrammarMaster.Tests.ImportTests.Pack_with_one_bad_question_changes_nothing [201 ms]
+  Passed GrammarMaster.Tests.WordCheckTests.Marks_each_word(want: "She has two cats.", typed: "She have cats", shown: "She has<have -two cats") [2 ms]
+  Passed GrammarMaster.Tests.WordCheckTests.Marks_each_word(want: "I can't go, Ana.", typed: "i can’t go ana", shown: "I can't go Ana") [< 1 ms]
+  Passed GrammarMaster.Tests.WordCheckTests.Marks_each_word(want: "He left.", typed: "He he left", shown: "+He he left") [< 1 ms]
+  Passed GrammarMaster.Tests.WordCheckTests.Marks_each_word(want: "Go home.", typed: "", shown: "-Go -home") [< 1 ms]
+  Passed GrammarMaster.Tests.WordCheckTests.Scores [14 ms]
+  Passed GrammarMaster.Tests.GeneratorTests.Generated_sets_do_not_repeat_and_respect_the_filter [7 ms]
+  Passed GrammarMaster.Tests.CorrectorTests.Correct_curriculum_sentences_are_left_alone [2 s]
+  Passed GrammarMaster.Tests.PracticePlanTests.Any_mix_stays_within_the_size_and_uses_no_topic_twice [69 ms]
+  Passed GrammarMaster.Tests.PracticePlanTests.Nothing_to_practice_gives_an_empty_plan [1 ms]
+  Passed GrammarMaster.Tests.PracticePlanTests.Every_need_gets_its_share [3 ms]
+  Passed GrammarMaster.Tests.PracticePlanTests.A_new_learner_gets_new_topics [< 1 ms]
+  Passed GrammarMaster.Tests.UserStoreTests.Parallel_writes_are_all_kept [114 ms]
+  Passed GrammarMaster.Tests.UserStoreTests.Overruled_answer_counts_as_correct [15 ms]
+  Passed GrammarMaster.Tests.UserStoreTests.Reset_keeps_notes_bookmarks_and_settings [16 ms]
+  Passed GrammarMaster.Tests.GeneratorTests.Every_template_over_many_seeds_is_valid_and_answerable [227 ms]
+  Passed GrammarMaster.Tests.GeneratorTests.Same_seed_gives_the_same_question [3 ms]
+  Passed GrammarMaster.Tests.UserStoreTests.Results_drive_mastery_reviews_and_mistakes [24 ms]
+  Passed GrammarMaster.Tests.UserStoreTests.Text_is_stored_literally [18 ms]
+  Passed GrammarMaster.Tests.UserStoreTests.History_stays_readable_after_its_question_is_removed [14 ms]
+  Passed GrammarMaster.Tests.NlpTests.Random_input_does_not_crash [2 s]
+  Passed GrammarMaster.Tests.ConjugatorTests.The_checker_accepts_the_sentences [1 s]
+  Passed GrammarMaster.Tests.ConjugatorTests.Every_irregular_verb_is_found_from_its_own_base_and_builds_every_tense [88 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.Unknown_words_are_marked [< 1 ms]
+  Passed GrammarMaster.Tests.ConjugatorTests.A_form_shared_by_two_verbs_names_the_other [< 1 ms]
+  Passed GrammarMaster.Tests.PerformanceTests.Start_search_and_questions_are_fast [716 ms]
+  Passed GrammarMaster.Tests.PerformanceTests.Large_history_stays_usable [1 s]
+  Passed GrammarMaster.Tests.PerformanceTests.Repeated_analysis_does_not_leak [1 s]
+Total tests: 305
+     Passed: 305

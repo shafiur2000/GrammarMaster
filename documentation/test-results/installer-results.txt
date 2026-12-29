@@ -1,4 +1,4 @@
-Wine 9.0, new prefix, version 1.2.0
+Wine 9.0, new prefix, version 1.3.0, earlier release 1.2.0
 
 PASS  Silent install succeeds
 PASS  Program, uninstaller, and shortcuts are there
@@ -19,7 +19,7 @@ PASS  Progress file was migrated after a backup
 PASS  Lessons were updated
 PASS  The log has no errors after the upgrade
 PASS  Final uninstall removes the registration and shortcuts, keeps progress and the user's file
-PASS  Upgrade from the released 1.1.0 succeeds
+PASS  Upgrade from the released 1.2.0 succeeds
 PASS  Upgraded release opens a window
 PASS  Upgraded release has the new lessons, and keeps notes and bookmarks
 PASS  The log has no errors after the release upgrade
