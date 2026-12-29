@@ -14,7 +14,7 @@ namespace GrammarMaster.App;
 
 public partial class App : Application
 {
-    Mutex? _single; ServiceProvider? _services; public IServiceProvider Services => _services!;
+    Mutex? _single, _running; ServiceProvider? _services; public IServiceProvider Services => _services!;
 
     /// <summary>Cleared by the UI tests, which start the app with their own data folder and dialogs.</summary>
     public static bool AutoStart { get; set; } = true;
@@ -23,6 +23,7 @@ public partial class App : Application
     {
         base.OnStartup(e); if (!AutoStart) return;
         string root = Environment.GetEnvironmentVariable("GRAMMARMASTER_DATA") is { Length: > 0 } d ? d : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GrammarMaster");
+        _running = new Mutex(false, "GrammarMaster.Running"); // lets the installer see that the app is open
         // Two copies writing to the same progress file would only confuse the learner.
         string id = "GrammarMaster-" + Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(Path.GetFullPath(root).ToUpperInvariant())))[..16];
         var show = new EventWaitHandle(false, EventResetMode.AutoReset, id + "-show"); _single = new Mutex(true, id, out bool first); if (!first) { show.Set(); Shutdown(); return; }

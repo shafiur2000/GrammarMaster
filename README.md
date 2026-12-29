@@ -1,0 +1,23 @@
+# GrammarMaster
+
+A free, offline desktop app for learning American English grammar, from A1 to C2, on Windows 11 (x64). It has no accounts, no telemetry, no ads, and no online services.
+
+- **Learn:** 214 lessons, 644 rules, each marked as strict, convention, style, register, regional, or debated
+- **Practice:** 1,314 stored questions and a local generator, exams, placement test, spaced repetition
+- **Look up:** an 80-section encyclopedia, dictionary, comparisons, and search
+- **Analyze:** an offline sentence analyzer and corrector that show how sure they are
+
+| Document | |
+|---|---|
+| [Installation](documentation/INSTALLATION.md) | Install, update, uninstall |
+| [User manual](documentation/USER-MANUAL.md) | How to use the app |
+| [Backup and restore](documentation/BACKUP-RESTORE.md) | Protect and move your progress |
+| [Known limitations](documentation/KNOWN-LIMITATIONS.md) | **Read this first**: what is not verified or not perfect |
+| [Coverage report](documentation/COVERAGE.md) | What the lessons cover, entry by entry |
+| [Test report](documentation/TEST-REPORT.md) | What was tested, how, and with what result |
+| [Developer guide](documentation/DEVELOPER.md) | Structure, build, data design |
+| [Content format](documentation/CONTENT-FORMAT.md) | Write or change lessons |
+| [Language analysis](documentation/NLP.md) | Method and measured accuracy |
+| [Changelog](CHANGELOG.md) | |
+
+License: MIT for the code and lessons. The language models are derived from UD_English-EWT and licensed under CC BY-SA 4.0. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).

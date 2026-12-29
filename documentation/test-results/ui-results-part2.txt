@@ -1,0 +1,18 @@
+GrammarMaster UI tests, 2026-12-29 11:03 UTC, Microsoft Windows 10.0.19043, .NET 10.0.16
+First start until the welcome page was ready: 1830 ms
+
+PASS  First run shows the welcome page without navigation  (726 ms)
+PASS  Every control on every screen has an accessible name  (2467 ms)
+      214 lessons
+PASS  All lessons open and render completely  (15139 ms)
+PASS  Explorer opens all 80 sections  (3494 ms)
+PASS  Dictionary shows every term and follows links  (1474 ms)
+PASS  Comparisons all open  (333 ms)
+PASS  Small window with the largest text stays usable  (2554 ms)
+PASS  Text contrast meets WCAG AA in both themes  (3 ms)
+PASS  High-contrast theme loads  (1 ms)
+      managed memory 19523 KB, then 19409 KB after 96 more page openings; process 411 MB
+PASS  Memory does not keep growing while pages are opened  (6786 ms)
+PASS  The log has no unhandled errors  (2 ms)
+
+11 passed, 0 failed
