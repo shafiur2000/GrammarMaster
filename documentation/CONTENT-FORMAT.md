@@ -10,6 +10,7 @@ Each line starts with one character and a space. Fields are separated by ` | `.
 | `i`, `o`, `a` | Introduction; objectives, separated by `;`; applications |
 | `r title \| status \| statement` | Rule. Status: strict, convention, style, register, regional, debated |
 | `f`, `g`, `v` | Pattern; formal and informal use; regional differences |
+| `@ n` | The lines that follow belong to rule number n of this lesson |
 | `u`, `e` | Sub-rule; exception |
 | `+`, `-`, `?`, `~` | Example: positive, negative, question, pattern. Add ` // note` for a note |
 | `x wrong => right \| why` | Error. ` / ` separates several correct versions. Creates practice questions |
@@ -18,10 +19,18 @@ Each line starts with one character and a space. Fields are separated by ` | `.
 | `m`, `c`, `k`, `y` | Choice question: general, in context, clauses, parts of speech. `prompt \| *right \| wrong \| … \| why` |
 | `b`, `w`, `t`, `p`, `z` | Written answer: blank, verb form, transformation, punctuation, sentence completion. `prompt \| answer / answer \| why` |
 
-Other files: `master-index.txt` (the 80 sections), `master-index-map.txt` (which lessons treat each entry), the dictionary, and the comparisons.
+Other files: `master-index.txt` (the original 80 sections), `extra-index.txt` (section 81; `P` part, `S` section, `I` entry), `master-index-map.txt` (which lessons treat each entry), the dictionary, and the comparisons.
 
-Each lesson needs an introduction, objectives, applications, at least one rule, five examples, one mistake, and one question. `gmcontent build` reports what is missing. Write everything yourself. Do not copy from published grammars or courses.
+These files hold everything else:
+
+| File | Format |
+|---|---|
+| `passages.txt` | `# id \| reading or cloze \| level \| title`, then `>` for each paragraph, then question lines with a lesson ID first. In a cloze, the text has `(1) ____` and the prompt is `Gap (1)` |
+| `writing.txt` | `# id \| level \| category \| title \| fewest words \| most words \| lessons`, then `p` prompt, `c` checklist, `h` helpful phrases, `z` model answer |
+| `glossary.txt` | `term\|Spanish name\|note\|Bangla name\|note\|Chinese name\|note` |
+
+Each lesson needs an introduction, objectives, applications, at least one rule, five examples, one mistake, and ten questions. `gmcontent build` reports what is missing. Write everything yourself. Do not copy from published grammars or courses.
 
 ## Content packs (JSON)
 
-A pack that users can import has the same structure as `content/json/grammarmaster-core.json`. Give it its own `packId`, and give its lessons IDs that no other pack uses. A pack may put lessons in the existing 80 sections and use the existing sources without repeating them. Any error rejects the entire pack, and the app lists the reasons. Importing the same `packId` again replaces that pack.
+A pack that users can import has the same structure as `content/json/grammarmaster-core.json`. Give it its own `packId`, and give its lessons IDs that no other pack uses. A pack may put lessons in the existing 81 sections and use the existing sources without repeating them. Any error rejects the entire pack, and the app lists the reasons. Importing the same `packId` again replaces that pack.

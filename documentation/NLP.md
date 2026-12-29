@@ -35,9 +35,9 @@ Each word is rated by the distance between the best and second-best decision. Th
 
 | Measurement | Result |
 |---|---|
-| Correct lesson sentences flagged as errors | 1 of 1,534 |
-| Incorrect lesson sentences in which something was found | 186 of 351 (53%) |
-| Corrected exactly as the lesson does | 177 of 351 (50%) |
-| UD test-section web sentences with an error finding | 103 of 1,032 (10.0%) |
+| Correct lesson sentences flagged as errors | 1 of 1,861 |
+| Incorrect lesson sentences in which something was found | 453 of 603 (75%) |
+| Corrected exactly as the lesson does | 432 of 603 (72%) |
+| UD test-section web sentences with an error finding | 105 of 1,032 (10.2%) |
 
 **Read the first three with care.** The rules were developed with these same sentences in view, so results on new text will be worse. The web sentences contain many real errors (missing capitals, comma splices); on reading, most findings were justified, but no formal precision was measured.

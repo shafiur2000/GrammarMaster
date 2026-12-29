@@ -2,9 +2,10 @@
 
 A free, offline desktop app for learning American English grammar, from A1 to C2, on Windows 11 (x64). It has no accounts, no telemetry, no ads, and no online services.
 
-- **Learn:** 214 lessons, 644 rules, each marked as strict, convention, style, register, regional, or debated
-- **Practice:** 1,314 stored questions and a local generator, exams, placement test, spaced repetition
-- **Look up:** an 80-section encyclopedia, dictionary, comparisons, and search
+- **Learn:** 226 lessons, 681 rules, each marked as strict, convention, style, register, regional, or debated
+- **Practice:** 2,388 stored questions and a local generator, exams, placement test, spaced repetition; reading, listening, dictation, speaking (experimental), and writing
+- **Look up:** an 81-section encyclopedia, dictionary, comparisons, and search
+- **Teach:** printable lessons and worksheets, a lesson editor, separate learners, and a teacher review of every lesson
 - **Analyze:** an offline sentence analyzer and corrector that show how sure they are
 
 | Document | |

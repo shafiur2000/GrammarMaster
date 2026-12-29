@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.1.0
+
+New
+
+- Business English: 12 lessons for email, quotations, orders, negotiation, and complaints, in a new section of the index
+- Reading: 12 texts and 6 gap texts with questions; the app can read them aloud
+- Listening and dictation, and experimental speaking practice, with the voices and speech recognition of Windows
+- Writing: 14 tasks with a checklist, a grammar check, and model answers
+- Exam practice: five kinds of timed papers with original questions
+- Printing of lessons, worksheets with answer keys, and progress reports, on paper or as PDF
+- Lesson editor, and packs to share your own lessons
+- Teacher review: mark each lesson as checked or as needing changes, and print or export the result
+- Separate learners on one computer, and an optional daily reminder
+- Explanations of 45 grammar words in Spanish, Bangla, and Chinese (not checked by fluent speakers)
+
+Better
+
+- Every lesson has at least 10 questions; 2,388 in all
+- 1,086 of the 1,088 index entries are covered, instead of 854 of 1,068
+- Sentence correction knows about 150 more patterns of common mistakes
+- Messages stay visible on long pages
+
+Your progress, notes, and settings from 1.0.0 are kept.
+
 ## 1.0.0
 
 First release.

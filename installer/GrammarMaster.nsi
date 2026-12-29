@@ -102,6 +102,10 @@ Function un.onInit
 FunctionEnd
 
 Section "Uninstall"
+  ; Take the daily reminder out of the Windows Task Scheduler. After an upgrade the app sets it again when it starts.
+  ${If} ${FileExists} "$INSTDIR\GrammarMaster.exe"
+    ExecWait '"$INSTDIR\GrammarMaster.exe" --remove-reminder'
+  ${EndIf}
   !include "${FILES}"
   Delete "$INSTDIR\Uninstall.exe"
   RMDir "$INSTDIR"

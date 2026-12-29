@@ -14,6 +14,7 @@
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.*" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.*" />
     <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.*" />
+    <PackageReference Include="System.Speech" Version="10.0.*" />
     <ProjectReference Include="../GrammarMaster.Core/GrammarMaster.Core.csproj" />
     <ProjectReference Include="../GrammarMaster.Data/GrammarMaster.Data.csproj" />
     <ProjectReference Include="../GrammarMaster.Engine/GrammarMaster.Engine.csproj" />

@@ -39,6 +39,23 @@ public sealed partial class ExamPage : TestSetupPage
     [RelayCommand] async Task MoreHistory() { int off = History.Count; var s = await Bg(() => User.Sessions(21, off)); foreach (var x in s.Take(20)) History.Add(SessionRow(x)); HasMoreHistory = s.Count > 20; }
     Row SessionRow(SessionSummary s) => new(s.Title, $"{s.Kind}  ·  {s.FinishedUtc.ToLocalTime():MMM d, yyyy h:mm tt}  ·  {s.QuestionCount} question{(s.QuestionCount == 1 ? "" : "s")}", $"{s.Percent:F0}%", "", new AsyncRelayCommand(() => Nav.Go<ResultsPage>(p => p.SessionId = s.Id)));
     [RelayCommand] async Task Start() { Message = null; var f = Filter(); await StartTest("Exam: " + Describe(), await Bg(() => App.Tests.Build(f, Count, IncludeGenerated)), "Exam", IsTimed ? TimeSpan.FromMinutes(Minutes) : null); }
+    /// <summary>Question types that are common in published English exams. The questions are GrammarMaster's own.</summary>
+    [RelayCommand]
+    async Task Paper(string kind)
+    {
+        Message = null; string? lv = Level!.Value == "" ? null : Level.Value; List<Question> Q(int n, params QuestionFormat[] f) => App.Tests.Build(new QuestionFilter { Levels = lv is null ? null : [lv], Topics = Filter().Topics, Formats = f }, n);
+        var (title, minutes, make) = kind switch
+        {
+            "complete" => ("Sentence completion", 15, (Func<List<Question>>)(() => Q(20, QuestionFormat.MultipleChoice))),
+            "error" => ("Error recognition", 15, () => Q(20, QuestionFormat.ErrorIdentification)),
+            "rewrite" => ("Rewriting", 20, () => Q(15, QuestionFormat.Transformation, QuestionFormat.SentenceCorrection, QuestionFormat.Rearrangement)),
+            "cloze" => ("Text completion", 10, () => Near(Content.Passages("cloze"), lv)),
+            _ => ("Full practice paper", 45, () => [.. Q(15, QuestionFormat.MultipleChoice), .. Q(10, QuestionFormat.ErrorIdentification), .. Near(Content.Passages("cloze"), lv), .. Near(Content.Passages("reading"), lv), .. Q(5, QuestionFormat.Transformation, QuestionFormat.SentenceCorrection)])
+        };
+        await StartTest(title + (lv is null ? "" : $", {Cefr.Label(lv)}"), await Bg(make), "Exam", IsTimed ? TimeSpan.FromMinutes(minutes) : null);
+    }
+    /// <summary>A random text at the chosen level, or at the closest level that has one.</summary>
+    static List<Question> Near(List<Passage> p, string? level) { if (p.Count == 0) return []; int want = level is null ? -1 : Math.Min(Cefr.Rank(level), 5); int best = p.Min(x => want < 0 ? 0 : Math.Abs(Cefr.Rank(x.Level) - want)); var fit = p.Where(x => want < 0 || Math.Abs(Cefr.Rank(x.Level) - want) == best).ToList(); return fit[Random.Shared.Next(fit.Count)].Questions; }
     [RelayCommand] async Task Placement() => await StartTest("Placement test", await Bg(() => App.Tests.Placement()), "Placement");
 }
 
@@ -71,20 +88,21 @@ public sealed partial class QuestionItem : ObservableObject
 public sealed partial class TestPage(AppContextServices app) : Page(app)
 {
     TestSession _test = null!; DateTime _started; DispatcherTimer? _timer; bool _finished; public string Kind { get; private set; } = "Practice";
-    public override string Title => _test.Title; public override string Section => _test.IsExam ? "Exam" : "Exercise"; public override bool KeepInHistory => false;
+    public override string Title => _test.Title; public override string Section => _test.IsExam ? "Exam" : Kind == "Reading" ? "Reading" : "Exercise"; public override bool KeepInHistory => false;
     public List<QuestionItem> Items { get; private set; } = []; [ObservableProperty] private QuestionItem? _current; [ObservableProperty] private string _position = ""; [ObservableProperty] private double _progress; [ObservableProperty] private string? _timeLeft; [ObservableProperty] private bool _hasFeedback; [ObservableProperty] private bool _wasCorrect; [ObservableProperty] private string _feedbackTitle = ""; [ObservableProperty] private string _expected = ""; [ObservableProperty] private bool _canOverride; [ObservableProperty] private string _primaryText = "";
-    public bool IsExam => _test.IsExam; int Index => Current is null ? 0 : Current.Number - 1; public TestSession Session => _test;
+    public bool IsExam => _test.IsExam; [ObservableProperty] private Passage? _passage; [ObservableProperty] private bool _hideText; [RelayCommand] void ReadAloud() { if (Passage is { } p) Say(PassageSpeech(p)); } [RelayCommand] void StopReading() => App.Speech.Stop();
+    static string PassageSpeech(Passage p) => System.Text.RegularExpressions.Regex.Replace(p.Text, @"\(\d+\) ____", "blank"); IReadOnlyList<Passage> _passages = []; int Index => Current is null ? 0 : Current.Number - 1; public TestSession Session => _test;
     public void Start(TestSession t, string kind) { _test = t; Kind = kind; Items = [.. t.Questions.Select((q, i) => new QuestionItem(q, i + 1))]; }
     protected override Task OnLoad()
     {
-        if (_started != default) return Task.CompletedTask; _started = DateTime.UtcNow; Show(0);
+        if (_started != default) return Task.CompletedTask; _started = DateTime.UtcNow; if (_test.Questions.Any(q => Content.Summary(q.TopicId) is null || q.Id.StartsWith("read-") || q.Id.StartsWith("cloze-"))) _passages = Content.Passages(); Show(0);
         if (_test.Limit is not null) { _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) }; _timer.Tick += (_, _) => Tick(); _timer.Start(); Tick(); }
         return Task.CompletedTask;
     }
     void Tick() { var left = _test.Limit!.Value - (DateTime.UtcNow - _started); if (left <= TimeSpan.Zero) { _ = Finish(); return; } TimeLeft = left.TotalHours >= 1 ? $"{(int)left.TotalHours}:{left:mm\\:ss}" : $"{left:m\\:ss}"; }
     void Show(int i)
     {
-        if (Current is not null) Current.IsCurrent = false; Current = Items[i]; Current.IsCurrent = true; Position = $"Question {i + 1} of {Items.Count}"; Progress = 100.0 * i / Items.Count; HasFeedback = false; CanOverride = false;
+        if (Current is not null) Current.IsCurrent = false; Current = Items[i]; Current.IsCurrent = true; var ps = _passages.FirstOrDefault(p => Current.Question.Id.StartsWith(p.Id + "-Q")); if (ps?.Id != Passage?.Id) Passage = ps; Position = $"Question {i + 1} of {Items.Count}"; Progress = 100.0 * i / Items.Count; HasFeedback = false; CanOverride = false;
         PrimaryText = IsExam ? i == Items.Count - 1 ? "Finish" : "Next" : "Check answer"; PreviousCommand.NotifyCanExecuteChanged();
     }
     bool CanPrevious() => IsExam && Index > 0; [RelayCommand(CanExecute = nameof(CanPrevious))] void Previous() => Show(Index - 1);
@@ -116,7 +134,7 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
         }
         catch (Exception e) { _finished = false; Fail(e); }
     }
-    public override bool CanLeave() => _finished || Items.All(i => !i.IsAnswered) || App.Dialogs.Confirm("Leave this test? Your answers will not be saved.", "Leave test"); public override void Leaving() => _timer?.Stop();
+    public override bool CanLeave() => _finished || Items.All(i => !i.IsAnswered) || App.Dialogs.Confirm("Leave this test? Your answers will not be saved.", "Leave test"); public override void Leaving() { _timer?.Stop(); if (Passage is not null) App.Speech.Stop(); }
 }
 
 public sealed partial class ResultItem(AttemptRecord a, int number, Row? lesson) : ObservableObject

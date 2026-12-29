@@ -20,6 +20,11 @@ public sealed class Preferences(DataHome home)
     public string Level { get => Get("Level", "A1") is var l && Cefr.Levels.Contains(l) ? l : "A1"; set => home.User.SetSetting("Level", value); }
     public int DailyGoal { get => Int(Get("DailyGoal", "15"), 15, 5, 240); set => home.User.SetSetting("DailyGoal", value.ToString(CultureInfo.InvariantCulture)); }
     public bool Onboarded { get => Get("Onboarded", "0") == "1"; set => home.User.SetSetting("Onboarded", value ? "1" : "0"); }
+    /// <summary>Language of the extra term explanations: es, bn, zh, or empty for English only.</summary>
+    public string HelpLanguage { get => Get("HelpLanguage", ""); set => home.User.SetSetting("HelpLanguage", value); }
+    public string Voice { get => Get("Voice", ""); set => home.User.SetSetting("Voice", value); }
+    public int SpeechRate { get => Int(Get("SpeechRate", "-1"), -1, -10, 10); set => home.User.SetSetting("SpeechRate", value.ToString(CultureInfo.InvariantCulture)); }
+    public string Reviewer { get => Get("Reviewer", ""); set => home.User.SetSetting("Reviewer", value); }
     public bool LocalModel { get => Get("LocalModel", "0") == "1"; set => home.User.SetSetting("LocalModel", value ? "1" : "0"); }
     public string LocalModelAddress { get => Get("LocalModelAddress", "http://127.0.0.1:11434"); set => home.User.SetSetting("LocalModelAddress", value); }
 }
@@ -58,13 +63,17 @@ public sealed partial class Navigator(IServiceProvider services) : ObservableObj
 }
 
 /// <summary>Counts time only while the window is active and the learner has used the keyboard, mouse, or touch in the past two minutes.</summary>
-public sealed class StudyClock
+public sealed class StudyClock : IDisposable
 {
-    readonly DataHome _home; readonly DispatcherTimer _timer; DateTime _lastInput = DateTime.UtcNow; int _pending;
-    public StudyClock(DataHome home) { _home = home; _timer = new DispatcherTimer(TimeSpan.FromSeconds(5), DispatcherPriority.Background, (_, _) => Tick(), Application.Current.Dispatcher); InputManager.Current.PreProcessInput += (_, e) => { if (e.StagingItem.Input is KeyEventArgs or MouseEventArgs or TouchEventArgs) _lastInput = DateTime.UtcNow; }; }
+    readonly DataHome _home; readonly DispatcherTimer _timer; readonly PreProcessInputEventHandler _input; DateTime _lastInput = DateTime.UtcNow; int _pending;
+    public StudyClock(DataHome home) { _home = home; _timer = new DispatcherTimer(TimeSpan.FromSeconds(5), DispatcherPriority.Background, (_, _) => Tick(), Application.Current.Dispatcher); InputManager.Current.PreProcessInput += _input = (_, e) => { if (e.StagingItem.Input is KeyEventArgs or MouseEventArgs or TouchEventArgs) _lastInput = DateTime.UtcNow; }; }
+    public void Dispose() { _timer.Stop(); InputManager.Current.PreProcessInput -= _input; }
     void Tick() { if (Application.Current.MainWindow is { IsActive: true } && DateTime.UtcNow - _lastInput < TimeSpan.FromMinutes(2)) _pending += 5; if (_pending >= 30) Flush(); }
     public void Flush() { if (_pending == 0) return; _home.User.AddStudyTime(_pending); _pending = 0; }
 }
+
+/// <summary>Rebuilds the app around the active learner.</summary>
+public sealed record Reopen(Func<Task> Run);
 
 /// <summary>File pickers and confirmations; replaceable in tests.</summary>
 public interface IDialogs { string? Open(string title, string filter); string? Save(string title, string filter, string name); bool Confirm(string message, string action); void Tell(string message); }

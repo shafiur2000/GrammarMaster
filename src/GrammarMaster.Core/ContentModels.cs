@@ -11,7 +11,7 @@ public enum QuestionFormat
 }
 
 public sealed record SourceInfo(string Id, string Title, string Kind, string License, string Url, string Use);
-/// <summary>One of the 80 master-index sections. Part groups sections.</summary>
+/// <summary>One of the 81 master-index sections. Part groups sections.</summary>
 public sealed record DomainInfo(string Id, int Number, string Title, int PartNumber, string Part);
 public enum CoverageStatus { Covered, Partial, Pending }
 /// <summary>An entry of the master index. Topics are linked many-to-many, so nothing is duplicated between sections.</summary>

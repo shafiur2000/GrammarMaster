@@ -16,7 +16,7 @@ The Home page then shows your next lesson, reviews that are due, today's study t
 | Path | Where | Good for |
 |---|---|---|
 | Grammar learning | CEFR levels, Lessons | Working through A1 to C2 in order |
-| Grammar encyclopedia | Grammar library, Category explorer, Search | Looking up any topic in the 80-section index |
+| Grammar encyclopedia | Grammar library, Category explorer, Search | Looking up any topic in the 81-section index |
 | Linguistics laboratory | Category explorer, Sentence analyzer | Theory, corpus methods, and sentence structure. These lessons are marked *Specialized* and never affect your CEFR level |
 
 ## Lessons
@@ -35,9 +35,19 @@ Use **Take the quiz** to test yourself, **Mark as completed**, or **Add bookmark
 
 - **Exercise center**: choose a level, area, difficulty, question types, and number of questions, or practice your mistakes. You see the answer and the reason after each question.
 - **Exam center**: mixed exams, timed or untimed. Answers appear at the end. An exam ends by itself when its time is up.
+- **Exam practice**, on the same page: timed papers for sentence completion, error recognition, text completion, rewriting, and a full paper. The questions are original. GrammarMaster is not connected with IELTS, TOEFL, or any other exam.
 - Some questions are created on your computer from templates, so sets differ each time.
 
 English often allows several correct answers. If the app rejects a written answer that you are sure is right, choose **Count my answer as correct**.
+
+## Reading, listening, speaking, and writing
+
+- **Reading**: texts with questions, and texts with gaps. Choose **Listen to the text** to hear it, or **Hide the text** to make it a listening exercise.
+- **Listening**: hear ten sentences, type each one, and see which words were right, wrong, or missing. You can choose the voice and speed.
+- **Speaking** (experimental): read a sentence aloud and see which words Windows understood. This is not a grade for your pronunciation; Windows sometimes mishears clear speech. Your voice is not saved or sent anywhere.
+- **Writing**: choose a task, write, check your grammar, go through the checklist, and compare your text with a model answer. Drafts are saved.
+
+Listening and speaking use features of Windows. If your computer doesn't have them, the page explains how to add them.
 
 ## Revision center
 
@@ -57,9 +67,32 @@ The dictionary explains grammar terms. Comparisons put easily confused forms sid
 
 Write notes on their own or from a lesson, and add them to your revision list. Progress shows study time, streak, accuracy by level, and your strongest and weakest topics.
 
+**Print a progress report** on the Progress page makes a report for a teacher or parent.
+
+## For teachers
+
+- **Worksheets**: print questions for any level and topic, a reading text, or a gap text, with or without an answer key. To make a PDF file, choose the printer named "Microsoft Print to PDF." Every lesson also has **Print lesson**.
+- **Lesson editor**: write your own lessons. They appear in the library, in search, and in exercises. **Share my lessons** saves a file that others can add with Settings > **Import a content pack**.
+- **Teacher review**: mark a lesson as checked, or describe what needs to change. Print the report or export it to a spreadsheet.
+
+In the editor, write one item on each line:
+
+| Box | Example |
+|---|---|
+| Common mistakes | `I waited since an hour. => I waited for an hour. // "Since" needs a starting point.` |
+| Choice question | `I waited ___ an hour. \| *for \| since \| during` |
+| Written answer | `He has lived here ___ 2020. \| since` |
+
 ## Settings
 
-Theme (light, dark, or the same as Windows), text size, level, daily goal, backup and restore, content packs, an optional local model, and progress reset. If a Windows contrast theme is on, GrammarMaster follows it.
+**Learners.** Several people can use one Windows account with separate progress, notes, and settings. Add a name, choose it in the list, and select **Switch learner**. There are no passwords. Removing a learner moves the files to a folder named `removed`; it doesn't delete them.
+
+**Daily reminder.** Choose a time. A small window appears then, but only if today's goal isn't finished and GrammarMaster is closed. Windows Task Scheduler opens it, so GrammarMaster doesn't run in the background.
+
+**Explain grammar words in** adds short notes in Spanish, Bangla, or Chinese to the dictionary and lessons. No fluent speaker has checked them.
+
+
+**Other settings:** theme (light, dark, or the same as Windows), text size, level, daily goal, backup and restore, content packs, an optional local model, and progress reset. If a Windows contrast theme is on, GrammarMaster follows it.
 
 **Local language model (optional).** If you already run [Ollama](https://ollama.com) on the same computer, the analyzer can ask it for an extra explanation. GrammarMaster does not install or need it, contacts only this computer, and asks only when you select the button. Small models usually need 4 to 8 GB of free memory. Models make mistakes, so compare the answer with the lessons.
 

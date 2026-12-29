@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-dotnet@v4
         with: { dotnet-version: 10.0.x }
       - run: sudo apt-get update -q && sudo apt-get install -yq nsis zip
@@ -28,6 +29,10 @@ jobs:
         with: { name: GrammarMaster-setup, path: releases/*setup.exe, compression-level: 0 }
       - uses: actions/upload-artifact@v4
         with: { name: GrammarMaster-portable, path: releases/*portable.zip, compression-level: 0 }
+      # The commit of release 1.0.0, for the upgrade test
+      - run: git worktree add ../old c3b2a06 && SKIP_TESTS=1 ../old/scripts/build-release.sh && mkdir earlier && cp ../old/releases/*setup.exe earlier/
+      - uses: actions/upload-artifact@v4
+        with: { name: earlier-setup-for-test, path: earlier/*.exe, compression-level: 0, retention-days: 3 }
   # Installs the packaged file on real Windows, starts the app, and uninstalls it.
   install:
     needs: package
@@ -36,5 +41,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { name: GrammarMaster-setup, path: dl }
+      - uses: actions/download-artifact@v4
+        with: { name: earlier-setup-for-test, path: old }
       - shell: pwsh
-        run: ./tests/installer/test-installer.ps1 (Get-Item dl/*setup.exe).FullName
+        run: ./tests/installer/test-installer.ps1 (Get-Item dl/*setup.exe).FullName (Get-Item old/*setup.exe).FullName

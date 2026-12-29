@@ -29,7 +29,7 @@ public sealed partial class HomePage(AppContextServices app) : Page(app)
         Continue = last is not null && topics.FirstOrDefault(t => t.Id == last) is { } l ? TopicRow(l, pr.GetValueOrDefault(l.Id)) : null;
         // Recommend unfinished lessons at the learner's level, then the levels above it.
         Fill(Next, topics.Where(t => t.Level != Cefr.Specialized && Cefr.Rank(t.Level) >= Cefr.Rank(lv) && t.Id != last && !(pr.GetValueOrDefault(t.Id)?.Completed ?? false)).Take(5).Select(t => TopicRow(t, pr.GetValueOrDefault(t.Id))));
-        Fill(Paths, [new("Grammar learning", "A1 to C2 lessons, exercises, and exams", "", "", new AsyncRelayCommand(() => Nav.Go<LevelsPage>())), new("Grammar encyclopedia", "All 80 sections of the master index", "", "", new AsyncRelayCommand(() => Nav.Go<ExplorerPage>())), new("Linguistics laboratory", "Morphology, syntax, corpus, and computational topics", "", "", new AsyncRelayCommand(() => Nav.Go<ExplorerPage>(p => p.Laboratory = true)))]);
+        Fill(Paths, [new("Grammar learning", "A1 to C2 lessons, exercises, and exams", "", "", new AsyncRelayCommand(() => Nav.Go<LevelsPage>())), new("Grammar encyclopedia", "All 81 sections of the master index", "", "", new AsyncRelayCommand(() => Nav.Go<ExplorerPage>())), new("Linguistics laboratory", "Morphology, syntax, corpus, and computational topics", "", "", new AsyncRelayCommand(() => Nav.Go<ExplorerPage>(p => p.Laboratory = true)))]);
     }
     [RelayCommand] Task Review() => Nav.Go<RevisionPage>();
     [RelayCommand] async Task QuickQuiz() => await StartTest($"Quick practice, {App.Prefs.Level}", await Bg(() => App.Tests.Build(new QuestionFilter { Levels = [App.Prefs.Level] }, 10)), "Practice");
@@ -90,7 +90,8 @@ public sealed partial class ExplorerPage(AppContextServices app) : Page(app)
     }
 }
 
-public sealed record ExampleView(string Kind, string Text, string? Note);
+public sealed record ExampleView(string Kind, string Text, string? Note, System.Windows.Input.ICommand? Listen) { public string ListenName => "Listen: " + Text; }
+public sealed record TermView(string Name, string Own, string Note);
 public sealed record MistakeView(string Wrong, string Right, string Why, MistakeKind Kind) { public string RightText => string.Join("  or  ", Right.Split(" / ")); public string WrongLabel => Kind switch { MistakeKind.Style => "Often avoided", MistakeKind.Misconception => "Common belief", _ => "Incorrect" }; public string RightLabel => Kind switch { MistakeKind.Style => "Preferred", MistakeKind.Misconception => "In fact", _ => "Correct" }; }
 public sealed record RuleView(string Title, string Status, string StatusHelp, Rule Rule, IReadOnlyList<ExampleView> Examples, IReadOnlyList<MistakeView> Mistakes);
 public sealed partial class LessonPage(AppContextServices app) : Page(app)
@@ -105,11 +106,19 @@ public sealed partial class LessonPage(AppContextServices app) : Page(app)
         Topic = t; IsBookmarked = marks.Contains(t.Id); IsCompleted = pr.GetValueOrDefault(t.Id)?.Completed ?? false; Fill(Notes, notes);
         var sections = Content.Domains.Where(d => Content.TopicsInSection(d.Id).Any(x => x.Id == t.Id)).Select(d => $"{d.Number}. {d.Title}"); SectionNames = "Index sections: " + string.Join("; ", sections);
         Facts = $"{Cefr.Label(t.Level)}  ·  Difficulty {t.Difficulty} of 5  ·  {t.Category}";
-        Rules = [.. t.Rules.Select(r => new RuleView(r.Title, r.Status.ToString(), Help(r.Status), r, [.. r.Examples.Select(e => new ExampleView(e.Kind.ToString(), e.Text, e.Note))], [.. r.Mistakes.Select(m => new MistakeView(m.Wrong, m.Right, m.Why, m.Kind))]))];
+        bool voice = await Bg(() => App.Speech.Voices.Count > 0); Rules = [.. t.Rules.Select(r => new RuleView(r.Title, r.Status.ToString(), Help(r.Status), r, [.. r.Examples.Select(e => new ExampleView(e.Kind.ToString(), e.Text, e.Note, voice ? new RelayCommand(() => Say(e.Text)) : null))], [.. r.Mistakes.Select(m => new MistakeView(m.Wrong, m.Right, m.Why, m.Kind))]))];
         Row Link(string id) => TopicRow(Content.Summary(id)!, pr.GetValueOrDefault(id)); Fill(Before, t.Prerequisites.Select(Link)); Fill(Related, t.Related.Select(Link));
-        SourceText = $"Review status: {t.Verification} (written for GrammarMaster and checked by automated tests; not reviewed by an independent linguist). Sources: {string.Join("; ", src.Where(s => t.Sources.Contains(s.Id)).Select(s => $"{s.Title} ({s.License})"))}.";
+        var review = User.LessonReviews().FirstOrDefault(r => r.TopicId == t.Id); ReviewText = review is null ? "" : $"{(review.Status == "checked" ? "Checked" : "Marked as needing changes")}{(review.Reviewer == "" ? "" : $" by {review.Reviewer}")} on {review.UpdatedUtc.ToLocalTime():MMMM d, yyyy}.{(review.Comment == "" ? "" : " " + review.Comment)}";
+        await LoadTerms(t); SourceText = t.Verification == Core.OwnLessons.Verification ? "This lesson was written in the lesson editor. It is not part of the GrammarMaster course." : $"Review status: {t.Verification} (written for GrammarMaster and checked by automated tests; not reviewed by an independent linguist). Sources: {string.Join("; ", src.Where(s => t.Sources.Contains(s.Id)).Select(s => $"{s.Title} ({s.License})"))}.";
         QuizText = t.Questions.Count == 0 ? "" : $"{t.Questions.Count} stored question{(t.Questions.Count == 1 ? "" : "s")}{(Engine.QuestionGenerator.Topics.Contains(t.Id) ? ", plus generated ones" : "")}. Every answer comes with an explanation.";
     }
+    [ObservableProperty] private string _reviewText = ""; [ObservableProperty] private IReadOnlyList<TermView> _terms = [];
+    async Task LoadTerms(Topic t)
+    {
+        string lang = App.Prefs.HelpLanguage; if (lang == "") { Terms = []; return; } string text = string.Join(' ', t.Rules.Select(r => r.Title + " " + r.Statement).Prepend(t.Introduction).Prepend(t.Title));
+        Terms = await Bg(() => { var tr = Content.Translations(lang).ToDictionary(x => x.TermId); return Content.Terms().Where(x => tr.ContainsKey(x.Id)).Select(x => (x, n: System.Text.RegularExpressions.Regex.Matches(text, $@"\b{System.Text.RegularExpressions.Regex.Escape(x.Name)}s?\b", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Count + (x.TopicId == t.Id ? 100 : 0))).Where(x => x.n > 0).OrderByDescending(x => x.n).Take(6).Select(x => new TermView(x.x.Name, tr[x.x.Id].Name, tr[x.x.Id].Note)).ToList(); });
+    }
+    [RelayCommand] void PrintLesson() { if (Topic is { } t) Print(() => Services.Documents.Lesson(t), t.Title); } [RelayCommand] Task Review() => Nav.Go<ReviewPage>(p => p.StartTopic = TopicId); public override void Leaving() => App.Speech.Stop();
     static string Help(RuleStatus s) => s switch { RuleStatus.Strict => "A rule of standard English", RuleStatus.Convention => "A convention that most edited writing follows", RuleStatus.Style => "A matter of style, not correctness", RuleStatus.Register => "Depends on how formal the situation is", RuleStatus.Regional => "Differs between varieties of English", _ => "Grammarians and style guides disagree" };
     [RelayCommand] void ToggleBookmark() => IsBookmarked = User.ToggleBookmark(TopicId);
     [RelayCommand] void ToggleCompleted() { User.SetCompleted(TopicId, !IsCompleted); IsCompleted = !IsCompleted; }
@@ -119,14 +128,14 @@ public sealed partial class LessonPage(AppContextServices app) : Page(app)
 
 public sealed partial class DictionaryPage(AppContextServices app) : Page(app)
 {
-    public override string Title => "Grammar dictionary"; List<Term> _all = []; [ObservableProperty] private string _filter = ""; [ObservableProperty] private IReadOnlyList<Term> _terms = []; [ObservableProperty] private Term? _selected; [ObservableProperty] private IReadOnlyList<Row> _seeAlso = []; [ObservableProperty] private Row? _lesson; public string? StartTerm { get; set; }
-    protected override async Task OnLoad() { _all = await Bg(Content.Terms); Apply(); Selected = _all.FirstOrDefault(t => t.Id == StartTerm) ?? Selected ?? Terms.FirstOrDefault(); }
+    public override string Title => "Grammar dictionary"; List<Term> _all = []; [ObservableProperty] private string _filter = ""; [ObservableProperty] private IReadOnlyList<Term> _terms = []; [ObservableProperty] private Term? _selected; [ObservableProperty] private IReadOnlyList<Row> _seeAlso = []; [ObservableProperty] private Row? _lesson; public string? StartTerm { get; set; } Dictionary<string, TermTranslation> _own = []; [ObservableProperty] private TermTranslation? _translation; [ObservableProperty] private string _translationNote = "";
+    protected override async Task OnLoad() { _all = await Bg(Content.Terms); string lang = App.Prefs.HelpLanguage; _own = lang == "" ? [] : (await Bg(() => Content.Translations(lang))).ToDictionary(x => x.TermId); TranslationNote = Choices.HelpNote(lang); Apply(); Selected = _all.FirstOrDefault(t => t.Id == StartTerm) ?? Selected ?? Terms.FirstOrDefault(); }
     partial void OnFilterChanged(string value) => Apply();
     void Apply() { var f = Filter.Trim(); Terms = f == "" ? _all : [.. _all.Where(t => t.Name.Contains(f, StringComparison.OrdinalIgnoreCase)).OrderByDescending(t => t.Name.StartsWith(f, StringComparison.OrdinalIgnoreCase)), .. _all.Where(t => !t.Name.Contains(f, StringComparison.OrdinalIgnoreCase) && t.Definition.Contains(f, StringComparison.OrdinalIgnoreCase))]; if (Selected is null || !Terms.Contains(Selected)) Selected = Terms.FirstOrDefault(); }
     partial void OnSelectedChanged(Term? value)
     {
         SeeAlso = value is null ? [] : [.. value.SeeAlso.Select(n => _all.FirstOrDefault(t => t.Name == n)).OfType<Term>().Select(t => new Row(t.Name, "", "", "", new RelayCommand(() => { Filter = ""; Selected = t; })))];
-        Lesson = value?.TopicId is { } id && Content.Summary(id) is { } s ? TopicRow(s) : null;
+        Translation = value is null ? null : _own.GetValueOrDefault(value.Id); Lesson = value?.TopicId is { } id && Content.Summary(id) is { } s ? TopicRow(s) : null;
     }
 }
 

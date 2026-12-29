@@ -25,6 +25,7 @@ Changes made: the annotated sentences were reduced to model weights and word cou
 | CommunityToolkit.Mvvm | 8.4.2 | MIT | .NET Foundation and Contributors |
 | Microsoft.Data.Sqlite | 10.0.16 | MIT | Microsoft Corporation |
 | Microsoft.Extensions.DependencyInjection, Logging, Options, Primitives | 10.0.16 | MIT | .NET Foundation and Contributors |
+| System.Speech | 10.0.x | MIT | .NET Foundation and Contributors |
 | SQLitePCLRaw | 2.1.14 | Apache License 2.0 (text below) | SourceGear, LLC |
 | SQLite | bundled with SQLitePCLRaw | Public domain | None |
 

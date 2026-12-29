@@ -4,6 +4,8 @@
 
 One `.gmbackup` file holds your progress, test results, answers, notes, bookmarks, review dates, study time, and settings. It does not hold the lessons, which come with the app, or imported content packs. Keep the original pack files if you use them.
 
+Lessons that you wrote in the lesson editor are not in the backup either. Save them with **Share my lessons**. Each learner has separate backups; a backup holds the learner who is active when you make it.
+
 ## Automatic backups
 
 GrammarMaster makes a backup on the first start of each day, before an upgrade of the progress file, and before a restore. The files are in `%LocalAppData%\GrammarMaster\backups`. The newest seven are kept. They are on the same disk as your data, so also save a copy somewhere else now and then.

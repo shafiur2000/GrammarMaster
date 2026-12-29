@@ -4,22 +4,24 @@ using Microsoft.Extensions.Logging;
 namespace GrammarMaster.Data;
 
 /// <summary>Owns the learner's data folder: first-run setup, content updates, migration, backup, restore, and recovery.</summary>
-public sealed class DataHome(string root, string shippedContent, TimeProvider clock, ILogger log)
+/// <param name="learner">Folder of the learner's own file and backups; the data folder itself when null.</param>
+public sealed class DataHome(string root, string shippedContent, TimeProvider clock, ILogger log, string? learner = null)
 {
+    readonly string own = learner ?? root;
     public string Root => root;
-    public string BackupFolder => Path.Combine(root, "backups");
+    public string BackupFolder => Path.Combine(own, "backups");
     public string PackFolder => Path.Combine(root, "packs");
-    string ContentPath => Path.Combine(root, "content.db"); string UserPath => Path.Combine(root, "user.db");
+    string ContentPath => Path.Combine(root, "content.db"); string UserPath => Path.Combine(own, "user.db");
     public const int KeepBackups = 7;
     public Database ContentDb { get; } = new(Path.Combine(root, "content.db"), "content");
-    public Database UserDb { get; } = new(Path.Combine(root, "user.db"), "user");
+    public Database UserDb { get; } = new(Path.Combine(learner ?? root, "user.db"), "user");
     public ContentStore Content { get; private set; } = null!;
     public UserStore User { get; private set; } = null!;
 
     /// <summary>Prepares both databases. Returns messages the learner should see, such as a recovery from damage.</summary>
     public List<string> Initialize()
     {
-        var notices = new List<string>(); Directory.CreateDirectory(root); Directory.CreateDirectory(BackupFolder); Directory.CreateDirectory(PackFolder);
+        var notices = new List<string>(); Directory.CreateDirectory(root); Directory.CreateDirectory(own); Directory.CreateDirectory(BackupFolder); Directory.CreateDirectory(PackFolder);
         PrepareUser(notices); PrepareContent(notices);
         Content = new(ContentDb); User = new(UserDb, clock); return notices;
     }
@@ -32,7 +34,7 @@ public sealed class DataHome(string root, string shippedContent, TimeProvider cl
             if (problems.Count > 0)
             {
                 log.LogError("User database is damaged: {Problems}", string.Join("; ", problems.Take(5)));
-                string aside = Path.Combine(root, $"user-damaged-{Stamp()}.db"); File.Move(UserPath, aside, true); DropSidecars(UserPath);
+                string aside = Path.Combine(own, $"user-damaged-{Stamp()}.db"); File.Move(UserPath, aside, true); DropSidecars(UserPath);
                 var good = Backups().FirstOrDefault(b => new Database(b, "user").CheckIntegrity().Count == 0);
                 if (good is not null) { File.Copy(good, UserPath); notices.Add($"Your progress file was damaged. GrammarMaster restored the backup from {File.GetLastWriteTime(good):MMMM d, yyyy h:mm tt}. The damaged file was kept as {Path.GetFileName(aside)}."); }
                 else notices.Add($"Your progress file was damaged and no backup was available, so a new one was created. The damaged file was kept as {Path.GetFileName(aside)}.");
@@ -73,6 +75,15 @@ public sealed class DataHome(string root, string shippedContent, TimeProvider cl
             File.Copy(file, Path.Combine(PackFolder, name), true); Content.Invalidate();
         }
         log.LogInformation("Import: accepted={Ok}, topics={Topics}, questions={Questions}, issues={Issues}", r.Accepted, r.Topics, r.Questions, r.Issues.Count); return r;
+    }
+
+    /// <summary>Lessons written in the editor. They live in a content pack of their own, so an app update keeps them.</summary>
+    public List<Topic> OwnLessons() { using var c = ContentDb.Open(); return [.. c.Query("SELECT Id FROM GrammarTopics WHERE PackId=$p ORDER BY Title", r => r.GetString(0), ("$p", Core.OwnLessons.PackId)).Select(Content.Topic).OfType<Topic>()]; }
+    /// <summary>Checks and saves the complete list of own lessons.</summary>
+    public ImportResult SaveOwnLessons(IEnumerable<Topic> lessons)
+    {
+        string tmp = Path.Combine(root, "own-lessons.tmp");
+        try { File.WriteAllText(tmp, System.Text.Json.JsonSerializer.Serialize(Core.OwnLessons.Pack(lessons), PackJson.Options)); return ImportPack(tmp); } finally { File.Delete(tmp); }
     }
 
     string Stamp() => clock.GetLocalNow().ToString("yyyyMMdd-HHmmss", System.Globalization.CultureInfo.InvariantCulture);

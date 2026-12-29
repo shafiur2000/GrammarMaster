@@ -14,7 +14,7 @@ public sealed partial class ShellViewModel : ObservableObject
 {
     public Navigator Nav { get; } readonly Preferences _prefs;
     public ObservableCollection<NavEntry> Entries { get; } = [];
-    [ObservableProperty] private double _scale = 1; [ObservableProperty] private string? _notice; [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible), nameof(MenuVisible))] private bool _showNavigation;
+    [ObservableProperty] private double _scale = 1; [ObservableProperty] private string _learner = ""; [ObservableProperty] private string? _notice; [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible), nameof(MenuVisible))] private bool _showNavigation;
     /// <summary>Set by the window when there is little room; the navigation then opens from a Menu button.</summary>
     [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible), nameof(MenuVisible))] private bool _isNarrow; [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible))] private bool _isMenuOpen;
     public bool NavigationVisible => ShowNavigation && (!IsNarrow || IsMenuOpen); public bool MenuVisible => ShowNavigation && IsNarrow; [RelayCommand] void Menu() => IsMenuOpen = !IsMenuOpen; [ObservableProperty] private string _quickSearch = "";
@@ -24,9 +24,10 @@ public sealed partial class ShellViewModel : ObservableObject
         void Add<T>(string key, string label, string icon, string? group = null) where T : Page => Entries.Add(new(key, label, icon, new AsyncRelayCommand(() => nav.Current?.GetType() == typeof(T) ? Task.CompletedTask : nav.Go<T>()), group));
         Add<HomePage>("Home", "Home", "IconHome");
         Add<LevelsPage>("Levels", "CEFR levels", "IconLevels", "Learn"); Add<LibraryPage>("Library", "Grammar library", "IconBook"); Add<ExplorerPage>("Explorer", "Category explorer", "IconGrid"); Add<DictionaryPage>("Dictionary", "Dictionary", "IconDictionary"); Add<ComparePage>("Compare", "Comparisons", "IconCompare");
-        Add<ExercisePage>("Exercise", "Exercise center", "IconPencil", "Practice"); Add<ExamPage>("Exam", "Exam center", "IconExam"); Add<RevisionPage>("Revision", "Revision center", "IconRevision");
+        Add<ExercisePage>("Exercise", "Exercise center", "IconPencil", "Practice"); Add<ExamPage>("Exam", "Exam center", "IconExam"); Add<ReadingPage>("Reading", "Reading", "IconPage"); Add<ListeningPage>("Listening", "Listening", "IconSound"); Add<SpeakingPage>("Speaking", "Speaking", "IconMic"); Add<WritingPage>("Writing", "Writing", "IconWrite"); Add<RevisionPage>("Revision", "Revision center", "IconRevision");
         Add<AnalyzerPage>("Analyzer", "Sentence analyzer", "IconTree", "Tools"); Add<CorrectionPage>("Correction", "Sentence correction", "IconCheck");
         Add<BookmarksPage>("Bookmarks", "Bookmarks", "IconBookmark", "My work"); Add<NotebookPage>("Notebook", "Notebook", "IconNote"); Add<ProgressPage>("Progress", "Progress", "IconChart");
+        Add<WorksheetPage>("Worksheet", "Worksheets", "IconPrint", "Teach"); Add<OwnLessonsPage>("OwnLessons", "Lesson editor", "IconEdit"); Add<ReviewPage>("Review", "Teacher review", "IconStamp");
         Add<SettingsPage>("Settings", "Settings", "IconSettings", "Application"); Add<AboutPage>("About", "About and licenses", "IconInfo");
         nav.PropertyChanged += (_, e) => { if (e.PropertyName == nameof(Navigator.Current)) Sync(); if (e.PropertyName == nameof(Navigator.CanGoBack)) BackCommand.NotifyCanExecuteChanged(); };
     }

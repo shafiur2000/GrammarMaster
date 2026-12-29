@@ -69,6 +69,34 @@ public class PracticeStoreTests
     [Fact] public void Drafts_survive_restart_and_reset() { using var h = new TempHome(); h.Home.User.SaveDraft("write-x", "Hello.\nSecond line; 'quoted'", [0, 2], true); h.Start(); h.Home.User.ResetProgress(); var d = h.Home.User.Drafts()["write-x"]; Assert.Equal([0, 2], d.Checked); Assert.True(d.Finished); Assert.Contains("quoted", d.Body); }
 }
 
+public class LearnerTests
+{
+    static DataHome Open(TempHome h, LearnerList l) { var d = new DataHome(h.Root, Shared.ShippedDb, h.Clock, Microsoft.Extensions.Logging.Abstractions.NullLogger.Instance, l.PathOf(l.Active.Id)); d.Initialize(); return d; }
+    [Fact] public void Learners_have_separate_progress_and_shared_lessons()
+    {
+        using var h = new TempHome(); h.Home.User.SetCompleted("np-structure", true); var l = new LearnerList(h.Root); Assert.Equal("", l.Active.Id); var ana = l.Add("Ana"); l.Activate(ana.Id);
+        var second = Open(h, new LearnerList(h.Root)); Assert.Equal(0, second.User.Stats().CompletedLessons); second.User.SetSetting("Level", "C1"); Assert.Equal(h.Home.Content.Topics.Count, second.Content.Topics.Count); Assert.Single(Directory.GetFiles(h.Root, "content.db", SearchOption.AllDirectories));
+        l = new(h.Root); l.Activate(""); var first = Open(h, l); Assert.Equal(1, first.User.Stats().CompletedLessons); Assert.Null(first.User.Setting("Level"));
+    }
+    [Fact] public void Names_are_checked_and_never_used_as_paths() { using var h = new TempHome(false); var l = new LearnerList(h.Root); var a = l.Add("../../evil"); Assert.StartsWith(h.Root, Path.GetFullPath(l.PathOf(a.Id))); Assert.Equal("p1", a.Id); Assert.Throws<ArgumentException>(() => l.Add("  ")); Assert.Throws<ArgumentException>(() => l.Add("../../EVIL")); l.Rename(a.Id, "Bo"); Assert.Equal("Bo", new LearnerList(h.Root).All[1].Name); }
+    [Fact] public void Removing_a_learner_keeps_the_files() { using var h = new TempHome(false); var l = new LearnerList(h.Root); var a = l.Add("Ana"); File.WriteAllText(Path.Combine(l.PathOf(a.Id), "user.db"), "x"); l.Activate(a.Id); Assert.Throws<ArgumentException>(() => l.Remove(a.Id)); l.Activate(""); var to = l.Remove(a.Id); Assert.True(File.Exists(Path.Combine(to, "user.db"))); Assert.Single(new LearnerList(h.Root).All); Assert.Equal("p2", l.Add("Ana").Id); }
+    [Theory] [InlineData("{broken")] [InlineData("{}")] [InlineData("null")] [InlineData("{\"Active\":\"../x\",\"Learners\":[{\"Id\":\"../x\",\"Name\":\"n\"}],\"Next\":0,\"Reminder\":null}")]
+    public void Damaged_list_is_rebuilt_from_the_folders(string json) { using var h = new TempHome(false); var a = new LearnerList(h.Root).Add("Ana"); File.WriteAllText(h.File("learners.json"), json); var l = new LearnerList(h.Root); Assert.Equal(["", a.Id], l.All.Select(x => x.Id)); Assert.Equal("", l.Active.Id); Assert.Equal("p2", l.Add("Bo").Id); }
+}
+public class OwnLessonTests
+{
+    static LessonDraft Draft() => new("", "Since and for", "A2", Shared.Pack.Domains[0].Id, "Two small words.", "Use for with a period.", "I waited for an hour.\nShe slept for two days.", "I waited since an hour. => I waited for an hour. // An hour is a period.", "I waited ___ an hour. | *for | since // A period takes for.\nHe slept ___ days. | for two / for 2\nMake it past: I wait. | I waited.");
+    [Fact] public void Draft_becomes_a_lesson_and_back() { var (t, bad) = OwnLessons.Build(Draft()); Assert.Empty(bad); Assert.Equal(3, t!.Questions.Count); Assert.Equal(["for", "since"], t.Questions[0].Options); Assert.Equal("A period takes for.", t.Questions[0].Explanation); Assert.Equal(QuestionFormat.Transformation, t.Questions[2].Format); Assert.Equal(Draft() with { Id = t.Id }, OwnLessons.Edit(t)); }
+    [Theory] [InlineData("Which? | *a | *b", "exactly one")] [InlineData("Which? | a | b", "exactly one")] [InlineData("Which?", "write the question")] [InlineData("Which? | *a", "wrong choice")] [InlineData("Which? | *a | A", "different")] [InlineData("", "at least one question")]
+    public void Question_problems_are_explained(string line, string part) { var (t, bad) = OwnLessons.Build(Draft() with { Questions = line }); Assert.Null(t); Assert.Contains(bad, b => b.Contains(part)); }
+    [Fact] public void Own_lessons_are_saved_searchable_kept_by_updates_and_removable()
+    {
+        using var h = new TempHome(); var t = OwnLessons.Build(Draft()).Lesson!; var r = h.Home.SaveOwnLessons([t]); Assert.True(r.Accepted, string.Join("\n", r.Issues)); Assert.Equal(t.Id, Assert.Single(h.Home.OwnLessons()).Id); Assert.Contains(h.Home.Content.Search("since and for period"), x => x.TopicId == t.Id);
+        Microsoft.Data.Sqlite.SqliteConnection.ClearAllPools(); File.Delete(h.File("content.db")); h.Start(); Assert.Single(h.Home.OwnLessons());
+        Assert.True(h.Home.SaveOwnLessons([]).Accepted); Assert.Empty(h.Home.OwnLessons()); Assert.Null(h.Home.Content.Summary(t.Id));
+    }
+}
+
 public class SearchTests(SearchTests.Fixture f) : IClassFixture<SearchTests.Fixture>
 {
     public sealed class Fixture : IDisposable { public TempHome H { get; } = new(); public void Dispose() => H.Dispose(); }

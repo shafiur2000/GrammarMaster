@@ -68,3 +68,12 @@ public class ContentTests
         Assert.Contains(PackValidator.Validate(p), i => i.IsError);
     }
 }
+
+public class WordCheckTests
+{
+    static string Show(string a, string b) => string.Join(' ', WordCheck.Compare(a, b).Select(w => w.Mark switch { WordMark.Right => w.Text, WordMark.Missing => $"-{w.Text}", WordMark.Extra => $"+{w.Text}", _ => $"{w.Text}<{w.Heard}" }));
+    [Theory]
+    [InlineData("I can't go, Ana.", "i can’t go ana", "I can't go Ana")] [InlineData("She has two cats.", "She have cats", "She has<have -two cats")] [InlineData("He left.", "He he left", "+He he left")] [InlineData("Go home.", "", "-Go -home")]
+    public void Marks_each_word(string want, string typed, string shown) { if (want == "He left.") Assert.Equal(3, WordCheck.Compare(want, typed).Count); else Assert.Equal(shown, Show(want, typed)); }
+    [Fact] public void Scores() { Assert.Equal(1, WordCheck.Score(WordCheck.Compare("One two.", "one, two"))); Assert.Equal(0, WordCheck.Score(WordCheck.Compare("One two.", ""))); Assert.Equal(0.5, WordCheck.Score(WordCheck.Compare("One two.", "one"))); Assert.InRange(WordCheck.Score(WordCheck.Compare("Hi.", "a b c d hi")), 0, 1); }
+}

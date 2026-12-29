@@ -23,7 +23,7 @@ dotnet build GrammarMaster.slnx
 dotnet test tests/GrammarMaster.Tests
 ```
 
-The UI tests open real windows, so run them in a signed-in Windows session. They use a temporary data folder. Arguments: output folder, and part `1` or `2` (omit it to run both).
+The UI tests open real windows, so run them in a signed-in Windows session. They use a temporary data folder. Arguments: output folder, and part `1`, `2`, or `3` (omit it to run all).
 
 ```bash
 dotnet run --project tests/GrammarMaster.UiTests -- TestResults
@@ -46,6 +46,9 @@ dotnet run --project src/GrammarMaster.Content -- build .
 ## Data design
 
 - **Two databases.** `content.db` is replaceable: when the app ships a new build of the lessons, the copy in the data folder is replaced and imported packs are applied again. `user.db` belongs to the learner and is only ever migrated. That is why a content update cannot overwrite progress. Results store a full copy of each question, so history stays readable even if a question is later removed.
+- **Learners.** `learners.json` lists them. The first learner uses the data folder itself, others use `learners/pN`; each has a `user.db` and backups. Switching rebuilds all services (`App.ReopenAsync`), so no page can keep another learner's data.
+- **Own lessons** are an ordinary content pack with the ID `my-lessons`.
+- **Start options.** `--remind` shows the reminder if the goal is open; `--remove-reminder` deletes the scheduled task and is used by the uninstaller.
 - **Migrations** are numbered SQL files in `src/GrammarMaster.Data/Migrations/{content,user}`. Each runs in a transaction and sets `PRAGMA user_version`. Never edit a released migration; add a new one. A file from a newer version is refused.
 - **IDs** are permanent, because progress refers to them. Add at the end; never renumber or reuse.
 - **Security.** All SQL values are parameters. Packs are limited to 64 MB, validated in full, and applied in one transaction. The only network code is `LocalModel.cs`, which accepts loopback IP addresses only; a test enforces this.

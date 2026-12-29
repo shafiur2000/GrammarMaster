@@ -13,5 +13,5 @@
   <ItemsPanelTemplate x:Key="Wrap"><WrapPanel/></ItemsPanelTemplate>
   <Style x:Key="Page" TargetType="ScrollViewer"><Setter Property="VerticalScrollBarVisibility" Value="Auto"/><Setter Property="Padding" Value="32,26,32,32"/><Setter Property="Focusable" Value="False"/></Style>
   <Style x:Key="MessageBar" TargetType="Border"><Setter Property="Background" Value="{DynamicResource WarnSoft}"/><Setter Property="CornerRadius" Value="6"/><Setter Property="Padding" Value="14,10"/><Setter Property="Margin" Value="0,12,0,0"/></Style>
-  <DataTemplate x:Key="Header"><StackPanel Margin="0,0,0,20"><TextBlock Text="{Binding Title}" Style="{StaticResource H1}"/><Border Style="{StaticResource MessageBar}" Visibility="{Binding Message, Converter={StaticResource Has}}"><TextBlock Text="{Binding Message}" FontSize="14" AutomationProperties.LiveSetting="Assertive"/></Border></StackPanel></DataTemplate>
+  <DataTemplate x:Key="Header"><StackPanel Margin="0,0,0,20"><TextBlock Text="{Binding Title}" Style="{StaticResource H1}"/></StackPanel></DataTemplate>
 </ResourceDictionary>
