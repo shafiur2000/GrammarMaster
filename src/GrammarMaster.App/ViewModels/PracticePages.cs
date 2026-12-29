@@ -79,8 +79,9 @@ public sealed partial class QuestionItem : ObservableObject
     }
     public string? Response => IsChoice ? Options.FirstOrDefault(o => o.IsSelected)?.Text : IsMatching ? Pairs.All(p => p.Selected is null) ? null : string.Join(Grader.MatchSeparator, Pairs.Select(p => p.Selected ?? "")) : IsOrdering ? Built.Count == 0 ? null : string.Join(' ', Built.Select(b => b.Text)) : string.IsNullOrWhiteSpace(Text) ? null : Text;
     public bool IsAnswered => IsMatching ? Pairs.All(p => p.Selected is not null) : IsOrdering ? Bank.Count == 0 : Response is not null;
-    [RelayCommand] void Place(WordTile w) { if (IsLocked) return; Bank.Remove(w); Built.Add(w); }
-    [RelayCommand] void Unplace(WordTile w) { if (IsLocked) return; Built.Remove(w); Bank.Add(w); }
+    // A second quick tap finds the word already moved. Adding it twice would break the list on the phone.
+    [RelayCommand] void Place(WordTile w) { if (!IsLocked && Bank.Remove(w)) Built.Add(w); }
+    [RelayCommand] void Unplace(WordTile w) { if (!IsLocked && Built.Remove(w)) Bank.Add(w); }
     /// <summary>The tiles of a word-order question in the order in which they were chosen.</summary>
     public List<int>? Order => IsOrdering && Built.Count > 0 ? [.. Built.Select(b => b.Index)] : null;
     /// <summary>Puts a stored answer back.</summary>

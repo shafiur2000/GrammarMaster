@@ -10,6 +10,10 @@ New
 - **Verb forms**: type a verb in any form ("went," "gave up") to see its main forms and 12 tenses as statement, negative, and question, with short forms and reading aloud
 - Bangla explanations for the new pages
 
+Fixed
+
+- In "Word order" questions, tapping a word twice very quickly could stop the page of the Android app. In the Windows app, the word could appear twice
+
 Changed
 
 - Leaving a test still asks first, but now says that your answers are saved

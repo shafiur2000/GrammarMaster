@@ -1,6 +1,6 @@
 @inherits PageView<VerbFormsPage>
 <Head P="P" />
-<label class="field"><span>Verb, in any form</span><input type="text" maxlength="@P.MaxLength" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="For example: write, went, give up" @bind="P.Input" @bind:event="oninput" @onkeydown="Key" /></label>
+<label class="field"><span>Verb, in any form</span><input type="text" maxlength="@P.MaxLength" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="For example: write, went, give up" @bind="P.Input" @bind:event="oninput" @onkeydown="Key" /></label>
 <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.LookCommand)">Show forms</button></div>
 @if (P.HasResult)
 {

@@ -50,7 +50,8 @@ public sealed class UserStore(Database db, TimeProvider clock)
     {
         using var c = db.Open(); int? left = t.LimitSeconds is { } l ? (int)Math.Max(0, l - t.ElapsedSeconds) : null; string Json<T>(T x) => JsonSerializer.Serialize(x, Compact);
         List<(string, object?)> p = [("$i", id), ("$a", t.Answers.Count(a => a.Checked || a.Response is not null)), ("$l", left), ("$n", S(Now)), ("$s", Json(new SavedState(t.Index, t.ElapsedSeconds, t.Answers)))];
-        using var tx = c.BeginTransaction();
+        // This runs after every answer. Not waiting for the disk is quicker; a power failure could lose the last answer but not damage the file. The setting ends with this connection.
+        c.Exec("PRAGMA synchronous=NORMAL"); using var tx = c.BeginTransaction();
         if (id <= 0 || c.Exec("UPDATE UnfinishedTests SET Answered=$a,SecondsLeft=$l,SavedUtc=$n,State=$s WHERE Id=$i", [.. p]) == 0)
         {
             c.Exec("INSERT INTO UnfinishedTests(Title,Kind,Answered,QuestionCount,SecondsLeft,SavedUtc,Body,State) VALUES($t,$k,$a,$q,$l,$n,$b,$s)", [.. p, ("$t", t.Title), ("$k", t.Kind), ("$q", t.Questions.Count), ("$b", Json(t with { Answers = [] }))]); id = c.Scalar<long>("SELECT last_insert_rowid()");

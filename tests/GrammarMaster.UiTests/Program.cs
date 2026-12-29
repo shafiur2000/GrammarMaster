@@ -126,6 +126,11 @@ public static class Program
                 Check(Page<ResultsPage>().Score == "100%", $"{f}: {Page<ResultsPage>().Score}"); Check(Home.User.Unfinished().Count == 0, "still listed"); Nav.ClearHistory();
             }
         }, 3);
+        await Test("A word that is chosen twice at once is placed once", async () =>
+        {
+            var q = Home.Content.RandomQuestions(new QuestionFilter { Formats = [QuestionFormat.Rearrangement] }, 1); await Nav.Go<TestPage>(p => p.Start(new TestSession("Twice", q, null, false), "Practice")); await Idle(); var i = Page<TestPage>().Current!; int n = i.Bank.Count; var w = i.Bank[0];
+            i.PlaceCommand.Execute(w); i.PlaceCommand.Execute(w); await Idle(); Check(i.Built.Count == 1 && i.Bank.Count == n - 1, $"{i.Built.Count} placed, {i.Bank.Count} left"); i.UnplaceCommand.Execute(w); i.UnplaceCommand.Execute(w); await Idle(); Check(i.Built.Count == 0 && i.Bank.Count == n, "taken back twice"); Nav.ClearHistory(); await Goto("Home");
+        }, 3);
         await Test("Leaving keeps feedback and overruled answers; a test can be removed", async () =>
         {
             var q = Home.Content.RandomQuestions(new QuestionFilter { Formats = [QuestionFormat.Transformation] }, 2); await Nav.Go<TestPage>(p => p.Start(new TestSession("Overrule", q, null, false), "Practice")); await Idle(); await Type("AnswerBox", "another wording"); await Click("TestPrimary"); await Click("Count my answer as correct"); await Goto("Home"); await Click(All<Button>().First(b => b.DataContext is Row { Title: "Overrule" })); var t = Page<TestPage>(); Check(t.HasFeedback && t.WasCorrect && t.FeedbackTitle == "Counted as correct" && !t.CanOverride && t.Session.Overridden[0], "overruled answer lost");

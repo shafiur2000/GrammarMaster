@@ -6,6 +6,8 @@ window.gm = {
   // A new message at the top of a long page would otherwise go unnoticed.
   seeMessage(text) { const m = document.querySelector("#page .message:not(.notice)"); if (m && text !== gm.last) m.scrollIntoView({ block: "nearest" }); gm.last = text; }
 };
+// After a search, the keyboard of the phone would cover the result.
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.enterKeyHint === "search") e.target.blur(); });
 (() => {
   // Back returns to the place where the learner was; a new page starts at its top.
   const places = {}; let key = "";
