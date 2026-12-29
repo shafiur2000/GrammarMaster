@@ -210,7 +210,7 @@ public static class Program
         }, 2);
         await Test("Bengali explanation fits a small window with large text", async () =>
         {
-            double w = Win.Width, h = Win.Height; Shell.ShowBangla = true; Win.Width = 860; Win.Height = 560; await Goto("Library"); Shot("74-bangla-small"); var pr = _app.Services.GetRequiredService<Preferences>(); pr.TextScale = 175; Shell.RefreshScale(); await Nav.Go<LessonPage>(p => p.TopicId = "articles-a-an"); await Idle(); Shot("74-bangla-175"); var b = Toggle("Bangla"); var at = b.TransformToAncestor((Visual)Win.Content).TransformBounds(new Rect(b.RenderSize)); Check(at.Right <= ((FrameworkElement)Win.Content).ActualWidth + 1 && at.Left >= 0, $"the button is cut off: {at}");
+            double w = Win.Width, h = Win.Height; Shell.ShowBangla = true; Win.Width = 860; Win.Height = 560; await Goto("Library"); Shot("74-bangla-small"); var pr = _app.Services.GetRequiredService<Preferences>(); pr.TextScale = 175; Shell.RefreshScale(); await Nav.Go<LessonPage>(p => p.TopicId = "art-indefinite"); await Idle(); Shot("74-bangla-175"); var b = Toggle("Bangla"); var at = b.TransformToAncestor((Visual)Win.Content).TransformBounds(new Rect(b.RenderSize)); Check(at.Right <= ((FrameworkElement)Win.Content).ActualWidth + 1 && at.Left >= 0, $"the button is cut off: {at}");
             var panel = (FrameworkElement)Win.FindName("BanglaPanel"); Check(panel.ActualHeight > 150, $"panel {panel.ActualHeight}"); pr.TextScale = 100; Shell.RefreshScale(); Win.Width = w; Win.Height = h; Shell.ShowBangla = false;
         }, 2);
         await Test("A Windows font shows every Bangla letter that is used, and joins them", () =>
