@@ -12,8 +12,8 @@
     <ApplicationTitle>GrammarMaster</ApplicationTitle>
     <ApplicationId>io.github.shafiur2000.grammarmaster</ApplicationId>
     <ApplicationDisplayVersion>$(Version)</ApplicationDisplayVersion>
-    <!-- Must grow with every release: 1.2.0 is 10200. -->
-    <ApplicationVersion>10200</ApplicationVersion>
+    <!-- Must grow with every release. -->
+    <ApplicationVersion>10201</ApplicationVersion>
     <SupportedOSPlatformVersion>26.0</SupportedOSPlatformVersion>
     <!-- Phones have ARM processors; the emulators that run the tests do not. -->
     <RuntimeIdentifiers>android-arm64;android-arm</RuntimeIdentifiers>

@@ -85,16 +85,11 @@ jobs:
   android:
     needs: android-build
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { api: 36, target: google_apis, parts: idle }
-          - { api: 35, target: google_apis, parts: idle }
-          - { api: 36, target: google_apis, parts: start questions }
-          - { api: 36, target: default, parts: "" }
-          - { api: 35, target: default, parts: "" }
+        api: [29, 31, 34, 35, 36]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -106,12 +101,11 @@ jobs:
         with:
           api-level: ${{ matrix.api }}
           arch: x86_64
-          target: ${{ matrix.target }}
+          target: google_apis
           profile: pixel_5
           ram-size: 4096M
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           disable-animations: true
-          script: tests/GrammarMaster.MobileTests/emulator.sh $PWD/apk/test.apk $PWD/apk/release-x64.apk $PWD/TestResults $PWD/apk/release.apk ${{ matrix.parts }}
+          script: tests/GrammarMaster.MobileTests/emulator.sh $PWD/apk/test.apk $PWD/apk/release-x64.apk $PWD/TestResults $PWD/apk/release.apk
       # Prints a contact sheet as text, for people who can read the log but not download files.
       - if: always() && contains(github.event.head_commit.message, '[pictures]')
         run: |
@@ -120,5 +114,5 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: android-${{ matrix.api }} ${{ matrix.target }} ${{ matrix.parts }}
+          name: android-${{ matrix.api }}
           path: TestResults
