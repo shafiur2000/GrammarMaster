@@ -2,6 +2,8 @@ namespace GrammarMaster.Core;
 
 /// <summary>One answer of a test that was left. The order holds the chosen tiles of a word-order question.</summary>
 public sealed record SavedAnswer(string? Response, bool Checked, bool Overridden, List<int>? Order = null);
+/// <summary>The part of a saved test that changes with every answer. It is stored apart from the questions, so that saving is quick.</summary>
+public sealed record SavedState(int Index, double ElapsedSeconds, List<SavedAnswer> Answers);
 /// <summary>A test that was left before its end. It holds full copies of its questions, so a content update cannot damage it.</summary>
 public sealed record SavedTest(string Title, string Kind, bool Exam, double? LimitSeconds, double ElapsedSeconds, int Index, List<Question> Questions, List<SavedAnswer> Answers)
 {
