@@ -188,7 +188,7 @@ public static class Program
         }, 2);
         await Test("Bengali explanation: every rule and mistake of every lesson", async () =>
         {
-            Shell.ShowBangla = true; foreach (var t in Home.Content.Topics) { await Nav.Go<LessonPage>(p => p.TopicId = t.Id); await Idle(); var l = Home.Content.Topic(t.Id)!; int want = 2 + l.Rules.Count + l.Rules.Sum(r => r.Mistakes.Count); Check(Shell.BanglaItems.Count == want, $"{t.Id}: {Shell.BanglaItems.Count} of {want}"); }
+            Shell.ShowBangla = true; foreach (var t in Home.Content.Topics) { await Nav.Go<LessonPage>(p => p.TopicId = t.Id); await Idle(); var l = Home.Content.Topic(t.Id)!; if (l.Verification == OwnLessons.Verification) { Check(Shell.BanglaItems.Count == 2 && Shell.BanglaItems[1].Text.Contains("ব্যাখ্যা নেই"), "an own lesson does not say that it has no Bangla"); continue; } int want = 2 + l.Rules.Count + l.Rules.Sum(r => r.Mistakes.Count); Check(Shell.BanglaItems.Count == want, $"{t.Id}: {Shell.BanglaItems.Count} of {want}"); }
             await Nav.Go<LessonPage>(p => p.TopicId = "tense-present-perfect"); await Idle(); Shot("71-bangla-lesson"); Paper.Texts.Clear(); await Click("Print lesson"); Check(Paper.Texts.Single().Contains("বাংলা ব্যাখ্যা"), "not printed"); Shell.ShowBangla = false; await Click("Print lesson"); Check(!Paper.Texts[1].Contains("বাংলা ব্যাখ্যা"), "printed although it is off");
         }, 2);
         await Test("Bengali explanation: a question is explained only after the answer, an exam only at the end", async () =>
