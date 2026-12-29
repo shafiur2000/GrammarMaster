@@ -101,4 +101,6 @@ jobs:
           script: tests/GrammarMaster.MobileTests/emulator.sh $PWD/apk/test.apk $PWD/apk/release-x64.apk $PWD/TestResults
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: android-${{ matrix.api }}, path: TestResults }
+        with:
+          name: android-${{ matrix.api }}
+          path: TestResults
