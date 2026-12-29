@@ -28,7 +28,7 @@ async function open(options = {}) {
   if (!emulator) {
     await context?.close(); context = await browser.newContext({ viewport: { width: options.width ?? 360, height: options.height ?? 740 }, isMobile: true, hasTouch: true, deviceScaleFactor: options.sharp ?? 1 });
     p = await context.newPage(); p.on('pageerror', e => ok('no script errors', false, e.message)); await p.goto(`${where}/?data=${options.data ?? group + Date.now()}`);
-  } else { if (options.restart) { adb('shell', 'am', 'force-stop', app); adb('shell', 'am', 'start', '-W', '-n', adb('shell', 'cmd', 'package', 'resolve-activity', '--brief', app).trim().split('\n').pop()); } await attach(); }
+  } else { adb('shell', 'am', 'force-stop', app); adb('shell', 'am', 'start', '-W', '-n', adb('shell', 'cmd', 'package', 'resolve-activity', '--brief', app).trim().split('\n').pop()); await attach(); }
   await p.locator('#page').waitFor({ timeout: 60000 }); await settled();
   if (!options.welcome && await button('Start learning').isVisible()) await press('Start learning');
 }

@@ -9,6 +9,9 @@ adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | gr
 
 # The release build, as people install it, with the network switched off.
 adb shell cmd connectivity airplane-mode enable || true; adb install "$2" || { echo "FAIL: the release app does not install"; exit 1; }; adb logcat -c; start
+if [ "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" -lt 30 ]; then # this emulator has a WebView from 2019, which cannot show the app
+  check "it explains that the WebView is too old" dump release 'needs a newer Android System WebView'; adb exec-out screencap -p > "$out/release.png"; exit $bad
+fi
 check "it starts and shows the first page" dump release 'Start learning'; adb exec-out screencap -p > "$out/release.png"
 check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3)"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
 adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null

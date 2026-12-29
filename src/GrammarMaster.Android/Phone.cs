@@ -14,8 +14,10 @@ public sealed class Phone : IDevice
     /// <summary>Gives the strips behind the status bar and the navigation bar the color of the app's own bars.</summary>
     internal static void Paint(Page page, bool dark)
     {
-        page.BackgroundColor = Color.FromArgb(dark ? "#0D1210" : "#E7EDEA");
-        if (Microsoft.Maui.ApplicationModel.Platform.CurrentActivity?.Window is { } w && WindowCompat.GetInsetsController(w, w.DecorView) is { } c) c.AppearanceLightStatusBars = c.AppearanceLightNavigationBars = !dark;
+        string bar = dark ? "#0D1210" : "#E7EDEA"; page.BackgroundColor = Color.FromArgb(bar); if (Microsoft.Maui.ApplicationModel.Platform.CurrentActivity?.Window is not { } w) return;
+        // From Android 15 on, the page itself shows behind the bars.
+        if (!OperatingSystem.IsAndroidVersionAtLeast(35)) { var color = global::Android.Graphics.Color.ParseColor(bar); w.SetStatusBarColor(color); w.SetNavigationBarColor(color); }
+        if (WindowCompat.GetInsetsController(w, w.DecorView) is { } c) c.AppearanceLightStatusBars = c.AppearanceLightNavigationBars = !dark;
     }
 
     /// <summary>The database code needs a real file, so the lessons are unpacked once after each installation or update.</summary>
