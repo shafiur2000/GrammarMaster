@@ -60,7 +60,7 @@ These tests found, and led to fixes for, a start that failed when Android create
 
 **Emulators with Google's services on Android 15 and 16** froze as a whole during the tests, every time, usually on the practice page. The same emulators did not freeze without the app, and the same tests pass on Android 15 and 16 without Google's services. The new emulators were overloaded by their own startup work, and their home screen stopped responding, but the exact cause is not known. A fault in the app that only shows there cannot be ruled out until it has been tried on real phones.
 
-**Not tested: a real phone.** Also not tested: the sound of the voices, TalkBack, phones with changed Android versions from their makers, and Android 8, 9, 11, and 13.
+**On a real phone,** the owner of the project installed the app and reported that it works. The phone model and Android version were not recorded, and the tests above were not run on it. Not tested: the sound of the voices, TalkBack, phones with changed Android versions from their makers, and Android 8, 9, 11, and 13.
 
 ## Measurements
 
