@@ -2,13 +2,20 @@
 # Tests the Android app on a running emulator. Arguments: test build (-p:UiTest=true), release build, output folder, ARM release build.
 set -uo pipefail
 cd "$(dirname "$0")"; app=io.github.shafiur2000.grammarmaster; out=$3; mkdir -p "$out"; bad=0
-dump() { for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do sleep 4; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml" && grep -q "$2" "$out/$1.xml" && return 0; done; return 1; }
+# The home screen of a new emulator often stops responding, and Android's message about it covers the app. A message about GrammarMaster itself stays.
+calm() {
+  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; local ui at; ui=$(adb shell cat /sdcard/ui.xml 2> /dev/null); case "$ui" in *GrammarMaster\ isn*responding*) return;; *isn*responding*) ;; *) return;; esac
+  at=$(echo "$ui" | grep -oE 'text="Close app"[^>]*bounds="\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]"' | grep -oE '[0-9]+,[0-9]+' | tr ',\n' '  '); set -- $at; [ $# = 4 ] && echo "closed a message of the emulator" && adb shell input tap $((($1+$3)/2)) $((($2+$4)/2)); sleep 1
+}
+dump() { for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do sleep 4; calm; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml" && grep -q "$2" "$out/$1.xml" && return 0; done; return 1; }
 check() { if "${@:2}"; then echo "ok: $1"; else echo "FAIL: $1"; bad=1; fi; }
 start() { adb shell monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; }
 adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global hide_error_dialogs 1; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
 
 # A new emulator is overloaded for some minutes by Android's and Google's own startup work, and can freeze if tests are added to that.
 for n in $(seq 60); do load=$(adb shell cut -d. -f1 /proc/loadavg | tr -d '\r'); [ "$n" -gt 9 ] && [ "${load:-99}" -lt 4 ] && break; sleep 5; done; echo "load $load after $n checks"
+
+calm
 
 # The release build, as people install it, with the network switched off.
 adb shell cmd connectivity airplane-mode enable || true; adb install "$2" || { echo "FAIL: the release app does not install"; exit 1; }; adb logcat -c; start
