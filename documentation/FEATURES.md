@@ -12,7 +12,7 @@ The app was examined for work that learners lose, repeat, or cannot do. These fo
 | Benefit | Long exams can be done in parts; nothing is lost |
 | How it works | The test is stored after every answer and when the app goes to the background. Home lists it. The clock, the current question, checked answers, and overruled answers come back |
 | Files | `Core/Practice.cs`, `Data/UserStore.cs`, migration `004`, `TestPage` and `HomePage` with their views |
-| Tests | All 14 question types, each as practice and as exam: answer, leave, continue, finish with 100%. Damaged entries, ten-entry limit, backup, reset, 400 saves in a row; on the phone, the app is ended in the middle of an exam |
+| Tests | All 14 question types, each as practice and as exam: answer, leave, continue, finish with 100%. Damaged entries, ten-entry limit, backup, reset, 450 saves in a row; on the phone, the app is ended in the middle of an exam |
 | Limits | The clock stops while an exam is closed |
 
 ### 2. Practice for me
@@ -47,6 +47,10 @@ The app was examined for work that learners lose, repeat, or cannot do. These fo
 | Files | `Engine/Conjugator.cs`, `ViewModels/StudyPages.cs`, `Views/Study.xaml`, `VerbFormsView.razor` |
 | Tests | Every irregular verb in every tense, person, and form; forms of 99 common regular verbs lead back to the verb; the app's own checker finds no mistake in the sentences |
 | Limits | No passive; unknown verbs are treated as regular and marked |
+
+### Found on the way
+
+A word that was tapped twice very quickly in a "Word order" question was added twice. On Android, this stopped the page. The fault was already in 1.2.0 and is fixed on both systems.
 
 None of them adds a library, a setting, a permission, a paid service, or a connection.
 
