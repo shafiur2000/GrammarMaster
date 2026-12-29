@@ -1,5 +1,3 @@
-9Z ##[group]Run dotnet run --project tests/GrammarMaster.UiTests -c Release -- TestResults/ui
-[36;1mdotnet run --project tests/GrammarMaster.UiTests -c Release -- TestResults/ui[0m
 GrammarMaster UI tests, 2026-12-29 11:14 UTC, Microsoft Windows 10.0.26100, .NET 10.0.16
 First start until the welcome page was ready: 1713 ms
 PASS  First run shows the welcome page without navigation  (533 ms)
