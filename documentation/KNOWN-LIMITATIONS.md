@@ -1,8 +1,8 @@
 # Known limitations
 
-## Not verified on real Windows 11
+## Not verified on a Windows 11 desktop
 
-GrammarMaster was built and tested on Linux. The installer and the app were run under Wine 9, a Windows compatibility layer, with software rendering. They have **not** been run on a real Windows 11 computer. Please check these there first: installation and SmartScreen, display scaling on real high-DPI and mixed-DPI monitors, Narrator, contrast themes, and ClearType text. `.github/workflows/build.yml` runs the tests on Windows, but it has not been executed yet.
+The unit tests and the UI tests pass on real Windows: [GitHub's Windows Server 2025 machine](https://github.com/shafiur2000/GrammarMaster/actions/runs/52508319710), which has the same build number (26100) as Windows 11 24H2. Its screenshots have not been reviewed by a person. The **installer** has only been tested under Wine, a Windows compatibility layer. Still to check on a Windows 11 PC: installation and SmartScreen, display scaling on real high-DPI and mixed-DPI monitors, Narrator, contrast themes, and ClearType text.
 
 ## Content
 
@@ -25,5 +25,5 @@ GrammarMaster was built and tested on Linux. The installer and the app were run 
 - The installer is not digitally signed, so Windows shows a warning.
 - With text at 175% in the smallest window, the notebook's text box is hidden. Enlarge the window or reduce the text size.
 - One user per Windows account; there is no synchronization between computers.
-- Memory use was about 420 MB in the UI tests under Wine. It may differ on Windows.
+- Memory use was about 220 MB in the UI tests on Windows Server 2025 (about 410 MB under Wine).
 - The optional Ollama connection was tested against a simulated server and with no server, not with a real model.

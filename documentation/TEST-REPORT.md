@@ -6,9 +6,11 @@ Every result below comes from a run that was carried out. The raw output is in [
 |---|---|---|
 | Unit and integration (`tests/GrammarMaster.Tests`) | Linux, .NET 10.0.16 | 164 passed, 0 failed |
 | User interface (`tests/GrammarMaster.UiTests`) | Wine 9.0 reporting Windows 10.0.19043, software rendering, **with no network interface available** | 67 passed, 0 failed (56 in part 1, 11 in part 2; two checks run in both parts) |
+| Unit and integration | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52508319710) | 164 passed, 0 failed |
+| User interface | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52508319710) | 65 passed, 0 failed (all checks in one run) |
 | Installer (`tests/installer/test-installer.sh`) | Wine 9.0, new prefix | 19 passed, 0 failed |
 
-**Not tested: real Windows 11.** No Windows computer was available. Wine runs the same program files but is not Windows, so rendering, high-DPI behavior, Narrator, SmartScreen, and performance on Windows are unverified. The GitHub Actions workflow is supplied but has not been run.
+**Not tested: a Windows 11 desktop PC.** The Windows run used GitHub's server edition, which shares its build number with Windows 11 24H2. The installer ran only under Wine. High-DPI monitors, Narrator, and SmartScreen are unverified.
 
 ## By area
 
@@ -25,7 +27,7 @@ Every result below comes from a run that was carried out. The raw output is in [
 | I. Progress | Results, reviews, and settings survive a restart |
 | J. Backup and restore | Round trip, damaged and foreign files, failed backup, daily limit |
 | K. Performance | See below |
-| L. Memory | Managed memory stayed level after 96 page openings (19.5 MB, then 19.4 MB). Process: about 411 MB under Wine |
+| L. Memory | Managed memory stayed level after 96 page openings (19.5 MB, then 19.4 MB). Process: about 411 MB under Wine, 222 MB on Windows Server 2025 |
 | M. Offline | The UI suite ran in a network namespace without any network. A test confirms that only the local model bridge can open connections, and only to this computer |
 | N. Security | Hostile search text, oversized answers, malformed packs, non-loopback addresses |
 | O. Installer | Silent install, start, refusal while the app is open, uninstall that keeps progress |
@@ -39,7 +41,7 @@ These come from the build machine and are not a forecast for your computer.
 
 | Action | Time |
 |---|---|
-| First start until the welcome page (Wine) | 1.2 to 2.5 s |
+| First start until the welcome page | 1.7 s on Windows Server 2025; 1.2 to 2.5 s under Wine |
 | Data: first start, later start | 107 ms, 40 ms |
 | One search (average of 200) | 3.3 ms |
 | Statistics over 10,000 answers | 88 ms |

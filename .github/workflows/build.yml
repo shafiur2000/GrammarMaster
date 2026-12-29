@@ -1,4 +1,4 @@
-# Runs all tests on a real Windows machine. Not yet executed; see documentation/KNOWN-LIMITATIONS.md.
+# Runs all tests on a real Windows machine.
 name: build
 on: [push, pull_request, workflow_dispatch]
 permissions:
