@@ -1,0 +1,22 @@
+GrammarMaster installer tests, 2026-12-29, Wine 9.0
+
+PASS  Silent install succeeds
+PASS  Program, uninstaller, and shortcuts are there
+PASS  Windows lists the app for removal
+PASS  Installed app opens a window
+PASS  First start creates progress and lessons
+PASS  The log has no errors
+PASS  Setup refuses to run while the app is open
+PASS  The open app is still installed
+PASS  App closes
+PASS  Uninstall succeeds
+PASS  Program files are gone, progress stays
+PASS  Upgrade over an older version succeeds
+PASS  Obsolete program file is removed; a file the user added stays
+PASS  Upgraded app opens a window
+PASS  Notes and bookmarks survive
+PASS  Progress file was migrated after a backup
+PASS  Lessons were updated
+PASS  The log has no errors after the upgrade
+PASS  Final uninstall removes the registration and shortcuts, keeps progress and the user's file
+19 passed, 0 failed
