@@ -22,7 +22,7 @@ public sealed class PhoneApp(MobileApp host, Phone phone) : Application
 {
     protected override Window CreateWindow(IActivationState? state)
     {
-        var w = new Window(new MainPage(host)) { Title = "GrammarMaster" }; w.Stopped += (_, _) => host.Pause(); w.Resumed += (_, _) => host.Resume();
+        var w = new Window(new MainPage(host)) { Title = "GrammarMaster" }; w.Deactivated += (_, _) => host.Save(); w.Stopped += (_, _) => host.Pause(); w.Resumed += (_, _) => host.Resume();
         RequestedThemeChanged -= Theme; RequestedThemeChanged += Theme; return w;
     }
     void Theme(object? s, AppThemeChangedEventArgs e) => phone.ThemeHasChanged();

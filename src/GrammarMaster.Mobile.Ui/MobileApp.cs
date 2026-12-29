@@ -66,6 +66,8 @@ public sealed class MobileApp(string root, Func<Task<string>> content, Func<ISer
         if (s.Nav.CanGoBack) { s.BackCommand.Execute(null); return true; }
         _ = s.StartAsync(); return true;
     }
+    /// <summary>Writes unsaved text as soon as another window comes to the front.</summary>
+    public void Save() { if (Shell is null) return; try { Get<Navigator>().Current?.Pausing(); } catch (Exception e) { Error(e); } }
     /// <summary>Android can end an app in the background without notice, so everything is written now.</summary>
     public void Pause() { if (Shell is null) return; try { Get<Navigator>().Current?.Pausing(); Get<ISpeech>().Stop(); var c = Get<StudyClock>(); c.Visible = false; c.Flush(); } catch (Exception e) { Error(e); } }
     public void Resume() { if (Shell is null) return; var c = Get<StudyClock>(); c.Visible = true; c.Touched(); Theme(); }
