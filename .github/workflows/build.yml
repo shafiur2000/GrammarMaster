@@ -90,10 +90,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { api: 36, parts: start questions exam, gpu: "" }
-          - { api: 36, parts: start questions exam , gpu: "-feature -Vulkan" }
-          - { api: 35, parts: start questions exam, gpu: "" }
-          - { api: 35, parts: start questions exam , gpu: "-feature -Vulkan" }
+          - { api: 36, target: google_apis, parts: idle }
+          - { api: 35, target: google_apis, parts: idle }
+          - { api: 36, target: google_apis, parts: start questions }
+          - { api: 36, target: default, parts: "" }
+          - { api: 35, target: default, parts: "" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -105,10 +106,10 @@ jobs:
         with:
           api-level: ${{ matrix.api }}
           arch: x86_64
-          target: google_apis
+          target: ${{ matrix.target }}
           profile: pixel_5
           ram-size: 4096M
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim ${{ matrix.gpu }}
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           disable-animations: true
           script: tests/GrammarMaster.MobileTests/emulator.sh $PWD/apk/test.apk $PWD/apk/release-x64.apk $PWD/TestResults $PWD/apk/release.apk ${{ matrix.parts }}
       # Prints a contact sheet as text, for people who can read the log but not download files.
@@ -119,5 +120,5 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: android-${{ matrix.api }} ${{ matrix.gpu }}
+          name: android-${{ matrix.api }} ${{ matrix.target }} ${{ matrix.parts }}
           path: TestResults
