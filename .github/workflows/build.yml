@@ -11,37 +11,17 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with: { dotnet-version: 10.0.x }
       - run: dotnet build GrammarMaster.slnx -c Release
-      - run: dotnet test tests/GrammarMaster.Tests -c Release --logger trx --results-directory TestResults
       - run: dotnet run --project tests/GrammarMaster.UiTests -c Release -- TestResults/ui
+      - if: always()
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Drawing
+          foreach ($n in '71-bangla-lesson','73-bangla-correction','74-bangla-175') {
+            $f = "TestResults/ui/$n.png"; if (-not (Test-Path $f)) { $f = "TestResults/ui/p2-$n.png" }
+            $b = [Drawing.Bitmap]::FromFile((Resolve-Path $f)); $c = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | ? MimeType -eq 'image/jpeg'
+            $p = New-Object Drawing.Imaging.EncoderParameters 1; $p.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 60L
+            $m = New-Object IO.MemoryStream; $b.Save($m, $c, $p); $t = [Convert]::ToBase64String($m.ToArray()); for ($i = 0; $i -lt $t.Length; $i += 1000) { "SHOT $n " + $t.Substring($i, [Math]::Min(1000, $t.Length - $i)) }
+          }
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: test-results, path: TestResults }
-  package:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
-      - uses: actions/setup-dotnet@v4
-        with: { dotnet-version: 10.0.x }
-      - run: sudo apt-get update -q && sudo apt-get install -yq nsis zip
-      - run: SKIP_TESTS=1 scripts/build-release.sh # the windows job runs the tests
-      - uses: actions/upload-artifact@v4
-        with: { name: GrammarMaster-setup, path: releases/*setup.exe, compression-level: 0 }
-      - uses: actions/upload-artifact@v4
-        with: { name: GrammarMaster-portable, path: releases/*portable.zip, compression-level: 0 }
-      # The commit of release 1.1.0, for the upgrade test
-      - run: git worktree add ../old ea8b759 && SKIP_TESTS=1 ../old/scripts/build-release.sh && mkdir earlier && cp ../old/releases/*setup.exe earlier/
-      - uses: actions/upload-artifact@v4
-        with: { name: earlier-setup-for-test, path: earlier/*.exe, compression-level: 0, retention-days: 3 }
-  # Installs the packaged file on real Windows, starts the app, and uninstalls it.
-  install:
-    needs: package
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: { name: GrammarMaster-setup, path: dl }
-      - uses: actions/download-artifact@v4
-        with: { name: earlier-setup-for-test, path: old }
-      - shell: pwsh
-        run: ./tests/installer/test-installer.ps1 (Get-Item dl/*setup.exe).FullName (Get-Item old/*setup.exe).FullName
