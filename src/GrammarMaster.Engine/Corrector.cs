@@ -109,12 +109,12 @@ public sealed partial class Corrector(NlpPipeline nlp)
         void Nouns(int i)
         {
             string x = L(i), y = L(i + 1);
-            if (x is "a" or "an" && T(i) == "DT" && i + 1 < N && char.IsLetterOrDigit(w[i + 1].Text[0]) && w[i].Text != "A." )
+            if (x is "a" or "an" && T(i) == "DT" && i + 1 < N && !(BadPlurals.TryGetValue(L(i + 1), out var mass) && Uncountable.Contains(mass)) && char.IsLetterOrDigit(w[i + 1].Text[0]) && w[i].Text != "A." )
             {
                 bool? v = Morphology.StartsWithVowelSound(w[i + 1].Text);
                 if (v == true && x == "a") Err("a-an", i, i, "an", $"Use “an” before a vowel sound, as in “an {w[i + 1].Text}.”", "art-indefinite"); else if (v == false && x == "an") Err("a-an", i, i, "a", $"Use “a” before a consonant sound, as in “a {w[i + 1].Text}.”", "art-indefinite");
             }
-            if (BadPlurals.TryGetValue(x, out var bp) && T(i) is "NNS" or "NN" or "VBZ" or "NNP" && bp is not null) { bool art = L(i - 1) is "a" or "an"; if (L(i + 1) == "'" && !Uncountable.Contains(bp)) { Err("bad-plural", i, i + 1, bp + "'s", $"The possessive is “{bp}'s.”", "nouns-possessive"); return; } if (L(i - 1) == "many" && Uncountable.Contains(bp)) { Err("bad-plural", i - 1, i, "much " + bp, $"“{bp}” is uncountable. Use “much” or “a lot of.”", "nouns-countable"); return; } if (!(x == "leafs" && T(i) == "VBZ")) Err("bad-plural", art ? i - 1 : i, i, art && Uncountable.Contains(bp) ? "some " + bp : bp, Uncountable.Contains(bp) ? $"“{bp}” is uncountable, so it has no plural." : $"The standard plural is “{bp}.”", Uncountable.Contains(bp) ? "nouns-countable" : "nouns-plurals"); }
+            if (BadPlurals.TryGetValue(x, out var bp) && T(i) is "NNS" or "NN" or "VBZ" or "NNP" && bp is not null) { bool art = L(i - 1) is "a" or "an"; if (L(i + 1) == "'" && !Uncountable.Contains(bp)) { Err("bad-plural", i, i + 1, bp + "'s", $"The possessive is “{bp}'s.”", "nouns-possessive"); return; } if (art && Uncountable.Contains(bp) && T(i + 1) == "NN") { Err("bad-plural", i - 1, i, (Morphology.StartsWithVowelSound(bp) == true ? "an " : "a ") + bp, $"“{bp}” is uncountable, so it has no plural.", "nouns-countable"); return; } if (L(i - 1) == "many" && Uncountable.Contains(bp)) { Err("bad-plural", i - 1, i, "much " + bp, $"“{bp}” is uncountable. Use “much” or “a lot of.”", "nouns-countable"); return; } if (!(x == "leafs" && T(i) == "VBZ")) Err("bad-plural", art ? i - 1 : i, i, art && Uncountable.Contains(bp) ? "some " + bp : bp, Uncountable.Contains(bp) ? $"“{bp}” is uncountable, so it has no plural." : $"The standard plural is “{bp}.”", Uncountable.Contains(bp) ? "nouns-countable" : "nouns-plurals"); }
             int h = i + 1; while (T(h) is "JJ" or "RB" && h < N) h++; // head noun after optional adjectives
             if (x is "a" or "an" && T(i) == "DT" && h < N && ZeroNext(h) && h - i <= 3)
             {

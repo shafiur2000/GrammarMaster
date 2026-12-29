@@ -147,6 +147,7 @@ o Use and punctuate appositives
 a Appositives introduce people and terms without a new sentence.
 r Essential or not | convention | Use commas when the appositive only adds information. Use none when it identifies which one is meant.
 + My sister Ana lives in Chile. // I may have several sisters
++ The composer Copland wrote music for ballet. // which composer?
 + Lima, the capital of Peru, is on the coast.
 - Dr. Ruiz, our dentist, isn't in today.
 ? Do you know my neighbor, Mr. Hill?

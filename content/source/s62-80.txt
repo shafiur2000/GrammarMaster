@@ -12,6 +12,7 @@ r Perfect and past | regional | With just, already, and yet, American English al
 + I've just eaten. // both
 r Prepositions and articles | regional | American: on the weekend, in the hospital, Monday through Friday. British: at the weekend, in hospital, Monday to Friday.
 + The store is open Monday through Friday.
+n American English has no present perfect. => American English uses the present perfect, but often allows the past simple with just, already, and yet. | "I've already eaten" is normal in both varieties.
 r Collective nouns and have | regional | American English prefers "The team is"; British English also uses "The team are." "Have you got...?" is more typical of British English and "Do you have...?" of American.
 ? Do you have a pen?
 ? Have you got a pen?
@@ -42,6 +43,7 @@ r Shall, needn't, and have got to | regional | These are more frequent in Britai
 ? Shall I open the window?
 - You needn't wait.
 + I've got to go.
+x You needn't to wait. => You needn't wait. / You don't need to wait. | As a modal verb, need is followed by the base form without to.
 r Suggestions with should | regional | British English often uses "should" where American English uses the subjunctive.
 + They suggested that he should apply. // British
 + They suggested that he apply. // American
@@ -62,6 +64,7 @@ r Distinctive constructions | regional | Irish English has the "after" perfect. 
 r Standard and nonstandard | convention | Linguists call a variety nonstandard when it is not used in formal education and publishing. The word is not a judgment of quality.
 + Every variety has its own grammar.
 m "I'm after eating" in Irish English means ___. | *I have just eaten | I want to eat | I will eat later | I never eat | The "after" construction expresses a recent event.
+n Nonstandard varieties have no grammar. => Every variety follows regular rules. | Its rules may simply differ from those of the standard.
 # hist-english | 65 | History | How English grammar changed | C1 | 4 | var-world
 i English began as an inflected Germanic language and became one that depends on word order and small function words.
 o Outline the main periods; read archaic forms
@@ -74,6 +77,7 @@ r Archaic pronouns and endings | strict | Thou (subject), thee (object), thy and
 + She speaketh well. // = She speaks well.
 ? Know you this man? // = Do you know this man?
 - I know not. // = I don't know.
+n "Thou" was always the formal, respectful word for "you." => "Thou" was the singular form, and later the familiar one. | It sounds formal today because it survives in religious texts and old poetry.
 r Grammaticalization | strict | Words become grammatical over time: "going to" changed from movement to a marker of the future, and "will" once meant "want."
 + It is going to rain.
 r Historical modals | strict | The modals were once full verbs with objects. "Can" meant "know," "may" meant "be able," and "shall" meant "owe." They later lost their infinitives and other forms.
@@ -111,6 +115,7 @@ r Form and function | strict | Keep the two apart. "Noun phrase" is a form; "sub
 + This morning was cold. // noun phrase as subject
 + I left this morning. // noun phrase as adverbial
 + We enjoyed this morning. // noun phrase as object
+n A noun phrase is always a subject or an object. => A noun phrase can have many functions. | In "I left this morning," the noun phrase "this morning" is an adverbial.
 r Diagrams | convention | Reed-Kellogg diagrams, popular in American schools since the 1870s, place subject and predicate on a horizontal line with modifiers below. Tree diagrams show phrases inside phrases.
 + A tree diagram shows phrases inside phrases.
 m "Noun phrase" is the name of a ___. | *form | function | meaning | sound | Function labels are terms such as subject and object.
@@ -124,6 +129,7 @@ r Constituents | strict | A constituent is a group of words that behaves as a un
 + She sings and dances. // coordination
 - "Boy next" is not a constituent.
 ? Which words can be replaced by a pronoun?
+n Any words that stand next to each other form a constituent. => Only words that behave as a unit form a constituent. | "Boy next" cannot be replaced or moved as a unit.
 r Immediate constituents | convention | Divide a sentence into its two largest parts, then divide each part, until you reach single words.
 ~ [The old man] [slept in the chair] → [The] [old man] / [slept] [in the chair]
 r Syntagmatic and paradigmatic | strict | Syntagmatic relations hold between items in a sequence; paradigmatic relations hold between items that can replace one another.
@@ -138,6 +144,7 @@ r Phrase structure rules | convention | Early models used rewriting rules such a
 + The dog chased the cat.
 r Deep and surface structure | debated | In the 1960s model, deep structure fed meaning and surface structure fed sound. Later versions of the theory abandoned these levels, so treat them as historical terms.
 + The active and passive versions of a sentence were derived from related deep structures.
+n Deep structure is the hidden meaning of a sentence. => Deep structure was a level of syntactic structure in a 1960s model. | It was related to meaning, but it was not the meaning itself.
 r Later developments | debated | X-bar theory gave all phrases a common shape. Principles and Parameters explained differences among languages by a few settings. The Minimalist Program reduces the system to a basic operation, Merge, with features that drive movement.
 + Which book did you read? // "which book" is interpreted as the object of "read"
 - Not all linguists accept generative assumptions.
@@ -158,6 +165,7 @@ r Three metafunctions | convention | Ideational: representing experience. Interp
 ? Who is the actor in this clause?
 r Transitivity and mood | convention | Transitivity here means types of process: material (doing), mental (sensing), relational (being), and others. Mood is the choice of statement, question, or command.
 + She thought about the problem. // mental process
+n In functional grammar, transitivity only tells you whether a verb has an object. => In this model, transitivity covers types of process, such as doing, sensing, and being. | The term has a wider meaning here than in traditional grammar.
 r Grammatical metaphor | convention | A meaning is expressed by an unusual form, most often a process expressed as a noun.
 + Their departure surprised us. // for "they departed"
 m "Yesterday" in "Yesterday we met" is the ___ of the clause. | *theme | rheme | actor | process | In this model, the theme is the starting point of the message.
@@ -170,6 +178,7 @@ r Construal | convention | The same scene can be viewed in different ways, by ch
 + The table is below the lamp.
 - The two sentences don't present the scene in the same way.
 ? Which object is the figure?
+n Two sentences that describe the same facts have exactly the same meaning. => In cognitive grammar, they can differ in construal. | "The lamp is above the table" and "The table is below the lamp" choose different figures.
 r Conceptualization | convention | In this view, meaning is conceptualization: the way a speaker mentally structures a scene, not only the facts of the scene.
 + "The road runs along the coast" describes a still road as if it moved.
 r Constructions | convention | A pattern can contribute meaning. The caused-motion pattern gives "sneeze" a sense of movement.
@@ -207,6 +216,7 @@ r Rules and statistics | convention | Some systems use handwritten rules; others
 r Automated error detection | convention | A grammar checker can miss errors and flag correct sentences. Treat its output as advice.
 + The checker flagged a correct sentence.
 m In dependency parsing of "Dogs bark," the head of "dogs" is ___. | *bark | dogs | the period | there is none | The subject depends on the verb.
+n If a grammar checker finds nothing, the text has no mistakes. => A checker can miss mistakes and can flag correct sentences. | Read its output as advice.
 # ling-acquisition | 74 | Learning | How grammar is learned | SP | 4 | grammar-intro
 i Children master most of the grammar of their first language in a few years. Second-language learners pass through developing systems known as interlanguage.
 o Describe developmental sequences; interpret learner errors
@@ -220,6 +230,7 @@ r Second language | debated | Learners tend to acquire some structures in a simi
 r Error analysis and transfer | strict | Some errors come from the first language (transfer), others from overgeneralizing the new one. Contrastive analysis compares two languages to predict difficulty.
 + A Spanish speaker may leave out the subject pronoun.
 + Many errors are signs of progress.
+n All mistakes come from the learner's first language. => Some come from the first language, and others from overgeneralizing the new one. | "She goed" is produced by learners of many different backgrounds, and by children learning English at home.
 r Competence and performance | debated | Grammatical competence is what a speaker knows; performance is what the speaker does in real time, with slips and pauses. How sharply the two can be separated is disputed.
 + A tired speaker may make slips without lacking competence.
 m "She goed home," said by a child, is an example of ___. | *overgeneralization | transfer | borrowing | ellipsis | The regular -ed rule is applied to an irregular verb.
@@ -366,6 +377,7 @@ r Abbreviations | convention | S subject, V verb, O object, C complement, A adve
 r Symbols | convention | An asterisk (*) marks an ungrammatical form, a question mark (?) a doubtful one, square brackets [ ] show the edges of a phrase, and Ø shows a zero article or missing element.
 ~ *She go home.
 + The asterisk marks an impossible form.
+n An asterisk marks an important word. => In linguistics, an asterisk marks an ungrammatical form. | "*She go home" means that speakers do not accept this sentence.
 r Terms differ | convention | Books may use different names for one thing: progressive and continuous, adverbial and adjunct, defining and restrictive.
 + "Progressive" and "continuous" mean the same thing.
 m In linguistics, an asterisk before a sentence means that it is ___. | *ungrammatical | formal | a question | very common | Linguists mark unacceptable forms with an asterisk.

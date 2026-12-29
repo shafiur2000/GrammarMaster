@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GrammarMaster.App/GrammarMaster.App.csproj" />
+    <Project Path="src/GrammarMaster.Content/GrammarMaster.Content.csproj" />
+    <Project Path="src/GrammarMaster.Core/GrammarMaster.Core.csproj" />
+    <Project Path="src/GrammarMaster.Data/GrammarMaster.Data.csproj" />
+    <Project Path="src/GrammarMaster.Engine/GrammarMaster.Engine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GrammarMaster.Tests/GrammarMaster.Tests.csproj" />
+    <Project Path="tests/GrammarMaster.UiTests/GrammarMaster.UiTests.csproj" />
+  </Folder>
+</Solution>

@@ -147,7 +147,7 @@ static class NlpTrainer
     {
         var nlp = new GrammarMaster.Engine.Nlp.NlpPipeline(); LinearModel L(string n) { using var f = typeof(LinearModel).Assembly.GetManifestResourceStream(typeof(LinearModel).Assembly.GetManifestResourceNames().First(x => x.EndsWith(n)))!; return LinearModel.Load(f); }
         var tg = new Tagger(L("tagger.bin")); var ps = new DependencyParser(L("parser.bin")); var rows = new List<(float a, float t, bool ok)>();
-        foreach (var s in Read(file)) { var tags = tg.Tag([.. s.W.Select(w => new Token(w, 0, w.Length))]); var a = ps.Parse(s.W, [.. tags.Select(x => x.Tag)]); for (int i = 0; i < s.W.Length; i++) if (s.L[i] != "punct") rows.Add((a[i].Margin, tags[i].Margin, tags[i].Tag == s.T[i] && a[i].Head == s.H[i] && a[i].Label == s.L[i])); }
+        foreach (var s in Read(file)) { var (tags, a) = NlpPipeline.Parse(tg, ps, [.. s.W.Select(w => new Token(w, 0, w.Length))]); for (int i = 0; i < s.W.Length; i++) if (s.L[i] != "punct") rows.Add((a[i].Margin, tags[i].Margin, tags[i].Tag == s.T[i] && a[i].Head == s.H[i] && a[i].Label == s.L[i])); }
         string R(string n, Func<(float a, float t, bool ok), bool> f) { var x = rows.Where(f).ToList(); return $"{n}: {100.0 * x.Count / rows.Count:F1}% of words, {100.0 * x.Count(r => r.ok) / Math.Max(1, x.Count):F1}% right"; }
         var o = new List<string>(); foreach (var (a, t) in new (float, float)[] { (14, 8), (20, 8), (25, 10), (30, 10), (40, 12), (60, 15) }) foreach (var (b, u) in new (float, float)[] { (5, 2), (8, 4) }) o.Add($"{a}/{t} {b}/{u}  " + R("high", r => r.a >= a && r.t >= t) + "  " + R("medium", r => !(r.a >= a && r.t >= t) && r.a >= b && r.t >= u) + "  " + R("low", r => !(r.a >= b && r.t >= u)));
         return string.Join("\n", o);
@@ -160,7 +160,7 @@ static class NlpTrainer
         long n = 0, tagOk = 0, uas = 0, las = 0, m = 0, hi = 0, hiOk = 0, lo = 0, loOk = 0; var core = new Dictionary<string, (int tp, int fp, int fn)>();
         foreach (var s in Read(file))
         {
-            var t = Tags(tg, s); var a = ps.Parse(s.W, t);
+            var (tm, a) = NlpPipeline.Parse(tg, ps, [.. s.W.Select(w => new Token(w, 0, w.Length))]); var t = tm.Select(x => x.Tag).ToArray();
             for (int i = 0; i < s.W.Length; i++)
             {
                 n++; if (t[i] == s.T[i]) tagOk++;

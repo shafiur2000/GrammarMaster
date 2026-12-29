@@ -80,7 +80,7 @@ public static class ContentImporter
                 int o = 0; foreach (var x in r.SubRules) c.Exec("INSERT INTO GrammarSubRules VALUES($i,$r,$o,$t)", ("$i", x.Id), ("$r", r.Id), ("$o", o++), ("$t", x.Text));
                 o = 0; foreach (var x in r.Exceptions) c.Exec("INSERT INTO GrammarExceptions VALUES($i,$r,$o,$t)", ("$i", x.Id), ("$r", r.Id), ("$o", o++), ("$t", x.Text));
                 o = 0; foreach (var x in r.Examples) c.Exec("INSERT INTO GrammarExamples VALUES($i,$r,$o,$k,$t,$n)", ("$i", x.Id), ("$r", r.Id), ("$o", o++), ("$k", x.Kind.ToString()), ("$t", x.Text), ("$n", x.Note));
-                o = 0; foreach (var x in r.Mistakes) c.Exec("INSERT INTO GrammarMistakes VALUES($i,$r,$o,$w,$c,$y,$s)", ("$i", x.Id), ("$r", r.Id), ("$o", o++), ("$w", x.Wrong), ("$c", x.Right), ("$y", x.Why), ("$s", x.IsStyle ? 1 : 0));
+                o = 0; foreach (var x in r.Mistakes) c.Exec("INSERT INTO GrammarMistakes VALUES($i,$r,$o,$w,$c,$y,$s)", ("$i", x.Id), ("$r", r.Id), ("$o", o++), ("$w", x.Wrong), ("$c", x.Right), ("$y", x.Why), ("$s", (int)x.Kind));
                 Index(c, "rule", r.Id, t, r.Title, string.Join('\n', new[] { r.Statement, r.Pattern, r.Register, r.Variation }.Concat(r.SubRules.Select(x => x.Text)).Concat(r.Exceptions.Select(x => x.Text)).OfType<string>()));
                 Index(c, "example", r.Id, t, r.Title, string.Join('\n', r.Examples.Select(x => x.Text).Concat(r.Mistakes.Select(m => m.Right))));
             }

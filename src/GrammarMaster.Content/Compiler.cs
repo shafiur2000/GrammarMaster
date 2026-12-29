@@ -5,7 +5,7 @@ using GrammarMaster.Engine.Nlp;
 namespace GrammarMaster.Content;
 
 /// <summary>Compiles the plain-text lesson sources into validated JSON packs. See documentation/CONTENT-FORMAT.md.</summary>
-static partial class Compiler
+public static partial class Compiler
 {
     const string Version = "1.0.0";
     [GeneratedRegex(@"\s/\s|(?<=[.?!])/(?=[A-Z])")] private static partial Regex AltSplit();
@@ -36,6 +36,7 @@ static partial class Compiler
             var score = new Dictionary<string, double>();
             foreach (var s in sectionsOf[t.Id]) foreach (var o in bySection[s]) if (o != t.Id) score[o] = score.GetValueOrDefault(o) + 1.0 / bySection[s].Count();
             foreach (var o in topics.Where(o => o.Prerequisites.Contains(t.Id))) score[o.Id] = score.GetValueOrDefault(o.Id) + 0.5;
+            foreach (int near in new[] { i - 1, i + 1, i - 2, i + 2 }) if (score.Keys.Count(k => !t.Prerequisites.Contains(k)) < 2 && near >= 0 && near < topics.Count) score.TryAdd(topics[near].Id, 0.01); // neighbors in the curriculum
             topics[i] = t with { Order = i, Related = [.. score.Where(k => !t.Prerequisites.Contains(k.Key)).OrderByDescending(k => k.Value).ThenBy(k => k.Key, StringComparer.Ordinal).Take(6).Select(k => k.Key)] };
         }
         return new ContentPack
@@ -52,7 +53,7 @@ static partial class Compiler
         Topic? cur = null; Rule? rule = null; int line = 0; string where = Path.GetFileName(file);
         Exception Bad(string m) => new InvalidDataException($"{where}:{line}: {m}");
         string[] Cols(string s, int n) { var c = s.Split(" | "); return c.Length == n ? [.. c.Select(x => x.Trim())] : throw Bad($"expected {n} columns, found {c.Length}"); }
-        void Finish() { if (cur is not null) into.Add(Derive(cur, nlp)); }
+        void Finish() { if (cur is not null) { cur.Sources.Sort(string.CompareOrdinal); cur.Prerequisites.Sort(string.CompareOrdinal); into.Add(Derive(cur, nlp)); } }
         foreach (var raw in File.ReadLines(file))
         {
             line++; if (raw.Trim().Length == 0) continue; char k = raw[0]; string v = raw.Length > 2 ? raw[2..].Trim() : throw Bad("empty line body");
@@ -81,9 +82,9 @@ static partial class Compiler
                 case 'e': rule.Exceptions.Add(new($"{rule.Id}-X{rule.Exceptions.Count + 1}", v)); break;
                 case '+': case '-': case '?': case '~':
                     var p = v.Split(" // ", 2); rule.Examples.Add(new($"{rule.Id}-E{rule.Examples.Count + 1}", k == '-' ? ExampleKind.Negative : k == '?' ? ExampleKind.Question : ExampleKind.Positive, p[0].Trim(), p.Length > 1 ? p[1].Trim() : null)); break;
-                case 'x': case 's':
+                case 'x': case 's': case 'n':
                     var q = Cols(v, 2); var wr = q[0].Split(" => "); if (wr.Length != 2) throw Bad("a mistake needs 'wrong => right'");
-                    rule.Mistakes.Add(new($"{rule.Id}-M{rule.Mistakes.Count + 1}", wr[0].Trim(), wr[1].Trim(), q[1], k == 's')); break;
+                    rule.Mistakes.Add(new($"{rule.Id}-M{rule.Mistakes.Count + 1}", wr[0].Trim(), wr[1].Trim(), q[1], k switch { 's' => MistakeKind.Style, 'n' => MistakeKind.Misconception, _ => MistakeKind.Error })); break;
                 case 'm': case 'c': case 'k': case 'y':
                     var m = v.Split(" | "); if (m.Length < 4) throw Bad("a choice question needs options and an explanation");
                     var opts = m[1..^1].Select(o => o.Trim()).ToList(); var right = opts.SingleOrDefault(o => o.StartsWith('*')) ?? throw Bad("mark exactly one option with *");
@@ -109,7 +110,9 @@ static partial class Compiler
     {
         int spot = 0, k = 0;
         var clean = t.Rules.Where(r => r.Status is RuleStatus.Strict or RuleStatus.Convention).SelectMany(r => r.Examples).Where(IsPlainSentence).Where(e => e.Note is null || !e.Note.Contains("informal")).Select(e => e.Text).Distinct().ToList();
-        foreach (var r in t.Rules) foreach (var m in r.Mistakes.Where(m => !m.IsStyle))
+        foreach (var r in t.Rules) foreach (var m in r.Mistakes.Where(m => m.Kind == MistakeKind.Misconception))
+                Add(t, r, QuestionFormat.TrueFalse, $"Is this statement accurate?\n“{m.Wrong}”", ["Accurate", "Inaccurate"], ["Inaccurate"], $"{m.Right} {m.Why}", 1, m.Id + "-TF");
+        foreach (var r in t.Rules) foreach (var m in r.Mistakes.Where(m => m.Kind == MistakeKind.Error))
             {
                 k++; var rights = Alts(m.Right).ToList();
                 Add(t, r, QuestionFormat.SentenceCorrection, "Correct this: " + m.Wrong, [], rights, m.Why, 2, m.Id + "-SC");

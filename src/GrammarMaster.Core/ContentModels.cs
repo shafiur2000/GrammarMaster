@@ -17,7 +17,9 @@ public enum CoverageStatus { Covered, Partial, Pending }
 /// <summary>An entry of the master index. Topics are linked many-to-many, so nothing is duplicated between sections.</summary>
 public sealed record IndexEntry(string Id, string DomainId, string Title, CoverageStatus Status, List<string> Topics);
 public sealed record Example(string Id, ExampleKind Kind, string Text, string? Note);
-public sealed record Mistake(string Id, string Wrong, string Right, string Why, bool IsStyle);
+/// <summary>Error: ungrammatical. Style: grammatical but often avoided. Misconception: a wrong belief about grammar, not a wrong sentence.</summary>
+public enum MistakeKind { Error, Style, Misconception }
+public sealed record Mistake(string Id, string Wrong, string Right, string Why, MistakeKind Kind);
 public sealed record RuleException(string Id, string Text);
 public sealed record SubRule(string Id, string Text);
 

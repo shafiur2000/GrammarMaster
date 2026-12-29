@@ -46,13 +46,19 @@ public sealed class NlpPipeline
 
     public void Warm() { _ = _tagger.Value; _ = _parser.Value; }
 
+    public static ((string Tag, float Margin)[] Tags, (int Head, string Label, float Margin)[] Arcs) Parse(Tagger tagger, DependencyParser parser, IReadOnlyList<Token> toks)
+    {
+        string[] words = [.. toks.Select(t => t.Text)]; var tags = tagger.Tag(toks); Repairs.Tags(words, tags);
+        (int Head, string Label, float Margin)[] arcs = [.. parser.Parse(words, [.. tags.Select(t => t.Tag)]).Select(x => (x.Head, x.Label, x.Margin))]; Repairs.Arcs(words, tags, arcs);
+        return (tags, arcs);
+    }
+
     public List<Sentence> Analyze(string text)
     {
         var result = new List<Sentence>();
         foreach (var toks in Tokenizer.Sentences(text))
         {
-            var tags = _tagger.Value.Tag(toks);
-            var arcs = _parser.Value.Parse([.. toks.Select(t => t.Text)], [.. tags.Select(t => t.Tag)]);
+            var (tags, arcs) = Parse(_tagger.Value, _parser.Value, toks);
             result.Add(new Sentence(text, [.. toks.Select((t, i) => new Word(i, t, tags[i].Tag, tags[i].Margin, arcs[i].Head - 1, arcs[i].Label, arcs[i].Margin))]));
         }
         return result;

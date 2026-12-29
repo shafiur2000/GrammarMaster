@@ -8,6 +8,7 @@ r Free and bound | strict | A free morpheme can stand alone (happy); a bound mor
 + "Cat" is a free morpheme.
 - The ending "-ed" is not a word by itself.
 ? How many morphemes are there in "rewrite"?
+x She is full of kindnes. => She is full of kindness. | The ending is -ness, with a double s, whatever word it follows.
 r Inflection and derivation | strict | English has eight regular inflectional endings: plural -s, possessive 's, third-person -s, past -ed, participle -en/-ed, -ing, -er, -est. Derivation makes a new word, often in a new class.
 + "Walks" is an inflected form of "walk."
 + "Walker" is a new word derived from "walk."
@@ -60,6 +61,7 @@ r Compounding and conversion | strict | Compounding joins words (rain + coat). C
 + This book is a must.
 - He didn't text me back.
 ? Did you butter the bread?
+x I forgot my rain coat. => I forgot my raincoat. | This compound is written as one word. Check a dictionary, because compounds can also be open or hyphenated.
 r Shortening | strict | Clipping: exam, gym. Blending: brunch, smog. Acronyms are pronounced as words (NASA); initialisms are read letter by letter (FBI). Back-formation removes a supposed suffix: editor → edit.
 + We had brunch at eleven.
 + The FBI is investigating the case.
@@ -115,6 +117,7 @@ r Denotation and connotation | convention | "Thrifty" and "stingy" refer to simi
 + My aunt is stingy.
 r Sense and reference | strict | Sense is a phrase's meaning; reference is the thing it picks out. "The morning star" and "the evening star" differ in sense but refer to the same planet.
 + The morning star is Venus.
+n Two expressions that refer to the same thing always mean the same. => Two expressions can refer to the same thing and still differ in sense. | "The morning star" and "the evening star" both refer to Venus.
 r Lexical and structural ambiguity | strict | Lexical ambiguity comes from a word with two meanings; structural ambiguity comes from two possible analyses.
 + We went to the bank. // money or river?
 + I saw the man with the telescope. // who had it?
@@ -137,6 +140,7 @@ r The main roles | convention | Agent: the doer. Patient: the one affected. Them
 r Role and function differ | strict | The subject is not always the agent. In a passive, it is usually the patient or theme.
 + The window was broken by the storm.
 m In "The storm frightened the horses," the horses are the ___. | *experiencer | agent | instrument | beneficiary | They feel the fear.
+n The subject of a sentence is always the doer of the action. => The subject can have many roles, such as patient, instrument, or experiencer. | In "The window broke," the window does nothing.
 # time-reference | 51 | Time and modality | Tense versus time | C1 | 5 | aspect-grammatical,modal-probability
 i Tense is a verb form; time is reality. The two do not always match: "The train leaves tomorrow" uses a present form for the future.
 o Separate tense from time; explain hypothetical past forms
@@ -171,6 +175,7 @@ r Specific, non-specific, and generic | strict | "A dog" may mean a particular d
 + I want to buy a dog. // non-specific
 + A dog needs exercise. // generic
 m In "When he woke up, Raj felt better," the pronoun "he" is ___. | *cataphoric | anaphoric | deictic only | generic | It points forward to "Raj."
+x The honesty is the best policy. => Honesty is the best policy. | An abstract noun with generic reference takes no article.
 # info-structure | 54 | Information | Given and new information, end-weight, and end-focus | C1 | 4 | passive-basic,sent-inversion-fronting
 i Sentences usually start with what the listener knows and end with what is new. Long, heavy phrases also tend to come last.
 o Arrange information for flow
@@ -213,6 +218,7 @@ r Implicature | strict | An implicature is suggested, not stated, and can be can
 + Some students passed. In fact, all of them did. // canceled
 - Not everyone liked it.
 ? "Is she a good cook?" "She's very friendly."
+n "Some students passed" is false if every student passed. => It is still true, but it is misleading. | "Not all" is only implied, so the speaker can cancel it.
 r Presupposition | strict | A presupposition is taken for granted and survives negation. "She stopped smoking" and "She didn't stop smoking" both assume that she used to smoke.
 + She stopped smoking.
 - She didn't stop smoking.
@@ -376,6 +382,7 @@ r Direct speech | convention | Use a comma between the reporting clause and the 
 p He said I am hungry. (exact words) | He said, "I am hungry." | Exact words take quotation marks, a comma, and a capital letter.
 r Periods and commas | regional | American style puts periods and commas inside the closing marks. British style places them according to sense and often uses single quotation marks.
 + The sign said "Closed."
+x She said “I'm ready.” => She said, “I'm ready.” | A comma separates the reporting clause from the quotation.
 r Quotation within a quotation | convention | American style uses single marks inside double marks.
 + "He told me, 'Wait here,'" she said.
 m Which follows American style? | *"I'm tired," he said. | "I'm tired", he said. | "I'm tired" he said. | "I'm tired." he said. | The comma goes inside the closing quotation mark.
@@ -388,6 +395,7 @@ r Dashes | convention | An em dash (—) marks a strong break or emphasis. An en
 + See pages 10–15.
 r Hyphens | convention | A hyphen (-) joins words into one unit. It is shorter than a dash.
 + It's a well-known story.
+x She has a five year old son. => She has a five-year-old son. | A modifier made of several words takes hyphens before a noun.
 r Parentheses and square brackets | convention | Parentheses enclose less important information. Square brackets enclose an editor's additions inside a quotation. Braces are used in mathematics and computing.
 + The meeting (which lasted three hours) was dull.
 - The report (see page 4) isn't finished.

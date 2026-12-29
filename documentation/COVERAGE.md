@@ -18,15 +18,15 @@ This is a text check. It shows that an entry is addressed, not that its treatmen
 |---|---|
 | Master-index sections | 80 |
 | Index entries | 1068 |
-| Covered | 853 (79.9%) |
-| Partial | 215 (20.1%) |
+| Covered | 854 (80.0%) |
+| Partial | 214 (20.0%) |
 | Pending | 0 (0.0%) |
 | Lessons (topics) | 214 |
 | Rules | 644 |
-| Examples | 1590 |
-| Mistake/correction pairs | 394 |
+| Examples | 1591 |
+| Mistake/correction pairs | 414 |
 | Exceptions | 19 |
-| Stored questions | 1283 |
+| Stored questions | 1314 |
 | Dictionary terms | 143 |
 | Comparisons | 18 |
 
@@ -36,11 +36,11 @@ This is a text check. It shows that an entry is addressed, not that its treatmen
 |---|---|---|---|
 | A1 | 22 | 58 | 194 |
 | A2 | 30 | 95 | 242 |
-| B1 | 61 | 180 | 424 |
-| B2 | 51 | 145 | 240 |
-| C1 | 30 | 101 | 122 |
+| B1 | 61 | 180 | 428 |
+| B2 | 51 | 145 | 252 |
+| C1 | 30 | 101 | 130 |
 | C2 | 10 | 31 | 44 |
-| Specialized | 10 | 34 | 17 |
+| Specialized | 10 | 34 | 24 |
 
 ## By rule status
 
@@ -59,12 +59,12 @@ This is a text check. It shows that an entry is addressed, not that its treatmen
 |---|---|
 | MultipleChoice | 133 |
 | FillBlank | 47 |
-| ErrorIdentification | 258 |
-| SentenceCorrection | 345 |
+| ErrorIdentification | 263 |
+| SentenceCorrection | 351 |
 | Transformation | 25 |
 | Rearrangement | 77 |
 | Matching | 0 |
-| TrueFalse | 345 |
+| TrueFalse | 365 |
 | CompleteSentence | 0 |
 | PartOfSpeech | 4 |
 | ClauseIdentification | 9 |
@@ -157,7 +157,7 @@ Matching, sentence-completion, and many more verb-form questions are generated b
 | 77 | Confusing Grammar Structures | 20 | 20 | 0 | 0 |
 | 78 | Common Grammar Mistakes | 13 | 0 | 13 | 0 |
 | 79 | Grammar Rules and Exceptions | 11 | 8 | 3 | 0 |
-| 80 | Grammar Reference and Terminology | 10 | 1 | 9 | 0 |
+| 80 | Grammar Reference and Terminology | 10 | 2 | 8 | 0 |
 
 ## Pending entries
 
@@ -229,4 +229,4 @@ Matching, sentence-completion, and many more verb-form questions are generated b
 - **Irregular Forms Database**: Irregular comparatives, Irregular superlatives, Irregular spelling forms, Alternative grammatical forms
 - **Common Grammar Mistakes**: Article mistakes, Preposition mistakes, Tense mistakes, Verb-form mistakes, Pronoun mistakes, Agreement mistakes, Word-order mistakes, Modifier mistakes, Clause mistakes, Sentence-boundary mistakes, Punctuation mistakes, Formality mistakes, Regional usage confusion
 - **Grammar Rules and Exceptions**: General rules, Special rules, Prescriptive vs descriptive differences
-- **Grammar Reference and Terminology**: Grammatical terms, Linguistic terminology, Definitions, Grammatical symbols, Syntax terminology, Morphology terminology, Semantic terminology, Pragmatic terminology, Cross-referenced concepts
+- **Grammar Reference and Terminology**: Grammatical terms, Definitions, Grammatical symbols, Syntax terminology, Morphology terminology, Semantic terminology, Pragmatic terminology, Cross-referenced concepts

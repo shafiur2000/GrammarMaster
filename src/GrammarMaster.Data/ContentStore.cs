@@ -59,7 +59,7 @@ public sealed class ContentStore(Database db)
         var sub = By("SELECT x.RuleId,x.Id,x.Text FROM GrammarSubRules" + J, r => new SubRule(r.GetString(1), r.GetString(2)));
         var exc = By("SELECT x.RuleId,x.Id,x.Text FROM GrammarExceptions" + J, r => new RuleException(r.GetString(1), r.GetString(2)));
         var exa = By("SELECT x.RuleId,x.Id,x.Kind,x.Text,x.Note FROM GrammarExamples" + J, r => new Example(r.GetString(1), Enum.Parse<ExampleKind>(r.GetString(2)), r.GetString(3), r.Str(4)));
-        var mis = By("SELECT x.RuleId,x.Id,x.Wrong,x.Correction,x.Why,x.IsStyle FROM GrammarMistakes" + J, r => new Mistake(r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4), r.GetInt32(5) == 1));
+        var mis = By("SELECT x.RuleId,x.Id,x.Wrong,x.Correction,x.Why,x.Kind FROM GrammarMistakes" + J, r => new Mistake(r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4), (MistakeKind)r.GetInt32(5)));
         var rules = c.Query("SELECT Id,Title,Status,Statement,Pattern,RegisterNote,VariationNote FROM GrammarRules WHERE TopicId=$t ORDER BY SortOrder", r => new Rule
         {
             Id = r.GetString(0), Title = r.GetString(1), Status = Enum.Parse<RuleStatus>(r.GetString(2)), Statement = r.GetString(3), Pattern = r.Str(4), Register = r.Str(5), Variation = r.Str(6),
@@ -67,8 +67,8 @@ public sealed class ContentStore(Database db)
         }, p);
         return head with
         {
-            Rules = rules, Prerequisites = L("SELECT PrerequisiteId FROM TopicPrerequisites WHERE TopicId=$t"), Related = L("SELECT RelatedId FROM TopicRelations WHERE TopicId=$t ORDER BY SortOrder"),
-            Sources = L("SELECT SourceId FROM TopicSources WHERE TopicId=$t"), Questions = Load(c, "q.TopicId=$t", "q.rowid", [p])
+            Rules = rules, Prerequisites = L("SELECT PrerequisiteId FROM TopicPrerequisites WHERE TopicId=$t ORDER BY PrerequisiteId"), Related = L("SELECT RelatedId FROM TopicRelations WHERE TopicId=$t ORDER BY SortOrder"),
+            Sources = L("SELECT SourceId FROM TopicSources WHERE TopicId=$t ORDER BY SourceId"), Questions = Load(c, "q.TopicId=$t", "q.rowid", [p])
         };
     }
 

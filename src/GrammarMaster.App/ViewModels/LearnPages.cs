@@ -91,7 +91,7 @@ public sealed partial class ExplorerPage(AppContextServices app) : Page(app)
 }
 
 public sealed record ExampleView(string Kind, string Text, string? Note);
-public sealed record MistakeView(string Wrong, string Right, string Why, bool IsStyle) { public string RightText => string.Join("  or  ", Right.Split(" / ")); public string WrongLabel => IsStyle ? "Often avoided" : "Incorrect"; public string RightLabel => IsStyle ? "Preferred" : "Correct"; }
+public sealed record MistakeView(string Wrong, string Right, string Why, MistakeKind Kind) { public string RightText => string.Join("  or  ", Right.Split(" / ")); public string WrongLabel => Kind switch { MistakeKind.Style => "Often avoided", MistakeKind.Misconception => "Common belief", _ => "Incorrect" }; public string RightLabel => Kind switch { MistakeKind.Style => "Preferred", MistakeKind.Misconception => "In fact", _ => "Correct" }; }
 public sealed record RuleView(string Title, string Status, string StatusHelp, Rule Rule, IReadOnlyList<ExampleView> Examples, IReadOnlyList<MistakeView> Mistakes);
 public sealed partial class LessonPage(AppContextServices app) : Page(app)
 {
@@ -105,7 +105,7 @@ public sealed partial class LessonPage(AppContextServices app) : Page(app)
         Topic = t; IsBookmarked = marks.Contains(t.Id); IsCompleted = pr.GetValueOrDefault(t.Id)?.Completed ?? false; Fill(Notes, notes);
         var sections = Content.Domains.Where(d => Content.TopicsInSection(d.Id).Any(x => x.Id == t.Id)).Select(d => $"{d.Number}. {d.Title}"); SectionNames = "Index sections: " + string.Join("; ", sections);
         Facts = $"{Cefr.Label(t.Level)}  ·  Difficulty {t.Difficulty} of 5  ·  {t.Category}";
-        Rules = [.. t.Rules.Select(r => new RuleView(r.Title, r.Status.ToString(), Help(r.Status), r, [.. r.Examples.Select(e => new ExampleView(e.Kind.ToString(), e.Text, e.Note))], [.. r.Mistakes.Select(m => new MistakeView(m.Wrong, m.Right, m.Why, m.IsStyle))]))];
+        Rules = [.. t.Rules.Select(r => new RuleView(r.Title, r.Status.ToString(), Help(r.Status), r, [.. r.Examples.Select(e => new ExampleView(e.Kind.ToString(), e.Text, e.Note))], [.. r.Mistakes.Select(m => new MistakeView(m.Wrong, m.Right, m.Why, m.Kind))]))];
         Row Link(string id) => TopicRow(Content.Summary(id)!, pr.GetValueOrDefault(id)); Fill(Before, t.Prerequisites.Select(Link)); Fill(Related, t.Related.Select(Link));
         SourceText = $"Review status: {t.Verification} (written for GrammarMaster and checked by automated tests; not reviewed by an independent linguist). Sources: {string.Join("; ", src.Where(s => t.Sources.Contains(s.Id)).Select(s => $"{s.Title} ({s.License})"))}.";
         QuizText = t.Questions.Count == 0 ? "" : $"{t.Questions.Count} stored question{(t.Questions.Count == 1 ? "" : "s")}{(Engine.QuestionGenerator.Topics.Contains(t.Id) ? ", plus generated ones" : "")}. Every answer comes with an explanation.";
