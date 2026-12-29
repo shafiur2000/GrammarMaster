@@ -98,7 +98,7 @@ public sealed partial class QuestionItem : ObservableObject
 /// <summary>Runs a practice set (feedback after every answer) or an exam (feedback at the end).</summary>
 public sealed partial class TestPage(AppContextServices app) : Page(app)
 {
-    TestSession _test = null!; DateTime _started; TimeSpan _before; IDisposable? _timer; bool _finished; long _saved; SavedTest? _resume; TimeSpan Used => _before + (_started == default ? TimeSpan.Zero : DateTime.UtcNow - _started); public string Kind { get; private set; } = "Practice";
+    TestSession _test = null!; DateTime _started; TimeSpan _before; IDisposable? _timer, _open; bool _finished; long _saved; SavedTest? _resume; TimeSpan Used => _before + (_started == default ? TimeSpan.Zero : DateTime.UtcNow - _started); public string Kind { get; private set; } = "Practice";
     public override string Title => _test.Title; public override string Section => _test.IsExam ? "Exam" : Kind == "Reading" ? "Reading" : "Exercise"; public override bool KeepInHistory => false;
     public List<QuestionItem> Items { get; private set; } = []; [ObservableProperty] private QuestionItem? _current; [ObservableProperty] private string _position = ""; [ObservableProperty] private double _progress; [ObservableProperty] private string? _timeLeft; [ObservableProperty] private bool _hasFeedback; [ObservableProperty] private bool _wasCorrect; [ObservableProperty] private string _feedbackTitle = ""; [ObservableProperty] private string _expected = ""; [ObservableProperty] private bool _canOverride; [ObservableProperty] private string _primaryText = "";
     public bool IsExam => _test.IsExam; [ObservableProperty] private Passage? _passage; [ObservableProperty] private bool _hideText; [RelayCommand] void ReadAloud() { if (Passage is { } p) Say(PassageSpeech(p)); } [RelayCommand] void StopReading() => App.Speech.Stop();
@@ -108,7 +108,7 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
     public void Resume(long id, SavedTest t) { _saved = id; _resume = t; _before = TimeSpan.FromSeconds(Math.Max(0, t.ElapsedSeconds)); Start(new TestSession(t.Title, t.Questions, t.LimitSeconds is { } l ? TimeSpan.FromSeconds(l) : null, t.Exam), t.Kind); }
     protected override Task OnLoad()
     {
-        if (_started != default) return Task.CompletedTask; _started = DateTime.UtcNow; if (_test.Questions.Any(q => Content.Summary(q.TopicId) is null || q.Id.StartsWith("read-") || q.Id.StartsWith("cloze-"))) _passages = Content.Passages(); Show(PutBack());
+        if (_started != default) return Task.CompletedTask; _open = User.KeepOpen(); _started = DateTime.UtcNow; if (_test.Questions.Any(q => Content.Summary(q.TopicId) is null || q.Id.StartsWith("read-") || q.Id.StartsWith("cloze-"))) _passages = Content.Passages(); Show(PutBack());
         if (_test.Limit is not null) { _timer = Platform.Every(TimeSpan.FromMilliseconds(500), Tick); Tick(); }
         return Task.CompletedTask;
     }
@@ -166,7 +166,7 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
         }
         catch (Exception e) { _finished = false; Fail(e); }
     }
-    public override async Task<bool> CanLeave() => _finished || Items.Where((q, i) => q.Response is not null || _test.Grades[i] is not null).Count() == 0 || await App.Dialogs.Confirm(TrySave() ? "Leave this test? Your answers are saved. You can continue on the Home page." : "Leave this test? Your answers could not be saved.", "Leave test"); public override void Leaving() { _timer?.Dispose(); if (Passage is not null) App.Speech.Stop(); }
+    public override async Task<bool> CanLeave() => _finished || Items.Where((q, i) => q.Response is not null || _test.Grades[i] is not null).Count() == 0 || await App.Dialogs.Confirm(TrySave() ? "Leave this test? Your answers are saved. You can continue on the Home page." : "Leave this test? Your answers could not be saved.", "Leave test"); public override void Leaving() { _timer?.Dispose(); _open?.Dispose(); if (Passage is not null) App.Speech.Stop(); }
 }
 
 public sealed partial class ResultItem(AttemptRecord a, int number, Row? lesson) : ObservableObject

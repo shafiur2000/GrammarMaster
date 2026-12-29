@@ -26,7 +26,7 @@ public class UnfinishedTestTests
     }
 }
 
-public class LargeHistoryTests
+public class LargeHistoryTests(Xunit.Abstractions.ITestOutputHelper output)
 {
     /// <summary>About ten years of daily study.</summary>
     [Fact] public void The_home_page_data_stays_fast_with_a_very_long_history()
@@ -41,8 +41,15 @@ public class LargeHistoryTests
     }
     [Fact] public void Saving_after_every_answer_is_quick_and_does_not_fill_the_disk()
     {
-        using var h = new TempHome(); var u = h.Home.User; var q = h.Home.Content.RandomQuestions(new QuestionFilter(), 50); long id = 0; var w = System.Diagnostics.Stopwatch.StartNew(); for (int i = 0; i < 400; i++) id = u.SaveUnfinished(id, new("T", "Exam", true, 3000, i, i % 50, q, [.. q.Select((x, n) => new SavedAnswer(n <= i % 50 ? "answer " + i : null, false, false))]));
-        Assert.True(w.ElapsedMilliseconds < 400 * 40, $"{w.ElapsedMilliseconds / 400.0} ms each"); using (var c = u.Database.Open()) Assert.Equal(2L, c.Scalar<long>("PRAGMA synchronous")); Assert.Equal(id, Assert.Single(u.Unfinished()).Id); SqliteConnection.ClearAllPools(); Assert.True(new FileInfo(h.File("user.db")).Length < 3_000_000, $"{new FileInfo(h.File("user.db")).Length} bytes");
+        using var h = new TempHome(); var u = h.Home.User; var q = h.Home.Content.RandomQuestions(new QuestionFilter(), 50); long id = 0;
+        double Each(int n) { var w = System.Diagnostics.Stopwatch.StartNew(); for (int i = 0; i < n; i++) id = u.SaveUnfinished(id, new("T", "Exam", true, 3000, i, i % 50, q, [.. q.Select((x, k) => new SavedAnswer(k <= i % 50 ? "answer " + i : null, false, false))])); return w.Elapsed.TotalMilliseconds / n; }
+        Each(1); double alone = Each(50), open; using (u.KeepOpen()) open = Each(400); output.WriteLine($"One save: {alone:0.0} ms alone, {open:0.0} ms while the file is kept open"); Assert.True(open < 40, $"{alone:0.0} ms alone, {open:0.0} ms while the file is kept open");
+        Assert.Equal(id, Assert.Single(u.Unfinished()).Id); Assert.False(File.Exists(h.File("user.db-wal")), "the journal stays"); Assert.True(new FileInfo(h.File("user.db")).Length < 3_000_000, $"{new FileInfo(h.File("user.db")).Length} bytes");
+    }
+    [Fact] public void A_backup_can_be_made_and_restored_while_the_file_is_kept_open()
+    {
+        using var h = new TempHome(); var u = h.Home.User; var q = h.Home.Content.RandomQuestions(new QuestionFilter(), 3); SavedTest T(string t) => new(t, "Practice", false, null, 1, 0, q, [.. q.Select(_ => new SavedAnswer("a", false, false))]);
+        using (u.KeepOpen()) { long id = u.SaveUnfinished(0, T("First")); var f = h.Home.Backup("test"); u.DeleteUnfinished(id); u.SaveUnfinished(0, T("Second")); h.Home.Restore(f); Assert.Equal("First", Assert.Single(u.Unfinished()).Title); } Assert.Empty(h.Home.UserDb.CheckIntegrity());
     }
 }
 

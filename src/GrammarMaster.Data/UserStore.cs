@@ -42,25 +42,21 @@ public sealed class UserStore(Database db, TimeProvider clock)
         return pro.Keys.Union(att.Select(g => g.Key)).ToDictionary(k => k, k => { var l = att[k].ToList(); pro.TryGetValue(k, out var p); return new TopicProgress(k, p.Done, Mastery.Compute(l), l.Count, p.Last); });
     }
 
+    /// <summary>Keeps the file open until the result is disposed. When its last connection closes, SQLite merges and deletes the journal, which is slow on Windows; a page that saves often should not wait for that each time.</summary>
+    public IDisposable KeepOpen() { var c = db.Open(); c.Scalar<long>("SELECT count(*) FROM UnfinishedTests"); return c; }
     public const int KeepUnfinished = 10;
     /// <summary>Stores a test that is still open, under its id or as a new entry. Only the latest ten are kept.</summary>
     public long SaveUnfinished(long id, SavedTest t)
     {
         using var c = db.Open(); int? left = t.LimitSeconds is { } l ? (int)Math.Max(0, l - t.ElapsedSeconds) : null; string Json<T>(T x) => JsonSerializer.Serialize(x, Compact);
         List<(string, object?)> p = [("$i", id), ("$a", t.Answers.Count(a => a.Checked || a.Response is not null)), ("$l", left), ("$n", S(Now)), ("$s", Json(new SavedState(t.Index, t.ElapsedSeconds, t.Answers)))];
-        // This runs after every answer. Without a full flush, a power failure can lose the last answer but cannot damage the file. The connection is reused, so the normal setting comes back.
-        c.Exec("PRAGMA synchronous=NORMAL");
-        try
+        using var tx = c.BeginTransaction();
+        if (id <= 0 || c.Exec("UPDATE UnfinishedTests SET Answered=$a,SecondsLeft=$l,SavedUtc=$n,State=$s WHERE Id=$i", [.. p]) == 0)
         {
-            using var tx = c.BeginTransaction();
-            if (id <= 0 || c.Exec("UPDATE UnfinishedTests SET Answered=$a,SecondsLeft=$l,SavedUtc=$n,State=$s WHERE Id=$i", [.. p]) == 0)
-            {
-                c.Exec("INSERT INTO UnfinishedTests(Title,Kind,Answered,QuestionCount,SecondsLeft,SavedUtc,Body,State) VALUES($t,$k,$a,$q,$l,$n,$b,$s)", [.. p, ("$t", t.Title), ("$k", t.Kind), ("$q", t.Questions.Count), ("$b", Json(t with { Answers = [] }))]); id = c.Scalar<long>("SELECT last_insert_rowid()");
-                c.Exec("DELETE FROM UnfinishedTests WHERE Id NOT IN (SELECT Id FROM UnfinishedTests ORDER BY SavedUtc DESC,Id DESC LIMIT $n)", ("$n", KeepUnfinished));
-            }
-            tx.Commit(); return id;
+            c.Exec("INSERT INTO UnfinishedTests(Title,Kind,Answered,QuestionCount,SecondsLeft,SavedUtc,Body,State) VALUES($t,$k,$a,$q,$l,$n,$b,$s)", [.. p, ("$t", t.Title), ("$k", t.Kind), ("$q", t.Questions.Count), ("$b", Json(t with { Answers = [] }))]); id = c.Scalar<long>("SELECT last_insert_rowid()");
+            c.Exec("DELETE FROM UnfinishedTests WHERE Id NOT IN (SELECT Id FROM UnfinishedTests ORDER BY SavedUtc DESC,Id DESC LIMIT $n)", ("$n", KeepUnfinished));
         }
-        finally { c.Exec("PRAGMA synchronous=FULL"); }
+        tx.Commit(); return id;
     }
     static readonly JsonSerializerOptions Compact = new(PackJson.Options) { WriteIndented = false };
     public List<UnfinishedTest> Unfinished() { using var c = db.Open(); return c.Query("SELECT Id,Title,Kind,Answered,QuestionCount,SecondsLeft,SavedUtc FROM UnfinishedTests ORDER BY SavedUtc DESC,Id DESC", r => new UnfinishedTest(r.GetInt64(0), r.GetString(1), r.GetString(2), r.GetInt32(3), r.GetInt32(4), r.IsDBNull(5) ? null : r.GetInt32(5), r.Utc(6))); }

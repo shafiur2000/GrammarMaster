@@ -12,6 +12,7 @@ jobs:
         with: { dotnet-version: 10.0.x }
       - run: dotnet build GrammarMaster.slnx -c Release
       - run: dotnet test tests/GrammarMaster.Tests -c Release --logger trx --results-directory TestResults
+      - run: Select-String -Path TestResults/*.trx -Pattern "One save:" | ForEach-Object Line
       - run: dotnet run --project tests/GrammarMaster.UiTests -c Release -- TestResults/ui
       - if: always()
         uses: actions/upload-artifact@v4
