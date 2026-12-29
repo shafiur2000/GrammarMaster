@@ -143,6 +143,6 @@ const groups = {
 };
 (async () => {
   if (!emulator) browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL });
-  for (const g of only.length ? only : emulator ? ['start', 'lesson', 'pages', 'questions', 'exam', 'skills', 'tools', 'dark', 'settings', 'bangla'] : Object.keys(groups)) { group = g; const t = Date.now(); try { await groups[g](); } catch (e) { ok('finishes', false, e.message.split('\n').slice(0, 4).join(' ')); await shot('failed-' + g).catch(() => {}); if (emulator && g === 'start') break; } console.log(`${g}: ${Math.round((Date.now() - t) / 1000)} s`); }
+  for (const g of only.length ? only : emulator ? ['start', 'lesson', 'pages', 'questions', 'exam', 'skills', 'tools', 'dark', 'settings', 'bangla'] : Object.keys(groups)) { group = g; const t = Date.now(); try { await groups[g](); } catch (e) { ok('finishes', false, e.message.split('\n').slice(0, 4).join(' ')); await shot('failed-' + g).catch(() => {}); if (emulator && (g === 'start' || /offline/.test(e.message))) break; } console.log(`${g}: ${Math.round((Date.now() - t) / 1000)} s`); }
   console.log(`${passed} passed, ${failed.length} failed`); await browser?.close().catch(() => {}); process.exit(failed.length ? 1 : 0);
 })();

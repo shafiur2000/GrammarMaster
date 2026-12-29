@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Tests the Android app on a running emulator. Arguments: test build (-p:UiTest=true), release build, output folder.
+# Tests the Android app on a running emulator. Arguments: test build (-p:UiTest=true), release build, output folder, ARM release build, and optionally the parts of test.js to run.
 set -uo pipefail
 cd "$(dirname "$0")"; app=io.github.shafiur2000.grammarmaster; out=$3; mkdir -p "$out"; bad=0
 dump() { for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do sleep 4; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml" && grep -q "$2" "$out/$1.xml" && return 0; done; return 1; }
@@ -17,6 +17,11 @@ check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fa
 adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; for n in 1 2 3 4 5; do adb shell pm clear $app > /dev/null; start; check "fresh start $n" dump "fresh$n" 'Start learning'; done
 adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
 
+# The file that people install contains ARM code. Newer emulators can translate it, if slowly.
+if adb shell getprop ro.product.cpu.abilist | grep -q arm64; then
+  adb install --abi arm64-v8a "$4" && { adb logcat -c; start; check "the ARM app starts (translated)" dump arm 'Start learning'; adb exec-out screencap -p > "$out/arm.png"; adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3; adb uninstall $app > /dev/null; }
+fi
+
 # The test build, operated like a learner would.
-adb install "$1" || { echo "FAIL: the test build does not install"; exit 1; }; adb logcat -c; node test.js emulator "$out" || bad=1
+adb install "$1" || { echo "FAIL: the test build does not install"; exit 1; }; adb logcat -c; node test.js emulator "$out" "${@:5}" || bad=1
 adb logcat -d > "$out/test.log"; grep -E "FATAL EXCEPTION|Fatal signal|Unhandled error" "$out/test.log" | head; exit $bad
