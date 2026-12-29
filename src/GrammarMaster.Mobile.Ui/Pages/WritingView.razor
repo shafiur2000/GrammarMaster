@@ -1,0 +1,19 @@
+@inherits PageView<WritingPage>
+<Head P="P" />
+@if (P.Task is not { } t) { <Card Title="Writing tasks"><p class="muted">Choose a task, write your text, and compare it with a model answer. Your draft is saved on this phone.</p><Rows Items="P.Tasks" /></Card> }
+else
+{
+    <button type="button" class="link up" @onclick="() => Do(P.BackToTasksCommand)"><Icon Name="Back" />All writing tasks</button>
+    <Card><p>@t.Prompt</p><p class="muted">@P.Limits</p>@if (t.Phrases.Count > 0) { <h3>Useful phrases</h3><ul>@foreach (var x in t.Phrases) { <li>@x</li> }</ul> }</Card>
+    <textarea rows="10" maxlength="@P.MaxLength" aria-label="Write here" placeholder="Write here" @bind="P.Text" @bind:event="oninput"></textarea><p class="muted">@P.WordCount</p>
+    <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.CheckCommand)">Check my grammar</button><button type="button" class="btn " @onclick="() => Do(P.SaveDraftCommand)">Save draft</button><button type="button" class="btn " @onclick="() => Do(P.ToggleModelCommand)">@(P.ShowModel ? "Hide the model answer" : "Show a model answer")</button></div>
+    @if (P.ShowModel) { <Card Title="Model answer"><p>@t.Model</p><p class="muted small">This is one good answer, not the only one.</p></Card> }
+    @if (P.Feedback != "") { <Card><p role="status">@P.Feedback</p><Issues Items="P.Issues" /></Card> }
+    <Card Title="Check it yourself">@foreach (var c in P.Checklist) { <Tick Label="@c.Text" @bind-Value="c.IsDone" /> }<Tick Label="This text is finished" @bind-Value="P.IsFinished" /></Card>
+    @if (P.Lessons.Count > 0) { <Card Title="Lessons for this task"><Rows Items="P.Lessons" /></Card> }
+}
+@code {
+    protected override void OnInitialized() { base.OnInitialized(); Host.CloseDetail = Close; }
+    bool Close() { if (P.IsList) return false; Do(P.BackToTasksCommand); return true; }
+    public override void Dispose() { if (Host.CloseDetail == Close) Host.CloseDetail = null; base.Dispose(); }
+}

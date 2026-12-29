@@ -1,0 +1,2 @@
+<div class="stats">@foreach (var s in Items) { <div class="stat"><b>@s.Value</b><span class="muted small">@s.Label</span></div> }</div>
+@code { [Parameter, EditorRequired] public IEnumerable<Stat> Items { get; set; } = []; }

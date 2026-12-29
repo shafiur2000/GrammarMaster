@@ -1,0 +1,10 @@
+@inherits PageView<WelcomePage>
+<Head P="P" />
+<p>Learn English grammar from first sentences to advanced syntax. Everything stays on this phone. You don’t need an account or an internet connection.</p>
+<Card Title="Where would you like to start?">
+    @if (P.Level is not null) { <Pick Label="My level" Items="P.Levels" @bind-Value="P.Level" /> }
+    <Pick Label="Daily goal, in minutes" Items="P.Goals" @bind-Value="P.Goal" />
+    <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.BeginCommand)">Start learning</button><button type="button" class="btn " @onclick="() => Do(P.PlacementCommand)">Take the placement test</button></div>
+    <p class="muted">Not sure of your level? The placement test has 24 questions and suggests one.</p>
+</Card>
+<p class="muted" lang="bn">প্রতিটি পাতার উপরে “বাংলা ব্যাখ্যা” বোতাম আছে। চাপলে সেই পাতার বাংলা ব্যাখ্যা দেখা যাবে।</p>

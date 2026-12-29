@@ -1,0 +1,5 @@
+@inherits PageView<AboutPage>
+<Head P="P" />
+<Card Title="GrammarMaster"><p>@P.Version for Android</p><p>@P.ContentText</p><p>GrammarMaster is free software under the MIT License. It works offline, collects no data, and never contacts the internet.</p></Card>
+<Card Title="Sources">@foreach (var s in P.Sources) { <p><b>@s.Title</b><br /><span class="muted">@s.License</span><br />@s.Use</p> }</Card>
+<details class="card"><summary>Licenses</summary><pre>@P.Notices</pre></details>

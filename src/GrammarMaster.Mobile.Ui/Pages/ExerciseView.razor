@@ -1,0 +1,9 @@
+@inherits PageView<ExercisePage>
+<Head P="P" />
+<Card Title="Build a practice set">
+    <Setup P="P" />
+    <details><summary>Question types: @P.FormatOptions.Count(f => f.IsChecked) of @P.FormatOptions.Count</summary>
+        <div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.AllFormatsCommand)">Select all</button><button type="button" class="btn " @onclick="() => Do(P.NoFormatsCommand)">Clear</button></div>@foreach (var f in P.FormatOptions) { <Tick Label="@f.Label" @bind-Value="f.IsChecked" /> }</details>
+    <p class="muted" role="status">@P.Available</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.StartCommand)">Start practice</button></div>
+</Card>
+<Card Title="Practice your mistakes"><p>@P.MistakeText</p><div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.PracticeMistakesCommand)">Practice mistakes</button></div></Card>

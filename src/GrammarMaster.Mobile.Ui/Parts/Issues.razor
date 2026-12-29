@@ -1,0 +1,9 @@
+@foreach (var i in Items)
+{
+    <div class="issue">
+        <div class="tag @(i.Kind == "Error" ? "bad" : i.Kind == "Possible error" ? "warn" : "muted")">@i.Kind</div>
+        <p><s>@i.Original</s>@if (i.Suggestion != "") { <text>&#32;<span aria-label="change to">→</span>&#32;<b class="good">@i.Suggestion</b></text> }</p><p>@i.Message</p>
+        @if (i.Lesson is { } l) { <button type="button" class="link" @onclick="() => l.Command.Execute(null)">Lesson: @l.Title</button> }
+    </div>
+}
+@code { [Parameter, EditorRequired] public IEnumerable<IssueView> Items { get; set; } = []; }

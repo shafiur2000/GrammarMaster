@@ -38,9 +38,9 @@ public sealed partial class OwnLessonsPage(AppContextServices app) : Page(app)
     {
         _filling = true; _saved = t; var d = t is null ? new LessonDraft("", "", App.Prefs.Level, Areas[0].Value, "", "", "", "", "") : Core.OwnLessons.Edit(t); _id = d.Id; LessonTitle = d.Title; Level = Levels.First(l => l.Value == d.Level); Area = Areas.FirstOrDefault(a => a.Value == d.DomainId) ?? Areas[0]; Introduction = d.Introduction; Rule = d.Rule; Examples = d.Examples; Mistakes = d.Mistakes; Questions = d.Questions; Problems.Clear(); _filling = false; _dirty = false;
     }
-    partial void OnSelectedChanged(Topic? value) { if (value is null || value == _saved) return; if (_dirty && value.Id != _id && !Discard()) { Selected = _lessons.FirstOrDefault(l => l.Id == _id); return; } Show(value); }
-    bool Discard() => App.Dialogs.Confirm("This lesson has changes that are not saved. Discard them?", "Discard changes");
-    [RelayCommand] void New() { if (_dirty && !Discard()) return; _dirty = false; Selected = null; Show(null); Message = "New lesson. Fill in the boxes, and then choose Save lesson."; }
+    async partial void OnSelectedChanged(Topic? value) { if (value is null || value == _saved) return; if (_dirty && value.Id != _id && !await Discard()) { Selected = _lessons.FirstOrDefault(l => l.Id == _id); return; } Show(value); }
+    Task<bool> Discard() => App.Dialogs.Confirm("This lesson has changes that are not saved. Discard them?", "Discard changes");
+    [RelayCommand] async Task New() { if (_dirty && !await Discard()) return; _dirty = false; Selected = null; Show(null); Message = "New lesson. Fill in the boxes, and then choose Save lesson."; }
     [RelayCommand] async Task Save()
     {
         Message = null; Problems.Clear(); var (t, bad) = Core.OwnLessons.Build(new(_id, LessonTitle, Level!.Value, Area!.Value, Introduction.Replace("\r", ""), Rule.Replace("\r", ""), Examples.Replace("\r", ""), Mistakes.Replace("\r", ""), Questions.Replace("\r", ""))); if (t is null) { Fill(Problems, bad); return; }
@@ -48,17 +48,17 @@ public sealed partial class OwnLessonsPage(AppContextServices app) : Page(app)
     }
     [RelayCommand] async Task Delete()
     {
-        if (_id == "") { Show(null); return; } if (!App.Dialogs.Confirm($"Delete the lesson “{LessonTitle}”? This cannot be undone.", "Delete lesson")) return;
+        if (_id == "") { Show(null); return; } if (!await App.Dialogs.Confirm($"Delete the lesson “{LessonTitle}”? This cannot be undone.", "Delete lesson")) return;
         try { var next = _lessons.Where(l => l.Id != _id).ToList(); await Bg(() => App.Home.SaveOwnLessons(next)); _id = ""; _dirty = false; Selected = null; await LoadAsync(); Message = "Deleted."; } catch (Exception e) { Fail(e); }
     }
     [RelayCommand] Task Open() => Selected is null || _dirty ? Say() : OpenLesson(Selected.Id); Task Say() { Message = "Save the lesson first."; return Task.CompletedTask; }
     /// <summary>Writes a pack with its own ID, so that it can sit beside the lessons that the other person wrote.</summary>
-    [RelayCommand] void Share()
+    [RelayCommand] async Task Share()
     {
-        if (_lessons.Count == 0) { Message = "Save a lesson first."; return; } var f = App.Dialogs.Save("Share my lessons", "GrammarMaster content pack (*.json)|*.json", "my-lessons.json"); if (f is null) return;
+        if (_lessons.Count == 0) { Message = "Save a lesson first."; return; } var f = await App.Dialogs.Save("Share my lessons", "GrammarMaster content pack (*.json)|*.json", "my-lessons.json"); if (f is null) return;
         try { string tag = _lessons.Select(l => l.Id).Min(StringComparer.Ordinal)!; string P(string s) => s.Replace("\"my-", "\"shared-my-"); System.IO.File.WriteAllText(f, P(System.Text.Json.JsonSerializer.Serialize(Core.OwnLessons.Pack(_lessons, "shared-pack-" + tag, "Shared lessons"), PackJson.Options))); Message = $"Saved to {f}. Another person can add the lessons in Settings, Import a content pack."; } catch (Exception e) when (e is System.IO.IOException or UnauthorizedAccessException) { Fail(e); }
     }
-    public override bool CanLeave() => !_dirty || Discard();
+    public override async Task<bool> CanLeave() => !_dirty || await Discard();
 }
 
 public sealed record ReviewRow(TopicSummary Topic, string State) { public string Title => Topic.Title; public string Detail => $"{Cefr.Label(Topic.Level)}{(State == "" ? "" : "  ·  " + State)}"; public string AccessibleName => $"{Title}, {Detail}"; }
@@ -83,9 +83,9 @@ public sealed partial class ReviewPage(AppContextServices app) : Page(app)
     }
     [RelayCommand] Task Open() => Selected is null ? Task.CompletedTask : OpenLesson(Selected.Topic.Id);
     [RelayCommand] void PrintReport() => Print(() => Documents.Reviews(Content.Topics, [.. _done.Values]), "Teacher review");
-    [RelayCommand] void Export()
+    [RelayCommand] async Task Export()
     {
-        var f = App.Dialogs.Save("Save the review", "Spreadsheet (*.csv)|*.csv", "lesson-review.csv"); if (f is null) return; var by = Content.Topics.ToDictionary(t => t.Id);
+        var f = await App.Dialogs.Save("Save the review", "Spreadsheet (*.csv)|*.csv", "lesson-review.csv"); if (f is null) return; var by = Content.Topics.ToDictionary(t => t.Id);
         // A leading =, +, -, or @ would run as a formula in a spreadsheet.
         static string Q(string s) => "\"" + (s.Length > 0 && s[0] is '=' or '+' or '-' or '@' ? "'" + s : s).Replace("\"", "\"\"") + "\"";
         try { System.IO.File.WriteAllLines(f, _done.Values.Where(r => by.ContainsKey(r.TopicId)).OrderBy(r => by[r.TopicId].Title).Select(r => string.Join(',', new[] { r.TopicId, by[r.TopicId].Title, by[r.TopicId].Level, Word(r.Status), r.Reviewer, r.Comment, r.UpdatedUtc.ToString("yyyy-MM-dd") }.Select(Q))).Prepend("Lesson ID,Title,Level,Status,Reviewer,Comment,Date"), new System.Text.UTF8Encoding(true)); Message = $"Saved to {f}."; } catch (Exception e) when (e is System.IO.IOException or UnauthorizedAccessException) { Fail(e); }

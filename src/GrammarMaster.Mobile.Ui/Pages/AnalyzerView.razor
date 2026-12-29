@@ -1,0 +1,12 @@
+@inherits PageView<AnalyzerPage>
+<Head P="P" />
+<textarea rows="3" maxlength="@P.MaxLength" aria-label="Type one or more English sentences" placeholder="Type one or more English sentences" @bind="P.Input" @bind:event="oninput"></textarea>
+<div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.AnalyzeCommand)">Analyze</button></div>
+<p class="muted small">A statistical model on this phone does the analysis. In testing on general web text, it labeled about 94% of words and linked about 84% of them correctly, so check anything that looks wrong.</p>
+@foreach (var s in P.Results)
+{
+    <Card Title="@s.Text"><dl class="facts"><dt>Purpose</dt><dd>@s.Purpose</dd><dt>Structure</dt><dd>@s.Structure</dd><dt>Confidence</dt><dd>@s.Overall</dd></dl>@foreach (var c in s.Cautions) { <p class="warn small">@c</p> }
+    <h3>Clauses</h3>@foreach (var c in s.Clauses) { <div class="mistake"><div class="between"><b>@c.Kind</b><span class="muted small">@c.Confidence</span></div><p class="say">@c.Text</p><p class="small">@foreach (var (n, v) in new[] { ("Subject", c.Subject), ("Verb", c.VerbGroup), ("Form", c.Tense), ("Voice", c.Voice) }) if (!string.IsNullOrEmpty(v)) { <span class="fact"><span class="muted">@n:</span> @v</span> }</p></div> }
+    <h3>Words</h3><div class="table"><table><thead><tr><th>Word</th><th>Part of speech</th><th>Function</th><th>Confidence</th></tr></thead><tbody>@foreach (var w in s.Words) { <tr><td><b>@w.Text</b></td><td>@w.PartOfSpeech</td><td>@w.Role</td><td>@w.Confidence</td></tr> }</tbody></table></div>
+    @if (s.Phrases.Count > 0) { <h3>Phrases</h3>@foreach (var x in s.Phrases) { <p><span class="muted small">@x.Kind</span><br />@x.Text</p> } }</Card>
+}

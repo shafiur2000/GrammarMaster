@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <!-- The Android app: a frame around src/GrammarMaster.Mobile.Ui. Needs the maui-android workload and the Android SDK, so it is not in the solution. Build it with scripts/build-android.sh. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-android</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <RootNamespace>GrammarMaster.Android</RootNamespace>
+    <AssemblyName>GrammarMaster</AssemblyName>
+    <EnableDefaultCssItems>false</EnableDefaultCssItems>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <ApplicationTitle>GrammarMaster</ApplicationTitle>
+    <ApplicationId>io.github.shafiur2000.grammarmaster</ApplicationId>
+    <ApplicationDisplayVersion>$(Version)</ApplicationDisplayVersion>
+    <!-- Must grow with every release: 1.2.0 is 10200. -->
+    <ApplicationVersion>10200</ApplicationVersion>
+    <SupportedOSPlatformVersion>26.0</SupportedOSPlatformVersion>
+    <RuntimeIdentifiers Condition="'$(RuntimeIdentifiers)' == ''">android-arm64;android-arm</RuntimeIdentifiers>
+    <AndroidPackageFormats>apk</AndroidPackageFormats>
+    <!-- The lesson packs and backups are read with reflection-based JSON. -->
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+    <!-- The interface is in American English, so other languages of the libraries are not needed. -->
+    <AndroidResourceLanguages>en</AndroidResourceLanguages>
+    <DefineConstants Condition="'$(UiTest)' == 'true'">$(DefineConstants);UITEST</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/appiconfg.svg" Color="#0B6A50" />
+    <MauiSplashScreen Include="Resources/Splash/splash.svg" Color="#0B6A50" BaseSize="128,128" />
+    <MauiAsset Include="../../database/content.db" LogicalName="content.db" />
+    <MauiAsset Include="../../LICENSE" LogicalName="LICENSE.txt" />
+    <MauiAsset Include="../../THIRD-PARTY-NOTICES.md" LogicalName="THIRD-PARTY-NOTICES.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" Version="$(MauiVersion)" />
+    <ProjectReference Include="../GrammarMaster.Mobile.Ui/GrammarMaster.Mobile.Ui.csproj" />
+  </ItemGroup>
+</Project>

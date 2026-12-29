@@ -30,7 +30,7 @@ public abstract partial class SentencePage(AppContextServices app) : Page(app)
     protected override async Task OnLoad()
     {
         Level ??= Levels.First(l => l.Value == App.Prefs.Level); Speed ??= Speeds.MinBy(s => Math.Abs(int.Parse(s.Value) - App.Prefs.SpeechRate)); if (Voices.Count > 0) return;
-        Voices = await Bg(() => App.Speech.Voices); Voice = Voices.Contains(App.Prefs.Voice) ? App.Prefs.Voice : Voices.FirstOrDefault(); VoiceProblem = Voices.Count == 0 ? Speech.NoVoice : null;
+        Voices = await Bg(() => App.Speech.Voices); Voice = Voices.Contains(App.Prefs.Voice) ? App.Prefs.Voice : Voices.FirstOrDefault(); VoiceProblem = Voices.Count == 0 ? Platform.NoVoice : null;
     }
     partial void OnSpeedChanged(Choice? value) { if (value is not null) App.Prefs.SpeechRate = int.Parse(value.Value); } partial void OnVoiceChanged(string? value) { if (value is not null) App.Prefs.Voice = value; }
     [RelayCommand] async Task Start() { var l = Level!.Value; _sentences = await Bg(() => Content.Sentences(l, Round * 4).Where(s => !s.Any(char.IsDigit)).Take(Round).ToList()) /* "10" and "ten" sound the same */; _at = 0; _scores.Clear(); RoundResult = ""; if (_sentences.Count == 0) { Message = "No sentences were found for this level."; return; } IsRunning = true; Show(); }
@@ -59,7 +59,7 @@ public sealed partial class SpeakingPage(AppContextServices app) : SentencePage(
     async Task Record()
     {
         Message = null; _cts?.Cancel(); var ct = (_cts = new()).Token; IsRecording = true;
-        try { var t = await App.Speech.ListenAsync(ct); if (ct.IsCancellationRequested) return; if (t == "") { Message = "Nothing was heard. Speak close to the microphone, and try again."; return; } Heard = $"Windows heard: “{t}”"; Judge(t); }
+        try { var t = await App.Speech.ListenAsync(ct); if (ct.IsCancellationRequested) return; if (t == "") { Message = "Nothing was heard. Speak close to the microphone, and try again."; return; } Heard = $"{Platform.Listener} heard: “{t}”"; Judge(t); }
         catch (OperationCanceledException) { } catch (Exception e) { Message = "Recording did not work. " + e.Message; } finally { if (_cts?.Token == ct) IsRecording = false; }
     }
     [RelayCommand] void StopRecording() => _cts?.Cancel(); public override void Leaving() { _cts?.Cancel(); base.Leaving(); }
@@ -92,5 +92,5 @@ public sealed partial class WritingPage(AppContextServices app, Corrector correc
         Message = null; if (string.IsNullOrWhiteSpace(Text)) { Message = "Write something first."; return; } Save(); var t = Text;
         try { IsBusy = true; var r = await Bg(() => corrector.Check(t)); Issues = ViewOf(r, t); Feedback = Issues.Count == 0 ? "The built-in rules found no problems. They cannot judge ideas, tone, or organization, so use the checklist as well." : $"The built-in rules found {Issues.Count} place{(Issues.Count == 1 ? "" : "s")} to look at. They do not find every mistake."; } catch (Exception e) { Fail(e); } finally { IsBusy = false; }
     }
-    [RelayCommand] void ToggleModel() => ShowModel = !ShowModel; public override void Leaving() => Save();
+    [RelayCommand] void ToggleModel() => ShowModel = !ShowModel; public override void Leaving() => Save(); public override void Pausing() => Save();
 }

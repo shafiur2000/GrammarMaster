@@ -1,0 +1,32 @@
+@inherits PageView<TestPage>
+<div class="between"><h1 tabindex="-1">@P.Title</h1>@if (P.TimeLeft is not null) { <b class="time" aria-label="Time left">@P.TimeLeft</b> }</div>
+<p class="muted" role="status">@P.Position</p><Bar Value="P.Progress" Label="@P.Position" />
+@if (P.IsExam) { <div class="jump">@foreach (var i in P.Items) { <button type="button" class="@(i.IsCurrent ? "now" : i.IsAnswered ? "done" : "")" aria-label="@i.AccessibleName" @onclick="() => Do(P.JumpCommand, i)">@i.Number</button> }</div> }
+@if (P.Passage is { } t)
+{
+    <Card Title="@t.Title"><Tick Label="Hide the text" @bind-Value="P.HideText" />@if (!P.HideText) { <div class="passage" tabindex="0">@t.Text</div> }<div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.ReadAloudCommand)">Listen to the text</button><button type="button" class="btn " @onclick="() => Do(P.StopReadingCommand)">Stop</button></div></Card>
+}
+@if (P.Current is { } q)
+{
+    <section class="card question" @key="q">
+        <div class="tag muted">@q.Format</div><p class="prompt">@q.Question.Prompt</p>
+        @if (q.IsChoice)
+        {
+            <div role="radiogroup" aria-label="Answers">@foreach (var o in q.Options) { <button type="button" role="radio" aria-checked="@(o.IsSelected ? "true" : "false")" class="option @(o.IsSelected ? "chosen" : "") @o.Mark" disabled="@q.IsLocked" @onclick="() => Choose(q, o)"><span class="dot"></span><span class="grow">@o.Text@if (o.Mark != "") { <small>@(o.Mark == "correct" ? "Correct answer" : "Your answer")</small> }</span></button> }</div>
+        }
+        else if (q.IsOrdering)
+        {
+            <p class="muted small">Your sentence. Choose a word to take it back.</p><div class="tiles built">@foreach (var w in q.Built) { <button type="button" class="btn" @key="w" @onclick="() => Do(q.UnplaceCommand, w)">@w.Text</button> }</div>
+            <p class="muted small">Words</p><div class="tiles">@foreach (var w in q.Bank) { <button type="button" class="btn" @key="w" @onclick="() => Do(q.PlaceCommand, w)">@w.Text</button> }</div>
+        }
+        else if (q.IsMatching) { @foreach (var m in q.Pairs) { <Pick Label="@m.Left" Items="m.Options" @bind-Value="m.Selected" Disabled="q.IsLocked" /> } }
+        else { <label class="field"><span>Your answer</span><input type="text" maxlength="500" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" readonly="@q.IsLocked" @bind="q.Text" @bind:event="oninput" @onkeydown="Key" /></label> }
+    </section>
+}
+@if (P.HasFeedback) { <section class="card feedback @(P.WasCorrect ? "right" : "wrong")" role="status"><h2>@P.FeedbackTitle</h2>@if (P.Expected != "") { <p><b>@P.Expected</b></p> }<p>@P.Current?.Question.Explanation</p>@if (P.CanOverride) { <div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.OverrideCommand)">Count my answer as correct</button></div><p class="muted small">Use this when your answer is also right but is worded differently.</p> }</section> }
+@if (!string.IsNullOrEmpty(P.Message)) { <p class="message" role="status">@P.Message</p> }
+<div class="buttons"><button type="button" class="btn primary wide" @onclick="() => Do(P.PrimaryCommand)">@P.PrimaryText</button>@if (P.IsExam) { @if (P.PreviousCommand.CanExecute(null)) { <button type="button" class="btn " @onclick="() => Do(P.PreviousCommand)">Previous</button> }<button type="button" class="btn " @onclick="() => Do(P.AskFinishCommand)">Finish exam</button> }else if (!P.HasFeedback) { <button type="button" class="btn " @onclick="() => Do(P.SkipCommand)">Skip</button> }</div>
+@code {
+    void Choose(QuestionItem q, OptionItem o) { foreach (var x in q.Options) x.IsSelected = x == o; }
+    void Key(KeyboardEventArgs e) { if (e.Key == "Enter") Do(P.PrimaryCommand); }
+}

@@ -1,0 +1,22 @@
+@inherits ListDetailView<NotebookPage>
+@if (Detail)
+{
+    <button type="button" class="link up" @onclick="() => Close()"><Icon Name="Back" />All notes</button>@if (!string.IsNullOrEmpty(P.Message)) { <p class="message" role="status">@P.Message</p> }
+    <label class="field"><span>Title</span><input type="text" maxlength="200" @bind="P.NoteTitle" @bind:event="oninput" /></label>
+    <label class="field"><span>Note</span><textarea rows="10" maxlength="50000" @bind="P.Body" @bind:event="oninput"></textarea></label>
+    <Tick Label="On my revision list" @bind-Value="P.InRevisionList" />@if (P.Lesson is { } l) { <RowItem Row="l" /> }
+    <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.SaveCommand)">Save</button><button type="button" class="btn" @onclick="Delete">Delete</button></div>
+}
+else
+{
+    <Head P="P" /><div class="buttons"><button type="button" class="btn primary" @onclick="New">New note</button></div><input type="search" class="search" aria-label="Find a note" placeholder="Find a note" @bind="P.Filter" @bind:event="oninput" />
+    @if (P.Notes.Count == 0) { <p class="muted">No notes here yet.</p> }
+    <div class="rows">@foreach (var n in P.Notes) { <button type="button" class="row" @onclick="() => Open(n)"><span class="grow"><span class="row-title">@n.Title</span><span class="muted small one">@n.Body</span></span></button> }</div>
+}
+@code {
+    void New() { Do(P.NewCommand); Show(); }
+    void Open(Note n) { P.Message = null; if (P.Selected == n) P.Selected = null; P.Selected = n; Show(); }
+    async Task Delete() { await P.DeleteCommand.ExecuteAsync(null); if (P.Message == "Deleted.") Close(); }
+    // Leaving the note saves it, as leaving the page does in the Windows app.
+    protected override void Closed() => P.CloseNote();
+}

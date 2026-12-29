@@ -1,0 +1,8 @@
+@inherits PageView<RevisionPage>
+<Head P="P" />
+<Card Title="Due now"><p>@P.DueText</p>@if (P.HasDue) { <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.ReviewCommand)">Start review</button></div> }<Rows Items="P.Due" /></Card>
+@if (P.Weak.Count > 0) { <Card Title="Weak topics"><Rows Items="P.Weak" /><div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.PracticeWeakCommand)">Practice weak topics</button></div></Card> }
+@if (P.Mistakes.Count > 0) { <Card Title="Recent mistakes"><Rows Items="P.Mistakes" /><div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.PracticeMistakesCommand)">Practice mistakes</button></div></Card> }
+@if (P.ReviewNotes.Count > 0) { <Card Title="Notes on your revision list">@foreach (var n in P.ReviewNotes) { <p class="note"><b>@n.Title</b><br />@n.Body</p> }</Card> }
+@if (P.Coming.Count > 0) { <Card Title="Coming up"><Rows Items="P.Coming" /></Card> }
+<p class="muted small">After each quiz, the wait until the next review grows if you did well (1 day, 4 days, then longer) and returns to 1 day if you did not.</p>

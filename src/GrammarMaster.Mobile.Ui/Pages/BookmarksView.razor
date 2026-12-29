@@ -1,0 +1,3 @@
+@inherits PageView<BookmarksPage>
+<Head P="P" />
+@if (P.IsEmpty) { <Card><p>You have no bookmarks yet. Open a lesson and choose Add bookmark to keep it here.</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.BrowseCommand)">Browse the library</button></div></Card> }<Rows Items="P.Items" />

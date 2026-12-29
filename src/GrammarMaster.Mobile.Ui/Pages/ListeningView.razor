@@ -1,0 +1,17 @@
+@inherits PageView<ListeningPage>
+<Head P="P" />
+@if (!P.IsRunning)
+{
+    <Card Title="Choose your sentences"><p class="muted">Each round has ten sentences from the lessons at the level you choose.</p>
+    <div class="pair"><Pick Label="Level" Items="P.Levels" @bind-Value="P.Level" /><Pick Label="Speed" Items="P.Speeds" @bind-Value="P.Speed" /></div>@if (P.Voices.Count > 0) { <Pick Label="Voice" Items="P.Voices" @bind-Value="P.Voice" /> }
+    @if (P.VoiceProblem is not null) { <p class="message">@P.VoiceProblem</p> }<div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.StartCommand)">Start a round</button></div>@if (P.RoundResult != "") { <p role="status"><b>@P.RoundResult</b></p> }</Card>
+}
+else
+{
+    <Card><p class="muted">@P.Position</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.ListenCommand)">Listen</button><button type="button" class="btn " @onclick="() => Do(P.ListenSlowlyCommand)">Listen slowly</button></div>
+    <label class="field"><span>Type what you hear</span><input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" @bind="P.Typed" @bind:event="oninput" @onkeydown="Key" /></label><p class="muted small">Capital letters and punctuation are not checked.</p>
+    <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.CheckCommand)">Check</button><button type="button" class="btn " @onclick="() => Do(P.NextCommand)">@P.NextText</button></div>@if (P.IsChecked) { <p role="status"><b>@P.Verdict</b></p><Words Items="P.Words" /> }</Card>
+}
+@code {
+    void Key(KeyboardEventArgs e) { if (e.Key == "Enter") Do(P.CheckCommand); }
+}

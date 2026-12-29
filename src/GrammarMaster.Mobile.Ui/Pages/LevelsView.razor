@@ -1,0 +1,9 @@
+@inherits PageView<LevelsPage>
+<Head P="P" />
+@foreach (var l in P.Levels)
+{
+    <button type="button" class="card level" @onclick="() => l.Open.Execute(null)">
+        <span class="between"><b class="big">@l.Label</b>@if (l.IsMine) { <span class="badge">Your level</span> }</span><span>@l.Description</span><span class="muted small">@l.Progress</span><Bar Value="l.Value" Label="@l.AccessibleName" />
+    </button>
+}
+<div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.PlacementCommand)">Take the placement test</button></div>

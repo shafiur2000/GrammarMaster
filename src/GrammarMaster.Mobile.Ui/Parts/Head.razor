@@ -1,0 +1,3 @@
+<h1 tabindex="-1">@P.Title</h1>
+@if (!string.IsNullOrEmpty(P.Message)) { <p class="message" role="status">@P.Message</p> }
+@code { [Parameter, EditorRequired] public Page P { get; set; } = null!; }

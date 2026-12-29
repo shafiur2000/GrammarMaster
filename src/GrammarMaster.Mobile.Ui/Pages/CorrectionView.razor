@@ -1,0 +1,6 @@
+@inherits PageView<CorrectionPage>
+<Head P="P" />
+<textarea rows="5" maxlength="@P.MaxLength" aria-label="Type or paste your text" placeholder="Type or paste your text" @bind="P.Input" @bind:event="oninput"></textarea>
+<div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.CheckCommand)">Check text</button><button type="button" class="btn " @onclick="() => Do(P.ExampleCommand)">Try an example</button></div>
+<p class="muted small">The checker knows a fixed set of common mistakes. It finds many errors but not all of them, and it can’t judge meaning.</p>
+@if (P.HasResult) { <Card Title="Corrected version"><p class="say">@P.Corrected</p><div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.CopyCommand)">Copy</button></div><p class="muted" role="status">@P.Summary</p><Issues Items="P.Issues" /></Card> }

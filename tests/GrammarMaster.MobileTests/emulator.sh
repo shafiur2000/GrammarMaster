@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Tests the Android app on a running emulator. Arguments: test build (-p:UiTest=true), release build, output folder.
+set -uo pipefail
+cd "$(dirname "$0")"; app=io.github.shafiur2000.grammarmaster; out=$3; mkdir -p "$out"; bad=0
+dump() { for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do sleep 4; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml" && grep -q "$2" "$out/$1.xml" && return 0; done; return 1; }
+check() { if "${@:2}"; then echo "ok: $1"; else echo "FAIL: $1"; bad=1; fi; }
+start() { adb shell monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; }
+adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
+
+# The release build, as people install it, with the network switched off.
+adb shell cmd connectivity airplane-mode enable || true; check "the release app installs" adb install "$2"; adb logcat -c; start
+check "it starts and shows the first page" dump release 'Start learning'; adb exec-out screencap -p > "$out/release.png"
+check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3)"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
+adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
+
+# The test build, operated like a learner would.
+check "the test build installs" adb install "$1"; adb logcat -c; node test.js emulator "$out" || bad=1
+adb logcat -d > "$out/test.log"; grep -E "FATAL EXCEPTION|Fatal signal|Unhandled error" "$out/test.log" | head; exit $bad

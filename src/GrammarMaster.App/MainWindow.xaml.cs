@@ -27,5 +27,5 @@ public partial class MainWindow : Window
         if (Keyboard.Modifiers == ModifierKeys.Control && e.Key == Key.F && DataContext is ShellViewModel { ShowNavigation: true }) { QuickSearch.Focus(); QuickSearch.SelectAll(); e.Handled = true; }
         base.OnPreviewKeyDown(e);
     }
-    protected override void OnClosing(CancelEventArgs e) { if (DataContext is ShellViewModel { Nav.Current: { } p } && !p.CanLeave()) e.Cancel = true; base.OnClosing(e); }
+    protected override void OnClosing(CancelEventArgs e) { if (DataContext is ShellViewModel { Nav.Current: { } p } && p.CanLeave() is { IsCompletedSuccessfully: true, Result: false } /* the Windows dialogs answer before they return */) e.Cancel = true; base.OnClosing(e); }
 }

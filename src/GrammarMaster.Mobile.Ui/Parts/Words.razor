@@ -1,0 +1,2 @@
+<p class="words">@foreach (var w in Items) { <span class="word @w.Mark"><span>@w.Text</span>@if (w.Help != "") { <small>@w.Help</small> }</span> }</p>
+@code { [Parameter, EditorRequired] public IEnumerable<WordView> Items { get; set; } = []; }

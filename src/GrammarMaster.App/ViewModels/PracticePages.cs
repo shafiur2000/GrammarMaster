@@ -1,5 +1,5 @@
 using System.Collections.ObjectModel;
-using System.Windows.Threading;
+using GrammarMaster.App.Services;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using GrammarMaster.Core;
@@ -87,7 +87,7 @@ public sealed partial class QuestionItem : ObservableObject
 /// <summary>Runs a practice set (feedback after every answer) or an exam (feedback at the end).</summary>
 public sealed partial class TestPage(AppContextServices app) : Page(app)
 {
-    TestSession _test = null!; DateTime _started; DispatcherTimer? _timer; bool _finished; public string Kind { get; private set; } = "Practice";
+    TestSession _test = null!; DateTime _started; IDisposable? _timer; bool _finished; public string Kind { get; private set; } = "Practice";
     public override string Title => _test.Title; public override string Section => _test.IsExam ? "Exam" : Kind == "Reading" ? "Reading" : "Exercise"; public override bool KeepInHistory => false;
     public List<QuestionItem> Items { get; private set; } = []; [ObservableProperty] private QuestionItem? _current; [ObservableProperty] private string _position = ""; [ObservableProperty] private double _progress; [ObservableProperty] private string? _timeLeft; [ObservableProperty] private bool _hasFeedback; [ObservableProperty] private bool _wasCorrect; [ObservableProperty] private string _feedbackTitle = ""; [ObservableProperty] private string _expected = ""; [ObservableProperty] private bool _canOverride; [ObservableProperty] private string _primaryText = "";
     public bool IsExam => _test.IsExam; [ObservableProperty] private Passage? _passage; [ObservableProperty] private bool _hideText; [RelayCommand] void ReadAloud() { if (Passage is { } p) Say(PassageSpeech(p)); } [RelayCommand] void StopReading() => App.Speech.Stop();
@@ -96,7 +96,7 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
     protected override Task OnLoad()
     {
         if (_started != default) return Task.CompletedTask; _started = DateTime.UtcNow; if (_test.Questions.Any(q => Content.Summary(q.TopicId) is null || q.Id.StartsWith("read-") || q.Id.StartsWith("cloze-"))) _passages = Content.Passages(); Show(0);
-        if (_test.Limit is not null) { _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) }; _timer.Tick += (_, _) => Tick(); _timer.Start(); Tick(); }
+        if (_test.Limit is not null) { _timer = Platform.Every(TimeSpan.FromMilliseconds(500), Tick); Tick(); }
         return Task.CompletedTask;
     }
     void Tick() { var left = _test.Limit!.Value - (DateTime.UtcNow - _started); if (left <= TimeSpan.Zero) { _ = Finish(); return; } TimeLeft = left.TotalHours >= 1 ? $"{(int)left.TotalHours}:{left:mm\\:ss}" : $"{left:m\\:ss}"; }
@@ -121,10 +121,10 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
     }
     /// <summary>Free-text keys cannot list every valid wording, so the learner may overrule the check. Results show that this was done.</summary>
     [RelayCommand] void Override() { int i = Index; _test.Overridden[i] = true; _test.Grades[i] = _test.Grades[i]! with { Correct = true, Credit = 1 }; WasCorrect = true; FeedbackTitle = "Counted as correct"; CanOverride = false; }
-    [RelayCommand] async Task AskFinish() { int open = Items.Count(q => !q.IsAnswered); if (open > 0 && !App.Dialogs.Confirm($"{open} question{(open == 1 ? " is" : "s are")} not answered. Finish the exam anyway?", "Finish exam")) return; await Finish(); }
+    [RelayCommand] async Task AskFinish() { int open = Items.Count(q => !q.IsAnswered); if (open > 0 && !await App.Dialogs.Confirm($"{open} question{(open == 1 ? " is" : "s are")} not answered. Finish the exam anyway?", "Finish exam")) return; await Finish(); }
     async Task Finish()
     {
-        if (_finished) return; _finished = true; _timer?.Stop();
+        if (_finished) return; _finished = true; _timer?.Dispose();
         try
         {
             for (int i = 0; i < Items.Count; i++) if (_test.Grades[i] is null) _test.Submit(i, Items[i].Response);
@@ -134,7 +134,7 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
         }
         catch (Exception e) { _finished = false; Fail(e); }
     }
-    public override bool CanLeave() => _finished || Items.All(i => !i.IsAnswered) || App.Dialogs.Confirm("Leave this test? Your answers will not be saved.", "Leave test"); public override void Leaving() { _timer?.Stop(); if (Passage is not null) App.Speech.Stop(); }
+    public override async Task<bool> CanLeave() => _finished || Items.All(i => !i.IsAnswered) || await App.Dialogs.Confirm("Leave this test? Your answers will not be saved.", "Leave test"); public override void Leaving() { _timer?.Dispose(); if (Passage is not null) App.Speech.Stop(); }
 }
 
 public sealed partial class ResultItem(AttemptRecord a, int number, Row? lesson) : ObservableObject

@@ -1,0 +1,15 @@
+@inherits ListDetailView<ExplorerPage>
+@if (Detail && P.Selected is { } s)
+{
+    <button type="button" class="link up" @onclick="() => Close()"><Icon Name="Back" />All sections</button>
+    <h1 tabindex="-1">@s.Label</h1><p class="muted">@P.Summary</p>
+    @foreach (var e in P.Entries) { <details class="card entry"><summary><span class="grow">@e.Title</span><span class="small @(e.Status == "Covered" ? "good" : "warn")">@e.Status</span></summary><Rows Items="e.Lessons" /></details> }
+}
+else
+{
+    <Head P="P" /><Tick Label="Linguistics laboratory only" @bind-Value="P.Laboratory" />
+    @foreach (var g in P.Sections.GroupBy(x => x.Part)) { <h2>@g.Key</h2><div class="rows">@foreach (var x in g) { <button type="button" class="row" @onclick="() => { P.Selected = x; Show(); }"><span class="grow row-title">@x.Label</span></button> }</div> }
+}
+@code {
+    protected override bool StartsOpen => P.StartSection is not null;
+}

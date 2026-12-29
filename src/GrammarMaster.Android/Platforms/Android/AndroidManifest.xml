@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+  <!-- Without this permission Android itself keeps the app off the internet. A library must not bring it in. -->
+  <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+  <!-- allowBackup is off because Android would otherwise copy the learner's data to a Google account. -->
+  <application android:label="GrammarMaster" android:icon="@mipmap/appicon" android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true" android:allowBackup="false" />
+  <queries><intent><action android:name="android.intent.action.TTS_SERVICE" /></intent></queries>
+</manifest>

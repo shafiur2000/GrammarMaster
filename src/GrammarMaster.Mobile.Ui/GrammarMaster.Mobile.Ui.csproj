@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <!-- The phone interface. It runs in the Android app and, for tests, in a browser. The view models are the same files as in the Windows app. -->
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><RootNamespace>GrammarMaster.Mobile</RootNamespace></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../GrammarMaster.App/ViewModels/*.cs" Exclude="../GrammarMaster.App/ViewModels/TeachPages.cs" LinkBase="Shared" />
+    <Compile Include="../GrammarMaster.App/Services/Shared.cs" LinkBase="Shared" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.*" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.*" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.*" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.*" />
+    <ProjectReference Include="../GrammarMaster.Core/GrammarMaster.Core.csproj" />
+    <ProjectReference Include="../GrammarMaster.Data/GrammarMaster.Data.csproj" />
+    <ProjectReference Include="../GrammarMaster.Engine/GrammarMaster.Engine.csproj" />
+  </ItemGroup>
+</Project>

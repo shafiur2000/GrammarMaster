@@ -1,0 +1,10 @@
+@inherits PageView<HomePage>
+<Head P="P" />
+<Card Title="Today">
+    <p>@P.GoalText</p><Bar Value="P.GoalValue" Label="@P.GoalText" /><p>@P.DueText</p>
+    <div class="buttons">@if (P.HasDue) { <button type="button" class="btn primary" @onclick="() => Do(P.ReviewCommand)">Start review</button> }<button type="button" class="btn @(P.HasDue ? "" : "primary")" @onclick="() => Do(P.QuickQuizCommand)">Quick practice</button></div>
+</Card>
+@if (P.Continue is { } c) { <Card Title="Continue where you left off"><RowItem Row="c" /></Card> }
+@if (P.Next.Count > 0) { <Card Title="Recommended lessons"><p class="muted">@P.Level</p><Rows Items="P.Next" /></Card> }
+<Card Title="Your progress"><Stats Items="P.Stats" /></Card>
+<Card Title="Learning paths"><Rows Items="P.Paths" /></Card>

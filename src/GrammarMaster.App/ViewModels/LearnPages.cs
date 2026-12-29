@@ -118,7 +118,10 @@ public sealed partial class LessonPage(AppContextServices app) : Page(app)
         string lang = App.Prefs.HelpLanguage; if (lang == "") { Terms = []; return; } string text = string.Join(' ', t.Rules.Select(r => r.Title + " " + r.Statement).Prepend(t.Introduction).Prepend(t.Title));
         Terms = await Bg(() => { var tr = Content.Translations(lang).ToDictionary(x => x.TermId); return Content.Terms().Where(x => tr.ContainsKey(x.Id)).Select(x => (x, n: System.Text.RegularExpressions.Regex.Matches(text, $@"\b{System.Text.RegularExpressions.Regex.Escape(x.Name)}s?\b", System.Text.RegularExpressions.RegexOptions.IgnoreCase).Count + (x.TopicId == t.Id ? 100 : 0))).Where(x => x.n > 0).OrderByDescending(x => x.n).Take(6).Select(x => new TermView(x.x.Name, tr[x.x.Id].Name, tr[x.x.Id].Note)).ToList(); });
     }
-    [RelayCommand] void PrintLesson() { if (Topic is { } t) Print(() => Services.Documents.Lesson(t, App.Prefs.ShowBangla ? BanglaContent() : null), t.Title); } [RelayCommand] Task Review() => Nav.Go<ReviewPage>(p => p.StartTopic = TopicId); public override void Leaving() => App.Speech.Stop();
+#if WINDOWS
+    [RelayCommand] void PrintLesson() { if (Topic is { } t) Print(() => Services.Documents.Lesson(t, App.Prefs.ShowBangla ? BanglaContent() : null), t.Title); } [RelayCommand] Task Review() => Nav.Go<ReviewPage>(p => p.StartTopic = TopicId);
+#endif
+    public override void Leaving() => App.Speech.Stop();
     static string Help(RuleStatus s) => s switch { RuleStatus.Strict => "A rule of standard English", RuleStatus.Convention => "A convention that most edited writing follows", RuleStatus.Style => "A matter of style, not correctness", RuleStatus.Register => "Depends on how formal the situation is", RuleStatus.Regional => "Differs between varieties of English", _ => "Grammarians and style guides disagree" };
     [RelayCommand] void ToggleBookmark() => IsBookmarked = User.ToggleBookmark(TopicId);
     [RelayCommand] void ToggleCompleted() { User.SetCompleted(TopicId, !IsCompleted); IsCompleted = !IsCompleted; }

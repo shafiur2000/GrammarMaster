@@ -24,10 +24,16 @@ public sealed partial class ShellViewModel : ObservableObject
         void Add<T>(string key, string label, string icon, string? group = null) where T : Page => Entries.Add(new(key, label, icon, new AsyncRelayCommand(() => nav.Current?.GetType() == typeof(T) ? Task.CompletedTask : nav.Go<T>()), group));
         Add<HomePage>("Home", "Home", "IconHome");
         Add<LevelsPage>("Levels", "CEFR levels", "IconLevels", "Learn"); Add<LibraryPage>("Library", "Grammar library", "IconBook"); Add<ExplorerPage>("Explorer", "Category explorer", "IconGrid"); Add<DictionaryPage>("Dictionary", "Dictionary", "IconDictionary"); Add<ComparePage>("Compare", "Comparisons", "IconCompare");
-        Add<ExercisePage>("Exercise", "Exercise center", "IconPencil", "Practice"); Add<ExamPage>("Exam", "Exam center", "IconExam"); Add<ReadingPage>("Reading", "Reading", "IconPage"); Add<ListeningPage>("Listening", "Listening", "IconSound"); Add<SpeakingPage>("Speaking", "Speaking", "IconMic"); Add<WritingPage>("Writing", "Writing", "IconWrite"); Add<RevisionPage>("Revision", "Revision center", "IconRevision");
+        Add<ExercisePage>("Exercise", "Exercise center", "IconPencil", "Practice"); Add<ExamPage>("Exam", "Exam center", "IconExam"); Add<ReadingPage>("Reading", "Reading", "IconPage"); Add<ListeningPage>("Listening", "Listening", "IconSound");
+#if WINDOWS
+        Add<SpeakingPage>("Speaking", "Speaking", "IconMic");
+#endif
+        Add<WritingPage>("Writing", "Writing", "IconWrite"); Add<RevisionPage>("Revision", "Revision center", "IconRevision");
         Add<AnalyzerPage>("Analyzer", "Sentence analyzer", "IconTree", "Tools"); Add<CorrectionPage>("Correction", "Sentence correction", "IconCheck");
         Add<BookmarksPage>("Bookmarks", "Bookmarks", "IconBookmark", "My work"); Add<NotebookPage>("Notebook", "Notebook", "IconNote"); Add<ProgressPage>("Progress", "Progress", "IconChart");
+#if WINDOWS
         Add<WorksheetPage>("Worksheet", "Worksheets", "IconPrint", "Teach"); Add<OwnLessonsPage>("OwnLessons", "Lesson editor", "IconEdit"); Add<ReviewPage>("Review", "Teacher review", "IconStamp");
+#endif
         Add<SettingsPage>("Settings", "Settings", "IconSettings", "Application"); Add<AboutPage>("About", "About and licenses", "IconInfo");
         nav.PropertyChanged += (_, e) => { if (e.PropertyName == nameof(Navigator.Current)) Sync(); if (e.PropertyName == nameof(Navigator.CanGoBack)) BackCommand.NotifyCanExecuteChanged(); };
     }
@@ -36,7 +42,7 @@ public sealed partial class ShellViewModel : ObservableObject
     partial void OnShowBanglaChanged(bool value) { _prefs.ShowBangla = value; RefreshBangla(); }
     [RelayCommand] void ToggleBangla() => ShowBangla = !ShowBangla;
     void Watch() { if (_watched is not null) _watched.PropertyChanged -= PageChanged; _watched = Nav.Current; if (_watched is not null) _watched.PropertyChanged += PageChanged; RefreshBangla(); }
-    void PageChanged(object? s, System.ComponentModel.PropertyChangedEventArgs e) { if (!ShowBangla || _queued) return; _queued = true; System.Windows.Threading.Dispatcher.CurrentDispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Background, () => { _queued = false; RefreshBangla(); }); }
+    void PageChanged(object? s, System.ComponentModel.PropertyChangedEventArgs e) { if (!ShowBangla || _queued) return; _queued = true; Platform.Later(() => { _queued = false; RefreshBangla(); }); }
     void RefreshBangla() { if (!ShowBangla || Nav.Current is not { } p) return; var items = p.BanglaHelp(); if (!items.SequenceEqual(BanglaItems)) BanglaItems = items; }
     void Sync() { Watch(); IsMenuOpen = false; ShowNavigation = Nav.Current is not (WelcomePage or null) && !(Nav.Current is TestPage { Kind: "Placement" } && !_prefs.Onboarded); foreach (var e in Entries) e.IsCurrent = e.Key == Nav.Current?.Section; }
     public void RefreshScale() => Scale = _prefs.TextScale / 100.0;

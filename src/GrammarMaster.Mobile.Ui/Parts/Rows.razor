@@ -1,0 +1,2 @@
+@if (Items.Any()) { <div class="rows">@foreach (var r in Items) { <RowItem Row="r" /> }</div> }
+@code { [Parameter, EditorRequired] public IEnumerable<Row> Items { get; set; } = []; }

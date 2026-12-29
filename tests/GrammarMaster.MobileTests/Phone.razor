@@ -1,0 +1,10 @@
+@using Microsoft.JSInterop
+@inject Buttons Buttons
+@inject IJSRuntime Js
+@implements IDisposable
+<GrammarMaster.Mobile.App />
+@code {
+    DotNetObjectReference<Buttons>? _me;
+    protected override async Task OnAfterRenderAsync(bool first) { if (first) await Js.InvokeVoidAsync("setButtons", _me = DotNetObjectReference.Create(Buttons)); }
+    public void Dispose() => _me?.Dispose();
+}

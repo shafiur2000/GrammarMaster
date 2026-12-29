@@ -1,0 +1,29 @@
+@inherits PageView<LessonPage>
+<Head P="P" />
+@if (P.Topic is { } t)
+{
+    <p class="muted">@P.Facts</p>
+    <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.QuizCommand)">Take the quiz</button><button type="button" class="btn " @onclick="() => Do(P.ToggleCompletedCommand)">@(P.IsCompleted ? "Completed: undo" : "Mark as completed")</button><button type="button" class="btn " @onclick="() => Do(P.ToggleBookmarkCommand)">@(P.IsBookmarked ? "Remove bookmark" : "Add bookmark")</button></div>
+    <p class="intro">@t.Introduction</p>
+    @if (t.Objectives.Count > 0) { <Card Title="After this lesson, you will be able to"><ul>@foreach (var o in t.Objectives) { <li>@o</li> }</ul></Card> }
+    @if (P.Before.Count > 0) { <Card Title="Helpful to know first"><Rows Items="P.Before" /></Card> }
+    @if (P.Terms.Count > 0) { <Card Title="Grammar words in your language">@foreach (var x in P.Terms) { <p><b>@x.Name</b>: @x.Own<br /><span class="muted">@x.Note</span></p> }<p class="muted small">These notes have not been checked by a fluent speaker.</p></Card> }
+    @foreach (var r in P.Rules)
+    {
+        <Card>
+            <div class="tag accent" title="@r.StatusHelp">@r.Status</div><h2>@r.Title</h2><p class="muted small">@r.StatusHelp</p><p>@r.Rule.Statement</p>
+            @if (!string.IsNullOrEmpty(r.Rule.Pattern)) { <h3>Formation</h3><p class="pattern">@r.Rule.Pattern</p> }
+            @if (r.Rule.SubRules.Count > 0) { <h3>Usage</h3><ul>@foreach (var x in r.Rule.SubRules) { <li>@x.Text</li> }</ul> }
+            @if (r.Examples.Count > 0) { <h3>Examples</h3>@foreach (var e in r.Examples) { <div class="example"><span class="grow"><span class="muted small">@e.Kind</span><span class="say">@e.Text</span>@if (!string.IsNullOrEmpty(e.Note)) { <span class="muted small">@e.Note</span> }</span>@if (e.Listen is { } say) { <button type="button" class="round" aria-label="@e.ListenName" @onclick="() => say.Execute(null)"><Icon Name="Sound" /></button> }</div> } }
+            @if (r.Rule.Exceptions.Count > 0) { <h3>Exceptions</h3><ul>@foreach (var x in r.Rule.Exceptions) { <li>@x.Text</li> }</ul> }
+            @if (r.Mistakes.Count > 0) { <h3>Common mistakes</h3>@foreach (var m in r.Mistakes) { <div class="mistake"><p><span class="bad small">@m.WrongLabel</span><br />@m.Wrong</p><p><span class="good small">@m.RightLabel</span><br />@m.RightText</p><p class="muted">@m.Why</p></div> } }
+            @if (!string.IsNullOrEmpty(r.Rule.Register)) { <h3>Formal and informal use</h3><p>@r.Rule.Register</p> }
+            @if (!string.IsNullOrEmpty(r.Rule.Variation)) { <h3>Regional differences</h3><p>@r.Rule.Variation</p> }
+        </Card>
+    }
+    <Card Title="Use it"><p>@t.Application</p></Card>
+    <Card Title="Practice and review">@if (P.QuizText != "") { <p>@P.QuizText</p> }<p>@t.Revision</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.QuizCommand)">Take the quiz</button></div></Card>
+    @if (P.Related.Count > 0) { <Card Title="Related lessons"><Rows Items="P.Related" /></Card> }
+    <Card Title="My notes">@foreach (var n in P.Notes) { <p class="note">@n.Body</p> }<textarea rows="3" aria-label="Write a note about this lesson" placeholder="Write a note about this lesson" @bind="P.NewNote" @bind:event="oninput"></textarea><div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.AddNoteCommand)">Save note</button></div></Card>
+    <p class="muted small">@P.SectionNames</p><p class="muted small">@P.SourceText</p>
+}

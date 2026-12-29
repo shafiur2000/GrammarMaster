@@ -1,0 +1,5 @@
+@inherits PageView<LibraryPage>
+<Head P="P" />
+<input type="search" class="search" aria-label="Filter by title or category" placeholder="Filter by title or category" @bind="P.Filter" @bind:event="oninput" />
+<div class="pair"><Pick Label="Level" Items="P.Levels" @bind-Value="P.Level" /><Pick Label="Progress" Items="P.States" @bind-Value="P.State" /></div>
+<p class="muted" role="status">@P.Count</p><Rows Items="P.Rows" />

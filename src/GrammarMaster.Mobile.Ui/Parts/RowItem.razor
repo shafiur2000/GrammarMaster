@@ -1,0 +1,5 @@
+<button type="button" class="row" @onclick="() => Row.Command.Execute(null)">
+    <span class="grow"><span class="row-title">@Row.Title</span>@if (Row.Detail != "") { <span class="muted small">@Row.Detail</span> }@if (Row.State != "") { <span class="accent small">@Row.State</span> }</span>
+    @if (Row.Badge != "") { <span class="badge">@Row.Badge</span> }
+</button>
+@code { [Parameter, EditorRequired] public Row Row { get; set; } = null!; }

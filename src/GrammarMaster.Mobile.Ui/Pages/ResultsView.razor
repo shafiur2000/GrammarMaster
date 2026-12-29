@@ -1,0 +1,15 @@
+@inherits PageView<ResultsPage>
+<Head P="P" />
+@if (P.Score != "")
+{
+    <Card><h2>@P.Heading</h2><p class="score">@P.Score</p><p class="muted">@P.Facts</p>@if (P.PlacementText is not null) { <p>@P.PlacementText</p><Meters Items="P.LevelMeters" /> }
+    <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.DoneCommand)">Done</button>@if (P.HasWrong) { <button type="button" class="btn " @onclick="() => Do(P.RetryCommand)">Retry mistakes</button> }</div></Card>
+    @if (P.Weak.Count > 0) { <Card Title="Lessons to review"><Rows Items="P.Weak" /></Card> }
+    <h2>Answers and explanations</h2><Tick Label="Show only incorrect answers" @bind-Value="P.OnlyWrong" />
+    @foreach (var i in P.Items)
+    {
+        <section class="card" @key="i"><div class="tag @(i.Correct ? "good" : "bad")">@i.Number. @i.Verdict</div><p class="prompt">@i.Prompt</p>@if (i.Words != "") { <p class="muted">@i.Words</p> }
+        <dl><dt>Your answer</dt><dd>@i.Yours</dd><dt>Correct answer</dt><dd>@i.Answer</dd><dt>Explanation</dt><dd>@i.Explanation</dd></dl>
+        @if (i.CanAccept) { <div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.AcceptCommand, i)">Count my answer as correct</button></div> }@if (i.Lesson is { } l) { <RowItem Row="l" /> }</section>
+    }
+}

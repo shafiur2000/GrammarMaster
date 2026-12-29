@@ -1,0 +1,9 @@
+@inherits ListDetailView<ComparePage>
+@if (Detail && P.Selected is { } c)
+{
+    <button type="button" class="link up" @onclick="() => Close()"><Icon Name="Back" />All comparisons</button>
+    <h1 tabindex="-1">@c.Title</h1><p class="intro">@c.KeyDifference</p>
+    @foreach (var s in c.Sides) { <Card Title="@s.Name"><h3>Meaning</h3><p>@s.Meaning</p><h3>Structure</h3><p class="pattern">@s.Structure</p><h3>Examples</h3>@foreach (var e in s.Examples) { <p class="say">@e</p> }</Card> }
+    @if (P.Lessons.Count > 0) { <Card Title="Lessons"><Rows Items="P.Lessons" /></Card> }
+}
+else { <Head P="P" /><div class="rows">@foreach (var x in P.Items) { <button type="button" class="row" @onclick="() => { P.Selected = x; Show(); }"><span class="grow row-title">@x.Title</span><span class="badge">@x.Level</span></button> }</div> }

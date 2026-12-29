@@ -1,0 +1,10 @@
+@inherits PageView<ProgressPage>
+<Head P="P" />
+@if (P.IsEmpty) { <Card><p>Your results will build up here as you finish lessons and tests.</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.StartCommand)">Start practicing</button></div></Card> }
+<Card><Stats Items="P.Stats" /></Card>
+<Card Title="Study time, last 14 days"><div class="days">@foreach (var (d, i) in P.Days.Select((d, i) => (d, i))) { <div class="day" role="img" aria-label="@d.Text"><div style="height:@(FormattableString.Invariant($"{d.Height:F0}"))px"></div><span>@(i % 4 == 1 ? d.Label : "")</span></div> }</div></Card>
+<Card Title="Lessons completed by level"><Meters Items="P.Levels" /></Card>
+<Card Title="Answer accuracy by level">@if (P.Accuracy.Count == 0) { <p class="muted">No answers yet.</p> }<Meters Items="P.Accuracy" /></Card>
+@if (P.Strong.Count > 0) { <Card Title="Strongest topics"><Rows Items="P.Strong" /></Card> }
+@if (P.Weak.Count > 0) { <Card Title="Topics that need work"><Rows Items="P.Weak" /></Card> }
+@if (P.Recent.Count > 0) { <Card Title="Recent tests"><Rows Items="P.Recent" /></Card> }

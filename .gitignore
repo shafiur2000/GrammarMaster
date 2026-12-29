@@ -4,3 +4,8 @@ obj/
 .vs/
 releases/
 TestResults/
+node_modules/
+package-lock.json
+tests/GrammarMaster.MobileTests/package.json
+*.keystore
+*.jks

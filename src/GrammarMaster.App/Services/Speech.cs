@@ -3,23 +3,9 @@ using System.Speech.Synthesis;
 using Microsoft.Extensions.Logging;
 namespace GrammarMaster.App.Services;
 
-/// <summary>Windows voices and Windows speech recognition. Both work on this computer without a connection.</summary>
-public interface ISpeech
-{
-    /// <summary>Names of the installed English voices. Empty when there is none.</summary>
-    IReadOnlyList<string> Voices { get; }
-    /// <summary>Why listening to the learner is not possible, or null when it is.</summary>
-    string? ListenProblem { get; }
-    /// <param name="rate">−10 (slowest) to 10 (fastest); 0 is normal.</param>
-    void Speak(string text, string voice, int rate); void Stop();
-    /// <summary>Records one sentence and returns the words that Windows recognized, or an empty string for silence.</summary>
-    Task<string> ListenAsync(CancellationToken ct);
-}
-
 public sealed class Speech(ILoggerFactory logs) : ISpeech, IDisposable
 {
     readonly Lock _gate = new(); SpeechSynthesizer? _voice; bool _tried; IReadOnlyList<string> _names = []; RecognizerInfo? _ear; bool _earTried; string? _earProblem;
-    public const string NoVoice = "Windows has no English voice installed. Add one in Windows Settings: Time & language, Speech, Manage voices, Add voices. Choose English (United States), and then restart GrammarMaster.";
     // Windows raises many different exception types when a speech part is missing or broken, and none of them may stop the app.
     void Start()
     {
@@ -33,7 +19,7 @@ public sealed class Speech(ILoggerFactory logs) : ISpeech, IDisposable
     public IReadOnlyList<string> Voices { get { Start(); return _names; } }
     public void Speak(string text, string voice, int rate)
     {
-        Start(); if (_voice is null || _names.Count == 0) throw new InvalidOperationException(NoVoice);
+        Start(); if (_voice is null || _names.Count == 0) throw new InvalidOperationException(Platform.NoVoice);
         lock (_gate) { _voice.SpeakAsyncCancelAll(); _voice.SelectVoice(_names.Contains(voice) ? voice : _names[0]); _voice.Rate = Math.Clamp(rate, -10, 10); _voice.SpeakAsync(text); }
     }
     public void Stop() { try { _voice?.SpeakAsyncCancelAll(); } catch (Exception e) { logs.CreateLogger("Speech").LogWarning("Stopping failed: {Reason}", e.Message); } }

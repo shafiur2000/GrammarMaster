@@ -9,7 +9,11 @@ using Microsoft.Extensions.Logging;
 namespace GrammarMaster.App.ViewModels;
 
 /// <summary>Services that every page needs.</summary>
-public sealed record AppContextServices(DataHome Home, Navigator Nav, Preferences Prefs, IDialogs Dialogs, TestBuilder Tests, ILoggerFactory Logs, ISpeech Speech, IPrinter Printer, LearnerList Learners);
+public sealed record AppContextServices(DataHome Home, Navigator Nav, Preferences Prefs, IDialogs Dialogs, TestBuilder Tests, ILoggerFactory Logs, ISpeech Speech, LearnerList Learners
+#if WINDOWS
+    , IPrinter Printer
+#endif
+    );
 
 public abstract partial class Page(AppContextServices app) : ObservableObject
 {
@@ -18,7 +22,9 @@ public abstract partial class Page(AppContextServices app) : ObservableObject
     /// <summary>The navigation entry that is highlighted while this page is open.</summary>
     public virtual string Section => GetType().Name.Replace("Page", "");
     public virtual bool KeepInHistory => true;
-    public virtual bool CanLeave() => true; public virtual void Leaving() { }
+    public virtual Task<bool> CanLeave() => Task.FromResult(true); public virtual void Leaving() { }
+    /// <summary>The phone app goes to the background and may be ended there. Unsaved text is saved, but the page stays open.</summary>
+    public virtual void Pausing() { }
     [ObservableProperty] private bool _isBusy; [ObservableProperty] private string? _message;
     public async Task LoadAsync() { IsBusy = true; try { await OnLoad(); } catch (Exception e) { Fail(e); } finally { IsBusy = false; } }
     protected virtual Task OnLoad() => Task.CompletedTask;
@@ -28,7 +34,9 @@ public abstract partial class Page(AppContextServices app) : ObservableObject
     protected Row TopicRow(TopicSummary t, TopicProgress? p = null, string? detail = null) => new(t.Title, detail ?? t.Category, Cefr.Label(t.Level), State(p), new AsyncRelayCommand(() => OpenLesson(t.Id)));
     protected static string State(TopicProgress? p) => p is null ? "" : p.Attempts > 0 ? $"Mastery {p.Mastery:P0}{(p.Completed ? ", completed" : "")}" : p.Completed ? "Completed" : p.LastUtc is not null ? "Started" : "";
     protected IReadOnlyList<IssueView> ViewOf(Engine.CorrectionResult r, string t) => [.. r.Issues.Select(i => new IssueView(i.Kind switch { Engine.IssueKind.Error => "Error", Engine.IssueKind.Possible => "Possible error", _ => "Style" }, i.Length == 0 || string.IsNullOrWhiteSpace(t.Substring(i.Start, i.Length)) ? "(spacing or missing mark)" : t.Substring(i.Start, i.Length), i.Replacement is null ? "" : i.Replacement.Trim() == "" ? "(remove)" : i.Replacement.Trim(), i.Message, Content.Summary(i.TopicId) is { } s ? TopicRow(s) : null, i.Code))];
+#if WINDOWS
     protected void Print(Func<System.Windows.Documents.FlowDocument> make, string title) { Message = null; try { if (app.Printer.Print(make(), title)) Message = "Sent to the printer. To make a PDF file, choose the printer named “Microsoft Print to PDF.”"; } catch (Exception e) when (e is System.Printing.PrintSystemException or System.ComponentModel.Win32Exception or System.IO.IOException or InvalidOperationException) { Fail(e); } }
+#endif
     protected void Say(string text, int slower = 0) { Message = null; try { app.Speech.Speak(text, app.Prefs.Voice, app.Prefs.SpeechRate - slower); } catch (InvalidOperationException e) { Message = e.Message; } }
     public static void Fill<T>(ObservableCollection<T> c, IEnumerable<T> items) { c.Clear(); foreach (var i in items) c.Add(i); }
     protected Task StartTest(string title, List<Question> q, string kind, TimeSpan? limit = null)

@@ -1,0 +1,109 @@
+@implements IDisposable
+@inject MobileApp Host
+@inject IJSRuntime Js
+@* The frame around every page: top bar with the Bangla button, page, Bangla panel, and bottom bar. *@
+@if (Host.Problem is { } bad) { <main class="start"><h1>GrammarMaster could not start</h1><p>@bad</p></main> }
+else if (Host.Shell is not { } shell || shell.Nav.Current is not { } page) { <main class="start" aria-busy="true"><p>Opening your lessons…</p></main> }
+else
+{
+    <CascadingValue Value="Host" IsFixed="true">
+    <div class="app @(shell.ShowBangla ? "with-bangla" : "") @(Host.PanelLarge ? "large" : "")" @onpointerdown="Touched" @onkeydown="Touched">
+        <header>
+            @if (page is not (HomePage or WelcomePage)) { <button type="button" class="round" aria-label="Back" @onclick="() => Host.Back()"><Icon Name="Back" /></button> }
+            else { <img class="brand" src="_content/GrammarMaster.Mobile.Ui/logo.svg" alt="GrammarMaster" /> }
+            <span class="grow"></span>
+            <button type="button" id="bangla" class="bangla-button @(shell.ShowBangla ? "on" : "")" aria-pressed="@(shell.ShowBangla ? "true" : "false")" aria-label="বাংলা ব্যাখ্যা, Bengali explanation" @onclick="() => { Host.PanelLarge = false; shell.ToggleBanglaCommand.Execute(null); }"><span lang="bn">বাংলা ব্যাখ্যা</span> · Bengali explanation</button>
+        </header>
+        <main id="page" data-key="@Key(page)" aria-busy="@(page.IsBusy ? "true" : "false")">
+            @if (shell.Notice is { } n) { <div class="message notice" role="status"><span class="grow">@n</span><button type="button" class="round" aria-label="Dismiss" @onclick="() => shell.DismissNoticeCommand.Execute(null)"><Icon Name="Close" /></button></div> }
+            <ErrorBoundary @key="page"><ChildContent>
+            @switch (page)
+            {
+                case WelcomePage p: <WelcomeView @key="p" P="p" /> break;
+                case HomePage p: <HomeView @key="p" P="p" /> break;
+                case LevelsPage p: <LevelsView @key="p" P="p" /> break;
+                case LibraryPage p: <LibraryView @key="p" P="p" /> break;
+                case ExplorerPage p: <ExplorerView @key="p" P="p" /> break;
+                case LessonPage p: <LessonView @key="p" P="p" /> break;
+                case DictionaryPage p: <DictionaryView @key="p" P="p" /> break;
+                case ComparePage p: <CompareView @key="p" P="p" /> break;
+                case SearchPage p: <SearchView @key="p" P="p" /> break;
+                case ExercisePage p: <ExerciseView @key="p" P="p" /> break;
+                case ExamPage p: <ExamView @key="p" P="p" /> break;
+                case TestPage p: <TestView @key="p" P="p" /> break;
+                case ResultsPage p: <ResultsView @key="p" P="p" /> break;
+                case RevisionPage p: <RevisionView @key="p" P="p" /> break;
+                case ReadingPage p: <ReadingView @key="p" P="p" /> break;
+                case ListeningPage p: <ListeningView @key="p" P="p" /> break;
+                case WritingPage p: <WritingView @key="p" P="p" /> break;
+                case AnalyzerPage p: <AnalyzerView @key="p" P="p" /> break;
+                case CorrectionPage p: <CorrectionView @key="p" P="p" /> break;
+                case BookmarksPage p: <BookmarksView @key="p" P="p" /> break;
+                case NotebookPage p: <NotebookView @key="p" P="p" /> break;
+                case ProgressPage p: <ProgressView @key="p" P="p" /> break;
+                case SettingsPage p: <SettingsView @key="p" P="p" /> break;
+                case AboutPage p: <AboutView @key="p" P="p" /> break;
+            }
+            </ChildContent><ErrorContent Context="e">@Failed(e)<p class="message">Something went wrong on this page. Your saved progress is safe. Choose Back, and try again.</p></ErrorContent></ErrorBoundary>
+        </main>
+        @if (shell.ShowBangla)
+        {
+            <aside id="bangla-panel" lang="bn" aria-label="বাংলা ব্যাখ্যা">
+                <div class="panel-head"><b>বাংলা ব্যাখ্যা</b><span class="grow"></span>
+                    <button type="button" class="round" aria-label="@(Host.PanelLarge ? "Smaller" : "Larger")" @onclick="() => Host.PanelLarge = !Host.PanelLarge"><Icon Name="@(Host.PanelLarge ? "Down" : "Up")" /></button>
+                    <button type="button" class="round" aria-label="Close" @onclick="() => { Host.PanelLarge = false; shell.ShowBangla = false; }"><Icon Name="Close" /></button></div>
+                <div class="panel-body" tabindex="0">@foreach (var i in shell.BanglaItems) { @if (i.Heading != "") { <h3>@i.Heading</h3> }<p>@i.Text</p> }<p class="muted small">@shell.BanglaNote</p></div>
+            </aside>
+        }
+        @if (shell.ShowNavigation)
+        {
+            <nav aria-label="Main">
+                @foreach (var (key, label, icon) in Tabs) { <button type="button" class="@(!shell.IsMenuOpen && page.Section == key ? "now" : "")" aria-current="@(page.Section == key ? "page" : null)" @onclick="() => Open(key)"><Icon Name="@icon" /><span>@label</span></button> }
+                <button type="button" class="@(shell.IsMenuOpen ? "now" : "")" aria-expanded="@(shell.IsMenuOpen ? "true" : "false")" @onclick="() => shell.IsMenuOpen = !shell.IsMenuOpen"><Icon Name="Menu" /><span>Menu</span></button>
+            </nav>
+        }
+        @if (shell.IsMenuOpen && shell.ShowNavigation)
+        {
+            <div id="menu" role="dialog" aria-label="Menu">
+                @if (shell.Learner != "") { <p class="muted">Learner: @shell.Learner</p> }
+                @foreach (var e in shell.Entries) { @if (e.Group is not null) { <h2>@e.Group</h2> }<button type="button" class="@(e.IsCurrent ? "now" : "")" @onclick="() => { shell.IsMenuOpen = false; e.Command.Execute(null); }"><Icon Name="@e.Icon" /><span>@e.Label</span></button> }
+            </div>
+        }
+        @if (Host.Get<Dialogs>().Open is { } ask)
+        {
+            <div class="shade"><div class="dialog" role="alertdialog" aria-label="@ask.Action"><h2>@ask.Action</h2><p>@ask.Message</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => ask.Answer.TrySetResult(true)">@ask.Action</button><button type="button" class="btn" @onclick="() => ask.Answer.TrySetResult(false)">Cancel</button></div></div></div>
+        }
+    </div>
+    </CascadingValue>
+}
+@code {
+    static readonly (string Key, string Label, string Icon)[] Tabs = [("Home", "Home", "Home"), ("Library", "Lessons", "Book"), ("Exercise", "Practice", "Pencil"), ("Search", "Search", "Search")];
+    ShellViewModel? _shell; ThemeService? _theme; Dialogs? _dialogs; Page? _page; string? _shown; bool _panelTop, _queued;
+    protected override async Task OnInitializedAsync() { Host.Changed += Reset; Reset(); await Host.StartAsync(); }
+    /// <summary>Follows the services of the current learner.</summary>
+    void Reset()
+    {
+        if (Host.Shell is { } s && s != _shell)
+        {
+            Unhook(); _shell = s; _theme = Host.Get<ThemeService>(); _dialogs = Host.Get<Dialogs>(); s.PropertyChanged += ShellChanged; s.Nav.PropertyChanged += ShellChanged; _theme.Changed += Redraw; _dialogs.Changed += Redraw; Follow();
+        }
+        Redraw();
+    }
+    void ShellChanged(object? o, PropertyChangedEventArgs e) { if (e.PropertyName == nameof(ShellViewModel.BanglaItems)) _panelTop = true; Follow(); Redraw(); }
+    void Follow() { if (_page == _shell?.Nav.Current) return; if (_page is not null) _page.PropertyChanged -= PageChanged; _page = _shell?.Nav.Current; if (_page is not null) _page.PropertyChanged += PageChanged; }
+    void PageChanged(object? o, PropertyChangedEventArgs e) { if (e.PropertyName is nameof(Page.IsBusy) or nameof(Page.Message) or nameof(TestPage.Position)) Redraw(); }
+    void Redraw() { if (_queued) return; _queued = true; _ = InvokeAsync(async () => { await Task.Yield(); _queued = false; StateHasChanged(); }); }
+    void Unhook() { if (_shell is { } s) { s.PropertyChanged -= ShellChanged; s.Nav.PropertyChanged -= ShellChanged; } if (_theme is not null) _theme.Changed -= Redraw; if (_dialogs is not null) _dialogs.Changed -= Redraw; if (_page is not null) _page.PropertyChanged -= PageChanged; _page = null; }
+    void Touched() => Host.Get<StudyClock>().Touched();
+    void Open(string key) { var s = Host.Shell!; s.IsMenuOpen = false; if (key == "Search") s.SearchCommand.Execute(null); else s.Entries.First(e => e.Key == key).Command.Execute(null); }
+    /// <summary>The script keeps a scroll position for every key.</summary>
+    static string Key(Page p) => $"{System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(p)}{(p is TestPage t ? t.Position : "")}";
+    string? Failed(Exception e) { Host.Error(e); return null; }
+    protected override async Task OnAfterRenderAsync(bool first)
+    {
+        if (_shell is null) return; bool top = _panelTop; _panelTop = false; string look = $"{(_theme!.IsDark ? "dark" : "light")} {_shell.Scale.ToString(System.Globalization.CultureInfo.InvariantCulture)}";
+        if (look != _shown) { _shown = look; await Js.InvokeVoidAsync("gm.look", _theme.IsDark, _shell.Scale); }
+        if (top) await Js.InvokeVoidAsync("gm.panelTop"); if (_page?.Message is { Length: > 0 }) await Js.InvokeVoidAsync("gm.seeMessage", _page.Message);
+    }
+    public void Dispose() { Host.Changed -= Reset; Unhook(); }
+}

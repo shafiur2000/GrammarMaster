@@ -1,0 +1,4 @@
+<Pick Label="Level" Items="P.Levels" @bind-Value="P.Level" /><Pick Label="Topic area" Items="P.Areas" @bind-Value="P.Area" />
+<div class="pair"><Pick Label="Difficulty" Items="P.Difficulties" @bind-Value="P.Difficulty" /><Pick Label="Number of questions" Items="P.Counts" @bind-Value="P.Count" /></div>
+<Tick Label="Include generated questions" @bind-Value="P.IncludeGenerated" /><p class="muted small">Generated questions are built from fixed sentence patterns, so they change every time.</p>
+@code { [Parameter, EditorRequired] public TestSetupPage P { get; set; } = null!; }

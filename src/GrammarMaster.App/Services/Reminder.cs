@@ -2,9 +2,7 @@ using System.Diagnostics;
 using GrammarMaster.Data;
 namespace GrammarMaster.App.Services;
 
-/// <summary>The optional daily reminder. Windows Task Scheduler starts the app with --remind, so nothing runs in the background.</summary>
-public interface IReminder { /// <returns>A problem in plain words, or null.</returns>
-    Task<string?> Set(string time); Task Remove(); }
+/// <summary>Windows Task Scheduler starts the app with --remind, so nothing runs in the background.</summary>
 public sealed class Reminder : IReminder
 {
     // Task names are shared by all accounts on a computer.

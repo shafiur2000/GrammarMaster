@@ -1,0 +1,10 @@
+@inherits PageView<ExamPage>
+<Head P="P" />
+<Card Title="Set up an exam">
+    <p class="muted">In an exam, you see the answers and explanations only at the end.</p><Setup P="P" />
+    <Tick Label="Time limit" @bind-Value="P.IsTimed" />@if (P.IsTimed) { <Pick Label="Minutes" Items="P.MinuteChoices" @bind-Value="P.Minutes" /> }
+    <p class="muted" role="status">@P.Available</p><div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.StartCommand)">Start exam</button></div>
+</Card>
+<Card Title="Exam practice"><p class="muted">Practice question types that many English exams use. The level that you chose above applies. Each paper has its own time limit; clear the time-limit box above to work without one.</p><div class="buttons"><button type="button" class="btn " @onclick='() => Do(P.PaperCommand, "complete")'>Sentence completion</button><button type="button" class="btn " @onclick='() => Do(P.PaperCommand, "error")'>Error recognition</button><button type="button" class="btn " @onclick='() => Do(P.PaperCommand, "cloze")'>Text completion</button><button type="button" class="btn " @onclick='() => Do(P.PaperCommand, "rewrite")'>Rewriting</button><button type="button" class="btn " @onclick='() => Do(P.PaperCommand, "full")'>Full practice paper</button></div><p class="muted small">All questions are original. GrammarMaster is not connected with IELTS, TOEFL, or any other exam, and its scores do not predict an exam result.</p></Card>
+<Card Title="Placement test"><p>24 questions, four at each level from A1 to C2. The result sets your level.</p><div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.PlacementCommand)">Take the placement test</button></div></Card>
+<Card Title="Test history">@if (P.History.Count == 0) { <p class="muted">Your finished tests will appear here.</p> }<Rows Items="P.History" />@if (P.HasMoreHistory) { <div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.MoreHistoryCommand)">Show more</button></div> }</Card>

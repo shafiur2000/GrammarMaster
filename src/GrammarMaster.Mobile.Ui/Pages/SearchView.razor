@@ -1,0 +1,7 @@
+@inherits PageView<SearchPage>
+<Head P="P" />
+<input type="search" class="search" aria-label="Search rules, terms, and examples" placeholder="Search rules, terms, and examples" @bind="P.Query" @bind:event="oninput" />
+<div class="pair"><Pick Label="Level" Items="P.Levels" @bind-Value="P.Level" /><Pick Label="Section" Items="P.Sections" @bind-Value="P.SectionFilter" /></div>
+<p class="muted" role="status">@P.Status</p><Rows Items="P.Results" />
+@if (P.HasMore) { <div class="buttons"><button type="button" class="btn " @onclick="() => Do(P.MoreCommand)">Show more</button></div> }
+@if (P.Suggestions.Count > 0) { <Card Title="Related lessons"><Rows Items="P.Suggestions" /></Card> }

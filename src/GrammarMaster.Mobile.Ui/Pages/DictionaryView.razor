@@ -1,0 +1,18 @@
+@inherits ListDetailView<DictionaryPage>
+@if (Detail && P.Selected is { } t)
+{
+    <button type="button" class="link up" @onclick="() => Close()"><Icon Name="Back" />All terms</button>
+    <h1 tabindex="-1">@t.Name</h1><Card><p>@t.Definition</p>
+    @if (P.Translation is { } own) { <h3>@own.Name</h3><p>@own.Note</p><p class="muted small">@P.TranslationNote</p> }
+    <h3>Example</h3><p class="say">@t.Example</p></Card>
+    @if (P.Lesson is { } l) { <Card Title="Lesson"><RowItem Row="l" /></Card> }
+    @if (P.SeeAlso.Count > 0) { <Card Title="See also"><div class="buttons">@foreach (var x in P.SeeAlso) { <button type="button" class="btn" @onclick="() => x.Command.Execute(null)">@x.Title</button> }</div></Card> }
+}
+else
+{
+    <Head P="P" /><input type="search" class="search" aria-label="Find a term" placeholder="Find a term" @bind="P.Filter" @bind:event="oninput" />
+    <div class="rows">@foreach (var x in P.Terms) { <button type="button" class="row" @onclick="() => { P.Selected = x; Show(); }"><span class="grow row-title">@x.Name</span></button> }</div>
+}
+@code {
+    protected override bool StartsOpen => P.StartTerm is not null;
+}
