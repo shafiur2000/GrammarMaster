@@ -1,0 +1,23 @@
+GrammarMaster UI tests, 2026-12-29 12:12 UTC, Microsoft Windows 10.0.19043, .NET 10.0.16
+First start until the welcome page was ready: 990 ms
+
+PASS  First run shows the welcome page without navigation  (335 ms)
+PASS  Reading: a text, its questions, and reading aloud  (900 ms)
+PASS  Every reading text and gap text can be completed  (5744 ms)
+PASS  A missed text question is practiced again together with its text  (316 ms)
+PASS  Exam practice papers  (1978 ms)
+PASS  Dictation: listen, type, and see each word marked  (545 ms)
+PASS  Without a voice, the listening page explains what to install  (522 ms)
+PASS  Speaking: compares the recognized words  (552 ms)
+PASS  Writing: draft, limits, grammar check, model answer  (684 ms)
+PASS  Worksheets print questions and a separate answer key  (401 ms)
+PASS  Lessons and the progress report print  (710 ms)
+PASS  Every lesson can be laid out for printing  (4268 ms)
+PASS  Lesson editor: explain problems, save, open, quiz, share, delete  (1158 ms)
+PASS  Teacher review: save, filter, report  (561 ms)
+PASS  Grammar words are explained in the chosen language  (708 ms)
+PASS  Daily reminder is set, reported, and removed  (51 ms)
+PASS  Learners: add, switch, separate progress, switch back, remove  (1025 ms)
+PASS  The log has no unhandled errors  (2 ms)
+
+18 passed, 0 failed

@@ -30,5 +30,5 @@ The unit, UI, and installer tests run on GitHub's Windows Server machine; see `T
 - With text at 175% in the smallest window, the notebook's text box is hidden. Enlarge the window or reduce the text size.
 - Learners on the same Windows account can open each other's data; there are no passwords. There is no synchronization between computers.
 - A backup does not include lessons from the lesson editor. Save them with Share my lessons.
-- Memory use was about 220 MB in the UI tests on Windows Server 2025 (about 410 MB under Wine).
+- Memory use was about 250 MB in the UI tests on Windows Server 2025 (about 410 MB under Wine).
 - The optional Ollama connection was tested against a simulated server and with no server, not with a real model.
