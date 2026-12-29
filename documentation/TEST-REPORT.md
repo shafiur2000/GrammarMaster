@@ -10,7 +10,9 @@ Every result below comes from a run that was carried out. The raw output is in [
 | User interface | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52508319710) | 65 passed, 0 failed (all checks in one run) |
 | Installer (`tests/installer/test-installer.sh`) | Wine 9.0, new prefix | 19 passed, 0 failed |
 
-**Not tested: a Windows 11 desktop PC.** The Windows run used GitHub's server edition, which shares its build number with Windows 11 24H2. The installer ran only under Wine. High-DPI monitors, Narrator, and SmartScreen are unverified.
+**Not tested: a Windows 11 desktop PC.** The Windows run used GitHub's server edition, which shares its build number with Windows 11 24H2. Upgrading from an older version was tested only under Wine. High-DPI monitors, Narrator, and SmartScreen are unverified.
+
+The installer also passed 9 of 9 checks on [Windows Server 2025](https://github.com/shafiur2000/GrammarMaster/actions/runs/52510164905), including clicking through its pages.
 
 ## By area
 
@@ -33,7 +35,7 @@ Every result below comes from a run that was carried out. The raw output is in [
 | O. Installer | Silent install, start, refusal while the app is open, uninstall that keeps progress |
 | P. Upgrade and migration | Installed over an older version with an old progress file: notes and bookmarks kept, backup made, lessons updated, obsolete file removed. A failed migration rolls back |
 
-The older version in P was built for the test, because no earlier release exists. The installer was tested in silent mode; its pages were not clicked through.
+The older version in P was built for the test, because no earlier release exists. The Wine script uses silent mode; the Windows script clicks through the pages.
 
 ## Measurements
 

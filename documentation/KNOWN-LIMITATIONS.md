@@ -2,7 +2,7 @@
 
 ## Not verified on a Windows 11 desktop
 
-The unit tests and the UI tests pass on real Windows: [GitHub's Windows Server 2025 machine](https://github.com/shafiur2000/GrammarMaster/actions/runs/52508319710), which has the same build number (26100) as Windows 11 24H2. Its screenshots have not been reviewed by a person. The **installer** has only been tested under Wine, a Windows compatibility layer. Still to check on a Windows 11 PC: installation and SmartScreen, display scaling on real high-DPI and mixed-DPI monitors, Narrator, contrast themes, and ClearType text.
+The unit tests and the UI tests pass on real Windows: [GitHub's Windows Server 2025 machine](https://github.com/shafiur2000/GrammarMaster/actions/runs/52508319710), which has the same build number (26100) as Windows 11 24H2. Its screenshots have not been reviewed by a person. The installer [passes there too](https://github.com/shafiur2000/GrammarMaster/actions/runs/52510164905); upgrading from an older version was tested only under Wine. Still to check on a Windows 11 PC: SmartScreen and Smart App Control, which can block unsigned programs, display scaling on real high-DPI and mixed-DPI monitors, Narrator, contrast themes, and ClearType text.
 
 ## Content
 
