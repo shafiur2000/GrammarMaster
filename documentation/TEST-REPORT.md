@@ -1,17 +1,17 @@
-# Test report, version 1.1.0
+# Test report, version 1.2.0
 
 Every result below comes from a run that was carried out. The raw output is in [`test-results`](test-results).
 
 | Suite | Environment | Result |
 |---|---|---|
-| Unit and integration (`tests/GrammarMaster.Tests`) | Linux, .NET 10.0.16 | 223 passed, 0 failed |
-| Unit and integration | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52517578355) | 223 passed, 0 failed |
-| User interface (`tests/GrammarMaster.UiTests`) | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52517578355) | 89 passed, 0 failed |
-| User interface | Wine 9.0, software rendering, **with no network interface available** | 93 passed, 0 failed (three parts; two checks run in every part) |
-| Installer (`tests/installer/test-installer.sh`) | Wine 9.0, new prefix | 23 passed, 0 failed |
-| Installer (`tests/installer/test-installer.ps1`) | [Windows Server 2025](https://github.com/shafiur2000/GrammarMaster/actions/runs/52516461526) | 17 passed, 0 failed |
+| Unit and integration (`tests/GrammarMaster.Tests`) | Linux, .NET 10.0.16 | 231 passed, 0 failed |
+| Unit and integration | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52532270175) | 231 passed, 0 failed |
+| User interface (`tests/GrammarMaster.UiTests`) | [Windows Server 2025, build 26100](https://github.com/shafiur2000/GrammarMaster/actions/runs/52532270175) | 95 passed, 0 failed |
+| User interface | Wine 9.0, software rendering, **with no network interface available** | 99 passed, 0 failed (three parts; two checks run in every part) |
+| Installer (`tests/installer/test-installer.sh`) | Wine 9.0, new prefix | 23 passed, 0 failed, once with 1.0.0 and once with 1.1.0 as the earlier release |
+| Installer (`tests/installer/test-installer.ps1`) | [Windows Server 2025](https://github.com/shafiur2000/GrammarMaster/actions/runs/52533749190) | 17 passed, 0 failed, once with 1.0.0 and once with 1.1.0 as the earlier release |
 
-**Not tested: a Windows 11 desktop PC.** The Windows runs used GitHub's server edition, which shares its build number with Windows 11 24H2. Also not tested: SmartScreen, a real printer, a real microphone and human speech, high-DPI monitors, Narrator, and the text of the Spanish, Bangla, and Chinese notes.
+**Not tested: a Windows 11 desktop PC.** The Windows runs used GitHub's server edition, which shares its build number with Windows 11 24H2. Also not tested: SmartScreen, a real printer, a real microphone and human speech, high-DPI monitors, Narrator, and whether the Bangla explanations and the Spanish and Chinese notes are well worded: no fluent speaker has read them.
 
 ## By area
 
@@ -28,14 +28,15 @@ Every result below comes from a run that was carried out. The raw output is in [
 | I. Progress | Results, reviews, and settings survive a restart |
 | J. Backup and restore | Round trip, damaged and foreign files, failed backup, daily limit |
 | K. Performance | See below |
-| L. Memory | Managed memory stayed level after 138 more page openings. Process: about 413 MB under Wine, 251 MB on Windows Server 2025 |
+| L. Memory | Managed memory stayed level after 138 more page openings. Process: about 413 MB under Wine, 258 MB on Windows Server 2025 |
 | M. Offline | The UI suite ran in a network namespace without any network. A test confirms that only the local model bridge can open connections, and only to this computer |
 | N. Security | Hostile search text, oversized answers, malformed packs, non-loopback addresses |
 | O. Installer | Silent install, start, refusal while the app is open, uninstall that keeps progress |
-| P. Upgrade and migration | From the released 1.0.0, on Windows and under Wine: opens, keeps progress, makes a backup, has the new lessons. Under Wine also: Installed over an older version with an old progress file: notes and bookmarks kept, backup made, lessons updated, obsolete file removed. A failed migration rolls back |
+| P. Upgrade and migration | From the released 1.0.0 and 1.1.0, on Windows and under Wine: opens, keeps progress, makes a backup, has the new lessons. Under Wine also: Installed over an older version with an old progress file: notes and bookmarks kept, backup made, lessons updated, obsolete file removed. A failed migration rolls back |
 | Q. Speech | On Windows, a built-in voice spoke a sentence into a sound file, and Windows recognized every word of it. The pages themselves were tested with a stand-in for voice and microphone |
 | R. Printing | Every lesson was laid out for paper. Lessons, worksheets, and reports were drawn as pictures and looked at. No printer was used |
 | S. Reminder | On Windows, the app created the task, Task Scheduler opened the reminder window, closing it did not open the app, and uninstalling removed the task |
+| U. Bangla | Every lesson, rule, sub-rule, exception, mistake, stored question, dictionary term, comparison, section, and checker message has a text. The button works on every page, is remembered in the settings, and explains an exam only at the end. On Windows, Nirmala UI has all 66 Bangla characters used and joins them; three screenshots from Windows were looked at. Under Wine the letters appear as boxes, so only the layout could be checked there |
 | T. Learners | Two learners with separate progress; switching back and removing one |
 
 The Wine script uses silent mode; the Windows script clicks through the pages.
@@ -46,12 +47,18 @@ The last three rows were measured for 1.0.0. These figures come from the build m
 
 | Action | Time |
 |---|---|
-| First start until the welcome page | 1.8 s on Windows Server 2025; about 1 s under Wine |
+| First start until the welcome page | 1.7 to 4.5 s on Windows Server 2025 (it varies between runs); 1 to 3 s under Wine |
 | Data: first start, later start | 107 ms, 40 ms |
 | One search (average of 200) | 3.3 ms |
 | Statistics over 10,000 answers | 88 ms |
 
 ## Problems that testing found and that were fixed
+
+In 1.2.0:
+
+- Hand-written questions were explained in Bangla by a rule that did not always fit; each now has its own explanation.
+- The memory test failed when other tests ran at the same time; it now runs alone.
+- The installer test expected a special backup for every upgrade. The app makes it only when the format of the progress file changes, which it does from 1.0.0 but not from 1.1.0.
 
 In 1.1.0:
 

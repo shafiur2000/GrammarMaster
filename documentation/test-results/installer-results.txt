@@ -1,4 +1,4 @@
-Wine 9.0, new prefix, version 1.1.0
+Wine 9.0, new prefix, version 1.2.0
 
 PASS  Silent install succeeds
 PASS  Program, uninstaller, and shortcuts are there
@@ -11,8 +11,6 @@ PASS  The open app is still installed
 PASS  App closes
 PASS  Uninstall succeeds
 PASS  Program files are gone, progress stays
-
-
 PASS  Upgrade over an older version succeeds
 PASS  Obsolete program file is removed; a file the user added stays
 PASS  Upgraded app opens a window
@@ -21,31 +19,8 @@ PASS  Progress file was migrated after a backup
 PASS  Lessons were updated
 PASS  The log has no errors after the upgrade
 PASS  Final uninstall removes the registration and shortcuts, keeps progress and the user's file
-
-PASS  Upgrade from the released 1.0.0 succeeds
+PASS  Upgrade from the released 1.1.0 succeeds
 PASS  Upgraded release opens a window
 PASS  Upgraded release has the new lessons, and keeps notes and bookmarks
 PASS  The log has no errors after the release upgrade
-
 23 passed, 0 failed
-
-Windows Server 2025, build 26100, version 1.1.0 (run 52516461526)
-
-PASS  Setup window opens
-PASS  Clicking through setup installs the app
-PASS  Finish starts the app and its window opens
-PASS  Progress and lesson files are created
-PASS  The log has no errors
-PASS  Setup refuses to replace an open app
-PASS  The app closes normally
-PASS  Installing again over the app works
-PASS  Uninstall removes the program and keeps progress
-PASS  Upgrade from 1.0.0 to 1.1.0 works
-PASS  The upgraded app opens its window
-PASS  The progress file is kept and backed up
-PASS  The log has no errors after the upgrade
-PASS  The daily reminder is in the Windows Task Scheduler
-PASS  The reminder window appears
-PASS  Closing the reminder does not open the app
-PASS  Uninstall also removes the reminder
-0 failed

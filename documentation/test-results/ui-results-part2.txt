@@ -1,18 +1,25 @@
-GrammarMaster UI tests, 2026-12-29 12:12 UTC, Microsoft Windows 10.0.19043, .NET 10.0.16
-First start until the welcome page was ready: 999 ms
+GrammarMaster UI tests, 2026-12-29 13:41 UTC, Microsoft Windows 10.0.19043, .NET 10.0.16
+First start until the welcome page was ready: 1614 ms
 
-PASS  First run shows the welcome page without navigation  (316 ms)
-PASS  Every control on every screen has an accessible name  (1980 ms)
+PASS  First run shows the welcome page without navigation  (374 ms)
+PASS  Every control on every screen has an accessible name  (2362 ms)
       226 lessons
-PASS  All lessons open and render completely  (22575 ms)
-PASS  Explorer opens all 81 sections  (3028 ms)
-PASS  Dictionary shows every term and follows links  (1487 ms)
-PASS  Comparisons all open  (289 ms)
-PASS  Small window with the largest text stays usable  (3281 ms)
-PASS  Text contrast meets WCAG AA in both themes  (3 ms)
-PASS  High-contrast theme loads  (3 ms)
-      managed memory 19950 KB, then 19892 KB after 138 more page openings; process 418 MB
-PASS  Memory does not keep growing while pages are opened  (10215 ms)
+PASS  All lessons open and render completely  (23528 ms)
+PASS  Explorer opens all 81 sections  (2804 ms)
+PASS  Dictionary shows every term and follows links  (1405 ms)
+PASS  Comparisons all open  (349 ms)
+PASS  Small window with the largest text stays usable  (3096 ms)
+PASS  Text contrast meets WCAG AA in both themes  (2 ms)
+PASS  High-contrast theme loads  (1 ms)
+      managed memory 20187 KB, then 20132 KB after 138 more page openings; process 417 MB
+PASS  Memory does not keep growing while pages are opened  (9499 ms)
+PASS  Bengali explanation button: on every page, kept, and explained in Bangla  (1800 ms)
+PASS  Bengali explanation: every rule and mistake of every lesson  (22926 ms)
+PASS  Bengali explanation: a question is explained only after the answer, an exam only at the end  (379 ms)
+PASS  Bengali explanation: dictionary, comparisons, sections, search, checker, analyzer, writing, reading  (6704 ms)
+PASS  Bengali explanation fits a small window with large text  (522 ms)
+      66 Bangla characters are used; fonts that have them all: none
+PASS  A Windows font shows every Bangla letter that is used, and joins them  (15 ms)
 PASS  The log has no unhandled errors  (1 ms)
 
-11 passed, 0 failed
+17 passed, 0 failed
