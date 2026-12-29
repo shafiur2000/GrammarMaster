@@ -85,6 +85,7 @@ r Types | convention | Comment clauses may be finite (I suppose, as it happens),
 - It was not, as it happens, the first attempt.
 ? What, may I ask, are you doing?
 r Punctuation | convention | Set comment clauses off with commas, or with dashes for strong emphasis.
++ This is, as you know, our last chance.
 x The plan as you know has changed. => The plan, as you know, has changed. | A comment clause needs commas on both sides.
 r Sentence-relative what-clauses | register | What is more, what is worse, and similar clauses introduce an additional point.
 + He was late; what is worse, he had forgotten the documents.
@@ -176,5 +177,6 @@ r Balance and reversal | style | Parallel halves produce antithesis, and reverse
 + Many are called, but few are chosen. // antithesis
 + When the going gets tough, the tough get going. // chiasmus
 r Appropriate use | style | A device is effective only when it is rare.
++ He called once, and once was enough.
 s Never, never, never, I repeat, never did he call. => He never called. | Piling up devices weakens the effect.
 m Which is a periodic sentence? | *After months of doubt, delay, and debate, they signed. | They signed after months of doubt, delay, and debate. | They signed, and that was that. | They signed; it took months. | The main clause comes last.

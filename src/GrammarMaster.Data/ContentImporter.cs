@@ -15,7 +15,10 @@ public static class ContentImporter
         if (File.Exists(path)) File.Delete(path);
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
         var db = new Database(path, "content"); db.Migrate(); Import(db, pack);
-        using var c = db.Open(); c.Exec("INSERT INTO SearchIndex(SearchIndex) VALUES('optimize')"); c.Exec("ANALYZE"); c.Exec("VACUUM");
+        using var c = db.Open();
+        var hash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(JsonSerializer.SerializeToUtf8Bytes(pack, PackJson.Options)))[..16];
+        c.Exec("INSERT INTO ContentMeta VALUES('BuildId',$h)", ("$h", $"{pack.Version}-{hash}"));
+        c.Exec("INSERT INTO SearchIndex(SearchIndex) VALUES('optimize')"); c.Exec("ANALYZE"); c.Exec("VACUUM");
     }
 
     public static ImportResult ImportFile(Database db, string file)

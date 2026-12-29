@@ -4035,8 +4035,10 @@
       "id": "S23-14",
       "domainId": "S23",
       "title": "Qualifier",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "phrases-overview"
+      ]
     },
     {
       "id": "S24-01",
@@ -4369,7 +4371,8 @@
       "title": "Absolute phrases",
       "status": "covered",
       "topics": [
-        "phrases-verbal"
+        "phrases-verbal",
+        "c2-with-absolutes"
       ]
     },
     {
@@ -4551,7 +4554,8 @@
       "title": "That-clauses",
       "status": "covered",
       "topics": [
-        "clauses-noun"
+        "clauses-noun",
+        "c2-complement-choice"
       ]
     },
     {
@@ -4606,7 +4610,8 @@
       "title": "Noun clauses as objects",
       "status": "covered",
       "topics": [
-        "clauses-noun"
+        "clauses-noun",
+        "c2-complement-choice"
       ]
     },
     {
@@ -4813,7 +4818,8 @@
       "title": "Concession clauses",
       "status": "covered",
       "topics": [
-        "clauses-adverbial-advanced"
+        "clauses-adverbial-advanced",
+        "c2-concession"
       ]
     },
     {
@@ -4822,7 +4828,8 @@
       "title": "Contrast clauses",
       "status": "covered",
       "topics": [
-        "clauses-adverbial-advanced"
+        "clauses-adverbial-advanced",
+        "c2-concession"
       ]
     },
     {
@@ -4856,8 +4863,10 @@
       "id": "S30-12",
       "domainId": "S30",
       "title": "Comment clauses",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "c2-comment-clauses"
+      ]
     },
     {
       "id": "S30-13",
@@ -5820,7 +5829,9 @@
       "title": "Scope of negation",
       "status": "covered",
       "topics": [
-        "neg-scope"
+        "neg-scope",
+        "c2-polarity",
+        "c2-modal-negation"
       ]
     },
     {
@@ -5838,7 +5849,9 @@
       "title": "Implicit negation",
       "status": "covered",
       "topics": [
-        "neg-scope"
+        "neg-scope",
+        "c2-polarity",
+        "c2-modal-negation"
       ]
     },
     {
@@ -6028,7 +6041,8 @@
       "title": "Formulaic subjunctive",
       "status": "covered",
       "topics": [
-        "subjunctive"
+        "subjunctive",
+        "c2-subjunctive-fine"
       ]
     },
     {
@@ -6047,7 +6061,8 @@
       "status": "partial",
       "topics": [
         "subjunctive",
-        "cond-unreal"
+        "cond-unreal",
+        "c2-subjunctive-fine"
       ]
     },
     {
@@ -6183,7 +6198,8 @@
       "title": "Verb phrase ellipsis",
       "status": "covered",
       "topics": [
-        "ellipsis"
+        "ellipsis",
+        "c2-ellipsis"
       ]
     },
     {
@@ -6226,9 +6242,10 @@
       "id": "S42-07",
       "domainId": "S42",
       "title": "Comparative deletion",
-      "status": "partial",
+      "status": "covered",
       "topics": [
-        "comp-advanced"
+        "comp-advanced",
+        "c2-ellipsis"
       ]
     },
     {
@@ -6418,7 +6435,8 @@
       "title": "Inequality comparisons",
       "status": "covered",
       "topics": [
-        "comp-equality"
+        "comp-equality",
+        "c2-comparison-fine"
       ]
     },
     {
@@ -6427,7 +6445,8 @@
       "title": "Double comparatives",
       "status": "covered",
       "topics": [
-        "comp-advanced"
+        "comp-advanced",
+        "c2-comparison-fine"
       ]
     },
     {
@@ -7050,8 +7069,10 @@
       "id": "S50-01",
       "domainId": "S50",
       "title": "Grammatical meaning",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "semantics-basics"
+      ]
     },
     {
       "id": "S50-02",
@@ -7114,7 +7135,8 @@
       "status": "covered",
       "topics": [
         "neg-scope",
-        "quantifiers-advanced"
+        "quantifiers-advanced",
+        "c2-modal-negation"
       ]
     },
     {
@@ -7424,8 +7446,10 @@
       "id": "S53-02",
       "domainId": "S53",
       "title": "Existential quantifiers",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "c2-polarity"
+      ]
     },
     {
       "id": "S53-03",
@@ -7595,7 +7619,8 @@
       "title": "Information packaging",
       "status": "partial",
       "topics": [
-        "info-structure"
+        "info-structure",
+        "c2-rhetoric"
       ]
     },
     {
@@ -7622,7 +7647,8 @@
       "title": "Information flow",
       "status": "covered",
       "topics": [
-        "info-structure"
+        "info-structure",
+        "c2-rhetoric"
       ]
     },
     {
@@ -7701,8 +7727,10 @@
       "id": "S55-09",
       "domainId": "S55",
       "title": "Promises",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "pragmatics-speech-acts"
+      ]
     },
     {
       "id": "S55-10",
@@ -8302,8 +8330,10 @@
       "id": "S60-04",
       "domainId": "S60",
       "title": "Headings",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "caps-typography"
+      ]
     },
     {
       "id": "S60-05",
@@ -8345,15 +8375,19 @@
       "id": "S60-09",
       "domainId": "S60",
       "title": "Underlining",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "caps-typography"
+      ]
     },
     {
       "id": "S60-10",
       "domainId": "S60",
       "title": "Bold emphasis",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "caps-typography"
+      ]
     },
     {
       "id": "S60-11",
@@ -8823,8 +8857,10 @@
       "id": "S65-09",
       "domainId": "S65",
       "title": "Historical modal constructions",
-      "status": "pending",
-      "topics": []
+      "status": "partial",
+      "topics": [
+        "hist-english"
+      ]
     },
     {
       "id": "S65-10",
@@ -9110,8 +9146,10 @@
       "id": "S69-07",
       "domainId": "S69",
       "title": "Government",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "ling-generative"
+      ]
     },
     {
       "id": "S69-08",
@@ -9144,8 +9182,10 @@
       "id": "S69-11",
       "domainId": "S69",
       "title": "Feature checking",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "ling-generative"
+      ]
     },
     {
       "id": "S69-12",
@@ -9277,8 +9317,10 @@
       "id": "S71-04",
       "domainId": "S71",
       "title": "Conceptualization",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "ling-cognitive"
+      ]
     },
     {
       "id": "S71-05",
@@ -9527,7 +9569,7 @@
       "id": "S74-03",
       "domainId": "S74",
       "title": "Grammatical development",
-      "status": "partial",
+      "status": "covered",
       "topics": [
         "ling-acquisition"
       ]
@@ -9581,8 +9623,10 @@
       "id": "S74-09",
       "domainId": "S74",
       "title": "Grammatical competence",
-      "status": "pending",
-      "topics": []
+      "status": "covered",
+      "topics": [
+        "ling-acquisition"
+      ]
     },
     {
       "id": "S75-01",
@@ -10813,12 +10857,12 @@
         "pos-overview"
       ],
       "related": [
+        "c2-polarity",
         "pron-distributive",
         "quantifiers",
         "quantifiers-advanced",
         "adj-basics",
-        "adv-basics",
-        "art-definite"
+        "adv-basics"
       ],
       "sources": [
         "gm-original",
@@ -13008,7 +13052,7 @@
         "nominalization",
         "agree-complex",
         "modification",
-        "phrases-verbal"
+        "c2-with-absolutes"
       ],
       "sources": [
         "gm-original",
@@ -15886,8 +15930,8 @@
         "quantifiers",
         "pron-demonstrative",
         "pron-possessive",
-        "numerals",
-        "pron-interrogative"
+        "c2-polarity",
+        "numerals"
       ],
       "sources": [
         "gm-original",
@@ -18253,9 +18297,9 @@
         "quantifiers-advanced",
         "conf-pairs-1",
         "pron-distributive",
-        "numerals",
         "pron-demonstrative",
-        "pron-possessive"
+        "pron-possessive",
+        "c2-polarity"
       ],
       "sources": [
         "gm-original",
@@ -18655,12 +18699,12 @@
         "pron-distributive"
       ],
       "related": [
+        "c2-polarity",
         "neg-scope",
         "semantics-basics",
         "reference-types",
-        "numerals",
-        "semantic-roles",
-        "art-zero"
+        "c2-modal-negation",
+        "numerals"
       ],
       "sources": [
         "gm-original",
@@ -20972,12 +21016,12 @@
         "adv-placement"
       ],
       "related": [
+        "c2-comment-clauses",
         "adv-basics",
         "adv-degree-focus",
         "adv-relative-interrogative",
         "clauses-adverbial",
-        "comp-basic",
-        "conj-adverbs"
+        "comp-basic"
       ],
       "sources": [
         "gm-original",
@@ -28450,12 +28494,12 @@
         "verb-patterns"
       ],
       "related": [
+        "c2-complement-choice",
         "ling-syntax-dependencies",
         "verbs-causative",
         "verbs-linking",
         "verbs-perception",
-        "verbs-transitivity",
-        "ger-inf-choice"
+        "verbs-transitivity"
       ],
       "sources": [
         "gm-original",
@@ -32662,11 +32706,11 @@
       ],
       "related": [
         "modal-need-dare",
+        "c2-modal-negation",
         "modal-ability-permission",
         "modal-perfect",
         "modal-probability",
-        "modal-will-would-shall",
-        "clauses-overview"
+        "modal-will-would-shall"
       ],
       "sources": [
         "gm-original",
@@ -37117,12 +37161,12 @@
         "part-clauses"
       ],
       "related": [
+        "c2-with-absolutes",
         "modifiers-misplaced",
         "gerund-advanced",
         "part-basics",
         "adj-complements",
-        "adv-placement",
-        "modification"
+        "adv-placement"
       ],
       "sources": [
         "gm-original",
@@ -38414,11 +38458,11 @@
       ],
       "related": [
         "info-structure",
-        "clauses-relative-advanced",
         "emphasis",
         "inversion-negative",
-        "inversion-other",
-        "parallelism"
+        "c2-complement-choice",
+        "clauses-relative-advanced",
+        "inversion-other"
       ],
       "sources": [
         "gm-original",
@@ -38625,7 +38669,7 @@
         "Identify phrase types and their heads"
       ],
       "application": "Seeing phrases, not single words, makes long sentences easy to read.",
-      "revision": "Before you move on, close the lesson and explain in your own words: types and heads; modifiers and complements; test for a phrase. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: types and heads; modifiers and complements; qualifiers; test for a phrase. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "np-structure"
       ],
@@ -38634,8 +38678,8 @@
         "ling-traditional",
         "sent-elements",
         "det-order",
-        "phrases-appositive",
-        "phrases-verbal"
+        "c2-with-absolutes",
+        "phrases-appositive"
       ],
       "sources": [
         "gm-original",
@@ -38706,13 +38750,30 @@
         },
         {
           "id": "phrases-overview-R3",
+          "title": "Qualifiers",
+          "status": "convention",
+          "statement": "In traditional American grammar, a qualifier (or intensifier) such as very, quite, or rather limits or strengthens an adjective or adverb.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "phrases-overview-R3-E1",
+              "kind": "positive",
+              "text": "The soup is rather salty.",
+              "note": "\"rather\" is a qualifier"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "phrases-overview-R4",
           "title": "Test for a phrase",
           "status": "strict",
           "statement": "A real phrase can usually be replaced by one word, moved as a unit, or used as a short answer.",
           "subRules": [],
           "examples": [
             {
-              "id": "phrases-overview-R3-E1",
+              "id": "phrases-overview-R4-E1",
               "kind": "positive",
               "text": "The boy with red hair laughed.",
               "note": "He laughed."
@@ -38726,7 +38787,7 @@
         {
           "id": "phrases-overview-Q1",
           "topicId": "phrases-overview",
-          "ruleId": "phrases-overview-R3",
+          "ruleId": "phrases-overview-R4",
           "format": "clauseIdentification",
           "level": "B1",
           "difficulty": 3,
@@ -38746,7 +38807,7 @@
         {
           "id": "phrases-overview-Q2",
           "topicId": "phrases-overview",
-          "ruleId": "phrases-overview-R3",
+          "ruleId": "phrases-overview-R4",
           "format": "clauseIdentification",
           "level": "B1",
           "difficulty": 3,
@@ -38838,12 +38899,12 @@
         "part-basics"
       ],
       "related": [
+        "c2-with-absolutes",
         "ger-inf-choice",
-        "np-structure",
-        "phrases-appositive",
-        "phrases-overview",
         "gerund-advanced",
-        "inf-advanced"
+        "inf-advanced",
+        "inf-bare",
+        "np-structure"
       ],
       "sources": [
         "gm-original",
@@ -39031,6 +39092,7 @@
         "np-structure"
       ],
       "related": [
+        "c2-with-absolutes",
         "phrases-overview",
         "phrases-verbal"
       ],
@@ -39343,12 +39405,12 @@
         "clauses-overview"
       ],
       "related": [
+        "c2-complement-choice",
         "sent-inversion-fronting",
+        "c2-comment-clauses",
         "cleft-wh",
         "clauses-relative-advanced",
-        "clauses-adverbial-advanced",
-        "coordination",
-        "part-clauses"
+        "clauses-adverbial-advanced"
       ],
       "sources": [
         "gm-original",
@@ -40035,12 +40097,12 @@
         "prep-stranding"
       ],
       "related": [
+        "c2-complement-choice",
         "clauses-noun",
         "sent-inversion-fronting",
         "adv-relative-interrogative",
         "clauses-relative",
-        "part-clauses",
-        "pron-relative"
+        "part-clauses"
       ],
       "sources": [
         "gm-original",
@@ -40344,10 +40406,10 @@
       "related": [
         "clauses-adverbial-advanced",
         "conf-pairs-2",
+        "c2-comment-clauses",
+        "c2-concession",
         "cond-real",
-        "adv-basics",
-        "adv-degree-focus",
-        "adv-placement"
+        "adv-basics"
       ],
       "sources": [
         "gm-original",
@@ -40528,12 +40590,12 @@
         "conj-meaning"
       ],
       "related": [
+        "c2-concession",
+        "c2-comment-clauses",
         "cond-real",
         "clauses-noun",
         "clauses-overview",
-        "coordination",
-        "part-clauses",
-        "sent-types-structure"
+        "coordination"
       ],
       "sources": [
         "gm-original",
@@ -40932,10 +40994,10 @@
       "related": [
         "cond-alternatives",
         "cond-unreal",
+        "c2-comment-clauses",
+        "c2-concession",
         "clauses-adverbial",
-        "clauses-adverbial-advanced",
-        "cond-mixed",
-        "cond-wish"
+        "clauses-adverbial-advanced"
       ],
       "sources": [
         "gm-original",
@@ -41145,6 +41207,7 @@
         "cond-wish",
         "subjunctive",
         "cond-mixed",
+        "c2-subjunctive-fine",
         "cond-alternatives"
       ],
       "sources": [
@@ -41793,6 +41856,7 @@
         "cond-unreal"
       ],
       "related": [
+        "c2-subjunctive-fine",
         "subjunctive",
         "cond-alternatives",
         "cond-mixed",
@@ -44910,11 +44974,11 @@
       ],
       "related": [
         "neg-words",
-        "inversion-negative",
-        "neg-scope",
         "sent-minor",
         "sent-types-purpose",
-        "sent-types-structure"
+        "sent-types-structure",
+        "c2-modal-negation",
+        "c2-polarity"
       ],
       "sources": [
         "gm-original",
@@ -45180,7 +45244,9 @@
       "related": [
         "inversion-negative",
         "neg-scope",
-        "var-nonstandard"
+        "var-nonstandard",
+        "c2-modal-negation",
+        "c2-polarity"
       ],
       "sources": [
         "gm-original",
@@ -45466,10 +45532,12 @@
         "quantifiers-advanced"
       ],
       "related": [
-        "inversion-negative",
-        "neg-basics",
+        "c2-modal-negation",
+        "c2-polarity",
         "semantic-roles",
-        "semantics-basics"
+        "semantics-basics",
+        "inversion-negative",
+        "neg-basics"
       ],
       "sources": [
         "gm-original",
@@ -45619,9 +45687,9 @@
         "inversion-other",
         "emphasis",
         "sent-inversion-fronting",
-        "neg-basics",
-        "neg-scope",
-        "parallelism"
+        "c2-modal-negation",
+        "c2-polarity",
+        "neg-basics"
       ],
       "sources": [
         "gm-original",
@@ -45904,6 +45972,7 @@
         "cond-mixed"
       ],
       "related": [
+        "c2-concession",
         "emphasis",
         "parallelism",
         "sent-inversion-fronting",
@@ -46147,10 +46216,10 @@
       "related": [
         "cleft-wh",
         "info-structure",
+        "c2-rhetoric",
         "adv-degree-focus",
         "emphasis",
-        "inversion-negative",
-        "sent-inversion-fronting"
+        "inversion-negative"
       ],
       "sources": [
         "gm-original",
@@ -46551,6 +46620,7 @@
         "verb-patterns"
       ],
       "related": [
+        "c2-subjunctive-fine",
         "cond-wish"
       ],
       "sources": [
@@ -46952,10 +47022,10 @@
       "related": [
         "spoken-grammar",
         "substitution",
-        "comp-advanced",
+        "c2-ellipsis",
         "var-american-informal",
         "var-nonstandard",
-        "cohesion"
+        "comp-advanced"
       ],
       "sources": [
         "gm-original",
@@ -47158,10 +47228,10 @@
       "related": [
         "cohesion",
         "spoken-grammar",
+        "c2-ellipsis",
         "comp-advanced",
         "conj-adverbs",
-        "discourse-markers",
-        "written-grammar"
+        "discourse-markers"
       ],
       "sources": [
         "gm-original",
@@ -47667,10 +47737,10 @@
       "related": [
         "comp-equality",
         "ref-irregular",
+        "c2-comparison-fine",
         "comp-advanced",
         "adj-types",
-        "nouns-compound",
-        "nouns-plurals"
+        "nouns-compound"
       ],
       "sources": [
         "gm-original",
@@ -47994,11 +48064,11 @@
       ],
       "related": [
         "comp-advanced",
+        "c2-comparison-fine",
         "aspect-lexical",
         "clauses-restrictive",
         "conf-pairs-1",
-        "conf-pairs-2",
-        "conj-meaning"
+        "conf-pairs-2"
       ],
       "sources": [
         "gm-original",
@@ -48254,12 +48324,12 @@
         "comp-equality"
       ],
       "related": [
+        "c2-comparison-fine",
+        "c2-ellipsis",
         "comp-basic",
         "ellipsis",
         "spoken-grammar",
-        "substitution",
-        "clauses-adverbial-advanced",
-        "cond-alternatives"
+        "substitution"
       ],
       "sources": [
         "gm-original",
@@ -49792,7 +49862,7 @@
         "Detect ambiguity"
       ],
       "application": "Careful readers and writers notice double meanings before others do.",
-      "revision": "Before you move on, close the lesson and explain in your own words: denotation and connotation; sense and reference; lexical and structural ambiguity. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: denotation and connotation; sense and reference; lexical and structural ambiguity; lexical and grammatical meaning. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "sent-elements"
       ],
@@ -49800,9 +49870,9 @@
         "quantifiers-advanced",
         "reference-types",
         "morph-basics",
-        "neg-scope",
         "pragmatics-speech-acts",
-        "ref-terminology"
+        "ref-terminology",
+        "c2-modal-negation"
       ],
       "sources": [
         "gm-original",
@@ -49879,13 +49949,29 @@
           ],
           "mistakes": [],
           "exceptions": []
+        },
+        {
+          "id": "semantics-basics-R4",
+          "title": "Lexical and grammatical meaning",
+          "status": "strict",
+          "statement": "Lexical meaning belongs to content words such as \"dog.\" Grammatical meaning is carried by endings, function words, and word order: plural, past, definite, subject.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "semantics-basics-R4-E1",
+              "kind": "positive",
+              "text": "The -s in \"dogs\" has the grammatical meaning \"more than one.\""
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
         }
       ],
       "questions": [
         {
           "id": "semantics-basics-Q1",
           "topicId": "semantics-basics",
-          "ruleId": "semantics-basics-R3",
+          "ruleId": "semantics-basics-R4",
           "format": "multipleChoice",
           "level": "C1",
           "difficulty": 4,
@@ -49923,6 +50009,7 @@
         "sent-elements"
       ],
       "related": [
+        "c2-modal-negation",
         "neg-scope",
         "quantifiers-advanced",
         "semantics-basics"
@@ -50395,12 +50482,12 @@
         "sent-inversion-fronting"
       ],
       "related": [
+        "c2-rhetoric",
         "cleft-it",
         "ling-functional",
         "cleft-wh",
         "adv-degree-focus",
-        "emphasis",
-        "inversion-negative"
+        "emphasis"
       ],
       "sources": [
         "gm-original",
@@ -50599,6 +50686,12 @@
               "id": "pragmatics-speech-acts-R2-E4",
               "kind": "negative",
               "text": "I'm afraid I can't come."
+            },
+            {
+              "id": "pragmatics-speech-acts-R2-E5",
+              "kind": "positive",
+              "text": "I promise that I'll pay you back.",
+              "note": "a promise is made by saying it"
             }
           ],
           "mistakes": [
@@ -51026,12 +51119,12 @@
         "ellipsis"
       ],
       "related": [
-        "substitution",
         "discourse-markers",
+        "substitution",
         "q-tag",
         "q-yesno",
-        "comp-advanced",
-        "var-american-informal"
+        "var-american-informal",
+        "var-nonstandard"
       ],
       "sources": [
         "gm-original",
@@ -51299,12 +51392,12 @@
         "conj-correlative"
       ],
       "related": [
+        "c2-rhetoric",
         "coordination",
         "conj-coordinating",
         "conj-subordinating",
         "cohesion",
-        "emphasis",
-        "inversion-negative"
+        "emphasis"
       ],
       "sources": [
         "gm-original",
@@ -52652,7 +52745,7 @@
         "Format titles, numbers, and dates"
       ],
       "application": "Consistent mechanics make a document look professional.",
-      "revision": "Before you move on, close the lesson and explain in your own words: capitals; titles of people and works; abbreviations; numbers, dates, and times. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: capitals; titles of people and works; abbreviations; numbers, dates, and times; headings and emphasis. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "nouns-types",
         "punct-end"
@@ -52749,6 +52842,22 @@
               "id": "caps-typography-R4-E1",
               "kind": "positive",
               "text": "The meeting is on May 3, 2026, at 9:30 a.m."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "caps-typography-R5",
+          "title": "Headings and emphasis",
+          "status": "convention",
+          "statement": "Headings use either title case or sentence case; choose one and be consistent. Use italics or bold for emphasis sparingly. Underlining is a typewriter substitute for italics and now usually suggests a link.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "caps-typography-R5-E1",
+              "kind": "positive",
+              "text": "The heading \"How to Apply\" is in title case."
             }
           ],
           "mistakes": [],
@@ -53743,7 +53852,7 @@
         "Read archaic forms"
       ],
       "application": "This explains irregular verbs, old texts, and odd spellings.",
-      "revision": "Before you move on, close the lesson and explain in your own words: periods; archaic pronouns and endings; grammaticalization; fossils. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: periods; archaic pronouns and endings; grammaticalization; historical modals; fossils. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "var-world"
       ],
@@ -53828,13 +53937,29 @@
         },
         {
           "id": "hist-english-R4",
+          "title": "Historical modals",
+          "status": "strict",
+          "statement": "The modals were once full verbs with objects. \"Can\" meant \"know,\" \"may\" meant \"be able,\" and \"shall\" meant \"owe.\" They later lost their infinitives and other forms.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "hist-english-R4-E1",
+              "kind": "positive",
+              "text": "In older English, \"I can French\" meant \"I know French.\""
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "hist-english-R5",
           "title": "Fossils",
           "status": "strict",
           "statement": "Modern irregular plurals (feet, oxen) and vowel-changing verbs (sing, sang, sung) preserve older patterns.",
           "subRules": [],
           "examples": [
             {
-              "id": "hist-english-R4-E1",
+              "id": "hist-english-R5-E1",
               "kind": "positive",
               "text": "The oxen pulled the cart."
             }
@@ -53847,7 +53972,7 @@
         {
           "id": "hist-english-Q1",
           "topicId": "hist-english",
-          "ruleId": "hist-english-R4",
+          "ruleId": "hist-english-R5",
           "format": "multipleChoice",
           "level": "C1",
           "difficulty": 4,
@@ -54348,7 +54473,7 @@
         "Explain the central ideas and their history"
       ],
       "application": "You need this vocabulary to read much of modern syntax.",
-      "revision": "Before you move on, close the lesson and explain in your own words: phrase structure rules; deep and surface structure; later developments. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: phrase structure rules; deep and surface structure; later developments; government, case, and features. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "ling-structural"
       ],
@@ -54416,14 +54541,30 @@
               "id": "ling-generative-R3-E2",
               "kind": "negative",
               "text": "Not all linguists accept generative assumptions."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "ling-generative-R4",
+          "title": "Government, case, and features",
+          "status": "debated",
+          "statement": "In the 1980s model, a head governed its complement and assigned it case, which explained \"for him to leave.\" Later work replaced government with feature checking, in which matching features on two elements must be compared and removed. These are theory-internal ideas, not facts agreed on by all linguists.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "ling-generative-R4-E1",
+              "kind": "positive",
+              "text": "In \"for him to leave,\" the pronoun has object case."
             },
             {
-              "id": "ling-generative-R3-E3",
+              "id": "ling-generative-R4-E2",
               "kind": "question",
               "text": "What does a child know about language at birth?"
             },
             {
-              "id": "ling-generative-R3-E4",
+              "id": "ling-generative-R4-E3",
               "kind": "positive",
               "text": "Many syntacticians draw sentences as trees."
             }
@@ -54436,7 +54577,7 @@
         {
           "id": "ling-generative-Q1",
           "topicId": "ling-generative",
-          "ruleId": "ling-generative-R3",
+          "ruleId": "ling-generative-R4",
           "format": "multipleChoice",
           "level": "SP",
           "difficulty": 5,
@@ -54592,7 +54733,7 @@
         "Explain construal and constructions"
       ],
       "application": "It explains why a pattern can have meaning beyond its words.",
-      "revision": "Before you move on, close the lesson and explain in your own words: construal; constructions; usage-based learning. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: construal; conceptualization; constructions; usage-based learning. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "ling-functional"
       ],
@@ -54636,18 +54777,34 @@
         },
         {
           "id": "ling-cognitive-R2",
+          "title": "Conceptualization",
+          "status": "convention",
+          "statement": "In this view, meaning is conceptualization: the way a speaker mentally structures a scene, not only the facts of the scene.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "ling-cognitive-R2-E1",
+              "kind": "positive",
+              "text": "\"The road runs along the coast\" describes a still road as if it moved."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "ling-cognitive-R3",
           "title": "Constructions",
           "status": "convention",
           "statement": "A pattern can contribute meaning. The caused-motion pattern gives \"sneeze\" a sense of movement.",
           "subRules": [],
           "examples": [
             {
-              "id": "ling-cognitive-R2-E1",
+              "id": "ling-cognitive-R3-E1",
               "kind": "positive",
               "text": "She sneezed the napkin off the table."
             },
             {
-              "id": "ling-cognitive-R2-E2",
+              "id": "ling-cognitive-R3-E2",
               "kind": "positive",
               "text": "He talked his way out of trouble."
             }
@@ -54656,14 +54813,14 @@
           "exceptions": []
         },
         {
-          "id": "ling-cognitive-R3",
+          "id": "ling-cognitive-R4",
           "title": "Usage-based learning",
           "status": "debated",
           "statement": "Frequency shapes knowledge of grammar. How much of grammar is learned from use and how much is innate remains disputed.",
           "subRules": [],
           "examples": [
             {
-              "id": "ling-cognitive-R3-E1",
+              "id": "ling-cognitive-R4-E1",
               "kind": "positive",
               "text": "Frequent patterns are learned early."
             }
@@ -54676,7 +54833,7 @@
         {
           "id": "ling-cognitive-Q1",
           "topicId": "ling-cognitive",
-          "ruleId": "ling-cognitive-R3",
+          "ruleId": "ling-cognitive-R4",
           "format": "multipleChoice",
           "level": "SP",
           "difficulty": 5,
@@ -54945,7 +55102,7 @@
         "Interpret learner errors"
       ],
       "application": "It helps learners be patient and teachers set realistic goals.",
-      "revision": "Before you move on, close the lesson and explain in your own words: first language; second language; error analysis and transfer. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "revision": "Before you move on, close the lesson and explain in your own words: first language; second language; error analysis and transfer; competence and performance. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
       "prerequisites": [
         "grammar-intro"
       ],
@@ -55018,13 +55175,29 @@
           ],
           "mistakes": [],
           "exceptions": []
+        },
+        {
+          "id": "ling-acquisition-R4",
+          "title": "Competence and performance",
+          "status": "debated",
+          "statement": "Grammatical competence is what a speaker knows; performance is what the speaker does in real time, with slips and pauses. How sharply the two can be separated is disputed.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "ling-acquisition-R4-E1",
+              "kind": "positive",
+              "text": "A tired speaker may make slips without lacking competence."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
         }
       ],
       "questions": [
         {
           "id": "ling-acquisition-Q1",
           "topicId": "ling-acquisition",
-          "ruleId": "ling-acquisition-R3",
+          "ruleId": "ling-acquisition-R4",
           "format": "multipleChoice",
           "level": "SP",
           "difficulty": 4,
@@ -57052,6 +57225,2025 @@
             "ungrammatical"
           ],
           "explanation": "Linguists mark unacceptable forms with an asterisk.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-modal-negation",
+      "domainId": "S37",
+      "category": "Negation",
+      "title": "Modality and negation: scope in fine detail",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 204,
+      "introduction": "When a modal and a negative meet, one falls inside the scope of the other. English fixes some of these combinations and leaves others ambiguous.",
+      "objectives": [
+        "Say whether a modal or its complement is negated",
+        "Avoid ambiguous permission and possibility"
+      ],
+      "application": "Contracts, regulations, and safety notices turn on this distinction.",
+      "revision": "Before you move on, close the lesson and explain in your own words: which part is negated; may not; double modal negation. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "neg-scope",
+        "modal-obligation"
+      ],
+      "related": [
+        "quantifiers-advanced",
+        "semantic-roles",
+        "semantics-basics",
+        "c2-polarity",
+        "inversion-negative",
+        "neg-basics"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-modal-negation-R1",
+          "title": "Which part is negated",
+          "status": "strict",
+          "statement": "\"Must not\" negates the action (it is required that you not go). \"Need not\" and \"don't have to\" negate the obligation (it is not required that you go). \"Can't\" negates the possibility.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-modal-negation-R1-E1",
+              "kind": "negative",
+              "text": "Employees must not share passwords.",
+              "note": "sharing is forbidden"
+            },
+            {
+              "id": "c2-modal-negation-R1-E2",
+              "kind": "negative",
+              "text": "Employees need not share passwords.",
+              "note": "sharing is optional"
+            },
+            {
+              "id": "c2-modal-negation-R1-E3",
+              "kind": "negative",
+              "text": "That cannot be true.",
+              "note": "it is not possible"
+            },
+            {
+              "id": "c2-modal-negation-R1-E4",
+              "kind": "question",
+              "text": "Must we not consider the alternatives?"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-modal-negation-R2",
+          "title": "May not",
+          "status": "strict",
+          "statement": "\"May not\" is ambiguous between refusal of permission and possibility: \"He may not attend\" can mean he is forbidden or that perhaps he will not. Reword when the context does not decide.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-modal-negation-R2-E1",
+              "kind": "positive",
+              "text": "He might not attend.",
+              "note": "only possibility"
+            },
+            {
+              "id": "c2-modal-negation-R2-E2",
+              "kind": "positive",
+              "text": "He is not permitted to attend.",
+              "note": "only permission"
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-modal-negation-R2-M1",
+              "wrong": "Members may not vote on this item.",
+              "right": "Members are not permitted to vote on this item.",
+              "why": "The first version could also mean that perhaps they will not vote.",
+              "isStyle": true
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-modal-negation-R3",
+          "title": "Double modal negation",
+          "status": "strict",
+          "statement": "\"Cannot not\" and \"cannot but\" express something unavoidable.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-modal-negation-R3-E1",
+              "kind": "positive",
+              "text": "One cannot but admire her courage.",
+              "note": "formal"
+            },
+            {
+              "id": "c2-modal-negation-R3-E2",
+              "kind": "positive",
+              "text": "You can't not invite them.",
+              "note": "informal: you have to"
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-modal-negation-R3-M1",
+              "wrong": "You must not to share passwords.",
+              "right": "You must not share passwords.",
+              "why": "No \"to\" after a modal, even in the negative.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-modal-negation-Q1",
+          "topicId": "c2-modal-negation",
+          "ruleId": "c2-modal-negation-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "\"Visitors need not register\" means that ___.",
+          "options": [
+            "registration is optional",
+            "registration is forbidden",
+            "visitors have failed to register",
+            "registration is impossible"
+          ],
+          "answers": [
+            "registration is optional"
+          ],
+          "explanation": "\"Need not\" cancels the obligation, not the action.",
+          "points": 1
+        },
+        {
+          "id": "c2-modal-negation-R3-M1-SC",
+          "topicId": "c2-modal-negation",
+          "ruleId": "c2-modal-negation-R3",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: You must not to share passwords.",
+          "options": [],
+          "answers": [
+            "You must not share passwords."
+          ],
+          "explanation": "No \"to\" after a modal, even in the negative.",
+          "points": 2
+        },
+        {
+          "id": "c2-modal-negation-R3-M1-TF",
+          "topicId": "c2-modal-negation",
+          "ruleId": "c2-modal-negation-R3",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“You must not to share passwords.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "No \"to\" after a modal, even in the negative. Correct version: You must not share passwords.",
+          "points": 1
+        },
+        {
+          "id": "c2-modal-negation-R3-M1-EI",
+          "topicId": "c2-modal-negation",
+          "ruleId": "c2-modal-negation-R3",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "Employees must not share passwords.",
+            "Employees need not share passwords.",
+            "That cannot be true.",
+            "You must not to share passwords."
+          ],
+          "answers": [
+            "You must not to share passwords."
+          ],
+          "explanation": "No \"to\" after a modal, even in the negative. Correct version: You must not share passwords.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-concession",
+      "domainId": "S30",
+      "category": "Adverbial clauses",
+      "title": "Literary and formal concession",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 205,
+      "introduction": "Beyond although and despite, formal English has compact concessive structures that fold a contrast into word order.",
+      "objectives": [
+        "Use as/though inversion, for all, much as, and be it"
+      ],
+      "application": "These structures give argument and narrative an economical elegance.",
+      "revision": "Before you move on, close the lesson and explain in your own words: fronted element + as or though; for all, granted, albeit; be it and whether. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "clauses-adverbial-advanced",
+        "inversion-other"
+      ],
+      "related": [
+        "c2-comment-clauses",
+        "clauses-adverbial",
+        "cond-real"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-concession-R1",
+          "title": "Fronted element + as or though",
+          "status": "register",
+          "statement": "An adjective, adverb, noun, or verb may come before as or though.",
+          "pattern": "adjective/adverb/noun/verb + as/though + subject + verb",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-concession-R1-E1",
+              "kind": "positive",
+              "text": "Strange as it may seem, the plan worked."
+            },
+            {
+              "id": "c2-concession-R1-E2",
+              "kind": "positive",
+              "text": "Try as he might, he could not move the stone."
+            },
+            {
+              "id": "c2-concession-R1-E3",
+              "kind": "positive",
+              "text": "Hard though they worked, they missed the deadline."
+            },
+            {
+              "id": "c2-concession-R1-E4",
+              "kind": "negative",
+              "text": "Much as I respect her, I don't agree."
+            },
+            {
+              "id": "c2-concession-R1-E5",
+              "kind": "question",
+              "text": "Is it, strange as it sounds, possible?"
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-concession-R1-M1",
+              "wrong": "Strange as may it seem, the plan worked.",
+              "right": "Strange as it may seem, the plan worked.",
+              "why": "Only the adjective moves; the subject and verb keep their order.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-concession-R2",
+          "title": "For all, granted, albeit",
+          "status": "register",
+          "statement": "\"For all\" + noun phrase means \"in spite of.\" \"Albeit\" links a concession to a phrase, not to a full independent clause.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-concession-R2-E1",
+              "kind": "positive",
+              "text": "For all its faults, the film is moving."
+            },
+            {
+              "id": "c2-concession-R2-E2",
+              "kind": "positive",
+              "text": "It was a useful, albeit brief, discussion."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-concession-R3",
+          "title": "Be it and whether",
+          "status": "register",
+          "statement": "\"Be it... or\" presents alternatives that make no difference.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-concession-R3-E1",
+              "kind": "positive",
+              "text": "All creatures, be they large or small, need water."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-concession-Q1",
+          "topicId": "c2-concession",
+          "ruleId": "c2-concession-R3",
+          "format": "transformation",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Rewrite with \"as\": Although she was tired, she kept writing.",
+          "options": [],
+          "answers": [
+            "Tired as she was, she kept writing."
+          ],
+          "explanation": "The adjective moves before \"as.\"",
+          "points": 2
+        },
+        {
+          "id": "c2-concession-Q2",
+          "topicId": "c2-concession",
+          "ruleId": "c2-concession-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Much as I admire him, I cannot support him.",
+            "Much I admire him as, I cannot support him.",
+            "As much admire I him, I cannot support him.",
+            "Much as admire I him, I cannot support him."
+          ],
+          "answers": [
+            "Much as I admire him, I cannot support him."
+          ],
+          "explanation": "\"Much as\" is followed by normal word order.",
+          "points": 1
+        },
+        {
+          "id": "c2-concession-R1-M1-SC",
+          "topicId": "c2-concession",
+          "ruleId": "c2-concession-R1",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: Strange as may it seem, the plan worked.",
+          "options": [],
+          "answers": [
+            "Strange as it may seem, the plan worked."
+          ],
+          "explanation": "Only the adjective moves; the subject and verb keep their order.",
+          "points": 2
+        },
+        {
+          "id": "c2-concession-R1-M1-TF",
+          "topicId": "c2-concession",
+          "ruleId": "c2-concession-R1",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“Strange as may it seem, the plan worked.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "Only the adjective moves; the subject and verb keep their order. Correct version: Strange as it may seem, the plan worked.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-subjunctive-fine",
+      "domainId": "S40",
+      "category": "Subjunctive",
+      "title": "Lest, would that, and other survivals",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 206,
+      "introduction": "A few rare expressions still require or prefer a subjunctive form. They belong to formal, legal, and literary English.",
+      "objectives": [
+        "Use lest, would that, come what may, and if need be"
+      ],
+      "application": "You will meet these in essays, speeches, and older prose.",
+      "revision": "Before you move on, close the lesson and explain in your own words: lest; would that and if only; fixed clauses; meaning contrast with insist and suggest. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "subjunctive"
+      ],
+      "related": [
+        "cond-unreal",
+        "cond-wish"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-subjunctive-fine-R1",
+          "title": "Lest",
+          "status": "register",
+          "statement": "\"Lest\" means \"for fear that\" or \"so that...not.\" It takes a base verb or \"should.\"",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-subjunctive-fine-R1-E1",
+              "kind": "positive",
+              "text": "He spoke softly lest he wake the child."
+            },
+            {
+              "id": "c2-subjunctive-fine-R1-E2",
+              "kind": "positive",
+              "text": "We wrote it down lest anyone should forget."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-subjunctive-fine-R1-M1",
+              "wrong": "He spoke softly lest he doesn't wake the child.",
+              "right": "He spoke softly lest he wake the child.",
+              "why": "\"Lest\" already contains the negative idea.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-subjunctive-fine-R2",
+          "title": "Would that and if only",
+          "status": "register",
+          "statement": "\"Would that\" introduces an unreal wish.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-subjunctive-fine-R2-E1",
+              "kind": "positive",
+              "text": "Would that it were so simple."
+            },
+            {
+              "id": "c2-subjunctive-fine-R2-E2",
+              "kind": "question",
+              "text": "Would that he were here, but what can we do?"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-subjunctive-fine-R3",
+          "title": "Fixed clauses",
+          "status": "convention",
+          "statement": "Come what may, if need be, far be it from me, suffice it to say, and God forbid keep old forms.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-subjunctive-fine-R3-E1",
+              "kind": "positive",
+              "text": "Come what may, we will finish."
+            },
+            {
+              "id": "c2-subjunctive-fine-R3-E2",
+              "kind": "positive",
+              "text": "Suffice it to say that the talks failed."
+            },
+            {
+              "id": "c2-subjunctive-fine-R3-E3",
+              "kind": "negative",
+              "text": "Far be it from me to criticize, but this isn't ready."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-subjunctive-fine-R4",
+          "title": "Meaning contrast with insist and suggest",
+          "status": "strict",
+          "statement": "The subjunctive expresses a demand; an ordinary tense expresses a claim.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-subjunctive-fine-R4-E1",
+              "kind": "positive",
+              "text": "She insisted that he leave.",
+              "note": "a demand"
+            },
+            {
+              "id": "c2-subjunctive-fine-R4-E2",
+              "kind": "positive",
+              "text": "She insisted that he had left.",
+              "note": "a claim"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-subjunctive-fine-Q1",
+          "topicId": "c2-subjunctive-fine",
+          "ruleId": "c2-subjunctive-fine-R4",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "\"The lawyer insisted that her client was innocent\" expresses ___.",
+          "options": [
+            "a claim about a fact",
+            "a demand",
+            "a wish",
+            "a condition"
+          ],
+          "answers": [
+            "a claim about a fact"
+          ],
+          "explanation": "The past tense \"was\" shows a statement of fact, not a demand.",
+          "points": 1
+        },
+        {
+          "id": "c2-subjunctive-fine-R1-M1-SC",
+          "topicId": "c2-subjunctive-fine",
+          "ruleId": "c2-subjunctive-fine-R1",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: He spoke softly lest he doesn't wake the child.",
+          "options": [],
+          "answers": [
+            "He spoke softly lest he wake the child."
+          ],
+          "explanation": "\"Lest\" already contains the negative idea.",
+          "points": 2
+        },
+        {
+          "id": "c2-subjunctive-fine-R1-M1-TF",
+          "topicId": "c2-subjunctive-fine",
+          "ruleId": "c2-subjunctive-fine-R1",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“He spoke softly lest he doesn't wake the child.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "\"Lest\" already contains the negative idea. Correct version: He spoke softly lest he wake the child.",
+          "points": 1
+        },
+        {
+          "id": "c2-subjunctive-fine-R1-M1-EI",
+          "topicId": "c2-subjunctive-fine",
+          "ruleId": "c2-subjunctive-fine-R1",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "Come what may, we will finish.",
+            "Suffice it to say that the talks failed.",
+            "Far be it from me to criticize, but this isn't ready.",
+            "He spoke softly lest he doesn't wake the child."
+          ],
+          "answers": [
+            "He spoke softly lest he doesn't wake the child."
+          ],
+          "explanation": "\"Lest\" already contains the negative idea. Correct version: He spoke softly lest he wake the child.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-ellipsis",
+      "domainId": "S42",
+      "category": "Leaving out and replacing",
+      "title": "Limits of ellipsis",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 207,
+      "introduction": "Advanced ellipsis obeys fine conditions: what is missing must be recoverable, and mismatches can be acceptable, awkward, or impossible.",
+      "objectives": [
+        "Judge ellipsis across voice, tense, and comparison"
+      ],
+      "application": "It helps you tighten prose without leaving the reader guessing.",
+      "revision": "Before you move on, close the lesson and explain in your own words: different forms of the verb; comparative deletion and pseudogapping; ambiguity after than. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "ellipsis",
+        "comp-advanced"
+      ],
+      "related": [
+        "spoken-grammar",
+        "substitution"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-ellipsis-R1",
+          "title": "Different forms of the verb",
+          "status": "convention",
+          "statement": "A different tense or auxiliary is fine if an auxiliary remains. When the omitted main verb needs a different form, careful writers repeat it.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-ellipsis-R1-E1",
+              "kind": "positive",
+              "text": "I have never lied, and I never will lie."
+            },
+            {
+              "id": "c2-ellipsis-R1-E2",
+              "kind": "positive",
+              "text": "She arrived early, as she always does."
+            },
+            {
+              "id": "c2-ellipsis-R1-E3",
+              "kind": "negative",
+              "text": "He hasn't apologized, and he isn't going to."
+            },
+            {
+              "id": "c2-ellipsis-R1-E4",
+              "kind": "question",
+              "text": "If she can't fix it, who can?"
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-ellipsis-R1-M1",
+              "wrong": "I never have and never will lie.",
+              "right": "I never have lied and never will lie.",
+              "why": "\"Have\" needs \"lied,\" not \"lie,\" so careful editors supply both forms.",
+              "isStyle": true
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-ellipsis-R2",
+          "title": "Comparative deletion and pseudogapping",
+          "status": "strict",
+          "statement": "In comparisons, an auxiliary can stand for the verb while a new object remains.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-ellipsis-R2-E1",
+              "kind": "positive",
+              "text": "It affected her more than it did me."
+            },
+            {
+              "id": "c2-ellipsis-R2-E2",
+              "kind": "positive",
+              "text": "She has read more books than I have."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-ellipsis-R3",
+          "title": "Ambiguity after than",
+          "status": "strict",
+          "statement": "\"She likes him more than me\" has two readings. Add an auxiliary to decide.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-ellipsis-R3-E1",
+              "kind": "positive",
+              "text": "She likes him more than I do."
+            },
+            {
+              "id": "c2-ellipsis-R3-E2",
+              "kind": "positive",
+              "text": "She likes him more than she does me."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-ellipsis-R3-M1",
+              "wrong": "She trusts him more than me.",
+              "right": "She trusts him more than I do.",
+              "why": "The short version could also mean \"more than she trusts me.\"",
+              "isStyle": true
+            },
+            {
+              "id": "c2-ellipsis-R3-M2",
+              "wrong": "He works harder than she does works.",
+              "right": "He works harder than she does.",
+              "why": "The auxiliary replaces the verb; do not repeat it.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-ellipsis-Q1",
+          "topicId": "c2-ellipsis",
+          "ruleId": "c2-ellipsis-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence is unambiguous?",
+          "options": [
+            "He knows Paris better than she does.",
+            "He loves Paris more than Lena.",
+            "He helps Tom more than Sue.",
+            "He calls Ana more than Ben."
+          ],
+          "answers": [
+            "He knows Paris better than she does."
+          ],
+          "explanation": "The auxiliary shows that \"she\" is a subject.",
+          "points": 1
+        },
+        {
+          "id": "c2-ellipsis-R3-M2-SC",
+          "topicId": "c2-ellipsis",
+          "ruleId": "c2-ellipsis-R3",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: He works harder than she does works.",
+          "options": [],
+          "answers": [
+            "He works harder than she does."
+          ],
+          "explanation": "The auxiliary replaces the verb; do not repeat it.",
+          "points": 2
+        },
+        {
+          "id": "c2-ellipsis-R3-M2-TF",
+          "topicId": "c2-ellipsis",
+          "ruleId": "c2-ellipsis-R3",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“He works harder than she does works.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "The auxiliary replaces the verb; do not repeat it. Correct version: He works harder than she does.",
+          "points": 1
+        },
+        {
+          "id": "c2-ellipsis-R3-M2-EI",
+          "topicId": "c2-ellipsis",
+          "ruleId": "c2-ellipsis-R3",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "I have never lied, and I never will lie.",
+            "She arrived early, as she always does.",
+            "He hasn't apologized, and he isn't going to.",
+            "He works harder than she does works."
+          ],
+          "answers": [
+            "He works harder than she does works."
+          ],
+          "explanation": "The auxiliary replaces the verb; do not repeat it. Correct version: He works harder than she does.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-comment-clauses",
+      "domainId": "S30",
+      "category": "Adverbial clauses",
+      "title": "Comment clauses and parentheticals",
+      "level": "C2",
+      "difficulty": 4,
+      "order": 208,
+      "introduction": "Comment clauses such as \"as you know,\" \"I believe,\" and \"to put it mildly\" stand beside the main clause and comment on it.",
+      "objectives": [
+        "Use and punctuate comment clauses",
+        "Vary their position"
+      ],
+      "application": "They allow you to hedge, stress, and guide the reader in the middle of a sentence.",
+      "revision": "Before you move on, close the lesson and explain in your own words: types; punctuation; sentence-relative what-clauses. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "adv-sentence",
+        "clauses-noun"
+      ],
+      "related": [
+        "c2-concession",
+        "clauses-adverbial",
+        "clauses-adverbial-advanced",
+        "cond-real"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-comment-clauses-R1",
+          "title": "Types",
+          "status": "convention",
+          "statement": "Comment clauses may be finite (I suppose, as it happens), infinitive (to be frank), -ing (generally speaking), or -ed (stated bluntly).",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-comment-clauses-R1-E1",
+              "kind": "positive",
+              "text": "She is, I believe, the oldest member."
+            },
+            {
+              "id": "c2-comment-clauses-R1-E2",
+              "kind": "positive",
+              "text": "To be frank, the results are disappointing."
+            },
+            {
+              "id": "c2-comment-clauses-R1-E3",
+              "kind": "positive",
+              "text": "Generally speaking, the climate is mild."
+            },
+            {
+              "id": "c2-comment-clauses-R1-E4",
+              "kind": "positive",
+              "text": "Stated bluntly, we are out of money."
+            },
+            {
+              "id": "c2-comment-clauses-R1-E5",
+              "kind": "negative",
+              "text": "It was not, as it happens, the first attempt."
+            },
+            {
+              "id": "c2-comment-clauses-R1-E6",
+              "kind": "question",
+              "text": "What, may I ask, are you doing?"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-comment-clauses-R2",
+          "title": "Punctuation",
+          "status": "convention",
+          "statement": "Set comment clauses off with commas, or with dashes for strong emphasis.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-comment-clauses-R2-E1",
+              "kind": "positive",
+              "text": "This is, as you know, our last chance."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-comment-clauses-R2-M1",
+              "wrong": "The plan as you know has changed.",
+              "right": "The plan, as you know, has changed.",
+              "why": "A comment clause needs commas on both sides.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-comment-clauses-R3",
+          "title": "Sentence-relative what-clauses",
+          "status": "register",
+          "statement": "What is more, what is worse, and similar clauses introduce an additional point.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-comment-clauses-R3-E1",
+              "kind": "positive",
+              "text": "He was late; what is worse, he had forgotten the documents."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-comment-clauses-Q1",
+          "topicId": "c2-comment-clauses",
+          "ruleId": "c2-comment-clauses-R3",
+          "format": "punctuation",
+          "level": "C2",
+          "difficulty": 4,
+          "prompt": "Punctuate and capitalize correctly: The answer I suppose is no.",
+          "options": [],
+          "answers": [
+            "The answer, I suppose, is no."
+          ],
+          "explanation": "The comment clause is set off with commas.",
+          "points": 2
+        },
+        {
+          "id": "c2-comment-clauses-Q2",
+          "topicId": "c2-comment-clauses",
+          "ruleId": "c2-comment-clauses-R3",
+          "format": "clauseIdentification",
+          "level": "C2",
+          "difficulty": 4,
+          "prompt": "In \"The bridge, it seems, is unsafe,\" what is \"it seems\"?",
+          "options": [
+            "a comment clause",
+            "a relative clause",
+            "an adverbial clause of time",
+            "a conditional clause"
+          ],
+          "answers": [
+            "a comment clause"
+          ],
+          "explanation": "It comments on the main statement and can be removed.",
+          "points": 1
+        },
+        {
+          "id": "c2-comment-clauses-R2-M1-SC",
+          "topicId": "c2-comment-clauses",
+          "ruleId": "c2-comment-clauses-R2",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 4,
+          "prompt": "Correct this: The plan as you know has changed.",
+          "options": [],
+          "answers": [
+            "The plan, as you know, has changed."
+          ],
+          "explanation": "A comment clause needs commas on both sides.",
+          "points": 2
+        },
+        {
+          "id": "c2-comment-clauses-R2-M1-TF",
+          "topicId": "c2-comment-clauses",
+          "ruleId": "c2-comment-clauses-R2",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 4,
+          "prompt": "Is this correct in standard written English?\n“The plan as you know has changed.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "A comment clause needs commas on both sides. Correct version: The plan, as you know, has changed.",
+          "points": 1
+        },
+        {
+          "id": "c2-comment-clauses-R2-M1-EI",
+          "topicId": "c2-comment-clauses",
+          "ruleId": "c2-comment-clauses-R2",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 4,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "She is, I believe, the oldest member.",
+            "To be frank, the results are disappointing.",
+            "Generally speaking, the climate is mild.",
+            "The plan as you know has changed."
+          ],
+          "answers": [
+            "The plan as you know has changed."
+          ],
+          "explanation": "A comment clause needs commas on both sides. Correct version: The plan, as you know, has changed.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-with-absolutes",
+      "domainId": "S26",
+      "category": "Phrase types",
+      "title": "With-constructions and there being",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 209,
+      "introduction": "\"With\" can introduce a reduced clause that has its own subject: \"With the bridge closed, we took the ferry.\"",
+      "objectives": [
+        "Build with-constructions",
+        "Use there being and it being"
+      ],
+      "application": "They pack circumstances into a sentence without a full subordinate clause.",
+      "revision": "Before you move on, close the lesson and explain in your own words: with + noun + modifier; there being and it being; what with. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "part-dangling",
+        "phrases-verbal"
+      ],
+      "related": [
+        "np-structure",
+        "phrases-appositive",
+        "phrases-overview"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-with-absolutes-R1",
+          "title": "With + noun + modifier",
+          "status": "strict",
+          "statement": "The modifier may be a participle, adjective, adverb, or prepositional phrase.",
+          "pattern": "with/without + noun phrase + participle / adjective / adverb / prepositional phrase",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-with-absolutes-R1-E1",
+              "kind": "positive",
+              "text": "With prices rising, families are saving less."
+            },
+            {
+              "id": "c2-with-absolutes-R1-E2",
+              "kind": "positive",
+              "text": "She slept with the window open."
+            },
+            {
+              "id": "c2-with-absolutes-R1-E3",
+              "kind": "positive",
+              "text": "With the lights off, the room felt smaller."
+            },
+            {
+              "id": "c2-with-absolutes-R1-E4",
+              "kind": "negative",
+              "text": "Without anyone noticing, he slipped away."
+            },
+            {
+              "id": "c2-with-absolutes-R1-E5",
+              "kind": "question",
+              "text": "Can you work with the radio on?"
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-with-absolutes-R1-M1",
+              "wrong": "With prices are rising, families are saving less.",
+              "right": "With prices rising, families are saving less.",
+              "why": "\"With\" introduces a non-finite construction, not a finite clause.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-with-absolutes-R2",
+          "title": "There being and it being",
+          "status": "register",
+          "statement": "Formal English makes absolute clauses from \"there is\" and \"it is.\"",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-with-absolutes-R2-E1",
+              "kind": "positive",
+              "text": "There being no further business, the meeting ended."
+            },
+            {
+              "id": "c2-with-absolutes-R2-E2",
+              "kind": "positive",
+              "text": "It being a holiday, the banks were closed."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-with-absolutes-R3",
+          "title": "What with",
+          "status": "register",
+          "statement": "\"What with\" lists several causes informally.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-with-absolutes-R3-E1",
+              "kind": "positive",
+              "text": "What with the rain and the traffic, we arrived late."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-with-absolutes-Q1",
+          "topicId": "c2-with-absolutes",
+          "ruleId": "c2-with-absolutes-R3",
+          "format": "transformation",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Begin with \"With\": The road was blocked, so we turned back.",
+          "options": [],
+          "answers": [
+            "With the road blocked, we turned back."
+          ],
+          "explanation": "With + noun phrase + participle.",
+          "points": 2
+        },
+        {
+          "id": "c2-with-absolutes-Q2",
+          "topicId": "c2-with-absolutes",
+          "ruleId": "c2-with-absolutes-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "___ no objections, the motion was passed.",
+          "options": [
+            "There being",
+            "There is",
+            "Being there are",
+            "It having"
+          ],
+          "answers": [
+            "There being"
+          ],
+          "explanation": "\"There being\" makes an absolute clause from \"there were.\"",
+          "points": 1
+        },
+        {
+          "id": "c2-with-absolutes-R1-M1-SC",
+          "topicId": "c2-with-absolutes",
+          "ruleId": "c2-with-absolutes-R1",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: With prices are rising, families are saving less.",
+          "options": [],
+          "answers": [
+            "With prices rising, families are saving less."
+          ],
+          "explanation": "\"With\" introduces a non-finite construction, not a finite clause.",
+          "points": 2
+        },
+        {
+          "id": "c2-with-absolutes-R1-M1-TF",
+          "topicId": "c2-with-absolutes",
+          "ruleId": "c2-with-absolutes-R1",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“With prices are rising, families are saving less.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "\"With\" introduces a non-finite construction, not a finite clause. Correct version: With prices rising, families are saving less.",
+          "points": 1
+        },
+        {
+          "id": "c2-with-absolutes-R1-M1-EI",
+          "topicId": "c2-with-absolutes",
+          "ruleId": "c2-with-absolutes-R1",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "With prices rising, families are saving less.",
+            "She slept with the window open.",
+            "With the lights off, the room felt smaller.",
+            "With prices are rising, families are saving less."
+          ],
+          "answers": [
+            "With prices are rising, families are saving less."
+          ],
+          "explanation": "\"With\" introduces a non-finite construction, not a finite clause. Correct version: With prices rising, families are saving less.",
+          "points": 1
+        },
+        {
+          "id": "c2-with-absolutes-R1-E5-RA",
+          "topicId": "c2-with-absolutes",
+          "ruleId": "c2-with-absolutes-R1",
+          "format": "rearrangement",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Put the words in order to make a question.",
+          "options": [
+            "the",
+            "with",
+            "work",
+            "on",
+            "radio",
+            "you",
+            "Can"
+          ],
+          "answers": [
+            "Can you work with the radio on?"
+          ],
+          "explanation": "The correct order is: Can you work with the radio on? The modifier may be a participle, adjective, adverb, or prepositional phrase.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "c2-polarity",
+      "domainId": "S53",
+      "category": "Quantifiers",
+      "title": "Polarity items and existential quantifiers",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 210,
+      "introduction": "Words such as any, ever, at all, and yet need a negative, questioning, or conditional environment. They are called negative polarity items.",
+      "objectives": [
+        "Identify the environments that allow polarity items",
+        "Contrast existential quantifiers"
+      ],
+      "application": "This explains why \"I have ever been there\" is impossible but \"Have you ever been there?\" is fine.",
+      "revision": "Before you move on, close the lesson and explain in your own words: licensing; existential quantifiers; free-choice any. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "quantifiers-advanced",
+        "neg-scope"
+      ],
+      "related": [
+        "numerals",
+        "pron-distributive",
+        "quantifiers",
+        "c2-modal-negation",
+        "inversion-negative",
+        "neg-basics"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-polarity-R1",
+          "title": "Licensing",
+          "status": "strict",
+          "statement": "Any, ever, either, at all, in the least, and \"lift a finger\" occur after negatives and near-negatives, in questions and conditions, after comparatives and superlatives, and after words such as doubt and without.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-polarity-R1-E1",
+              "kind": "positive",
+              "text": "She doubts that anyone will ever find it."
+            },
+            {
+              "id": "c2-polarity-R1-E2",
+              "kind": "positive",
+              "text": "It is better than anything I have ever read."
+            },
+            {
+              "id": "c2-polarity-R1-E3",
+              "kind": "positive",
+              "text": "If you ever need help, call me."
+            },
+            {
+              "id": "c2-polarity-R1-E4",
+              "kind": "negative",
+              "text": "He didn't lift a finger to help."
+            },
+            {
+              "id": "c2-polarity-R1-E5",
+              "kind": "question",
+              "text": "Do you mind at all?"
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-polarity-R1-M1",
+              "wrong": "I have ever been to Peru.",
+              "right": "I have been to Peru. / I have been to Peru before.",
+              "why": "\"Ever\" needs a question, negative, or similar environment.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-polarity-R2",
+          "title": "Existential quantifiers",
+          "status": "strict",
+          "statement": "Existential quantifiers such as some, a few, and several say that at least one member exists. \"Some\" resists the scope of negation; \"any\" falls inside it.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-polarity-R2-E1",
+              "kind": "negative",
+              "text": "I didn't understand some of the questions.",
+              "note": "there were some I did not understand"
+            },
+            {
+              "id": "c2-polarity-R2-E2",
+              "kind": "negative",
+              "text": "I didn't understand any of the questions.",
+              "note": "zero understood"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-polarity-R3",
+          "title": "Free-choice any",
+          "status": "strict",
+          "statement": "In affirmative sentences with modals or generic meaning, \"any\" means \"no matter which.\"",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-polarity-R3-E1",
+              "kind": "positive",
+              "text": "Any child can learn this."
+            },
+            {
+              "id": "c2-polarity-R3-E2",
+              "kind": "positive",
+              "text": "You may choose any seat."
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-polarity-Q1",
+          "topicId": "c2-polarity",
+          "ruleId": "c2-polarity-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "In which sentence is \"ever\" impossible?",
+          "options": [
+            "I have ___ seen a whale.",
+            "Have you ___ seen a whale?",
+            "I haven't ___ seen a whale.",
+            "It's the biggest whale I've ___ seen."
+          ],
+          "answers": [
+            "I have ___ seen a whale."
+          ],
+          "explanation": "A plain affirmative statement does not license \"ever.\"",
+          "points": 1
+        },
+        {
+          "id": "c2-polarity-R1-M1-SC",
+          "topicId": "c2-polarity",
+          "ruleId": "c2-polarity-R1",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: I have ever been to Peru.",
+          "options": [],
+          "answers": [
+            "I have been to Peru.",
+            "I have been to Peru before."
+          ],
+          "explanation": "\"Ever\" needs a question, negative, or similar environment.",
+          "points": 2
+        },
+        {
+          "id": "c2-polarity-R1-M1-TF",
+          "topicId": "c2-polarity",
+          "ruleId": "c2-polarity-R1",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“I have ever been to Peru.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "\"Ever\" needs a question, negative, or similar environment. Correct version: I have been to Peru.",
+          "points": 1
+        },
+        {
+          "id": "c2-polarity-R1-M1-EI",
+          "topicId": "c2-polarity",
+          "ruleId": "c2-polarity-R1",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "She doubts that anyone will ever find it.",
+            "It is better than anything I have ever read.",
+            "If you ever need help, call me.",
+            "I have ever been to Peru."
+          ],
+          "answers": [
+            "I have ever been to Peru."
+          ],
+          "explanation": "\"Ever\" needs a question, negative, or similar environment. Correct version: I have been to Peru.",
+          "points": 1
+        },
+        {
+          "id": "c2-polarity-R1-E5-RA",
+          "topicId": "c2-polarity",
+          "ruleId": "c2-polarity-R1",
+          "format": "rearrangement",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Put the words in order to make a question.",
+          "options": [
+            "you",
+            "all",
+            "at",
+            "Do",
+            "mind"
+          ],
+          "answers": [
+            "Do you mind at all?"
+          ],
+          "explanation": "The correct order is: Do you mind at all? Any, ever, either, at all, in the least, and \"lift a finger\" occur after negatives and near-negatives, in questions and conditions, after comparatives and superlatives, and after words such as doubt and without.",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "c2-comparison-fine",
+      "domainId": "S44",
+      "category": "Comparison",
+      "title": "No more than, not so much as, and metalinguistic comparison",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 211,
+      "introduction": "Some comparative patterns do not measure anything. They correct a description or deny two things together.",
+      "objectives": [
+        "Interpret no more...than, not so much...as, and more...than"
+      ],
+      "application": "They are frequent in criticism, debate, and essays.",
+      "revision": "Before you move on, close the lesson and explain in your own words: no more...than; metalinguistic comparison; so great a, too kind a. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "comp-advanced"
+      ],
+      "related": [
+        "comp-basic",
+        "comp-equality"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-comparison-fine-R1",
+          "title": "No more...than",
+          "status": "strict",
+          "statement": "\"A is no more X than B is\" denies X of both. \"No more than ten\" means \"only ten\"; \"not more than ten\" means \"at most ten.\"",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-comparison-fine-R1-E1",
+              "kind": "positive",
+              "text": "He is no more a doctor than I am.",
+              "note": "neither of us is"
+            },
+            {
+              "id": "c2-comparison-fine-R1-E2",
+              "kind": "positive",
+              "text": "She paid no more than ten dollars.",
+              "note": "only ten"
+            },
+            {
+              "id": "c2-comparison-fine-R1-E3",
+              "kind": "negative",
+              "text": "A whale is no more a fish than a horse is."
+            },
+            {
+              "id": "c2-comparison-fine-R1-E4",
+              "kind": "question",
+              "text": "Is he any more reliable than his brother?"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-comparison-fine-R2",
+          "title": "Metalinguistic comparison",
+          "status": "strict",
+          "statement": "\"More X than Y\" can choose the better label. It always uses \"more,\" even with short adjectives.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-comparison-fine-R2-E1",
+              "kind": "positive",
+              "text": "He is more shy than unfriendly."
+            },
+            {
+              "id": "c2-comparison-fine-R2-E2",
+              "kind": "positive",
+              "text": "It was not so much a speech as a warning."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-comparison-fine-R2-M1",
+              "wrong": "He is shyer than unfriendly.",
+              "right": "He is more shy than unfriendly.",
+              "why": "Comparing two labels for one person takes \"more,\" not -er.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-comparison-fine-R3",
+          "title": "So great a, too kind a",
+          "status": "register",
+          "statement": "After so, as, too, and how, a formal pattern puts the adjective before a/an.",
+          "pattern": "so/as/too/how + adjective + a/an + singular noun",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-comparison-fine-R3-E1",
+              "kind": "positive",
+              "text": "It was too good an offer to refuse."
+            },
+            {
+              "id": "c2-comparison-fine-R3-E2",
+              "kind": "positive",
+              "text": "I had never seen so large a crowd."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-comparison-fine-R3-M1",
+              "wrong": "I had never seen a so large crowd.",
+              "right": "I had never seen so large a crowd. / I had never seen such a large crowd.",
+              "why": "The adjective comes before the article after \"so.\"",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-comparison-fine-Q1",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "\"It was not so much a house as a museum\" means that ___.",
+          "options": [
+            "\"museum\" describes it better",
+            "it was larger than a museum",
+            "it was both in equal measure",
+            "it was neither"
+          ],
+          "answers": [
+            "\"museum\" describes it better"
+          ],
+          "explanation": "The pattern rejects the first label in favor of the second.",
+          "points": 1
+        },
+        {
+          "id": "c2-comparison-fine-R2-M1-SC",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R2",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: He is shyer than unfriendly.",
+          "options": [],
+          "answers": [
+            "He is more shy than unfriendly."
+          ],
+          "explanation": "Comparing two labels for one person takes \"more,\" not -er.",
+          "points": 2
+        },
+        {
+          "id": "c2-comparison-fine-R2-M1-TF",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R2",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“He is shyer than unfriendly.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "Comparing two labels for one person takes \"more,\" not -er. Correct version: He is more shy than unfriendly.",
+          "points": 1
+        },
+        {
+          "id": "c2-comparison-fine-R2-M1-EI",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R2",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "He is no more a doctor than I am.",
+            "She paid no more than ten dollars.",
+            "A whale is no more a fish than a horse is.",
+            "He is shyer than unfriendly."
+          ],
+          "answers": [
+            "He is shyer than unfriendly."
+          ],
+          "explanation": "Comparing two labels for one person takes \"more,\" not -er. Correct version: He is more shy than unfriendly.",
+          "points": 1
+        },
+        {
+          "id": "c2-comparison-fine-R3-M1-SC",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R3",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: I had never seen a so large crowd.",
+          "options": [],
+          "answers": [
+            "I had never seen so large a crowd.",
+            "I had never seen such a large crowd."
+          ],
+          "explanation": "The adjective comes before the article after \"so.\"",
+          "points": 2
+        },
+        {
+          "id": "c2-comparison-fine-R3-M1-TF",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R3",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“I had never seen so large a crowd.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Correct"
+          ],
+          "explanation": "This is correct. The adjective comes before the article after \"so.\"",
+          "points": 1
+        },
+        {
+          "id": "c2-comparison-fine-R3-M1-EI",
+          "topicId": "c2-comparison-fine",
+          "ruleId": "c2-comparison-fine-R3",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "Is he any more reliable than his brother?",
+            "He is more shy than unfriendly.",
+            "I had never seen a so large crowd.",
+            "It was not so much a speech as a warning."
+          ],
+          "answers": [
+            "I had never seen a so large crowd."
+          ],
+          "explanation": "The adjective comes before the article after \"so.\" Correct version: I had never seen so large a crowd.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-complement-choice",
+      "domainId": "S28",
+      "category": "Noun clauses",
+      "title": "Factive verbs and the choice of complement",
+      "level": "C2",
+      "difficulty": 5,
+      "order": 212,
+      "introduction": "Verbs such as know, regret, and realize presuppose that their complement is true. Verbs such as think, claim, and believe do not.",
+      "objectives": [
+        "Predict presuppositions",
+        "Choose among that-, infinitive, and -ing complements"
+      ],
+      "application": "You can signal agreement or distance from a claim by the verb you choose.",
+      "revision": "Before you move on, close the lesson and explain in your own words: factive and non-factive; dropping that; different complement, different meaning. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "clauses-noun",
+        "verb-catenative"
+      ],
+      "related": [
+        "clauses-relative-advanced",
+        "sent-inversion-fronting"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-complement-choice-R1",
+          "title": "Factive and non-factive",
+          "status": "strict",
+          "statement": "The complement of a factive verb is taken as true even when the main verb is negated.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-complement-choice-R1-E1",
+              "kind": "positive",
+              "text": "She realized that the door was open.",
+              "note": "it was open"
+            },
+            {
+              "id": "c2-complement-choice-R1-E2",
+              "kind": "negative",
+              "text": "She didn't realize that the door was open.",
+              "note": "it was still open"
+            },
+            {
+              "id": "c2-complement-choice-R1-E3",
+              "kind": "positive",
+              "text": "He claims that he paid.",
+              "note": "perhaps he did not"
+            },
+            {
+              "id": "c2-complement-choice-R1-E4",
+              "kind": "question",
+              "text": "Do you regret that you left?"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-complement-choice-R2",
+          "title": "Dropping that",
+          "status": "style",
+          "statement": "\"That\" is often dropped after common verbs such as think and say. Keep it after nouns, in long sentences, and when a reader might misread the structure.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-complement-choice-R2-E1",
+              "kind": "positive",
+              "text": "The study found that the drug reduced pain."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-complement-choice-R2-M1",
+              "wrong": "The minister believed the reporter was wrong.",
+              "right": "The minister believed that the reporter was wrong.",
+              "why": "\"That\" prevents the first reading \"believed the reporter.\"",
+              "isStyle": true
+            }
+          ],
+          "exceptions": []
+        },
+        {
+          "id": "c2-complement-choice-R3",
+          "title": "Different complement, different meaning",
+          "status": "strict",
+          "statement": "\"I remember that I locked it\" states a fact; \"I remember locking it\" describes a memory of the experience.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-complement-choice-R3-E1",
+              "kind": "positive",
+              "text": "I remember locking it."
+            },
+            {
+              "id": "c2-complement-choice-R3-E2",
+              "kind": "positive",
+              "text": "I consider that a mistake was made."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-complement-choice-R3-M1",
+              "wrong": "She knows him to can swim.",
+              "right": "She knows that he can swim.",
+              "why": "A modal requires a finite that-clause.",
+              "isStyle": false
+            }
+          ],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-complement-choice-Q1",
+          "topicId": "c2-complement-choice",
+          "ruleId": "c2-complement-choice-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which verb presupposes that the complement is true?",
+          "options": [
+            "regret",
+            "believe",
+            "claim",
+            "suspect"
+          ],
+          "answers": [
+            "regret"
+          ],
+          "explanation": "To regret something implies that it happened.",
+          "points": 1
+        },
+        {
+          "id": "c2-complement-choice-R3-M1-SC",
+          "topicId": "c2-complement-choice",
+          "ruleId": "c2-complement-choice-R3",
+          "format": "sentenceCorrection",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Correct this: She knows him to can swim.",
+          "options": [],
+          "answers": [
+            "She knows that he can swim."
+          ],
+          "explanation": "A modal requires a finite that-clause.",
+          "points": 2
+        },
+        {
+          "id": "c2-complement-choice-R3-M1-TF",
+          "topicId": "c2-complement-choice",
+          "ruleId": "c2-complement-choice-R3",
+          "format": "trueFalse",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Is this correct in standard written English?\n“She knows him to can swim.”",
+          "options": [
+            "Correct",
+            "Incorrect"
+          ],
+          "answers": [
+            "Incorrect"
+          ],
+          "explanation": "A modal requires a finite that-clause. Correct version: She knows that he can swim.",
+          "points": 1
+        },
+        {
+          "id": "c2-complement-choice-R3-M1-EI",
+          "topicId": "c2-complement-choice",
+          "ruleId": "c2-complement-choice-R3",
+          "format": "errorIdentification",
+          "level": "C2",
+          "difficulty": 5,
+          "prompt": "Which sentence contains an error?",
+          "options": [
+            "She realized that the door was open.",
+            "She didn't realize that the door was open.",
+            "He claims that he paid.",
+            "She knows him to can swim."
+          ],
+          "answers": [
+            "She knows him to can swim."
+          ],
+          "explanation": "A modal requires a finite that-clause. Correct version: She knows that he can swim.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "c2-rhetoric",
+      "domainId": "S54",
+      "category": "Information",
+      "title": "Periodic sentences and rhetorical patterning",
+      "level": "C2",
+      "difficulty": 4,
+      "order": 213,
+      "introduction": "Skilled writers control when the main point arrives. A loose sentence gives it first; a periodic sentence delays it to the end.",
+      "objectives": [
+        "Compare loose and periodic sentences",
+        "Use repetition and balance deliberately"
+      ],
+      "application": "Speeches, editorials, and literary prose depend on these choices.",
+      "revision": "Before you move on, close the lesson and explain in your own words: loose and periodic; balance and reversal; appropriate use. Then take the topic quiz. GrammarMaster will schedule the next review in the Revision Center based on your score, starting with tomorrow.",
+      "prerequisites": [
+        "info-structure",
+        "parallelism"
+      ],
+      "related": [
+        "cleft-it"
+      ],
+      "sources": [
+        "gm-original",
+        "descriptive-consensus"
+      ],
+      "verification": "author-reviewed",
+      "rules": [
+        {
+          "id": "c2-rhetoric-R1",
+          "title": "Loose and periodic",
+          "status": "style",
+          "statement": "Delay creates suspense; early statement creates clarity. Neither is better in general.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-rhetoric-R1-E1",
+              "kind": "positive",
+              "text": "We kept walking, though we were cold, hungry, and lost.",
+              "note": "loose"
+            },
+            {
+              "id": "c2-rhetoric-R1-E2",
+              "kind": "positive",
+              "text": "Cold, hungry, and lost, we kept walking.",
+              "note": "periodic"
+            },
+            {
+              "id": "c2-rhetoric-R1-E3",
+              "kind": "negative",
+              "text": "Not in the first year, nor in the second, but in the tenth, they succeeded."
+            },
+            {
+              "id": "c2-rhetoric-R1-E4",
+              "kind": "question",
+              "text": "Why wait until the end to make the point?"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-rhetoric-R2",
+          "title": "Balance and reversal",
+          "status": "style",
+          "statement": "Parallel halves produce antithesis, and reversed halves produce chiasmus. Repetition at the start of clauses is called anaphora in rhetoric, which is not the same as anaphoric reference.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-rhetoric-R2-E1",
+              "kind": "positive",
+              "text": "Many are called, but few are chosen.",
+              "note": "antithesis"
+            },
+            {
+              "id": "c2-rhetoric-R2-E2",
+              "kind": "positive",
+              "text": "When the going gets tough, the tough get going.",
+              "note": "chiasmus"
+            }
+          ],
+          "mistakes": [],
+          "exceptions": []
+        },
+        {
+          "id": "c2-rhetoric-R3",
+          "title": "Appropriate use",
+          "status": "style",
+          "statement": "A device is effective only when it is rare.",
+          "subRules": [],
+          "examples": [
+            {
+              "id": "c2-rhetoric-R3-E1",
+              "kind": "positive",
+              "text": "He called once, and once was enough."
+            }
+          ],
+          "mistakes": [
+            {
+              "id": "c2-rhetoric-R3-M1",
+              "wrong": "Never, never, never, I repeat, never did he call.",
+              "right": "He never called.",
+              "why": "Piling up devices weakens the effect.",
+              "isStyle": true
+            }
+          ],
+          "exceptions": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "c2-rhetoric-Q1",
+          "topicId": "c2-rhetoric",
+          "ruleId": "c2-rhetoric-R3",
+          "format": "multipleChoice",
+          "level": "C2",
+          "difficulty": 4,
+          "prompt": "Which is a periodic sentence?",
+          "options": [
+            "After months of doubt, delay, and debate, they signed.",
+            "They signed after months of doubt, delay, and debate.",
+            "They signed, and that was that.",
+            "They signed; it took months."
+          ],
+          "answers": [
+            "After months of doubt, delay, and debate, they signed."
+          ],
+          "explanation": "The main clause comes last.",
           "points": 1
         }
       ]
