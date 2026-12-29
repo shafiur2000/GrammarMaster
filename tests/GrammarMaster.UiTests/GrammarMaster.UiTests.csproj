@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><OutputType>Exe</OutputType><UseWPF>true</UseWPF><InvariantGlobalization>false</InvariantGlobalization><AssemblyName>GrammarMaster.UiTests</AssemblyName><StartupObject>GrammarMaster.UiTests.Program</StartupObject></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../../src/GrammarMaster.App/GrammarMaster.App.csproj" /></ItemGroup>
+</Project>

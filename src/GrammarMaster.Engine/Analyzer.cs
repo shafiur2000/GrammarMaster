@@ -14,7 +14,7 @@ public sealed class SentenceAnalyzer(NlpPipeline nlp)
     public List<SentenceAnalysis> Analyze(string text) => [.. nlp.Analyze(text.Length > MaxCharacters ? text[..MaxCharacters] : text).Where(s => s.Words.Any(w => char.IsLetter(w.Text[0]))).Select(One)];
 
     // Thresholds follow the measured accuracy bands in documentation/NLP.md.
-    static Confidence Band(Word w) => w.ArcMargin >= 14 && w.TagMargin >= 8 ? Confidence.High : w.ArcMargin >= 5 && w.TagMargin >= 2 ? Confidence.Medium : Confidence.Low;
+    static Confidence Band(Word w) => w.ArcMargin >= 40 && w.TagMargin >= 12 ? Confidence.High : w.ArcMargin >= 8 && w.TagMargin >= 4 ? Confidence.Medium : Confidence.Low;
     static bool Finite(Word w) => w.Tag is "VBZ" or "VBP" or "VBD" or "MD";
     static bool Is(Word w, string l) => w.Label == l || w.Label.StartsWith(l + ":");
     static readonly string[] ClauseLabels = ["root", "advcl", "acl", "acl:relcl", "ccomp", "csubj", "parataxis", "conj", "xcomp"];

@@ -88,9 +88,14 @@ public sealed class DataHome(string root, string shippedContent, TimeProvider cl
     public void BackupTo(string path)
     {
         if (Path.GetFullPath(path) == Path.GetFullPath(UserPath)) throw new IOException("Choose a different file name; this is the live progress file.");
-        string tmp = path + ".tmp"; File.Delete(tmp);
-        using (var a = UserDb.Open()) using (var b = new SqliteConnection(new SqliteConnectionStringBuilder { DataSource = tmp, Pooling = false }.ToString())) { b.Open(); a.BackupDatabase(b); b.Exec("PRAGMA journal_mode=DELETE"); }
-        File.Move(tmp, path, true); log.LogInformation("Backup written to {File}", Path.GetFileName(path));
+        // SQLite writes to the data folder first: the chosen place may be a network or USB drive, and a failed copy must not damage an older backup there.
+        string tmp = Path.Combine(root, $"backup-{Guid.NewGuid():N}.tmp"), part = path + ".part";
+        try
+        {
+            using (var a = UserDb.Open()) using (var b = new SqliteConnection(new SqliteConnectionStringBuilder { DataSource = tmp, Pooling = false }.ToString())) { b.Open(); a.BackupDatabase(b); b.Exec("PRAGMA journal_mode=DELETE"); }
+            File.Copy(tmp, part, true); File.Move(part, path, true); log.LogInformation("Backup written to {File}", Path.GetFileName(path));
+        }
+        finally { File.Delete(tmp); }
     }
 
     /// <summary>Replaces the current progress with a backup. The backup is fully checked first, and the current state is saved beforehand.</summary>

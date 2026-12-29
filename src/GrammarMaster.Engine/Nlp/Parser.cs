@@ -13,10 +13,12 @@ public sealed class DependencyParser(LinearModel model)
         while (!st.Done)
         {
             Features(st, feats); model.Score(feats, scores);
+            // "me", "him", "us", and "them" are never the subject of a finite verb that follows directly ("the book you lent me was ...").
+            int top = st.Stack.Count > 0 ? st.Stack[^1] : 0; bool objective = top > 0 && top < st.N && st.W[top] is "me" or "him" or "us" or "them" && st.T[Math.Min(top + 1, st.N)] is "VBD" or "VBZ" or "VBP" or "MD";
             int best = -1; float second = float.MinValue;
             for (int c = 0; c < scores.Length; c++)
             {
-                if (!st.Valid(Kind(model.Classes[c]))) continue;
+                if (!st.Valid(Kind(model.Classes[c])) || objective && model.Classes[c].StartsWith("L:nsubj", StringComparison.Ordinal)) continue;
                 if (best < 0 || scores[c] > scores[best]) { if (best >= 0) second = scores[best]; best = c; }
                 else if (scores[c] > second) second = scores[c];
             }

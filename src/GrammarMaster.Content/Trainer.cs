@@ -142,6 +142,17 @@ static class NlpTrainer
     }
     static int CountDeps(DependencyParser.State st, int[] h, int s0) { int c = 0; for (int b = st.B; b <= st.N; b++) if (h[b - 1] == s0) c++; return c; }
 
+    /// <summary>Accuracy of the analyzer's confidence labels: a word counts as right when its tag, head, and function are all right.</summary>
+    public static string Bands(string file)
+    {
+        var nlp = new GrammarMaster.Engine.Nlp.NlpPipeline(); LinearModel L(string n) { using var f = typeof(LinearModel).Assembly.GetManifestResourceStream(typeof(LinearModel).Assembly.GetManifestResourceNames().First(x => x.EndsWith(n)))!; return LinearModel.Load(f); }
+        var tg = new Tagger(L("tagger.bin")); var ps = new DependencyParser(L("parser.bin")); var rows = new List<(float a, float t, bool ok)>();
+        foreach (var s in Read(file)) { var tags = tg.Tag([.. s.W.Select(w => new Token(w, 0, w.Length))]); var a = ps.Parse(s.W, [.. tags.Select(x => x.Tag)]); for (int i = 0; i < s.W.Length; i++) if (s.L[i] != "punct") rows.Add((a[i].Margin, tags[i].Margin, tags[i].Tag == s.T[i] && a[i].Head == s.H[i] && a[i].Label == s.L[i])); }
+        string R(string n, Func<(float a, float t, bool ok), bool> f) { var x = rows.Where(f).ToList(); return $"{n}: {100.0 * x.Count / rows.Count:F1}% of words, {100.0 * x.Count(r => r.ok) / Math.Max(1, x.Count):F1}% right"; }
+        var o = new List<string>(); foreach (var (a, t) in new (float, float)[] { (14, 8), (20, 8), (25, 10), (30, 10), (40, 12), (60, 15) }) foreach (var (b, u) in new (float, float)[] { (5, 2), (8, 4) }) o.Add($"{a}/{t} {b}/{u}  " + R("high", r => r.a >= a && r.t >= t) + "  " + R("medium", r => !(r.a >= a && r.t >= t) && r.a >= b && r.t >= u) + "  " + R("low", r => !(r.a >= b && r.t >= u)));
+        return string.Join("\n", o);
+    }
+
     public static string Evaluate(string file, string modelDir)
     {
         LinearModel L(string n) { using var f = File.OpenRead(Path.Combine(modelDir, n)); return LinearModel.Load(f); }

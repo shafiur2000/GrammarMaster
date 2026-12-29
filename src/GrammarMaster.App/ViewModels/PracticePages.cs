@@ -22,7 +22,7 @@ public abstract partial class TestSetupPage(AppContextServices app) : Page(app)
 
 public sealed partial class ExercisePage : TestSetupPage
 {
-    public override string Title => "Exercise center"; public List<FormatOption> FormatOptions { get; } = [.. Enum.GetValues<QuestionFormat>().Select(f => new FormatOption(f))]; [ObservableProperty] private int _mistakeCount;
+    public override string Title => "Exercise center"; public List<FormatOption> FormatOptions { get; } = [.. Enum.GetValues<QuestionFormat>().Select(f => new FormatOption(f))]; [ObservableProperty, NotifyPropertyChangedFor(nameof(MistakeText))] private int _mistakeCount; public string MistakeText => MistakeCount switch { 0 => "No questions are waiting.", 1 => "1 question is waiting. It leaves this list when you answer it correctly.", _ => $"{MistakeCount} questions are waiting. A question leaves this list when you answer it correctly." };
     public ExercisePage(AppContextServices app) : base(app) { foreach (var f in FormatOptions) f.PropertyChanged += (_, _) => _ = Recount(); }
     protected override IReadOnlyCollection<QuestionFormat>? Formats => FormatOptions.All(f => f.IsChecked) ? null : [.. FormatOptions.Where(f => f.IsChecked).Select(f => f.Format)];
     protected override async Task OnLoad() { await base.OnLoad(); MistakeCount = await Bg(() => User.Mistakes().Count); }
@@ -99,7 +99,7 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
     [RelayCommand] void Skip() { if (!IsExam && !HasFeedback) { Message = null; Check(); } }
     void Check()
     {
-        int i = Index; var g = _test.Submit(i, Current!.Response); Current.Reveal(); WasCorrect = g.Correct; FeedbackTitle = g.Correct ? "Correct" : Current.Response is null ? "Skipped" : g.Credit > 0 ? "Partly correct" : "Not quite"; Expected = g.Correct ? "" : g.ExpectedAnswer; CanOverride = !g.Correct && Current.IsText && Current.Response is not null; HasFeedback = true; PrimaryText = i == Items.Count - 1 ? "See results" : "Continue";
+        int i = Index; var g = _test.Submit(i, Current!.Response); Current.Reveal(); WasCorrect = g.Correct; FeedbackTitle = g.Correct ? "Correct" : Current.Response is null ? "Skipped" : g.Credit > 0 ? "Partly correct" : "Not quite"; Expected = g.Correct || Current.IsChoice ? "" : "Correct answer: " + g.ExpectedAnswer; CanOverride = !g.Correct && Current.IsText && Current.Response is not null; HasFeedback = true; PrimaryText = i == Items.Count - 1 ? "See results" : "Continue";
     }
     /// <summary>Free-text keys cannot list every valid wording, so the learner may overrule the check. Results show that this was done.</summary>
     [RelayCommand] void Override() { int i = Index; _test.Overridden[i] = true; _test.Grades[i] = _test.Grades[i]! with { Correct = true, Credit = 1 }; WasCorrect = true; FeedbackTitle = "Counted as correct"; CanOverride = false; }

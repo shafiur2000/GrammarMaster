@@ -16,9 +16,12 @@ public partial class App : Application
 {
     Mutex? _single; ServiceProvider? _services; public IServiceProvider Services => _services!;
 
+    /// <summary>Cleared by the UI tests, which start the app with their own data folder and dialogs.</summary>
+    public static bool AutoStart { get; set; } = true;
+
     protected override async void OnStartup(StartupEventArgs e)
     {
-        base.OnStartup(e);
+        base.OnStartup(e); if (!AutoStart) return;
         string root = Environment.GetEnvironmentVariable("GRAMMARMASTER_DATA") is { Length: > 0 } d ? d : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GrammarMaster");
         // Two copies writing to the same progress file would only confuse the learner.
         string id = "GrammarMaster-" + Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(Path.GetFullPath(root).ToUpperInvariant())))[..16];
@@ -30,6 +33,8 @@ public partial class App : Application
 
     public async Task StartAsync(string root, IDialogs? dialogs = null)
     {
+        // The whole interface is in American English, so dates and numbers are too.
+        var us = System.Globalization.CultureInfo.GetCultureInfo("en-US"); System.Globalization.CultureInfo.DefaultThreadCurrentCulture = us; System.Globalization.CultureInfo.CurrentCulture = us; System.Globalization.CultureInfo.CurrentUICulture = us;
         if (Environment.GetEnvironmentVariable("GRAMMARMASTER_SOFTWARE_RENDER") == "1") RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;
         DispatcherUnhandledException += (_, a) => { Log(a.Exception); a.Handled = true; if (MainWindow?.DataContext is ShellViewModel s) s.Notice = "Something went wrong with that action. Your saved progress is safe. Details are in the log folder."; };
         TaskScheduler.UnobservedTaskException += (_, a) => { Log(a.Exception); a.SetObserved(); }; AppDomain.CurrentDomain.UnhandledException += (_, a) => { if (a.ExceptionObject is Exception x) Log(x); };

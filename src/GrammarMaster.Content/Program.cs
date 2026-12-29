@@ -10,6 +10,7 @@ switch (args.FirstOrDefault())
     case "dump": foreach (var s in new NlpPipeline().Analyze(args[1])) Console.WriteLine(string.Join(" ", s.Words.Select(w => $"{w.Text}/{w.Tag}:{w.TagMargin:F1}/{w.Label}->{w.Head}:{w.ArcMargin:F1}"))); return 0;
     case "train": NlpTrainer.Train(args[1], args[2]); return 0;
     case "eval": Console.WriteLine(NlpTrainer.Evaluate(args[1], args[2])); return 0;
+    case "bands": Console.WriteLine(NlpTrainer.Bands(args[1])); return 0;
     case "build":
         {
             // gmcontent build <repository root>

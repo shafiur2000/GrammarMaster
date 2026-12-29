@@ -14,7 +14,10 @@ public sealed partial class ShellViewModel : ObservableObject
 {
     public Navigator Nav { get; } readonly Preferences _prefs;
     public ObservableCollection<NavEntry> Entries { get; } = [];
-    [ObservableProperty] private double _scale = 1; [ObservableProperty] private string? _notice; [ObservableProperty] private bool _showNavigation; [ObservableProperty] private string _quickSearch = "";
+    [ObservableProperty] private double _scale = 1; [ObservableProperty] private string? _notice; [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible), nameof(MenuVisible))] private bool _showNavigation;
+    /// <summary>Set by the window when there is little room; the navigation then opens from a Menu button.</summary>
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible), nameof(MenuVisible))] private bool _isNarrow; [ObservableProperty, NotifyPropertyChangedFor(nameof(NavigationVisible))] private bool _isMenuOpen;
+    public bool NavigationVisible => ShowNavigation && (!IsNarrow || IsMenuOpen); public bool MenuVisible => ShowNavigation && IsNarrow; [RelayCommand] void Menu() => IsMenuOpen = !IsMenuOpen; [ObservableProperty] private string _quickSearch = "";
     public ShellViewModel(Navigator nav, Preferences prefs)
     {
         Nav = nav; _prefs = prefs; RefreshScale();
@@ -27,7 +30,7 @@ public sealed partial class ShellViewModel : ObservableObject
         Add<SettingsPage>("Settings", "Settings", "IconSettings", "Application"); Add<AboutPage>("About", "About and licenses", "IconInfo");
         nav.PropertyChanged += (_, e) => { if (e.PropertyName == nameof(Navigator.Current)) Sync(); if (e.PropertyName == nameof(Navigator.CanGoBack)) BackCommand.NotifyCanExecuteChanged(); };
     }
-    void Sync() { ShowNavigation = Nav.Current is not (WelcomePage or null) && !(Nav.Current is TestPage { Kind: "Placement" } && !_prefs.Onboarded); foreach (var e in Entries) e.IsCurrent = e.Key == Nav.Current?.Section; }
+    void Sync() { IsMenuOpen = false; ShowNavigation = Nav.Current is not (WelcomePage or null) && !(Nav.Current is TestPage { Kind: "Placement" } && !_prefs.Onboarded); foreach (var e in Entries) e.IsCurrent = e.Key == Nav.Current?.Section; }
     public void RefreshScale() => Scale = _prefs.TextScale / 100.0;
     public Task StartAsync() => _prefs.Onboarded ? Nav.Go<HomePage>() : Nav.Go<WelcomePage>();
     bool CanBack() => Nav.CanGoBack;

@@ -84,7 +84,7 @@ public sealed partial class ExplorerPage(AppContextServices app) : Page(app)
         {
             var (es, pr) = await Bg(() => (Content.IndexEntries(value.Domain.Id), User.Progress())); if (Selected != value) return;
             Entries = [.. es.Select(e => new EntryItem(e.Title, e.Status switch { CoverageStatus.Covered => "Covered", CoverageStatus.Partial => "Partly covered", _ => "Not covered yet" }, [.. e.Topics.Select(Content.Summary).OfType<TopicSummary>().Select(t => TopicRow(t, pr.GetValueOrDefault(t.Id)))]))];
-            Summary = $"{es.Count} entries: {es.Count(e => e.Status == CoverageStatus.Covered)} covered, {es.Count(e => e.Status == CoverageStatus.Partial)} partly covered, {es.Count(e => e.Status == CoverageStatus.Pending)} not covered yet";
+            Summary = $"{es.Count} entries: {es.Count(e => e.Status == CoverageStatus.Covered)} covered, {es.Count(e => e.Status == CoverageStatus.Partial)} partly covered{(es.Count(e => e.Status == CoverageStatus.Pending) is > 0 and var n ? $", {n} not covered yet" : "")}";
         }
         catch (Exception e) { Fail(e); }
     }
@@ -108,7 +108,7 @@ public sealed partial class LessonPage(AppContextServices app) : Page(app)
         Rules = [.. t.Rules.Select(r => new RuleView(r.Title, r.Status.ToString(), Help(r.Status), r, [.. r.Examples.Select(e => new ExampleView(e.Kind.ToString(), e.Text, e.Note))], [.. r.Mistakes.Select(m => new MistakeView(m.Wrong, m.Right, m.Why, m.IsStyle))]))];
         Row Link(string id) => TopicRow(Content.Summary(id)!, pr.GetValueOrDefault(id)); Fill(Before, t.Prerequisites.Select(Link)); Fill(Related, t.Related.Select(Link));
         SourceText = $"Review status: {t.Verification} (written for GrammarMaster and checked by automated tests; not reviewed by an independent linguist). Sources: {string.Join("; ", src.Where(s => t.Sources.Contains(s.Id)).Select(s => $"{s.Title} ({s.License})"))}.";
-        QuizText = t.Questions.Count == 0 ? "" : $"{t.Questions.Count} stored questions{(Engine.QuestionGenerator.Topics.Contains(t.Id) ? ", plus generated ones" : "")}. Every answer comes with an explanation.";
+        QuizText = t.Questions.Count == 0 ? "" : $"{t.Questions.Count} stored question{(t.Questions.Count == 1 ? "" : "s")}{(Engine.QuestionGenerator.Topics.Contains(t.Id) ? ", plus generated ones" : "")}. Every answer comes with an explanation.";
     }
     static string Help(RuleStatus s) => s switch { RuleStatus.Strict => "A rule of standard English", RuleStatus.Convention => "A convention that most edited writing follows", RuleStatus.Style => "A matter of style, not correctness", RuleStatus.Register => "Depends on how formal the situation is", RuleStatus.Regional => "Differs between varieties of English", _ => "Grammarians and style guides disagree" };
     [RelayCommand] void ToggleBookmark() => IsBookmarked = User.ToggleBookmark(TopicId);
