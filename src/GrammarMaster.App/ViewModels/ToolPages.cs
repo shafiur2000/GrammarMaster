@@ -1,0 +1,104 @@
+using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
+using GrammarMaster.App.Services;
+using GrammarMaster.Core;
+using GrammarMaster.Data;
+using GrammarMaster.Engine;
+namespace GrammarMaster.App.ViewModels;
+
+public sealed partial class AnalyzerPage(AppContextServices app, SentenceAnalyzer analyzer) : Page(app)
+{
+    public override string Title => "Sentence analyzer"; [ObservableProperty] private string _input = "The book that you lent me was written by a friend of mine."; [ObservableProperty] private IReadOnlyList<SentenceAnalysis> _results = []; [ObservableProperty] private bool _modelEnabled; [ObservableProperty] private string _modelStatus = ""; [ObservableProperty] private IReadOnlyList<string> _models = []; [ObservableProperty] private string? _model; [ObservableProperty] private string _modelAnswer = ""; [ObservableProperty] private bool _modelReady; public int MaxLength => SentenceAnalyzer.MaxCharacters; CancellationTokenSource? _cts;
+    protected override async Task OnLoad() { ModelEnabled = App.Prefs.LocalModel; if (ModelEnabled) { try { using var m = new LocalModel(App.Prefs.LocalModelAddress); var s = await m.CheckAsync(); ModelStatus = s.Message; Models = s.Models; Model ??= s.Models.FirstOrDefault(); ModelReady = s.Available; } catch (ArgumentException e) { ModelStatus = e.Message; ModelReady = false; } } }
+    [RelayCommand] async Task Analyze() { Message = null; ModelAnswer = ""; var t = Input; if (string.IsNullOrWhiteSpace(t)) { Results = []; Message = "Type a sentence first."; return; } try { IsBusy = true; Results = await Bg(() => analyzer.Analyze(t)); if (Results.Count == 0) Message = "No English words were found."; } catch (Exception e) { Fail(e); } finally { IsBusy = false; } }
+    [RelayCommand] async Task AskModel() { if (Model is null || string.IsNullOrWhiteSpace(Input)) return; _cts?.Cancel(); var ct = (_cts = new()).Token; ModelAnswer = "The local model is working. This can take a while."; try { using var m = new LocalModel(App.Prefs.LocalModelAddress); var a = await m.ExplainAsync(Model, Input, ct); ModelAnswer = a.Trim() == "" ? "The model returned an empty answer." : a; } catch (OperationCanceledException) { ModelAnswer = ""; } catch (Exception e) when (e is System.Net.Http.HttpRequestException or System.Text.Json.JsonException or KeyNotFoundException) { ModelAnswer = "The local model did not answer. Check that Ollama is still running."; } }
+    public override void Leaving() => _cts?.Cancel();
+}
+
+public sealed record IssueView(string Kind, string Original, string Suggestion, string Message, Row? Lesson) { public string AccessibleName => $"{Kind}: {Original}. {Message}"; }
+public sealed partial class CorrectionPage(AppContextServices app, Corrector corrector) : Page(app)
+{
+    public override string Title => "Sentence correction"; [ObservableProperty] private string _input = ""; [ObservableProperty] private string _corrected = ""; [ObservableProperty] private bool _hasResult; [ObservableProperty] private string _summary = ""; [ObservableProperty] private IReadOnlyList<IssueView> _issues = []; public int MaxLength => Corrector.MaxCharacters;
+    [RelayCommand] void Example() => Input = "She don't know nothing about it. I have seen him yesterday, he was very tired. Many informations is wrong.";
+    [RelayCommand]
+    async Task Check()
+    {
+        Message = null; var t = Input; if (string.IsNullOrWhiteSpace(t)) { HasResult = false; Message = "Type or paste some text first."; return; }
+        try
+        {
+            IsBusy = true; var r = await Bg(() => corrector.Check(t)); Corrected = r.Corrected;
+            Issues = [.. r.Issues.Select(i => new IssueView(i.Kind switch { IssueKind.Error => "Error", IssueKind.Possible => "Possible error", _ => "Style" }, i.Length == 0 || string.IsNullOrWhiteSpace(t.Substring(i.Start, i.Length)) ? "(spacing or missing mark)" : t.Substring(i.Start, i.Length), i.Replacement is null ? "" : i.Replacement.Trim() == "" ? "(remove)" : i.Replacement.Trim(), i.Message, Content.Summary(i.TopicId) is { } s ? TopicRow(s) : null))];
+            int e = r.Issues.Count(i => i.Kind == IssueKind.Error), p = r.Issues.Count(i => i.Kind == IssueKind.Possible), st = r.Issues.Count(i => i.Kind == IssueKind.Style);
+            Summary = e + p + st == 0 ? "No problems found by the built-in rules. This does not prove that the text is free of errors." : $"{e} error{(e == 1 ? "" : "s")}, {p} possible, {st} style suggestion{(st == 1 ? "" : "s")}. Only errors are changed in the corrected version."; HasResult = true;
+        }
+        catch (Exception e) { Fail(e); }
+        finally { IsBusy = false; }
+    }
+    [RelayCommand] void Copy() { try { System.Windows.Clipboard.SetText(Corrected); Message = "Copied."; } catch (System.Runtime.InteropServices.ExternalException) { Message = "Another program is using the clipboard. Try again."; } }
+}
+
+public sealed partial class BookmarksPage(AppContextServices app) : Page(app)
+{
+    public override string Title => "Bookmarks"; public ObservableCollection<Row> Items { get; } = []; [ObservableProperty] private bool _isEmpty;
+    protected override async Task OnLoad() { var (m, p) = await Bg(() => (User.Bookmarks(), User.Progress())); Fill(Items, m.Select(Content.Summary).OfType<TopicSummary>().Select(t => TopicRow(t, p.GetValueOrDefault(t.Id)))); IsEmpty = Items.Count == 0; }
+    [RelayCommand] Task Browse() => Nav.Go<LibraryPage>();
+}
+
+public sealed partial class NotebookPage(AppContextServices app) : Page(app)
+{
+    public override string Title => "Notebook"; [ObservableProperty] private string _filter = ""; List<Note> _all = []; [ObservableProperty] private IReadOnlyList<Note> _notes = []; [ObservableProperty] private Note? _selected; [ObservableProperty] private string _noteTitle = ""; [ObservableProperty] private string _body = ""; [ObservableProperty] private bool _inRevisionList; [ObservableProperty] private Row? _lesson; long _id; string? _topic; bool _dirty, _filling;
+    protected override async Task OnLoad() { _all = await Bg(() => User.Notes()); Apply(); if (_id == 0 && !_dirty) Selected = Notes.FirstOrDefault(); }
+    void Apply() { var f = Filter.Trim(); Notes = f == "" ? _all : [.. _all.Where(n => n.Title.Contains(f, StringComparison.OrdinalIgnoreCase) || n.Body.Contains(f, StringComparison.OrdinalIgnoreCase))]; }
+    partial void OnFilterChanged(string value) => Apply(); partial void OnNoteTitleChanged(string value) => Touch(); partial void OnBodyChanged(string value) => Touch(); partial void OnInRevisionListChanged(bool value) => Touch(); void Touch() { if (!_filling) _dirty = true; }
+    partial void OnSelectedChanged(Note? value) { if (value is null || value.Id == _id) return; SaveIfDirty(); Edit(value); }
+    void Edit(Note n) { _filling = true; _id = n.Id; _topic = n.TopicId; NoteTitle = n.Title; Body = n.Body; InRevisionList = n.InRevisionList; Lesson = n.TopicId is { } t && Content.Summary(t) is { } s ? TopicRow(s) : null; _filling = false; _dirty = false; }
+    void SaveIfDirty() { if (!_dirty || NoteTitle.Trim() == "" && Body.Trim() == "") return; _id = User.SaveNote(new Note(_id, _topic, NoteTitle.Trim() == "" ? "Untitled note" : NoteTitle.Trim(), Body, InRevisionList, default)); _dirty = false; }
+    [RelayCommand] void New() { SaveIfDirty(); _all = User.Notes(); Apply(); Selected = null; Edit(new Note(0, null, "", "", false, default)); Message = "New note. It is saved when you choose Save or leave the page."; }
+    [RelayCommand] void Save() { if (NoteTitle.Trim() == "" && Body.Trim() == "") { Message = "Write a title or some text first."; return; } _dirty = true; SaveIfDirty(); _all = User.Notes(); Apply(); Selected = Notes.FirstOrDefault(n => n.Id == _id); Message = "Saved."; }
+    [RelayCommand] void Delete() { if (_id == 0) return; if (!App.Dialogs.Confirm($"Delete the note “{NoteTitle}”? This cannot be undone.", "Delete note")) return; User.DeleteNote(_id); _dirty = false; _id = 0; _all = User.Notes(); Apply(); Selected = Notes.FirstOrDefault(); if (Selected is null) Edit(new Note(0, null, "", "", false, default)); Message = "Deleted."; }
+    public override void Leaving() => SaveIfDirty();
+}
+
+public sealed record DayBar(string Label, double Height, string Text);
+public sealed partial class ProgressPage(AppContextServices app) : Page(app)
+{
+    public override string Title => "Progress"; public ObservableCollection<Stat> Stats { get; } = []; public ObservableCollection<Meter> Levels { get; } = []; public ObservableCollection<Meter> Accuracy { get; } = []; public ObservableCollection<DayBar> Days { get; } = []; public ObservableCollection<Row> Strong { get; } = []; public ObservableCollection<Row> Weak { get; } = []; public ObservableCollection<Row> Recent { get; } = []; [ObservableProperty] private bool _isEmpty;
+    protected override async Task OnLoad()
+    {
+        var (s, p, tests, topics) = await Bg(() => (User.Stats(), User.Progress(), User.Sessions(8), Content.Topics)); IsEmpty = s.Attempts == 0 && s.CompletedLessons == 0; var time = TimeSpan.FromSeconds(s.StudySeconds);
+        Fill(Stats, [new(s.CompletedLessons.ToString(), "Lessons completed"), new($"{s.Streak}", s.Streak == 1 ? "Day in a row" : "Days in a row"), new(time.TotalHours >= 1 ? $"{(int)time.TotalHours} h {time.Minutes} min" : $"{time.Minutes} min", "Study time"), new(s.Attempts == 0 ? "–" : $"{(double)s.Correct / s.Attempts:P0}", "Overall accuracy"), new(s.Sessions.ToString(), "Tests finished")]);
+        Fill(Levels, Cefr.All.Select(l => { var t = topics.Where(x => x.Level == l).ToList(); int d = t.Count(x => p.GetValueOrDefault(x.Id)?.Completed ?? false); return new Meter(Cefr.Label(l), t.Count == 0 ? 0 : 100.0 * d / t.Count, $"{d} of {t.Count}"); }));
+        Fill(Accuracy, Cefr.All.Where(s.ByLevel.ContainsKey).Select(l => { var (n, c) = s.ByLevel[l]; return new Meter(Cefr.Label(l), 100.0 * c / n, $"{(double)c / n:P0} of {n}"); }));
+        var today = DateOnly.FromDateTime(DateTime.Now); var last = Enumerable.Range(0, 14).Select(i => today.AddDays(i - 13)).Select(d => (d, m: s.SecondsByDay.GetValueOrDefault(d) / 60.0)).ToList(); double max = Math.Max(10, last.Max(x => x.m)); Fill(Days, last.Select(x => new DayBar(x.d.ToString("MMM d"), Math.Max(2, 110 * x.m / max), $"{x.d:MMMM d}: {x.m:F0} minutes")));
+        var seen = p.Values.Where(x => x.Attempts >= 3 && Content.Summary(x.TopicId) is not null).ToList(); Fill(Strong, seen.Where(x => x.Mastery >= 0.8).OrderByDescending(x => x.Mastery).Take(5).Select(x => TopicRow(Content.Summary(x.TopicId)!, x))); Fill(Weak, seen.Where(x => x.Mastery < 0.6).OrderBy(x => x.Mastery).Take(5).Select(x => TopicRow(Content.Summary(x.TopicId)!, x)));
+        Fill(Recent, tests.Select(t => new Row(t.Title, $"{t.Kind}  ·  {t.FinishedUtc.ToLocalTime():MMM d, h:mm tt}", $"{t.Percent:F0}%", "", new AsyncRelayCommand(() => Nav.Go<ResultsPage>(r => r.SessionId = t.Id)))));
+    }
+    [RelayCommand] Task Start() => Nav.Go<ExercisePage>();
+}
+
+public sealed partial class SettingsPage(AppContextServices app, ThemeService theme, ShellViewModel shell) : Page(app)
+{
+    bool _filling = true; public override string Title => "Settings"; public List<Choice> Themes { get; } = [new("System", "Use the Windows setting"), new("Light", "Light"), new("Dark", "Dark")]; public List<Choice> Levels { get; } = Choices.Levels(false, false); public int[] Scales { get; } = [80, 90, 100, 110, 125, 150, 175]; public int[] Goals { get; } = [5, 10, 15, 20, 30, 45, 60];
+    [ObservableProperty] private Choice? _theme; [ObservableProperty] private Choice? _level; [ObservableProperty] private int _textScale; [ObservableProperty] private int _goal; [ObservableProperty] private bool _localModel; [ObservableProperty] private string _modelAddress = ""; [ObservableProperty] private string _modelStatus = ""; [ObservableProperty] private string _dataFolder = ""; [ObservableProperty] private string _backupText = ""; public ObservableCollection<string> ImportIssues { get; } = [];
+    protected override async Task OnLoad() { _filling = true; Theme = Themes.First(t => t.Value == App.Prefs.Theme); Level = Levels.First(l => l.Value == App.Prefs.Level); TextScale = Scales.MinBy(s => Math.Abs(s - App.Prefs.TextScale)); Goal = Goals.MinBy(g => Math.Abs(g - App.Prefs.DailyGoal)); LocalModel = App.Prefs.LocalModel; ModelAddress = App.Prefs.LocalModelAddress; DataFolder = App.Home.Root; _filling = false; await Backups(); }
+    async Task Backups() { var b = await Bg(App.Home.Backups); BackupText = b.Count == 0 ? "No backup yet." : $"{b.Count} backup{(b.Count == 1 ? "" : "s")} kept. Latest: {System.IO.File.GetLastWriteTime(b[0]):MMMM d, yyyy h:mm tt}."; }
+    partial void OnThemeChanged(Choice? value) { if (_filling || value is null) return; App.Prefs.Theme = value.Value; theme.Apply(); } partial void OnLevelChanged(Choice? value) { if (!_filling && value is not null) App.Prefs.Level = value.Value; } partial void OnTextScaleChanged(int value) { if (_filling) return; App.Prefs.TextScale = value; shell.RefreshScale(); } partial void OnGoalChanged(int value) { if (!_filling) App.Prefs.DailyGoal = value; } partial void OnLocalModelChanged(bool value) { if (_filling) return; App.Prefs.LocalModel = value; ModelStatus = value ? "Choose Test connection to see whether Ollama is running." : ""; }
+    [RelayCommand] async Task TestModel() { try { using var m = new LocalModel(ModelAddress.Trim()); App.Prefs.LocalModelAddress = ModelAddress.Trim(); ModelStatus = "Checking..."; ModelStatus = (await m.CheckAsync()).Message; } catch (ArgumentException e) { ModelStatus = e.Message; } }
+    const string BackupFilter = "GrammarMaster backup (*.gmbackup)|*.gmbackup";
+    [RelayCommand] async Task Backup() { var f = App.Dialogs.Save("Save a backup", BackupFilter, $"GrammarMaster-{DateTime.Now:yyyy-MM-dd}.gmbackup"); if (f is null) return; try { await Task.Run(() => App.Home.BackupTo(f)); Message = $"Backup saved to {f}."; } catch (Exception e) { Fail(e); } await Backups(); }
+    [RelayCommand] async Task Restore() { var f = App.Dialogs.Open("Choose a backup", BackupFilter); if (f is null || !App.Dialogs.Confirm("Replace your current progress, notes, and settings with this backup? Your current data will be backed up first.", "Restore backup")) return; try { await Task.Run(() => App.Home.Restore(f)); theme.Apply(); shell.RefreshScale(); Nav.ClearHistory(); await LoadAsync(); Message = "Backup restored. Your earlier data was saved in the backup folder."; } catch (Exception e) { Fail(e); } }
+    [RelayCommand] async Task Import() { var f = App.Dialogs.Open("Choose a content pack", "GrammarMaster content pack (*.json)|*.json"); if (f is null) return; try { IsBusy = true; var r = await Bg(() => App.Home.ImportPack(f)); Fill(ImportIssues, r.Issues.Take(20).Select(i => i.ToString())); Message = r.Accepted ? $"Imported {r.Topics} lesson{(r.Topics == 1 ? "" : "s")} and {r.Questions} question{(r.Questions == 1 ? "" : "s")}. Your progress was not changed." : "The pack was not imported because it has errors. Nothing was changed."; } catch (Exception e) { Fail(e); } finally { IsBusy = false; } }
+    [RelayCommand] async Task ResetProgress() { if (!App.Dialogs.Confirm("Erase all test results, lesson progress, study time, and review dates? Notes, bookmarks, and settings are kept. A backup is made first.", "Reset progress")) return; try { await Task.Run(() => { App.Home.Backup("before-reset"); User.ResetProgress(); }); Message = "Progress was reset. A backup from before the reset is in the backup folder."; } catch (Exception e) { Fail(e); } await Backups(); }
+    [RelayCommand] void OpenFolder() { try { System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(App.Home.Root) { UseShellExecute = true }); } catch (System.ComponentModel.Win32Exception) { Message = $"The folder could not be opened. Its location is {App.Home.Root}."; } }
+}
+
+public sealed partial class AboutPage(AppContextServices app) : Page(app)
+{
+    public override string Title => "About and licenses"; [ObservableProperty] private string _version = ""; [ObservableProperty] private string _contentText = ""; [ObservableProperty] private string _notices = ""; [ObservableProperty] private IReadOnlyList<SourceInfo> _sources = [];
+    protected override async Task OnLoad()
+    {
+        var v = typeof(AboutPage).Assembly.GetName().Version!; Version = $"Version {v.Major}.{v.Minor}.{v.Build}"; var s = await Bg(Content.Stats); ContentText = $"{s.Topics} lessons, {s.Rules} rules, and {s.Questions} stored questions. {s.Covered} of {s.Entries} master-index entries are fully named in a lesson; the rest are treated more briefly. Content build {s.Build}."; Sources = await Bg(Content.Sources);
+        Notices = await Bg(() => { string R(string n) { var f = System.IO.Path.Combine(AppContext.BaseDirectory, n); return System.IO.File.Exists(f) ? System.IO.File.ReadAllText(f) : $"{n} is missing from this installation."; } return R("LICENSE.txt") + "\n\n" + R("THIRD-PARTY-NOTICES.md"); });
+    }
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>GrammarMaster</AssemblyName>
+    <RootNamespace>GrammarMaster.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets/GrammarMaster.ico</ApplicationIcon>
+    <Description>GrammarMaster: offline English grammar</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.*" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.*" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.*" />
+    <ProjectReference Include="../GrammarMaster.Core/GrammarMaster.Core.csproj" />
+    <ProjectReference Include="../GrammarMaster.Data/GrammarMaster.Data.csproj" />
+    <ProjectReference Include="../GrammarMaster.Engine/GrammarMaster.Engine.csproj" />
+    <Resource Include="Assets/GrammarMaster.ico" />
+    <Content Include="../../database/content.db" Link="content.db" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../THIRD-PARTY-NOTICES.md" Link="THIRD-PARTY-NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../documentation/USER-MANUAL.md" Link="USER-MANUAL.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

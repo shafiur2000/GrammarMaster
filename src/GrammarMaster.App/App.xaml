@@ -1,0 +1,5 @@
+<Application x:Class="GrammarMaster.App.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ShutdownMode="OnMainWindowClose">
+  <Application.Resources><ResourceDictionary><ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary Source="/GrammarMaster;component/Themes/Light.xaml"/><ResourceDictionary Source="/GrammarMaster;component/Themes/Controls.xaml"/><ResourceDictionary Source="/GrammarMaster;component/Views/Shared.xaml"/><ResourceDictionary Source="/GrammarMaster;component/Views/Learn.xaml"/><ResourceDictionary Source="/GrammarMaster;component/Views/Practice.xaml"/><ResourceDictionary Source="/GrammarMaster;component/Views/Tools.xaml"/><ResourceDictionary Source="/GrammarMaster;component/Views/Mine.xaml"/>
+  </ResourceDictionary.MergedDictionaries></ResourceDictionary></Application.Resources>
+</Application>

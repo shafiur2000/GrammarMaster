@@ -6,6 +6,7 @@ using GrammarMaster.Engine.Nlp;
 switch (args.FirstOrDefault())
 {
     case "check": return CheckCorrector(args[1], args.Length > 2 && args[2] != "-v" ? args[2] : null, args.Contains("-v"));
+    case "gen": foreach (var q in Enumerable.Range(0, GrammarMaster.Engine.QuestionGenerator.TemplateCount).SelectMany(t => new[] { GrammarMaster.Engine.QuestionGenerator.Create(t, 1), GrammarMaster.Engine.QuestionGenerator.Create(t, 2) })) Console.WriteLine($"[{q.Format}] {q.Prompt} {(q.Options.Count > 0 ? "{" + string.Join(" / ", q.Options) + "}" : "")} => {string.Join(" / ", q.Answers)}"); return 0;
     case "dump": foreach (var s in new NlpPipeline().Analyze(args[1])) Console.WriteLine(string.Join(" ", s.Words.Select(w => $"{w.Text}/{w.Tag}:{w.TagMargin:F1}/{w.Label}->{w.Head}:{w.ArcMargin:F1}"))); return 0;
     case "train": NlpTrainer.Train(args[1], args[2]); return 0;
     case "eval": Console.WriteLine(NlpTrainer.Evaluate(args[1], args[2])); return 0;

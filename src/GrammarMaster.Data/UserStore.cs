@@ -67,6 +67,7 @@ public sealed class UserStore(Database db, TimeProvider clock)
         tx.Commit();
     }
     public List<SessionSummary> Sessions(int limit = 50, int offset = 0) { using var c = db.Open(); return c.Query("SELECT Id,Title,Kind,FinishedUtc,QuestionCount,Score,MaxScore,DurationSeconds FROM TestSessions ORDER BY Id DESC LIMIT $n OFFSET $o", r => new SessionSummary(r.GetInt64(0), r.GetString(1), r.GetString(2), r.Utc(3), r.GetInt32(4), r.GetDouble(5), r.GetDouble(6), r.GetInt32(7)), ("$n", limit), ("$o", offset)); }
+    public SessionSummary? Session(long id) { using var c = db.Open(); return c.Query("SELECT Id,Title,Kind,FinishedUtc,QuestionCount,Score,MaxScore,DurationSeconds FROM TestSessions WHERE Id=$i", r => new SessionSummary(r.GetInt64(0), r.GetString(1), r.GetString(2), r.Utc(3), r.GetInt32(4), r.GetDouble(5), r.GetDouble(6), r.GetInt32(7)), ("$i", id)).FirstOrDefault(); }
     const string AttemptCols = "SELECT QuestionId,TopicId,Level,Correct,Response,Question,AnsweredUtc FROM UserAttempts";
     static AttemptRecord Attempt(Microsoft.Data.Sqlite.SqliteDataReader r) => new(r.GetString(0), r.GetString(1), r.GetString(2), r.GetInt32(3) == 1, r.Str(4), JsonSerializer.Deserialize<Question>(r.GetString(5), PackJson.Options)!, r.Utc(6));
     public List<AttemptRecord> Attempts(long sessionId) { using var c = db.Open(); return c.Query(AttemptCols + " WHERE SessionId=$s ORDER BY Id", Attempt, ("$s", sessionId)); }

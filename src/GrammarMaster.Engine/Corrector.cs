@@ -68,7 +68,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
         {
             int a = w[from].Token.Start, b = w[to].Token.End; if (rep is not null && rep.Length > 0) rep = Morphology.MatchCase(w[from].Text, rep) is var r && L(from) == "i" && !rep.StartsWith("I ") && from != 0 ? rep : r;
             if (rep == "") { if (b < src.Length && src[b] == ' ') b++; else if (a > 0 && src[a - 1] == ' ') a--; }
-            outp.Add(new(code, k, a, b - a, rep, msg, topic));
+            if (rep is not null && rep == src[a..b]) return; outp.Add(new(code, k, a, b - a, rep, msg, topic));
         }
         void Err(string code, int f, int t, string? rep, string msg, string topic) => Add(code, IssueKind.Error, f, t, rep, msg, topic);
         string Between(int a, int b) => a > b ? "" : src[w[a].Token.Start..w[b].Token.End];
@@ -88,7 +88,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             string whole = i + 1 < N && L(i + 1) == "'s" ? x + "'s" : x; if (NonForms.TryGetValue(whole, out var nf) && nf != whole) Err("form", i, whole == x ? i : i + 1, nf, $"“{whole}” is not a standard form. Use “{nf}.”", whole.EndsWith("'s") ? "pron-possessive" : whole.Contains("sel") ? "pron-reflexive" : whole.EndsWith("ed") ? "verbs-irregular" : "comp-basic");
             if (w[i].Text == "i" && (i == 0 || !Punct(i + 1) || L(i + 1).StartsWith('\''))) Err("capital-i", i, i, "I", "Always capitalize the pronoun “I.”", "caps-typography");
             else if (i > 0 && w[i].Text == x && Proper.TryGetValue(x, out var pr) && !(x is "august")) Err("capital", i, i, pr, "Days, months, languages, and nationalities begin with a capital letter.", "caps-typography");
-            if (i + 1 < N && x == L(i + 1) && x is "the" or "a" or "an" or "to" or "of" or "and" or "is" or "are" or "was" or "it" or "with" or "for" or "at" or "we" or "they" or "he" or "she" or "my" or "your" or "in") Err("repeat", i, i + 1, w[i].Text, "This word is repeated.", "errors-common");
+            if (i + 1 < N && x == L(i + 1) && (i == 0 || w[i].Text == w[i + 1].Text) && x is "the" or "a" or "an" or "to" or "of" or "and" or "is" or "are" or "was" or "it" or "with" or "for" or "at" or "we" or "they" or "he" or "she" or "my" or "your" or "in") Err("repeat", i, i + 1, w[i].Text, "This word is repeated.", "errors-common");
             // could of
             if (T(i) == "MD" && L(i + 1) == "of") Err("could-of", i + 1, i + 1, "have", "Write “have,” not “of,” after a modal verb. The contraction ’ve sounds like “of.”", "modal-perfect");
             // its / it's
@@ -118,7 +118,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             int h = i + 1; while (T(h) is "JJ" or "RB" && h < N) h++; // head noun after optional adjectives
             if (x is "a" or "an" && T(i) == "DT" && h < N && ZeroNext(h) && h - i <= 3)
             {
-                if (Uncountable.Contains(L(h)) && L(h + 1) != "of" && L(h) is not ("weather" or "research" or "music" or "bread" or "rice" or "news")) Err("a-uncountable", i, i, "some", $"“{w[h].Text}” is uncountable, so it cannot follow a or an. Use “some” or “a piece of.”", "nouns-countable");
+                if (w.Skip(i).Take(h - i).Any(q => q.Lower is "few" or "many" or "little")) return; if (Uncountable.Contains(L(h)) && L(h + 1) != "of" && L(h) is not ("weather" or "research" or "music" or "bread" or "rice" or "news")) Err("a-uncountable", i, i, "some", $"“{w[h].Text}” is uncountable, so it cannot follow a or an. Use “some” or “a piece of.”", "nouns-countable");
                 else if (T(h) == "NNS" && Sure(h, 3) && L(h - 1) is not ("few" or "little" or "many" or "great" or "good" or "hundred" or "couple") && Morphology.Singular(L(h)) != L(h) && Morphology.Count(L(h), "NN") <= Morphology.Count(L(h), "NNS") * 2) Err("a-plural", h, h, Morphology.Singular(L(h)), "Use a singular noun after a or an.", "art-indefinite");
             }
             if (x == "many" && Uncountable.Contains(y) && ZeroNext(i + 1)) Err("much", i, i, "much", $"“{y}” is uncountable. Use “much.”", "quantifiers");
@@ -133,7 +133,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             if (T(i) == "CD" && !x.Contains('/') && L(i + 1) != "/" && x is not ("one" or "1") && !x.Contains('.') && !x.Contains(':') && T(i - 1) is not ("CD" or "NNP" or "NN" or "SYM" or "$") && !Punct(i + 1))
             {
                 int k = i + 1; while (T(k) == "JJ") k++;
-                if (T(k) == "NN" && ZeroNext(k) && Sure(k, 3) && Morphology.IsNounBase(L(k)) && !Collective.Contains(L(k)) && !Uncountable.Contains(L(k)) && L(k) is not ("million" or "billion" or "hundred" or "thousand" or "am" or "pm" or "a.m." or "p.m." or "year-old" or "tomorrow" or "today" or "tonight" or "yesterday" or "percent" or "sharp") && !(x.Length == 4 && char.IsDigit(x[0]))) Err("number-plural", k, k, Morphology.Plural(L(k)), "Use a plural noun after a number greater than one.", "nouns-plurals");
+                if (T(k) == "NN" && ZeroNext(k) && L(k + 1) is not ("+" or "/") && w[k].Text == L(k) && Sure(k, 3) && Morphology.IsNounBase(L(k)) && !Collective.Contains(L(k)) && !Uncountable.Contains(L(k)) && L(k) is not ("million" or "billion" or "hundred" or "thousand" or "am" or "pm" or "a.m." or "p.m." or "year-old" or "tomorrow" or "today" or "tonight" or "yesterday" or "percent" or "sharp") && !(x.Length == 4 && char.IsDigit(x[0]))) Err("number-plural", k, k, Morphology.Plural(L(k)), "Use a plural noun after a number greater than one.", "nouns-plurals");
             }
             if (x is "several" or "many" or "both" && T(i + 1) == "NN" && !Punct(i + 2) | x != "both" && Morphology.Count(y, "NN") > 0 && L(i + 2) is not ("and" or "&") && ZeroNext(i + 1) && Sure(i + 1, 4) && !Uncountable.Contains(y) && !Collective.Contains(y) && y is not ("a" or "way")) Err("many-plural", i + 1, i + 1, Morphology.Plural(y), $"Use a plural noun after “{x}.”", "quantifiers");
             if (People.Contains(x) && y == "which" && T(i + 2) is "VBZ" or "VBP" or "VBD" or "MD" or "PRP") Err("who", i + 1, i + 1, "who", "Use “who” for people.", "pron-relative");
@@ -158,7 +158,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             var kids = s.Children(p).Where(c => c.Label is "aux" or "aux:pass" or "cop").OrderBy(c => c.Index).ToList();
             var v = kids.FirstOrDefault() ?? w[p]; if (v.Label.StartsWith("aux") == false && v.Label != "cop" && v.Index != p) return;
             bool bare = v.Tag == "VB" && v.Index == p && kids.Count == 0; if (!(v.Tag is "VBZ" or "VBP" || L(v.Index) is "was" or "were" || bare)) return;
-            if (Math.Abs(v.Index - subj.Index) > 14) return; for (int q = Math.Min(v.Index, subj.Index); q < Math.Max(v.Index, subj.Index); q++) if (w[q].Text is ";" or ":" || w[q].Text == "," && subj.Index > v.Index) return; string f = L(v.Index), lem = Lem(f); if (v.Tag == "MD" || L(v.Index) == "'d" || f == "'s" && lem != "be") return;
+            if (Math.Abs(v.Index - subj.Index) > 14 || v.Text.Length > 1 && v.Text.All(char.IsUpper)) return; for (int q = Math.Min(v.Index, subj.Index); q < Math.Max(v.Index, subj.Index); q++) if (w[q].Text is ";" or ":" || w[q].Text == "," && subj.Index > v.Index) return; string f = L(v.Index), lem = Lem(f); if (v.Tag == "MD" || L(v.Index) == "'d" || f == "'s" && lem != "be") return;
             if (subj.Index > v.Index && (!(v.Label.StartsWith("aux") || v.Label == "cop") || v.Index > 2 && w[^1].Text != "?")) return; if (subj.Tag == "PRP" && Math.Abs(v.Index - subj.Index) > 4) return;
             int? num = Number(subj); if (num is null) return; // 1 = third singular, 2 = plural/you, 0 = I
             // subjunctive and irrealis contexts
@@ -294,7 +294,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
 
         void VerbGroups(int i)
         {
-            string x = L(i); int k = i + 1; if (T(i) == "MD" && x is not ("ought" or "used"))
+            string x = L(i); int k = i + 1; if (T(i) == "MD" && x is not ("ought" or "used") && !(x == "will" && T(i - 1) is "JJ" or "DT" or "PRP$"))
             {
                 while (Not(k) || T(k) == "RB" || L(k) is "also") k++; bool inv = false; if (k == i + 1 && T(k) == "PRP" && SubjPron.Contains(L(k)) && i < 3) { k++; inv = true; while (Not(k)) k++; }
                 if (L(k) == "to" && T(k) == "TO" && k == i + 1 + (k - i - 1) && T(k + 1) == "VB" && x is "can" or "could" or "must" or "should" or "may" or "might" or "will" or "would" && L(k) == "to" && T(k + 1) == "VB") Err("modal-to", k, k, "", $"Do not use “to” after the modal verb “{x}.”", "modal-basics");
@@ -365,7 +365,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             }
             if (i == 0 && x == "if" && T(1) is "PRP" && L(2) is "will" or "'ll" && i == 0 && T(3) == "VB") { bool sg = L(1) is "he" or "she" or "it"; Err("if-will", 2, 3, (L(2) == "'ll" ? " " : "") + (L(3) == "be" ? L(1) == "i" ? "am" : sg ? "is" : "are" : sg ? Morphology.ThirdPerson(L(3)) : L(3)), "In a condition about the future, use the present tense after “if.”", "cond-real"); }
             if (x == "if" && T(i + 1) == "PRP" && L(i + 2) is "would" && L(i + 3) == "have" && T(i + 4) is "VBN" or "VBD" && L(i - 1) is not ("know" or "wonder" or "wondered" or "asked" or "ask")) Err("if-would-have", i + 2, i + 3, "had", "For an unreal past condition, use “had” + past participle after “if.”", "cond-unreal");
-            else if (i == 0 && x == "if" && T(1) == "PRP" && L(2) == "would" && T(3) == "VB" && L(3) is not ("like" or "have" or "be")) Err("if-would", 2, 3, Morphology.Past(L(3)), "Use the past simple, not “would,” after “if” in an unreal condition.", "cond-unreal"); else if (i == 0 && T(1) == "PRP" && L(2) == "would" && L(3) == "be") Err("if-would", 2, 3, "were", "Use “were,” not “would be,” after “if” in an unreal condition.", "cond-unreal");
+            else if (i == 0 && x == "if" && T(1) == "PRP" && L(2) == "would" && T(3) == "VB" && L(3) is not ("like" or "have" or "be")) Err("if-would", 2, 3, Morphology.Past(L(3)), "Use the past simple, not “would,” after “if” in an unreal condition.", "cond-unreal"); else if (i == 0 && T(1) == "PRP" && L(2) == "would" && L(3) == "be" && L(4) != "so") Err("if-would", 2, 3, "were", "Use “were,” not “would be,” after “if” in an unreal condition.", "cond-unreal");
             if ((x is "until" or "when" && i == 0 || x == "soon" && L(k) == "as" || x is "until" or "after" or "before") && i + 3 < N) { int p = x == "soon" ? k + 1 : k; if (T(p) == "PRP" && L(p + 1) is "will" or "'ll" && T(p) == "PRP" && T(p + 2) == "VB" && !w.Any(z => z.Text == "?")) { bool sg = L(p) is "he" or "she" or "it"; Err("time-will", p + 1, p + 2, (L(p + 1) == "'ll" ? " " : "") + (L(p + 2) == "be" ? L(p) == "i" ? "am" : sg ? "is" : "are" : sg ? Morphology.ThirdPerson(L(p + 2)) : L(p + 2)), "Use the present tense, not “will,” in a time clause about the future.", "clauses-adverbial"); } }
             if (V(i) && !Linking.Contains(b) && T(k) == "JJ" && (Punct(k + 1) || L(k + 1) is "and" or "in" or "on" or "at" or "with") && Sure(k, 2) && Adverb(L(k)) is { } adv && !w[i].Label.StartsWith("aux")) Err("adverb", k, k, adv, $"Use the adverb “{adv}” to describe an action.", "adv-basics");
             if (V(i) && b is "do" or "play" or "work" or "sing" or "speak" or "drive" or "dance" or "write" or "swim" or "cook" && L(k) is "good" && (Punct(k + 1) || L(k + 1) is "in" or "on" or "at" or "today" or "yesterday")) Err("well", k, k, "well", "“Good” is an adjective. Use “well” to describe an action.", "adv-basics");
@@ -438,7 +438,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
                 if (first.Take(3).Any(z => z.Lower is "if" or "unless" or "when" or "because")) continue;
                 int s1 = first.FindIndex(z => z.Tag is "PRP" or "NN" or "NNS" or "NNP" or "DT" or "EX"); int f1 = first.FindIndex(z => Fin(z.Index)); if (s1 < 0 || f1 <= s1 || s1 > 3) continue; if (T(st) == "VBG" || T(st) == "VBN" || T(st) == "IN" && !first.Any(z => z.Index > st + 1 && T(z.Index) == "PRP" && Fin(z.Index + 1)) || T(st) == "TO") continue;
                 if (first.Take(f1).Any(z => z.Lower is "who" or "which" or "that" or "when" or "whether" or "where") && !first.Skip(f1 + 1).Any(z => Fin(z.Index))) continue; if (src[..w[c].Token.Start].Count(ch => ch is '"' or '“') % 2 == 1) continue;
-                bool series = w.Skip(c + 1).Any(z => z.Text == "," && SubjPron.Contains(L(z.Index + 1)) && Fin(z.Index + 2)) || w.Skip(c + 1).Any(z => z.Text == ",") && w.Skip(c + 1).Any(z => z.Lower == "and"); if (L(st) is "whatever") continue;
+                bool series = w.Skip(c + 1).Any(z => z.Text == "," && SubjPron.Contains(L(z.Index + 1))) || w.Skip(c + 1).Any(z => z.Text == ",") && w.Skip(c + 1).Any(z => z.Lower == "and"); if (L(st) is "whatever") continue;
                 if (adv && L(c + 1) == "then") { if (first.Any(z => z.Lower == "if")) continue; }
                 Add("comma-splice", series ? IssueKind.Possible : IssueKind.Error, c, c, ";", "A comma alone cannot join two complete sentences. Use a semicolon, a period, or a comma with a conjunction such as “and.”", "errors-boundaries"); break;
             }

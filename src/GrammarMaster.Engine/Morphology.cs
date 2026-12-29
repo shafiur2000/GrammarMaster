@@ -50,7 +50,7 @@ public static class Morphology
     public static string VerbLemma(string f)
     {
         if (IrrForms.Value.TryGetValue(f, out var b)) return b; if (Irregular.ContainsKey(f)) return f;
-        if (Regex.Match(f, "^(.{3,})(ies|ied)$") is { Success: true } y && IsVerbBase(y.Groups[1].Value + "y")) return y.Groups[1].Value + "y";
+        if (Regex.Match(f, "^(.{2,})(ies|ied)$") is { Success: true } y && IsVerbBase(y.Groups[1].Value + "y")) return y.Groups[1].Value + "y";
         foreach (var (suffix, adds) in new (string, string[])[] { ("ing", ["", "e"]), ("ed", ["", "e"]), ("es", ["", "e"]), ("s", [""]) })
         {
             if (!f.EndsWith(suffix) || f.Length - suffix.Length < 2 || f.EndsWith("ss")) continue; var stem = f[..^suffix.Length];
@@ -60,7 +60,7 @@ public static class Morphology
         if (IsVerbBase(f)) return f;
         if (f.EndsWith("ing") && f.Length > 5) { var s = f[..^3]; return s[^1] == s[^2] && s[^1] is not ('l' or 's') ? s[..^1] : s; }
         if (f.EndsWith("ed") && f.Length > 4) { var s = f[..^2]; return s[^1] == s[^2] && s[^1] is not ('l' or 's') ? s[..^1] : s; }
-        return f;
+        return f.Length > 3 && f.EndsWith('s') && !f.EndsWith("ss") ? f[..^1] : f;
     }
     static bool Inflects(string b, string f, string s) => s switch { "ing" => Ing(b) == f || b + "ing" == f || b.EndsWith('l') || b.EndsWith('p'), "ed" => AddEd(b) == f || b.EndsWith('l') || b.EndsWith('p'), _ => ThirdPerson(b) == f };
     public static string Singular(string n)
@@ -78,7 +78,7 @@ public static class Morphology
         if (f is "fastly") return "fast"; if (f == "differents") return "different";
         foreach (var (suffix, make) in new (string, Func<string, string>)[] { ("ing", Ing), ("ed", Past), ("s", ThirdPerson) })
         {
-            if (!f.EndsWith(suffix)) continue; var stem = f[..^suffix.Length]; if (stem.Length < 3) continue; var tries = new List<string> { stem, stem + "e" }; if (stem[^1] == stem[^2]) { tries.Add(stem[..^1]); tries.Add(stem[..^1] + "e"); }
+            if (!f.EndsWith(suffix)) continue; var stem = f[..^suffix.Length]; if (stem.Length < 3) continue; var tries = new List<string> { stem, stem + "e" }; if (stem.EndsWith("rr")) return null; if (stem[^1] == stem[^2]) { tries.Add(stem[..^1]); tries.Add(stem[..^1] + "e"); }
             if (suffix == "s" && !Regex.IsMatch(stem, "([^aeiou]y|s|x|z|ch|sh)$")) continue;
             if (suffix == "s" && NounBases.Value.Contains(stem) && Count(stem, "NN") > 0) return Plural(stem);
             foreach (var b in tries) if (Count(b, "VB") > 1 && VerbBases.Value.Contains(b) && make(b) is var g && g != f) { if (b.EndsWith('l') || b.EndsWith('p') && b.Length > 4 || make == Past && Irregular.TryGetValue(b, out var v) && v.Past.Contains(f)) return null; return g; }

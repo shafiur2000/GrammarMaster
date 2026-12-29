@@ -1,0 +1,140 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:v="clr-namespace:GrammarMaster.App.ViewModels" xmlns:c="clr-namespace:GrammarMaster.Core;assembly=GrammarMaster.Core">
+  <DataTemplate DataType="{x:Type v:WelcomePage}">
+    <ScrollViewer Style="{StaticResource Page}"><StackPanel MaxWidth="620" Margin="0,30,0,0">
+      <TextBlock Text="{Binding Title}" Style="{StaticResource H1}" FontSize="34"/>
+      <TextBlock Style="{StaticResource Body}" Margin="0,12,0,26">Learn English grammar from first sentences to advanced syntax. Everything stays on this computer. You don’t need an account or an internet connection.</TextBlock>
+      <Border Style="{StaticResource Card}"><StackPanel>
+        <TextBlock Style="{StaticResource H2}">Where would you like to start?</TextBlock>
+        <TextBlock Style="{StaticResource Field}">My level</TextBlock><ComboBox ItemsSource="{Binding Levels}" SelectedItem="{Binding Level}" AutomationProperties.Name="My level" AutomationProperties.AutomationId="WelcomeLevel"/>
+        <TextBlock Style="{StaticResource Field}" Margin="0,16,0,5">Daily goal, in minutes</TextBlock><ComboBox ItemsSource="{Binding Goals}" SelectedItem="{Binding Goal}" AutomationProperties.Name="Daily goal in minutes"/>
+        <WrapPanel Margin="0,22,0,0"><Button Style="{StaticResource Primary}" Command="{Binding BeginCommand}" Content="_Start learning" Margin="0,0,12,8"/><Button Command="{Binding PlacementCommand}" Content="Take the _placement test" Margin="0,0,0,8"/></WrapPanel>
+        <TextBlock Style="{StaticResource Muted}" Margin="0,6,0,0">Not sure of your level? The placement test has 24 questions and suggests one.</TextBlock>
+      </StackPanel></Border>
+      <Border Style="{StaticResource MessageBar}" Visibility="{Binding Message, Converter={StaticResource Has}}"><TextBlock Text="{Binding Message}"/></Border>
+    </StackPanel></ScrollViewer>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:HomePage}">
+    <ScrollViewer Style="{StaticResource Page}"><StackPanel MaxWidth="1040">
+      <ContentControl Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="20"/><ColumnDefinition Width="2*"/></Grid.ColumnDefinitions>
+        <StackPanel>
+          <Border Style="{StaticResource Card}"><StackPanel>
+            <TextBlock Style="{StaticResource H2}">Today</TextBlock>
+            <TextBlock Text="{Binding GoalText}" Style="{StaticResource Body}"/><ProgressBar Value="{Binding GoalValue}" Margin="0,8,0,18" AutomationProperties.Name="{Binding GoalText}"/>
+            <TextBlock Text="{Binding DueText}" Style="{StaticResource Body}"/>
+            <WrapPanel Margin="0,12,0,0"><Button Style="{StaticResource Primary}" Content="Start _review" Command="{Binding ReviewCommand}" Margin="0,0,12,0" Visibility="{Binding HasDue, Converter={StaticResource Show}}"/><Button Content="_Quick practice" Command="{Binding QuickQuizCommand}"/></WrapPanel>
+          </StackPanel></Border>
+          <Border Style="{StaticResource Card}" Visibility="{Binding Continue, Converter={StaticResource Has}}"><StackPanel><TextBlock Style="{StaticResource H2}">Continue where you left off</TextBlock><ContentControl Content="{Binding Continue}" Focusable="False" Margin="-10,0"/></StackPanel></Border>
+          <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}" Margin="0,0,0,2">Recommended lessons</TextBlock><TextBlock Text="{Binding Level}" Style="{StaticResource Muted}" Margin="0,0,0,8"/><ItemsControl ItemsSource="{Binding Next}" Margin="-10,0" Focusable="False"/></StackPanel></Border>
+        </StackPanel>
+        <StackPanel Grid.Column="2">
+          <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}">Your progress</TextBlock><ItemsControl ItemsSource="{Binding Stats}" ItemsPanel="{StaticResource Wrap}" Focusable="False"/></StackPanel></Border>
+          <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}">Learning paths</TextBlock><ItemsControl ItemsSource="{Binding Paths}" Margin="-10,0" Focusable="False"/></StackPanel></Border>
+        </StackPanel>
+      </Grid></StackPanel></ScrollViewer>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:LevelsPage}">
+    <ScrollViewer Style="{StaticResource Page}"><StackPanel MaxWidth="860">
+      <ContentControl Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <ItemsControl ItemsSource="{Binding Levels}" Focusable="False"><ItemsControl.ItemTemplate><DataTemplate>
+        <Button Command="{Binding Open}" Margin="0,0,0,10" Padding="20,16" HorizontalContentAlignment="Stretch" BorderBrush="{DynamicResource Line}" AutomationProperties.Name="{Binding AccessibleName}">
+          <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="130"/><ColumnDefinition/><ColumnDefinition Width="200"/></Grid.ColumnDefinitions>
+            <StackPanel VerticalAlignment="Center"><TextBlock Text="{Binding Label}" FontFamily="{StaticResource HeadFont}" FontSize="22" FontWeight="SemiBold"/><TextBlock Text="Your level" Foreground="{DynamicResource Accent}" FontSize="13" FontWeight="SemiBold" Visibility="{Binding IsMine, Converter={StaticResource Show}}"/></StackPanel>
+            <TextBlock Grid.Column="1" Text="{Binding Description}" FontSize="15" VerticalAlignment="Center" Margin="8,0,20,0"/>
+            <StackPanel Grid.Column="2" VerticalAlignment="Center"><TextBlock Text="{Binding Progress}" Style="{StaticResource Muted}" Margin="0,0,0,6"/><ProgressBar Value="{Binding Value, Mode=OneWay}"/></StackPanel></Grid></Button>
+      </DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+      <Button Content="Take the _placement test" Command="{Binding PlacementCommand}" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+    </StackPanel></ScrollViewer>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:LibraryPage}">
+    <Grid Margin="32,26,18,16"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+      <ContentControl Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <Grid Grid.Row="1" Margin="0,0,14,14"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="210"/><ColumnDefinition Width="170"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <TextBox Text="{Binding Filter, UpdateSourceTrigger=PropertyChanged}" Tag="Filter by title or category" AutomationProperties.Name="Filter lessons"/>
+        <ComboBox Grid.Column="1" ItemsSource="{Binding Levels}" SelectedItem="{Binding Level}" Margin="10,0,0,0" AutomationProperties.Name="Level"/><ComboBox Grid.Column="2" ItemsSource="{Binding States}" SelectedItem="{Binding State}" Margin="10,0,0,0" AutomationProperties.Name="Progress"/>
+        <TextBlock Grid.Column="3" Text="{Binding Count}" Style="{StaticResource Muted}" VerticalAlignment="Center" Margin="16,0,0,0" MinWidth="70" AutomationProperties.LiveSetting="Polite"/></Grid>
+      <ListBox Grid.Row="2" ItemsSource="{Binding Rows}" ItemContainerStyle="{StaticResource RowHost}" Focusable="False" AutomationProperties.Name="Lessons" AutomationProperties.AutomationId="LessonList"/>
+    </Grid>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:ExplorerPage}">
+    <Grid Margin="32,26,18,16"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions><Grid.ColumnDefinitions><ColumnDefinition Width="2*" MaxWidth="380"/><ColumnDefinition Width="24"/><ColumnDefinition Width="3*"/></Grid.ColumnDefinitions>
+      <DockPanel Grid.ColumnSpan="3"><CheckBox DockPanel.Dock="Right" Content="Linguistics _laboratory only" IsChecked="{Binding Laboratory}" VerticalAlignment="Top" Margin="0,10,14,0"/><ContentControl Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/></DockPanel>
+      <ListBox Grid.Row="1" ItemsSource="{Binding Sections}" SelectedItem="{Binding Selected}" AutomationProperties.Name="Index sections" AutomationProperties.AutomationId="SectionList"><ListBox.ItemTemplate><DataTemplate><StackPanel><TextBlock Text="{Binding Label}" FontWeight="SemiBold"/><TextBlock Text="{Binding Part}" Style="{StaticResource Muted}"/></StackPanel></DataTemplate></ListBox.ItemTemplate></ListBox>
+      <DockPanel Grid.Row="1" Grid.Column="2"><TextBlock DockPanel.Dock="Top" Text="{Binding Selected.Label}" Style="{StaticResource H2}" Margin="0,0,0,2"/><TextBlock DockPanel.Dock="Top" Text="{Binding Summary}" Style="{StaticResource Muted}" Margin="0,0,14,12"/>
+        <ListBox ItemsSource="{Binding Entries}" AutomationProperties.Name="Index entries"><ListBox.ItemContainerStyle><Style TargetType="ListBoxItem"><Setter Property="Focusable" Value="False"/><Setter Property="AutomationProperties.Name" Value="{Binding Title}"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem"><ContentPresenter/></ControlTemplate></Setter.Value></Setter></Style></ListBox.ItemContainerStyle><ListBox.ItemTemplate><DataTemplate><Border BorderBrush="{DynamicResource Line}" BorderThickness="0,1,0,0" Padding="0,10,14,6"><StackPanel><DockPanel><TextBlock DockPanel.Dock="Right" Text="{Binding Status}" Style="{StaticResource Muted}"/><TextBlock Text="{Binding Title}" FontSize="16" FontWeight="SemiBold"/></DockPanel><ItemsControl ItemsSource="{Binding Lessons}" Focusable="False" Margin="-6,2,-10,0"/></StackPanel></Border></DataTemplate></ListBox.ItemTemplate></ListBox></DockPanel>
+    </Grid>
+  </DataTemplate>
+
+  <DataTemplate x:Key="ExampleItem"><Grid Margin="0,0,0,9"><Grid.ColumnDefinitions><ColumnDefinition Width="86"/><ColumnDefinition/></Grid.ColumnDefinitions><TextBlock Text="{Binding Kind}" Style="{StaticResource Muted}" Margin="0,3,0,0"/><StackPanel Grid.Column="1"><TextBlock Text="{Binding Text}" Style="{StaticResource Sample}"/><TextBlock Text="{Binding Note}" Style="{StaticResource Muted}" Visibility="{Binding Note, Converter={StaticResource Has}}"/></StackPanel></Grid></DataTemplate>
+  <DataTemplate x:Key="MistakeItem"><Border Background="{DynamicResource Raised}" CornerRadius="6" Padding="14,10" Margin="0,0,0,8"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="104"/><ColumnDefinition/></Grid.ColumnDefinitions><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <TextBlock Text="{Binding WrongLabel}" Foreground="{DynamicResource Bad}" FontWeight="SemiBold" FontSize="13" Margin="0,3,0,0"/><TextBlock Grid.Column="1" Text="{Binding Wrong}" Style="{StaticResource Sample}"/><TextBlock Grid.Row="1" Text="{Binding RightLabel}" Foreground="{DynamicResource Good}" FontWeight="SemiBold" FontSize="13" Margin="0,7,0,0"/><TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding RightText}" Style="{StaticResource Sample}" Margin="0,4,0,0"/><TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding Why}" Style="{StaticResource Muted}" Margin="0,5,0,0"/></Grid></Border></DataTemplate>
+  <DataTemplate x:Key="BulletText"><Grid Margin="0,0,0,5"><Grid.ColumnDefinitions><ColumnDefinition Width="18"/><ColumnDefinition/></Grid.ColumnDefinitions><Ellipse Width="5" Height="5" Fill="{DynamicResource Accent}" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="2,9,0,0"/><TextBlock Grid.Column="1" Text="{Binding Text}" Style="{StaticResource Body}"/></Grid></DataTemplate>
+  <DataTemplate x:Key="BulletString"><Grid Margin="0,0,0,5"><Grid.ColumnDefinitions><ColumnDefinition Width="18"/><ColumnDefinition/></Grid.ColumnDefinitions><Ellipse Width="5" Height="5" Fill="{DynamicResource Accent}" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="2,9,0,0"/><TextBlock Grid.Column="1" Text="{Binding}" Style="{StaticResource Body}"/></Grid></DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:RuleView}"><Border Style="{StaticResource Card}"><StackPanel>
+    <DockPanel><Border DockPanel.Dock="Right" Style="{StaticResource Pill}" VerticalAlignment="Top" Margin="14,2,0,0" ToolTip="{Binding StatusHelp}"><TextBlock Text="{Binding Status}" FontSize="13" FontWeight="SemiBold"/></Border><TextBlock Text="{Binding Title}" Style="{StaticResource H2}" Margin="0,0,0,2"/></DockPanel>
+    <TextBlock Text="{Binding StatusHelp}" Style="{StaticResource Muted}" Margin="0,0,0,10"/><TextBlock Text="{Binding Rule.Statement}" Style="{StaticResource Body}"/>
+    <Border Background="{DynamicResource Raised}" BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="6" Padding="14,10" Margin="0,14,0,0" Visibility="{Binding Rule.Pattern, Converter={StaticResource Has}}"><StackPanel><TextBlock Style="{StaticResource Field}">Formation</TextBlock><TextBlock Text="{Binding Rule.Pattern}" FontSize="15"/></StackPanel></Border>
+    <StackPanel Margin="0,14,0,0" Visibility="{Binding Rule.SubRules, Converter={StaticResource Has}}"><TextBlock Style="{StaticResource H3}">Usage</TextBlock><ItemsControl ItemsSource="{Binding Rule.SubRules}" ItemTemplate="{StaticResource BulletText}" Focusable="False"/></StackPanel>
+    <StackPanel Margin="0,14,0,0" Visibility="{Binding Examples, Converter={StaticResource Has}}"><TextBlock Style="{StaticResource H3}">Examples</TextBlock><ItemsControl ItemsSource="{Binding Examples}" ItemTemplate="{StaticResource ExampleItem}" Focusable="False"/></StackPanel>
+    <StackPanel Margin="0,8,0,0" Visibility="{Binding Rule.Exceptions, Converter={StaticResource Has}}"><TextBlock Style="{StaticResource H3}">Exceptions</TextBlock><ItemsControl ItemsSource="{Binding Rule.Exceptions}" ItemTemplate="{StaticResource BulletText}" Focusable="False"/></StackPanel>
+    <StackPanel Margin="0,8,0,0" Visibility="{Binding Mistakes, Converter={StaticResource Has}}"><TextBlock Style="{StaticResource H3}">Common mistakes</TextBlock><ItemsControl ItemsSource="{Binding Mistakes}" ItemTemplate="{StaticResource MistakeItem}" Focusable="False"/></StackPanel>
+    <StackPanel Margin="0,8,0,0" Visibility="{Binding Rule.Register, Converter={StaticResource Has}}"><TextBlock Style="{StaticResource H3}">Formal and informal use</TextBlock><TextBlock Text="{Binding Rule.Register}" Style="{StaticResource Body}"/></StackPanel>
+    <StackPanel Margin="0,8,0,0" Visibility="{Binding Rule.Variation, Converter={StaticResource Has}}"><TextBlock Style="{StaticResource H3}">Regional differences</TextBlock><TextBlock Text="{Binding Rule.Variation}" Style="{StaticResource Body}"/></StackPanel>
+  </StackPanel></Border></DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:LessonPage}">
+    <ScrollViewer Style="{StaticResource Page}"><StackPanel MaxWidth="820" HorizontalAlignment="Center" Width="{Binding ViewportWidth, RelativeSource={RelativeSource AncestorType=ScrollViewer}}">
+      <ContentControl Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <StackPanel Visibility="{Binding Topic, Converter={StaticResource Has}}">
+      <TextBlock Text="{Binding Facts}" Style="{StaticResource Muted}" Margin="0,-12,0,14"/>
+      <WrapPanel Margin="0,0,0,18"><Button Style="{StaticResource Primary}" Content="Take the _quiz" Command="{Binding QuizCommand}" Margin="0,0,10,8"/>
+        <Button Command="{Binding ToggleCompletedCommand}" Margin="0,0,10,8"><Button.Style><Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Content" Value="Mark as _completed"/><Style.Triggers><DataTrigger Binding="{Binding IsCompleted}" Value="True"><Setter Property="Content" Value="Completed: _undo"/></DataTrigger></Style.Triggers></Style></Button.Style></Button>
+        <Button Command="{Binding ToggleBookmarkCommand}" Margin="0,0,0,8"><Button.Style><Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Content" Value="Add _bookmark"/><Style.Triggers><DataTrigger Binding="{Binding IsBookmarked}" Value="True"><Setter Property="Content" Value="Remove _bookmark"/></DataTrigger></Style.Triggers></Style></Button.Style></Button></WrapPanel>
+      <TextBlock Text="{Binding Topic.Introduction}" Style="{StaticResource Body}" FontSize="17" LineHeight="26" Margin="0,0,0,20"/>
+      <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}">After this lesson, you will be able to</TextBlock><ItemsControl ItemsSource="{Binding Topic.Objectives}" ItemTemplate="{StaticResource BulletString}" Focusable="False"/>
+        <StackPanel Visibility="{Binding Before.Count, Converter={StaticResource Has}}" Margin="0,8,0,0"><TextBlock Style="{StaticResource H3}">Helpful to know first</TextBlock><ItemsControl ItemsSource="{Binding Before}" Margin="-10,0" Focusable="False"/></StackPanel></StackPanel></Border>
+      <ItemsControl ItemsSource="{Binding Rules}" Focusable="False"/>
+      <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}">Use it</TextBlock><TextBlock Text="{Binding Topic.Application}" Style="{StaticResource Body}"/></StackPanel></Border>
+      <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}">Practice and review</TextBlock><TextBlock Text="{Binding QuizText}" Style="{StaticResource Body}" Visibility="{Binding QuizText, Converter={StaticResource Has}}" Margin="0,0,0,8"/><TextBlock Text="{Binding Topic.Revision}" Style="{StaticResource Body}"/><Button Style="{StaticResource Primary}" Content="Take the quiz" Command="{Binding QuizCommand}" HorizontalAlignment="Left" Margin="0,16,0,0"/></StackPanel></Border>
+      <Border Style="{StaticResource Card}" Visibility="{Binding Related.Count, Converter={StaticResource Has}}"><StackPanel><TextBlock Style="{StaticResource H2}">Related lessons</TextBlock><ItemsControl ItemsSource="{Binding Related}" Margin="-10,0" Focusable="False"/></StackPanel></Border>
+      <Border Style="{StaticResource Card}"><StackPanel><TextBlock Style="{StaticResource H2}">My notes</TextBlock><ItemsControl ItemsSource="{Binding Notes}" Focusable="False"><ItemsControl.ItemTemplate><DataTemplate><TextBlock Text="{Binding Body}" Style="{StaticResource Body}" Margin="0,0,0,8"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl><TextBox Style="{StaticResource Editor}" Text="{Binding NewNote, UpdateSourceTrigger=PropertyChanged}" MinHeight="70" Tag="Write a note about this lesson" AutomationProperties.Name="New note"/><Button Content="_Save note" Command="{Binding AddNoteCommand}" HorizontalAlignment="Left" Margin="0,10,0,0"/></StackPanel></Border>
+      <TextBlock Text="{Binding SectionNames}" Style="{StaticResource Muted}" Margin="0,0,0,6"/><TextBlock Text="{Binding SourceText}" Style="{StaticResource Muted}"/>
+      </StackPanel></StackPanel></ScrollViewer>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:DictionaryPage}">
+    <Grid Margin="32,26,32,16"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions><Grid.ColumnDefinitions><ColumnDefinition Width="300"/><ColumnDefinition Width="24"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <ContentControl Grid.ColumnSpan="3" Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <DockPanel Grid.Row="1"><TextBox DockPanel.Dock="Top" Text="{Binding Filter, UpdateSourceTrigger=PropertyChanged}" Tag="Find a term" Margin="0,0,0,10" AutomationProperties.Name="Find a term"/><ListBox ItemsSource="{Binding Terms}" SelectedItem="{Binding Selected}" DisplayMemberPath="Name" AutomationProperties.Name="Terms" AutomationProperties.AutomationId="TermList"/></DockPanel>
+      <ScrollViewer Grid.Row="1" Grid.Column="2" VerticalScrollBarVisibility="Auto" Focusable="False"><Border Style="{StaticResource Card}" Visibility="{Binding Selected, Converter={StaticResource Has}}" MaxWidth="680" HorizontalAlignment="Left"><StackPanel>
+        <TextBlock Text="{Binding Selected.Name}" Style="{StaticResource H1}" FontSize="24" Margin="0,0,0,10"/><TextBlock Text="{Binding Selected.Definition}" Style="{StaticResource Body}"/>
+        <TextBlock Style="{StaticResource H3}" Margin="0,18,0,4">Example</TextBlock><TextBlock Text="{Binding Selected.Example}" Style="{StaticResource Sample}"/>
+        <StackPanel Visibility="{Binding Lesson, Converter={StaticResource Has}}" Margin="0,18,0,0"><TextBlock Style="{StaticResource H3}">Lesson</TextBlock><ContentControl Content="{Binding Lesson}" Focusable="False" Margin="-10,0"/></StackPanel>
+        <StackPanel Visibility="{Binding SeeAlso, Converter={StaticResource Has}}" Margin="0,14,0,0"><TextBlock Style="{StaticResource H3}">See also</TextBlock><ItemsControl ItemsSource="{Binding SeeAlso}" ItemsPanel="{StaticResource Wrap}" Focusable="False"><ItemsControl.ItemTemplate><DataTemplate><Button Style="{StaticResource Link}" Content="{Binding Title}" Command="{Binding Command}" Margin="-4,0,16,0"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></StackPanel>
+      </StackPanel></Border></ScrollViewer>
+    </Grid>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:ComparePage}">
+    <Grid Margin="32,26,32,16"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions><Grid.ColumnDefinitions><ColumnDefinition Width="300"/><ColumnDefinition Width="24"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <ContentControl Grid.ColumnSpan="3" Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <ListBox Grid.Row="1" ItemsSource="{Binding Items}" SelectedItem="{Binding Selected}" DisplayMemberPath="Title" AutomationProperties.Name="Comparisons"/>
+      <ScrollViewer Grid.Row="1" Grid.Column="2" VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel MaxWidth="820" HorizontalAlignment="Left"><TextBlock Text="{Binding Selected.Title}" Style="{StaticResource H1}" FontSize="24"/><TextBlock Text="{Binding Selected.KeyDifference}" Style="{StaticResource Body}" FontSize="16" Margin="0,8,0,18"/>
+        <ItemsControl ItemsSource="{Binding Selected.Sides}" Focusable="False"><ItemsControl.ItemTemplate><DataTemplate><Border Style="{StaticResource Card}" Margin="0,0,0,12"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="110"/><ColumnDefinition/></Grid.ColumnDefinitions><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions><TextBlock Grid.ColumnSpan="2" Text="{Binding Name}" Style="{StaticResource H2}"/><TextBlock Grid.Row="1" Style="{StaticResource Muted}" Margin="0,3,0,0">Meaning</TextBlock><TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Meaning}" Style="{StaticResource Body}"/><TextBlock Grid.Row="2" Style="{StaticResource Muted}" Margin="0,7,0,0">Structure</TextBlock><TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding Structure}" Style="{StaticResource Body}" Margin="0,4,0,0"/><TextBlock Grid.Row="3" Style="{StaticResource Muted}" Margin="0,8,0,0">Examples</TextBlock><ItemsControl Grid.Row="3" Grid.Column="1" ItemsSource="{Binding Examples}" Focusable="False" Margin="0,4,0,0"><ItemsControl.ItemTemplate><DataTemplate><TextBlock Text="{Binding}" Style="{StaticResource Sample}" Margin="0,0,0,3"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></Grid></Border></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+        <TextBlock Style="{StaticResource H3}">Lessons</TextBlock><ItemsControl ItemsSource="{Binding Lessons}" Focusable="False" Margin="-10,0"/></StackPanel></ScrollViewer>
+    </Grid>
+  </DataTemplate>
+
+  <DataTemplate DataType="{x:Type v:SearchPage}">
+    <Grid Margin="32,26,18,16"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+      <ContentControl Content="{Binding}" ContentTemplate="{StaticResource Header}" Focusable="False"/>
+      <StackPanel Grid.Row="1" Margin="0,0,14,12"><Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="200"/><ColumnDefinition Width="250"/></Grid.ColumnDefinitions><TextBox x:Name="Q" Text="{Binding Query, UpdateSourceTrigger=PropertyChanged}" Tag="Search rules, terms, and examples" AutomationProperties.Name="Search" AutomationProperties.AutomationId="SearchBox"/><ComboBox Grid.Column="1" ItemsSource="{Binding Levels}" SelectedItem="{Binding Level}" Margin="10,0,0,0" AutomationProperties.Name="Level"/><ComboBox Grid.Column="2" ItemsSource="{Binding Sections}" SelectedItem="{Binding SectionFilter}" Margin="10,0,0,0" AutomationProperties.Name="Section"/></Grid><TextBlock Text="{Binding Status}" Style="{StaticResource Muted}" Margin="2,10,0,0" AutomationProperties.LiveSetting="Polite"/></StackPanel>
+      <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel Margin="0,0,14,0"><ItemsControl ItemsSource="{Binding Results}" Focusable="False" Margin="-10,0" AutomationProperties.AutomationId="SearchResults"/><Button Content="Show _more" Command="{Binding MoreCommand}" HorizontalAlignment="Left" Margin="0,10" Visibility="{Binding HasMore, Converter={StaticResource Show}}"/><StackPanel Visibility="{Binding Suggestions.Count, Converter={StaticResource Has}}" Margin="0,18,0,0"><TextBlock Style="{StaticResource H2}">Related lessons</TextBlock><ItemsControl ItemsSource="{Binding Suggestions}" Focusable="False" Margin="-10,0"/></StackPanel></StackPanel></ScrollViewer>
+    </Grid>
+  </DataTemplate>
+</ResourceDictionary>
