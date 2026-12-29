@@ -17,8 +17,8 @@ jobs:
         run: |
           Add-Type -AssemblyName System.Drawing
           foreach ($n in '71-bangla-lesson','73-bangla-correction','74-bangla-175') {
-            $f = "TestResults/ui/$n.png"; if (-not (Test-Path $f)) { $f = "TestResults/ui/p2-$n.png" }
-            $b = [Drawing.Bitmap]::FromFile((Resolve-Path $f)); $c = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | ? MimeType -eq 'image/jpeg'
+            $f = "TestResults/ui/$n.png"; if (-not (Test-Path $f)) { continue }
+            $b = [Drawing.Bitmap]::FromFile((Resolve-Path $f).Path); $c = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | ? MimeType -eq 'image/jpeg'
             $p = New-Object Drawing.Imaging.EncoderParameters 1; $p.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 60L
             $m = New-Object IO.MemoryStream; $b.Save($m, $c, $p); $t = [Convert]::ToBase64String($m.ToArray()); for ($i = 0; $i -lt $t.Length; $i += 1000) { "SHOT $n " + $t.Substring($i, [Math]::Min(1000, $t.Length - $i)) }
           }
