@@ -5,7 +5,7 @@ cd "$(dirname "$0")"; app=io.github.shafiur2000.grammarmaster; out=$3; mkdir -p 
 dump() { for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do sleep 4; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml" && grep -q "$2" "$out/$1.xml" && return 0; done; return 1; }
 check() { if "${@:2}"; then echo "ok: $1"; else echo "FAIL: $1"; bad=1; fi; }
 start() { adb shell monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; }
-adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
+adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global hide_error_dialogs 1; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
 
 # A new emulator is overloaded for some minutes by Android's and Google's own startup work, and can freeze if tests are added to that.
 for n in $(seq 60); do load=$(adb shell cut -d. -f1 /proc/loadavg | tr -d '\r'); [ "$n" -gt 9 ] && [ "${load:-99}" -lt 4 ] && break; sleep 5; done; echo "load $load after $n checks"
