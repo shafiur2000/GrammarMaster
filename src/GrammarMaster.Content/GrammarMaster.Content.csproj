@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><AssemblyName>gmcontent</AssemblyName></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../GrammarMaster.Core/GrammarMaster.Core.csproj" />
+    <ProjectReference Include="../GrammarMaster.Data/GrammarMaster.Data.csproj" />
+    <ProjectReference Include="../GrammarMaster.Engine/GrammarMaster.Engine.csproj" />
+  </ItemGroup>
+</Project>
