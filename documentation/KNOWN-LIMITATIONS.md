@@ -27,6 +27,7 @@ The unit, UI, and installer tests run on GitHub's Windows Server machine; see `T
 
 - It was tested on emulators and in a browser at phone size, not on a real phone; see `TEST-REPORT.md`. The sound of the voices was not listened to.
 - Speaking practice, printing, worksheets, the lesson editor, teacher review, and the daily reminder exist only on Windows.
+- It was tested on emulators, not on a real phone. Emulators of Android 15 and 16 with Google's services froze during the tests; see [TEST-REPORT.md](TEST-REPORT.md).
 - It is not in the Play Store, so Android shows a warning when you install it, and it does not update by itself.
 - There is no synchronization with the Windows app. Restoring a backup replaces the progress on the device.
 - There is no iPhone version.

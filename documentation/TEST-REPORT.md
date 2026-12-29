@@ -41,6 +41,27 @@ Every result below comes from a run that was carried out. The raw output is in [
 
 The Wine script uses silent mode; the Windows script clicks through the pages.
 
+## Android app
+
+| Tests | Where | Result |
+|---|---|---|
+| Phone interface (`tests/GrammarMaster.MobileTests/test.js`) | Chrome, at the sizes of a small phone, a phone, a phone held sideways, and a tablet; dark theme; 175% text | 490 passed, 0 failed |
+| The app on emulators | Android 14, with Google's services | 332 passed, 0 failed |
+| | Android 15, without Google's services | 329 passed, 0 failed |
+| | Android 16, without Google's services | 331 passed, 0 failed |
+| ARM build, the kind that people install | Emulators with Android 14, 15, and 16 and Google's services, which translate ARM code (15 and 16: an earlier build of the same version) | Starts and shows the first page |
+| Emulators with Android 10 and 12, whose WebView was never updated | | The app cannot run there and says how to update the WebView |
+
+The tests on emulators install the release build with the network switched off, start it several times as new, and then operate a test build of the same code: lessons, all 14 question types, exams, reading, listening, writing, notes, the Back button, dark theme, and a backup saved and restored through Android's own file windows. The final package has no permission to use the internet.
+
+Progress made by the phone interface was opened in the Windows app under Wine: the completed lesson and the last lesson were there.
+
+These tests found, and led to fixes for, a start that failed when Android created the screen twice, and unreadable status bar icons on Android 14 and older.
+
+**Emulators with Google's services on Android 15 and 16** froze as a whole during the tests, every time, usually on the practice page. The same emulators did not freeze without the app, and the same tests pass on Android 15 and 16 without Google's services. The new emulators were overloaded by their own startup work, and their home screen stopped responding, but the exact cause is not known. A fault in the app that only shows there cannot be ruled out until it has been tried on real phones.
+
+**Not tested: a real phone.** Also not tested: the sound of the voices, TalkBack, phones with changed Android versions from their makers, and Android 8, 9, 11, and 13.
+
 ## Measurements
 
 The last three rows were measured for 1.0.0. These figures come from the build machine and are not a forecast for your computer.
