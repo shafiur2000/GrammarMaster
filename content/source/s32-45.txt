@@ -1,0 +1,597 @@
+# cond-real | 32 | Conditionals | Zero and first conditionals | A2 | 3 | future-forms,conj-subordinating
+i Real (open) conditionals describe conditions that are always true or that may really happen.
+o Form zero and first conditionals
+a Use them for facts, instructions, promises, and warnings.
+r Zero conditional | strict | Use the present simple in both clauses for general truths and automatic results.
+f If + present, present
++ If you heat ice, it melts.
++ If I drink coffee at night, I can't sleep.
+r First conditional | strict | Use a present form in the if-clause and will, a modal, or an imperative in the main clause.
+f If + present, will/can/may + base verb
++ If it rains, we will stay home.
++ If you see Tom, tell him to call me.
+- If you don't hurry, you'll miss the bus.
+? What will you do if she says no?
+x If it will rain, we will stay home. => If it rains, we will stay home. | No "will" for future time in the if-clause.
+e "Will" is possible in an if-clause when it means willingness: "If you will wait here, I'll get the manager."
+r Punctuation | convention | Use a comma when the if-clause comes first.
++ We will stay home if it rains.
+w If he ___ (call), I'll tell you. | calls | Use the present simple in the if-clause.
+# cond-unreal | 32 | Conditionals | Second and third conditionals | B1 | 4 | cond-real,tense-past-perfect
+i Unreal (remote) conditionals describe situations that are imaginary, unlikely, or contrary to past fact.
+o Form second and third conditionals; express regret
+a Use them for advice, dreams, and "what might have been."
+r Second conditional | strict | Use the past simple in the if-clause and would, could, or might in the main clause for unreal present or future situations.
+f If + past, would + base verb
++ If I had more time, I would learn Italian.
++ If I were you, I would apologize.
+- If it weren't so late, I'd stay.
+? What would you do if you won the lottery?
+x If I would have more time, I would learn Italian. => If I had more time, I would learn Italian. | Standard English has no "would" in the if-clause.
+r Third conditional | strict | Use the past perfect in the if-clause and would have + past participle in the main clause for unreal past situations.
+f If + past perfect, would have + past participle
++ If she had studied, she would have passed.
++ We could have won if we had practiced.
+x If she would have studied, she would have passed. => If she had studied, she would have passed. | The if-clause takes the past perfect.
+r Were or was | register | "Were" for all persons is the traditional form and is preferred in formal English. "If I was" is common in informal speech.
++ If he were taller, he could reach it.
+w If I ___ (know) her number, I would call her. | knew | The unreal present takes the past simple.
+w If you had asked, I ___ (help) you. | would have helped / 'd have helped | The unreal past takes would have + past participle.
+# cond-mixed | 32 | Conditionals | Mixed, inverted, and implied conditionals | B2 | 4 | cond-unreal
+i Conditionals can mix times, drop "if," or have no if-clause at all.
+o Combine times in conditionals; invert and imply conditions
+a These forms add precision and formality.
+r Mixed times | strict | Combine a past condition with a present result, or a present condition with a past result.
++ If I had taken that job, I would be living in Boston now.
++ If she weren't so shy, she would have spoken up.
+r Inversion | register | In formal English, drop "if" and put had, were, or should before the subject.
++ Had I known, I would have come.
++ Were he to resign, there would be an election.
++ Should you need help, please call.
+- Had it not rained, we would have gone out.
+x Had I knew, I would have come. => Had I known, I would have come. | Inverted "had" is followed by a past participle.
+r Implied conditions | strict | But for, without, otherwise, and "with" can express a condition.
++ But for your help, I would have failed.
++ Hurry up; otherwise, we'll be late.
+? What would you do without your phone?
+t Rewrite without "if": If I had seen him, I would have told you. | Had I seen him, I would have told you. | "Had" moves before the subject.
+# cond-alternatives | 32 | Conditionals | Unless, provided that, as long as, even if | B1 | 3 | cond-real
+i Several expressions can replace or refine "if."
+o Use conditional conjunctions precisely
+a They are common in agreements, rules, and negotiations.
+r Unless | strict | "Unless" means "if not" or "except if." Its clause is normally affirmative.
++ I'll go unless it rains.
+x I won't go unless you don't come. => I won't go unless you come. | "Unless" already contains the negative meaning.
+r Conditions and limits | strict | Provided (that), providing (that), as long as, and on condition that mean "only if."
++ You can borrow the car as long as you drive carefully.
++ We will sign, provided that the price is right.
+- You can't enter unless you have a ticket.
+? Can I join you as long as I'm quiet?
+r Even if and whether or not | strict | "Even if" says the condition makes no difference.
++ I'll go even if it rains.
++ We're leaving whether or not you're ready.
+m You can't come in ___ you have a ticket. | *unless | if | provided | as long as | "Unless" means "except if."
+# cond-wish | 32 | Wishes | Wish and if only | B1 | 4 | cond-unreal
+i Wish and if only express regret or a desire for things to be different.
+o Choose the right tense after wish
+a Use them to talk about regrets, complaints, and dreams.
+r Present wishes | strict | Use a past form for something untrue now.
+f wish + past | wish + past perfect | wish + would
++ I wish I had a bigger apartment.
++ I wish I were taller.
+- I wish it weren't so cold.
+? Do you ever wish you were famous?
+x I wish I have a bigger apartment. => I wish I had a bigger apartment. | A present wish takes a past form.
+r Past wishes | strict | Use the past perfect for regrets about the past.
++ I wish I had studied harder.
++ If only we had left earlier!
+r Wish + would | strict | Use would to complain about or hope for a change in someone else's behavior.
++ I wish he would stop talking.
+x I wish I would be rich. => I wish I were rich. / I wish I was rich. | Do not use "would" about your own state.
+r Hope or wish | strict | Use "hope" for something possible and "wish" for something unreal.
++ I hope you have a great trip.
+w I wish I ___ (can) speak Arabic. | could | A present wish takes the past form of "can."
+# passive-basic | 33 | Passive | The passive voice | B1 | 3 | verbs-irregular,verbs-transitivity
+i The passive makes the receiver of an action the subject: "The window was broken." It is formed with be + past participle.
+o Form the passive in common tenses; decide when to use it
+a Use it when the doer is unknown, obvious, or unimportant.
+r Form | strict | The verb "be" carries the tense; the main verb is always a past participle.
+f am/is/are/was/were + past participle (+ by agent)
++ English is spoken here.
++ The house was built in 1920.
+- The letter wasn't signed.
+? Was anyone hurt?
+x The house was build in 1920. => The house was built in 1920. | The passive needs a past participle.
+x English speaks here. => English is spoken here. | The passive needs a form of "be."
+r Agent | strict | Name the agent with "by" only when it adds useful information.
++ The novel was written by Toni Morrison.
++ My car was stolen last night.
+r Only transitive verbs | strict | Verbs without an object, such as happen, arrive, and die, have no passive.
++ The accident happened at noon.
+x The accident was happened at noon. => The accident happened at noon. | "Happen" is intransitive.
+t Change to the passive: Someone cleans the office every night. | The office is cleaned every night./The office is cleaned every night by someone./The office is cleaned by someone every night. | "Office" becomes the subject.
+# passive-tenses | 33 | Passive | Passive in all tenses and with modals | B2 | 4 | passive-basic,modal-perfect
+i The passive exists in most tenses and with modals. Only the form of "be" changes.
+o Form continuous, perfect, future, and modal passives
+a Processes, news, and instructions use the full range.
+r Tense forms | strict | is being done, was being done, has been done, had been done, will be done, will have been done.
++ The road is being repaired.
++ The email has been sent.
++ The results will be announced on Monday.
+- The bridge hadn't been finished by May.
+? Has the bill been paid?
+x The road is repairing. => The road is being repaired. | The continuous passive needs "being" + past participle.
+r Modal passives | strict | Use modal + be + past participle, or modal + have been + past participle for the past.
++ This form must be signed.
++ The mistake should have been corrected.
+x This form must signed. => This form must be signed. | A modal passive needs "be."
+r Passive infinitives and gerunds | strict | to be done, to have been done, being done.
++ She hopes to be promoted.
++ Nobody likes being criticized.
+w Look! The old theater ___ (tear) down right now. | is being torn | A passive action in progress now.
+t Change to the passive: They have canceled the flight. | The flight has been canceled./The flight has been cancelled. | Has been + past participle.
+# passive-advanced | 33 | Passive | Get-passive, double objects, and reporting passives | C1 | 4 | passive-tenses,inf-advanced
+i Advanced passives include informal "get," verbs with two objects, and impersonal reporting structures.
+o Use reporting passives; form passives of ditransitive and prepositional verbs
+a News and research use "It is believed that..." constantly.
+r Get-passive | register | Informal English uses get + past participle, especially for events with an effect on the subject.
++ He got fired last week.
+- We didn't get invited.
+? Did anyone get hurt?
+r Two objects | strict | Either object may become the subject, but the person is more common.
++ She was given an award.
++ An award was given to her.
+x She was given to an award. => She was given an award. | No preposition before the remaining direct object.
+r Reporting passives | strict | It + passive + that-clause, or subject + passive + infinitive.
+f It is said that he... | He is said to...
++ It is believed that the painting is a fake.
++ The painting is believed to be a fake.
++ He is said to have left the country.
+x It is said him to be rich. => He is said to be rich. / It is said that he is rich. | Use "it...that" or make the person the subject.
+r Prepositional verbs | strict | Keep the preposition after the participle.
++ The children were looked after by an aunt.
+x The problem was dealt quickly. => The problem was dealt with quickly. | "Deal with" keeps its preposition.
+t Begin with "He": It is thought that he is in Canada. | He is thought to be in Canada. | Subject + passive + to-infinitive.
+# active-voice | 34 | Active | Active voice and choosing a voice | B1 | 2 | passive-basic
+i In the active voice, the subject does the action. It is the normal choice in English because it is direct and short.
+o Turn passives into actives; choose voice by purpose
+a Most business and journalism guides favor the active voice, with good exceptions.
+r Choosing the active | style | Prefer the active when the doer matters.
++ The committee approved the budget.
++ Our team solved the problem.
+- She didn't write the report.
+? Who made this cake?
+s The budget was approved by the committee. => The committee approved the budget. | The active version is shorter and clearer; the passive is not an error.
+r Choosing the passive | style | The passive is useful in scientific writing, for tact, and to keep the topic in subject position.
++ The samples were heated for ten minutes.
++ Mistakes were made.
+r Every passive has an actor, not every be is passive | strict | "She was sleeping" is active progressive. A passive needs be + past participle with a receiver as subject.
++ She was sleeping. // active
++ She was chosen. // passive
+t Change to the active: The song was written by Ana. | Ana wrote the song. | The agent becomes the subject.
+# reported-statements | 35 | Reported speech | Direct speech and reported statements | B1 | 3 | tense-past-perfect,clauses-overview
+i Direct speech repeats exact words in quotation marks; reported (indirect) speech gives the content in the speaker's own frame.
+o Report statements with correct tense, pronouns, and time words
+a You report what others say in every meeting and conversation.
+r Backshift | strict | After a past reporting verb, tenses usually move one step back: present → past, past → past perfect, will → would, can → could.
++ "I am tired," she said. She said that she was tired.
++ He said that he would call.
+- They said they hadn't seen it.
+? Did she say that she was coming?
+x She said me that she was tired. => She told me that she was tired. / She said to me that she was tired. / She said that she was tired. | "Say" takes no direct person object; "tell" does.
+r Pronouns, time, and place | strict | Change words that depend on the speaker's position: I → he/she, today → that day, tomorrow → the next day, here → there.
++ "I'll see you here tomorrow," he said. He said he would see me there the next day.
+r When backshift is unnecessary | convention | Keep the tense if the reporting verb is present or if the statement is still true.
++ She says that she is busy.
++ He told me that his name is Omar.
+t Report it with "She said that": "I like my job." | She said that she liked her job./She said that she likes her job./She said she liked her job. | Present changes to past; "my" changes to "her."
+# reported-questions | 35 | Reported speech | Reported questions, commands, and requests | B1 | 4 | reported-statements,inf-basics
+i Reported questions become statements in form; reported commands use an infinitive.
+o Report yes/no questions, wh-questions, and commands
+a Use these to pass on questions and instructions.
+r Questions | strict | Use statement word order and no "do." Yes/no questions take if or whether.
+f asked (+ person) + if/whether/wh-word + subject + verb
++ He asked where I lived.
++ She asked if I was ready.
+- They didn't ask why we were late.
+? Did he ask you what you wanted?
+x He asked where did I live. => He asked where I lived. | Reported questions have statement word order.
+x She asked me that I was ready. => She asked me if I was ready. / She asked me whether I was ready. | Yes/no questions take "if" or "whether."
+r Commands and requests | strict | Use tell or ask + person + (not) + to-infinitive.
++ She told me to wait.
+- He asked us not to smoke.
+x She told to me to wait. => She told me to wait. | "Tell" takes a direct person object.
+t Report it with "He asked me": "Do you speak English?" | He asked me if I spoke English./He asked me whether I spoke English./He asked me if I speak English. | Use "if" and statement word order.
+# reporting-verbs | 35 | Reported speech | Reporting verbs and their patterns | B2 | 4 | reported-questions,verb-patterns
+i Verbs such as suggest, promise, deny, and warn report the purpose of the words as well as their content.
+o Choose reporting verbs and follow them with the right pattern
+a Precise reporting verbs improve essays and minutes.
+r Patterns | strict | Promise and refuse + to-infinitive; admit, deny, and suggest + -ing; warn, advise, and remind + person + to-infinitive; apologize for and accuse of + -ing.
++ He promised to call.
++ She denied taking the money.
++ They warned us not to swim there.
++ He apologized for being late.
+- She didn't admit breaking the vase.
+? Did he offer to help?
+x She suggested to go by train. => She suggested going by train. / She suggested that we go by train. / She suggested we go by train. | "Suggest" takes -ing or a that-clause.
+x He denied to take the money. => He denied taking the money. | "Deny" takes -ing.
+r Neutral and loaded verbs | style | "Say" is neutral. "Claim" suggests doubt, and "point out" or "acknowledge" suggests truth.
++ The author claims that sales doubled.
+t Report with "suggested": "Let's take a break," Kim said. | Kim suggested taking a break./Kim suggested that we take a break./Kim suggested we take a break./Kim suggested that they take a break. | "Suggest" takes -ing or a that-clause.
+# q-yesno | 36 | Question types | Yes/no and alternative questions | A1 | 1 | tense-present-simple
+i A yes/no question puts an auxiliary or "be" before the subject. An alternative question offers a choice.
+o Form yes/no questions and short answers
+a These are the first questions you need in any conversation.
+r Form | strict | Move the auxiliary or "be" before the subject. If there is none, add do, does, or did.
+f auxiliary + subject + main verb ...?
+? Are you a student?
+? Can she drive?
+? Do they live here?
++ Yes, they do.
+- No, I'm not.
+x You like coffee? Yes, I like. => Do you like coffee? Yes, I do. | Use "do" in the question and in the short answer.
+x Do she live here? => Does she live here? | "She" takes "does."
+r Alternative questions | strict | Join the choices with "or."
+? Do you want tea or coffee?
++ Is it red or blue? It's blue.
+g A statement with rising intonation ("You're leaving?") is a declarative question, common in informal speech.
+b ___ your parents speak English? | Do / Can / Did | A plural subject takes "do."
+# q-wh | 36 | Question types | Wh-questions | A1 | 2 | q-yesno
+i Wh-questions begin with who, what, when, where, why, which, whose, or how and ask for information.
+o Form wh-questions with correct word order
+a They keep a conversation going.
+r Word order | strict | Question word + auxiliary + subject + main verb.
+f wh-word + auxiliary + subject + verb ...?
+? Where do you live?
+? What is she doing?
+? How long did you stay?
++ I live in Dallas.
+- Why don't we take a break?
+x Where you live? => Where do you live? | The question needs "do."
+x What she is doing? => What is she doing? | The auxiliary comes before the subject.
+r How + word | strict | Combine "how" with much, many, old, far, often, and long.
+? How old are you?
+? How often do you exercise?
+x How old do you have? => How old are you? | English uses "be" for age.
+b ___ do you get to work? By bus. | How | The answer gives the means.
+# q-subject-object | 36 | Question types | Subject and object questions | B1 | 3 | q-wh,pron-interrogative
+i When the question word is the subject, there is no inversion and no "do."
+o Contrast subject and object questions
+a Adding "did" to subject questions is a persistent error.
+r Subject questions | strict | Use normal statement order when who, what, or which is the subject.
+f who/what + verb + object? | who/what + do + subject + verb?
+? Who called you? // someone called you
+? Who did you call? // you called someone
+? What happened?
++ Nobody called me.
+- Who doesn't want dessert?
+x Who did call you? => Who called you? | A subject question takes no "did."
+x What did happen? => What happened? | "What" is the subject.
+e "Who did call?" is possible only with emphatic stress on "did."
+m ___ the window? It was Leo. | *Who broke | Who did break | Who did broke | Whom broke | "Who" is the subject of "broke."
+t Ask about the underlined person: *Maria* invited Tom. | Who invited Tom? | "Who" replaces the subject.
+# q-tag | 36 | Question types | Tag questions | B1 | 3 | q-yesno
+i A tag question is a short question added to a statement: "You're coming, aren't you?"
+o Form question tags; use intonation for meaning
+a Tags invite agreement and keep conversation friendly.
+r Form | strict | Repeat the auxiliary with a pronoun. A positive statement takes a negative tag, and a negative statement takes a positive tag.
+f positive statement, negative tag? | negative statement, positive tag?
+? You're from Chile, aren't you?
+? She doesn't smoke, does she?
+? They left early, didn't they?
++ It's cold today, isn't it?
+- You haven't seen my phone, have you?
+x You like tea, isn't it? => You like tea, don't you? | Repeat the auxiliary that matches the verb.
+r Special cases | strict | "I am" takes "aren't I?"; "let's" takes "shall we?"; words such as never and nobody count as negative.
+? I'm late, aren't I?
+? Let's go, shall we?
+? He never calls, does he?
+r Intonation | convention | A rising tag really asks; a falling tag expects agreement.
+? You're ready, aren't you? // falling: I expect a yes
+b You can swim, ___ you? | can't | Positive statement, negative tag with the same modal.
+# q-indirect | 36 | Question types | Indirect, embedded, and negative questions | B1 | 3 | q-wh,clauses-overview
+i Indirect questions sound more polite: "Could you tell me where the station is?" Negative questions express surprise or invite agreement.
+o Form indirect and negative questions
+a Use them with strangers and in professional situations.
+r Indirect questions | strict | After the polite opening, use statement word order.
+? Could you tell me where the bank is?
+? Do you know what time it opens?
++ I wonder if she is home.
+- I don't know why he left.
+x Could you tell me where is the bank? => Could you tell me where the bank is? | An embedded question keeps statement order.
+r Negative questions | strict | Use a contracted negative before the subject. Answer according to the facts: "yes" confirms the positive.
+? Don't you like it?
+? Isn't that your sister?
++ Didn't you see the sign? Yes, I did.
+r Echo and rhetorical questions | register | An echo question repeats something to check it; a rhetorical question makes a point and expects no answer.
+? You bought what?
+? Who cares?
+t Make it polite with "Could you tell me": What time is it? | Could you tell me what time it is? | Use statement word order.
+# neg-basics | 37 | Negation | Not and no | A1 | 2 | tense-present-simple
+i "Not" makes a verb negative; "no" is a determiner that means "not any."
+o Form negative sentences with not and no
+a You need them to refuse, deny, and correct.
+r Not | strict | Put "not" after the first auxiliary or "be." If there is none, use do, does, or did.
+- I am not hungry.
+- She does not like spinach.
+- We can't come tonight.
+? Isn't he here?
+x I no like spinach. => I don't like spinach. / I do not like spinach. | A main verb needs "do not."
+x She doesn't can swim. => She can't swim. / She cannot swim. | Modals take "not" directly.
+r No | strict | "No" + noun means "not any." The verb is affirmative.
++ I have no money.
++ There are no eggs in the fridge.
+x I don't have no money. => I have no money. / I don't have any money. | Standard English uses one negative word here.
+b There is ___ milk left. We need to buy some. | no | "No" + noun means "not any."
+# neg-words | 37 | Negation | Negative words and double negatives | B1 | 3 | neg-basics,pron-indefinite
+i Never, nobody, nothing, nowhere, neither, nor, and near-negatives such as hardly make a clause negative by themselves.
+o Use negative words with affirmative verbs; use neither and nor
+a One negative per clause is the rule in standard English.
+r One negative | strict | In standard English, a clause with a negative word has an affirmative verb.
++ Nobody knows the answer.
++ I have never been there.
++ She said nothing.
+- I didn't say anything.
+? Has nobody called?
+x I didn't say nothing. => I didn't say anything. / I said nothing. | Two negatives clash in standard English.
+g Many dialects use double negatives (negative concord) systematically. They are regular in those varieties but nonstandard in formal English.
+r Near-negatives | strict | Hardly, scarcely, barely, rarely, and seldom are already negative in meaning.
++ I can hardly hear you.
+x I can't hardly hear you. => I can hardly hear you. | "Hardly" is already negative.
+r Neither and nor in responses | strict | Neither/Nor + auxiliary + subject agrees with a negative statement.
+- I don't like it. Neither do I.
+x I don't like it. So do I. => I don't like it. Neither do I. / I don't like it. Nor do I. | "So" agrees with positive statements only.
+m We ___ go out on weekdays. | *hardly ever | don't hardly ever | aren't hardly | hardly never | "Hardly ever" is already negative.
+# neg-scope | 37 | Negation | Scope, partial negation, and implicit negation | C1 | 4 | neg-words,quantifiers-advanced
+i The scope of a negative is the part of the sentence it affects. Moving "not" can change the meaning.
+o Interpret negative scope; use partial negation and transferred negation
+a Contracts, research, and instructions depend on exact negative scope.
+r Total and partial | strict | "None" and "nobody" deny everything; "not all" and "not every" deny only the universal claim.
+- Not every student passed. // some did
+- No student passed. // zero did
+r Ambiguous scope with because | strict | "I didn't come because of you" may mean two things. A comma or rephrasing removes the ambiguity.
+- I didn't marry him because he was rich. // ambiguous
++ It was not because he was rich that I married him.
+r Transferred negation | convention | With think, believe, and suppose, the negative usually moves to the main verb.
+- I don't think he is right.
+? Don't you think it's too late?
+s I think he isn't right. => I don't think he is right. | Both are grammatical; the second is far more usual.
+r Implicit negation | strict | Doubt, deny, fail, without, and too...to carry negative meaning and allow words such as any.
++ She left without saying anything.
++ I doubt that anyone knows.
+m Which sentence means that zero members agreed? | *None of the members agreed. | Not all of the members agreed. | Not every member agreed. | The members didn't all agree. | The others leave room for partial agreement.
+# inversion-negative | 38 | Inversion | Inversion after negative and restrictive expressions | C1 | 4 | neg-words,q-wh
+i When a negative or restrictive expression opens a sentence, the auxiliary moves before the subject, as in a question.
+o Invert after negative adverbials; use not only and no sooner
+a This pattern adds emphasis in formal writing and speeches.
+r Form | strict | Never, rarely, seldom, little, not until, no sooner, hardly, only then, and under no circumstances trigger inversion when they come first.
+f negative expression + auxiliary + subject + verb
++ Never have I seen such a storm.
++ Rarely does he complain.
++ Only then did I understand.
+- Under no circumstances should you open this door.
+? Seldom do we agree, do we?
+x Never I have seen such a storm. => Never have I seen such a storm. | The auxiliary comes before the subject.
+r No sooner, hardly, not only | strict | "No sooner" pairs with "than"; "hardly" pairs with "when." Only the first clause is inverted.
++ No sooner had we arrived than it began to rain.
++ Not only did she win, but she also broke the record.
+x Not only she won, but she also broke the record. => Not only did she win, but she also broke the record. | "Not only" at the front triggers inversion.
+r Not until and only when | strict | Invert the main clause, not the time clause.
++ Not until I got home did I notice the scratch.
+x Not until did I get home I noticed the scratch. => Not until I got home did I notice the scratch. | The inversion belongs in the main clause.
+t Begin with "Rarely": We rarely eat out. | Rarely do we eat out. | "Rarely" at the front triggers do-support and inversion.
+# inversion-other | 38 | Inversion | Conditional, locative, and quotative inversion | C1 | 4 | inversion-negative,cond-mixed
+i Inversion also occurs in formal conditionals, after place expressions, and in reporting clauses.
+o Recognize the main kinds of inversion and their effects
+a These patterns are frequent in narrative and journalism.
+r Two kinds | strict | Subject-auxiliary inversion moves only the auxiliary. Subject-dependent inversion puts the whole verb before a full noun subject.
++ Had I known, I would have waited. // auxiliary
++ On the hill stood a castle. // whole verb
+r Locative inversion | strict | After a fronted place phrase with an intransitive verb, a noun subject may follow the verb. Pronoun subjects do not invert.
++ Here comes the bus.
++ Here it comes.
+x Here comes it. => Here it comes. | Pronoun subjects do not invert.
+r Quotative inversion | register | In stories, the reporting verb may come before a noun subject.
++ "I'm leaving," said Tom.
+- "It wasn't me," whispered the boy.
+? "Who's there?" asked the guard.
+r So and neither | strict | So/neither + auxiliary + subject expresses agreement.
++ She is tired, and so am I.
+x She is tired, and so I am. => She is tired, and so am I. | "So" meaning "also" triggers inversion.
+m Behind the house ___. | *lay a small garden | a small garden did lay | did a small garden lay | lay it | A fronted place phrase allows verb + noun subject.
+# cleft-it | 39 | Clefts | It-clefts | B2 | 4 | clauses-relative
+i A cleft sentence divides one message into two clauses to focus on one part: "It was Ana who called."
+o Build it-clefts to focus different elements
+a Clefts correct wrong assumptions clearly.
+r Form | strict | It + be + focused element + that/who + the rest.
+f It + be + FOCUS + that/who + clause
++ It was Ana who broke the window.
++ It was in Paris that they met.
+- It wasn't me who called.
+? Was it you that left the door open?
+x It was Ana broke the window. => It was Ana who broke the window. / It was Ana that broke the window. | A focused subject needs "who" or "that."
+r Agreement | strict | "Be" is always singular; the verb in the second clause agrees with the focus.
++ It is the students who are responsible.
+x It are the students who are responsible. => It is the students who are responsible. | The cleft begins with singular "it is."
+t Focus on "Ben" with an it-cleft: Ben found the key. | It was Ben who found the key./It was Ben that found the key. | It + be + focus + who/that.
+# cleft-wh | 39 | Clefts | Wh-clefts and related patterns | C1 | 4 | cleft-it,clauses-noun
+i A wh-cleft (pseudo-cleft) begins with a what-clause: "What I need is sleep." Similar patterns use all, the thing, and the reason.
+o Use pseudo-clefts, reversed clefts, and all-clefts
+a They introduce a key point in talks and essays.
+r Wh-clefts | strict | What-clause + be + focus. When the focus is an action, use a base verb or to-infinitive.
+f What + clause + be + FOCUS
++ What I need is a vacation.
++ What she did was call the police.
+- What I don't understand is his attitude.
+? Is what you want a refund?
+x What I need it is a vacation. => What I need is a vacation. | The what-clause is already the subject.
+r Reversed and all-clefts | strict | The focus may come first, or "all" can mean "the only thing."
++ A vacation is what I need.
++ All I want is some peace and quiet.
+r Inferential clefts | register | "It's not that..." and "it's just that..." explain or excuse.
++ It's not that I don't like him; it's just that we have nothing in common.
+t Rewrite with "What": I want an apology. | What I want is an apology. | What-clause + be + focus.
+# subjunctive | 40 | Subjunctive | The subjunctive mood | C1 | 5 | cond-unreal,verb-patterns
+i The subjunctive is a verb form for demands, wishes, and unreal situations. Modern English keeps only traces of it.
+o Use the mandative subjunctive and were-subjunctive; recognize formulas
+a It is common in American formal writing, law, and minutes.
+r Mandative subjunctive | strict | After demand, insist, recommend, suggest, propose, and adjectives such as essential, use the base verb for all persons.
+f verb/adjective + that + subject + base verb
++ The doctor recommended that he rest for a week.
++ It is essential that she be told.
+- They insisted that he not leave.
+? Did they demand that she resign?
+x It is essential that she is be told. => It is essential that she be told. | Use only the base form "be."
+v British English often prefers should ("recommended that he should rest") or an ordinary present form. American English favors the subjunctive.
+e "Insist" and "suggest" take an ordinary tense when they state a fact: "She insisted that he was wrong."
+r Were-subjunctive | register | Use "were" for all persons in unreal situations in formal English.
++ If I were rich, I would travel.
++ He talks as if he were the boss.
+r Formulaic subjunctive | convention | It survives in set phrases.
++ Long live the king!
++ Be that as it may, we must decide today.
+m The board insists that every member ___ the report. | *read | reads | is reading | will reads | After "insists that" expressing a demand, use the base form.
+# emphasis | 41 | Emphasis | Emphatic do, focus, and other emphasis | B2 | 3 | verbs-main-aux,adv-degree-focus
+i English emphasizes with stress, emphatic do, focusing adverbs, repetition, and special word orders.
+o Use emphatic do and other devices
+a Emphasis helps you correct, insist, and persuade.
+r Emphatic do | strict | Use do, does, or did before a base verb in affirmative present and past simple clauses.
++ I do like your new haircut.
++ She did call; I heard the phone.
+- He did not forget; he was busy.
+? What did you do then?
+x She did called. => She did call. | Emphatic "did" takes a base verb.
+r Stress on an auxiliary | convention | Stress "be," a modal, or another auxiliary to contradict or confirm.
++ I am listening!
++ You can do it.
+r Other devices | style | Repetition, very + noun, own, whatsoever, and at all add force.
++ This is the very book I was looking for.
+- I have no doubt whatsoever.
+t Add emphasis with "do": I understand your problem. | I do understand your problem. | Emphatic do + base verb.
+# ellipsis | 42 | Leaving out and replacing | Ellipsis | B2 | 4 | verbs-main-aux,conj-coordinating
+i Ellipsis leaves out words that the listener can recover from context.
+o Shorten answers and coordinated clauses correctly
+a Without ellipsis, conversation sounds repetitive.
+r After auxiliaries | strict | Repeat the auxiliary and leave out the rest of the verb phrase.
++ She can swim, but I can't.
++ I haven't finished, but Leo has.
+- He said he would call, but he didn't.
+? Who wants cake? Do you?
+x She can swim, but I don't. => She can swim, but I can't. | Repeat the same auxiliary.
+r After to | strict | A to-infinitive can be reduced to "to."
++ You can stay if you want to.
+r In coordination | strict | Repeated subjects, verbs, or objects may be omitted. Leaving out the middle verb is called gapping.
++ Ana ordered fish, and Ben chicken. // gapping
++ He came in and sat down.
+r Sluicing and stripping | strict | An embedded question can be reduced to its wh-word (sluicing), and a clause to one phrase plus an adverb (stripping).
++ Someone called, but I don't know who.
++ Ana likes jazz, but not Ben.
+m "Are you coming?" "I'd ___." | *love to | love | love to be | love it to | The infinitive is reduced to "to."
+# substitution | 42 | Leaving out and replacing | Substitution with do, so, not, and one | B2 | 3 | ellipsis
+i Substitution replaces a word or clause with a short form such as one, do so, or so.
+o Use one/ones, do so, and so/not
+a Substitution avoids repetition while keeping the meaning clear.
+r One and ones | strict | They replace countable nouns only.
++ I like the red shirt better than the blue one.
++ These shoes are nicer than the black ones.
+x I prefer cold milk to hot one. => I prefer cold milk to hot. / I prefer cold milk to hot milk. | "Milk" is uncountable, so "one" cannot replace it.
+r Do so and do it | register | "Do so" replaces a verb phrase and is rather formal.
++ He was asked to resign, and he did so immediately.
+r So and not for clauses | strict | Use them after think, hope, suppose, and be afraid.
++ Is it going to rain? I think so.
+- Will we be late? I hope not.
+? Has he left? If so, when?
+x I think it. => I think so. | "So" replaces the clause.
+b These grapes are sour. Try the green ___. | ones | "Ones" replaces the plural noun.
+# modification | 43 | Modification | Premodification and postmodification | C1 | 4 | np-structure,part-clauses
+i Advanced writing stacks modifiers before and after a noun. The order and distance of modifiers decide whether the result is clear.
+o Control multiple modifiers; keep modifiers close to what they modify
+a Technical and academic noun phrases can become very dense.
+r Long noun phrases | style | Stacked nouns are hard to read. Move some information after the noun.
++ The committee published new rules for the safety of patients in hospitals.
+s The committee published new hospital patient safety improvement rules. => The committee published new rules to improve the safety of hospital patients. | Unpacking the noun string makes the relationships clear.
+r Restrictive and non-restrictive modifiers | strict | Modifiers that identify take no commas; modifiers that add information take commas.
++ The passengers sitting at the front got off first.
++ The passengers, tired and hungry, got off the bus.
+- The house on the corner isn't for sale.
+? Is the woman in the gray suit your boss?
+r Order of postmodifiers | convention | Short phrases usually come before long clauses.
++ The man from Ohio who called yesterday is here.
+x The man who called yesterday from Ohio tall is here. => The tall man from Ohio who called yesterday is here. | A single adjective goes before the noun.
+m Which noun phrase is easiest to read? | *a plan to reduce traffic in the city center | a city center traffic reduction plan | a city traffic center reduction plan | a plan reduction traffic city center | Postmodification shows the relationships.
+# modifiers-misplaced | 43 | Modification | Misplaced and squinting modifiers | B2 | 3 | adv-degree-focus,part-basics
+i A modifier must stand close to the word it describes. Misplaced modifiers attach to the wrong word; squinting modifiers can attach to two.
+o Relocate modifiers for clear meaning
+a A misplaced modifier can make a serious sentence comic.
+r Misplaced modifiers | convention | Move the phrase next to the word it modifies.
++ She served sandwiches on paper plates to the children.
+- He didn't read the letter from his sister in public.
+? Did the woman with the dog say hello?
+s She served sandwiches to the children on paper plates. => She served sandwiches on paper plates to the children. | The children were not on paper plates.
+s I nearly ate the whole pizza. => I ate nearly the whole pizza. | "Nearly" should limit "the whole pizza."
+r Squinting modifiers | convention | A modifier between two verbs may be read with either. Move it to one side.
++ Students who often practice improve quickly.
++ Students who practice will often improve quickly.
+s Students who practice often improve quickly. => Students who often practice improve quickly. | "Often" could describe practicing or improving.
+m Which sentence says that the dog was in the park? | *I saw the dog in the park with my binoculars. | With my binoculars in the park, I saw the dog. | In my binoculars, the park saw the dog. | I in the park with my binoculars saw a dog's picture. | The phrase stands next to "dog."
+# comp-basic | 44 | Comparison | Comparatives and superlatives | A2 | 2 | adj-basics
+i The comparative compares two things (bigger); the superlative picks out one from a group (the biggest).
+o Form and use comparatives and superlatives
+a Use them whenever you choose, rank, or recommend.
+r Form | strict | Short adjectives take -er and -est. Most adjectives of two or more syllables take more and most. Adjectives in -y change to -ier and -iest.
+f adjective-er / more + adjective + than | the + adjective-est / most + adjective
++ My room is smaller than yours.
++ This is the most interesting book on the list.
++ Today is happier than yesterday.
+- He isn't taller than his father.
+? Which city is the most expensive?
+x She is more taller than me. => She is taller than me. / She is taller than I am. | Do not combine "more" and "-er."
+x This is the most big room. => This is the biggest room. | A one-syllable adjective takes -est.
+e Some two-syllable adjectives allow both forms: quieter or more quiet, simpler or more simple.
+r Irregular forms | strict | good-better-best, bad-worse-worst, far-farther/further-farthest/furthest, little-less-least, much/many-more-most.
++ This cake is better than mine.
+x This cake is gooder than mine. => This cake is better than mine. | "Good" has the irregular comparative "better."
+r Than | strict | Use "than" after a comparative, not "that" or "then."
++ Gold is heavier than silver.
+x Gold is heavier then silver. => Gold is heavier than silver. | Comparisons take "than."
+b Mount Everest is the ___ (high) mountain in the world. | highest | One of a group takes the superlative.
+# comp-equality | 44 | Comparison | As...as, less, and degree in comparison | B1 | 3 | comp-basic
+i As...as shows equality; not as...as and less show inequality. Words such as much, far, and slightly adjust the difference.
+o Express equality and degrees of difference
+a They help you compare prices, results, and people fairly.
+r As...as | strict | Use the plain form of the adjective or adverb between as and as.
++ She is as tall as her mother.
+- It isn't as cold as yesterday.
+? Is it as good as it looks?
+x She is as taller as her mother. => She is as tall as her mother. | Use the plain adjective between "as" and "as."
+r Degree words | strict | Use much, far, a lot, a bit, and slightly before a comparative, never "very."
++ This phone is much better.
++ He is slightly older than I am.
+x This phone is very better. => This phone is much better. / This phone is far better. | "Very" cannot modify a comparative.
+r Multiples | strict | Use twice as...as and three times as...as.
++ This car costs twice as much as that one.
+r Less and fewer | debated | Traditional guides reserve "fewer" for countable plurals and "less" for uncountable nouns. "Less" with plurals is old and common in speech, but formal writing keeps the distinction.
++ There are fewer cars today.
+s There are less cars today. => There are fewer cars today. | Formal style prefers "fewer" with countable nouns.
+b My bag isn't as heavy ___ yours. | as | The pattern is as + adjective + as.
+# comp-advanced | 44 | Comparison | Double comparatives and comparative clauses | B2 | 4 | comp-equality
+i Advanced comparison includes the more...the more, repeated comparatives, and full comparative clauses.
+o Use correlative comparatives; complete comparisons logically
+a They describe trends and trade-offs.
+r The more...the more | strict | Two "the + comparative" phrases show that things change together.
+f The + comparative + clause, the + comparative + clause
++ The more you read, the more you learn.
++ The older I get, the less I worry.
+x More you read, more you learn. => The more you read, the more you learn. | Both parts need "the."
+r Increasing change | strict | Repeat the comparative with "and."
++ It is getting colder and colder.
++ Houses are becoming more and more expensive.
+r Comparative clauses and ellipsis | strict | Repeated material after than or as is omitted or replaced by an auxiliary.
++ She works harder than he does.
++ More people came than we expected.
+- He doesn't earn as much as she does.
+? Do you travel more than you used to?
+r Compare like with like | convention | Make sure that both sides of the comparison match.
++ The weather in Miami is warmer than that in Boston.
+s The weather in Miami is warmer than Boston. => The weather in Miami is warmer than that in Boston. | Compare weather with weather, not with a city.
+m ___ he drove, the more nervous we became. | *The faster | Faster | The fastest | The more faster | Both parts take "the" + comparative.

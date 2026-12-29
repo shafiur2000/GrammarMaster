@@ -84,6 +84,13 @@ public static partial class PackValidator
             if (Cycle(t.Id)) Err(t.Id, "Circular prerequisites");
             foreach (var q in t.Prerequisites) if (map.TryGetValue(q, out var pt) && Cefr.Rank(pt.Level) > Cefr.Rank(t.Level)) Err(t.Id, $"Prerequisite {q} ({pt.Level}) is above this topic's level ({t.Level})");
         }
+        foreach (var e in p.Index)
+        {
+            Id(e.Id, "index entry"); Text(e.Title, e.Id, "Title");
+            if (!domains.Contains(e.DomainId)) Err(e.Id, $"Unknown section '{e.DomainId}'");
+            foreach (var t in e.Topics) if (!topics.Contains(t)) Err(e.Id, $"Unknown topic '{t}'");
+            if (e.Status != CoverageStatus.Pending && e.Topics.Count == 0) Err(e.Id, "Entry is marked as covered but links to no topic");
+        }
         foreach (var t in p.Terms) { Id(t.Id, "term"); Text(t.Name, t.Id, "Name"); Text(t.Definition, t.Id, "Definition"); if (t.TopicId is not null && !topics.Contains(t.TopicId)) Err(t.Id, $"Unknown topic '{t.TopicId}'"); }
         foreach (var c in p.Comparisons)
         {

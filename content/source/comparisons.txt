@@ -1,0 +1,55 @@
+= simple-vs-perfect | Past simple vs. present perfect | A2 | The past simple belongs to finished time; the present perfect connects the past with now. | tense-past-simple,tense-present-perfect
+- Past simple | A finished event at a definite past time | past form | I lost my keys yesterday. / She lived in Rome for a year.
+- Present perfect | A past event with a present result, or a situation that continues | have/has + past participle | I have lost my keys. / She has lived in Rome for a year.
+= present-simple-vs-continuous | Present simple vs. present continuous | A1 | The simple describes habits and facts; the continuous describes what is in progress or temporary. | tense-present-simple,tense-present-continuous
+- Present simple | Habits, facts, permanent situations | base verb (+ -s) | He works in a bank. / Water boils at 100 degrees Celsius.
+- Present continuous | Actions now, temporary situations | am/is/are + -ing | He is working from home this week. / The water is boiling.
+= few-vs-a-few | Few / a few, little / a little | A2 | With "a," the amount is small but positive; without "a," the focus is on shortage. | quantifiers
+- a few / a little | Some; enough to mention | a few + plural; a little + uncountable | I have a few friends here. / We have a little time.
+- few / little | Not many or not much; not enough | few + plural; little + uncountable | He has few friends. / We have little time.
+= for-vs-since | For vs. since | A2 | "For" measures a period; "since" names its starting point. | prep-time-duration,tense-present-perfect
+- for | A length of time | for + period | I have worked here for six years.
+- since | A starting point | since + point in time or clause | I have worked here since 2019. / She has been ill since she arrived.
+= will-vs-going-to | Will vs. going to | A2 | "Going to" shows a prior plan or present evidence; "will" shows a decision now or a neutral prediction. | future-forms
+- will | Instant decisions, promises, predictions | will + base verb | I'll get the door. / It will be sunny tomorrow.
+- be going to | Plans and evidence | am/is/are going to + base verb | We're going to move in June. / Look at that sky! It's going to rain.
+= mustnt-vs-dont-have-to | Must not vs. don't have to | B1 | "Must not" forbids; "don't have to" says there is no need. | modal-obligation
+- must not | Prohibition | must not + base verb | You must not park here.
+- don't have to | No obligation | don't/doesn't have to + base verb | You don't have to pay; it's free.
+= used-to | Used to vs. be used to vs. would | B1 | "Used to" is about the past; "be used to" means accustomed; "would" is for repeated past actions only. | aspect-lexical
+- used to | Past habit or state | used to + base verb | I used to live in Ohio.
+- be used to | Accustomed to | be used to + noun / -ing | I am used to living alone.
+- would | Repeated past action | would + base verb | Every summer we would go to the lake.
+= stop-doing-vs-to-do | Stop doing vs. stop to do | B2 | The -ing form names what ends; the infinitive gives the reason for stopping. | ger-inf-choice
+- stop + -ing | End an activity | stop + verb-ing | He stopped smoking.
+- stop + to-infinitive | Pause for a purpose | stop + to + base verb | He stopped to smoke.
+= that-vs-which | That vs. which | B2 | "That" introduces only restrictive clauses; "which" is required in non-restrictive clauses with commas. | clauses-restrictive
+- that | Identifies which one | noun + that-clause, no commas | The car that I bought is blue.
+- which | Adds information (and, especially in British English, may also identify) | , which-clause, | My car, which is blue, needs new tires.
+= who-vs-whom | Who vs. whom | B1 | "Who" is the subject form; "whom" is the object form, now mostly formal. | pron-relative,pron-case
+- who | Subject; also the everyday object form | who + verb | Who called? / Who did you call?
+- whom | Object in formal English, and after a preposition | whom + auxiliary + subject; preposition + whom | Whom did you call? / To whom did you speak?
+= lie-vs-lay | Lie vs. lay | B1 | "Lay" needs an object; "lie" does not. Confusingly, the past of "lie" is "lay." | verbs-irregular
+- lie (lay, lain) | Be or move into a flat position | no object | I lie down after lunch. / Yesterday I lay down at two.
+- lay (laid, laid) | Put something down | object required | Lay the baby in the crib. / She laid the book on the table.
+= as-vs-like | As vs. like | B2 | "As" shows a real role or introduces a clause; "like" shows similarity. | conf-pairs-2,clauses-adverbial-advanced
+- as | In the role of; in the way that | as + noun; as + clause | She works as a nurse. / Do as I say.
+- like | Similar to | like + noun | He swims like a fish.
+= although-vs-despite | Although vs. despite | B1 | "Although" is a conjunction and takes a clause; "despite" is a preposition and takes a noun or -ing form. | conj-meaning,prep-relations
+- although | Contrast with a full clause | although + subject + verb | Although it was cold, we swam.
+- despite / in spite of | Contrast with a noun phrase | despite + noun / -ing | Despite the cold, we swam. / Despite feeling ill, she worked.
+= second-vs-third-conditional | Second vs. third conditional | B1 | The second is about an unreal present or future; the third is about an unreal past. | cond-unreal
+- Second conditional | Imaginary now or later | If + past, would + base verb | If I had time, I would help you.
+- Third conditional | Imaginary past | If + past perfect, would have + participle | If I had had time, I would have helped you.
+= active-vs-passive | Active vs. passive voice | B1 | The active starts with the doer; the passive starts with the receiver. | active-voice,passive-basic
+- Active | Doer first | subject + verb + object | The storm damaged the bridge.
+- Passive | Receiver first | object + be + past participle (+ by agent) | The bridge was damaged by the storm.
+= wish-vs-hope | Wish vs. hope | B1 | "Hope" is for what may be true; "wish" is for what is not. | cond-wish
+- hope | A real possibility | hope + present or will | I hope you feel better soon.
+- wish | Contrary to fact | wish + past or past perfect | I wish I felt better. / I wish I had slept more.
+= ing-vs-ed | -ing vs. -ed adjectives | B1 | The -ing form causes the feeling; the -ed form has the feeling. | part-basics
+- -ing | The cause | noun + be + -ing | The lecture was boring.
+- -ed | The person affected | person + be + -ed | The students were bored.
+= gerund-vs-participle | Gerund vs. present participle | C1 | The form is identical; the job in the sentence differs. | gerund-advanced,gerund-basics
+- Gerund | Works as a noun | subject, object, or object of a preposition | Running keeps me healthy.
+- Present participle | Works as an adjective, adverb, or part of a progressive verb | modifies a noun or follows be | The running water was cold. / She is running.

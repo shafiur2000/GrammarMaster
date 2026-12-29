@@ -1,0 +1,247 @@
+# agree-basic | 17 | Core agreement | Basic subject-verb agreement | A1 | 1 | tense-present-simple
+i A verb agrees with its subject. In the present tense, a third-person singular subject takes a verb in -s.
+o Match verbs to singular and plural subjects
+a Agreement is one of the first things readers and examiners check.
+r The -s rule | strict | He, she, it, and singular nouns take a verb with -s. Other subjects take the base form. "Be" agrees in the present and the past.
+f he/she/it + verb-s | I/you/we/they + verb
++ My brother works at night.
++ My brothers work at night.
++ They were at home.
+- This phone doesn't work.
+? Does your sister drive?
+x My brother work at night. => My brother works at night. | A singular subject takes a verb in -s.
+x We was late. => We were late. | "We" takes "were."
+r There is, there are | strict | With "there," the verb agrees with the noun that follows.
++ There is a park near my house.
++ There are two parks near my house.
+x There is many people here. => There are many people here. | "People" is plural.
+g In casual speech, "there's" is common before plurals, but edited writing uses "there are."
+b The dogs ___ (bark) every night. | bark | A plural subject takes the base form.
+# agree-complex | 17 | Difficult cases | Agreement with long and compound subjects | B1 | 3 | agree-basic,np-structure
+i Agreement errors usually happen when the subject is long, compound, or separated from its verb.
+o Find the true subject; handle and, or, and nor
+a Long subjects are typical of academic and business writing.
+r Subject separated from the verb | strict | Ignore phrases between the subject and the verb, including "as well as," "along with," and "together with."
++ The box of chocolates is on the table.
++ The manager, along with her assistants, is attending the meeting.
+- The quality of these products isn't good.
+? Is one of your friends coming?
+x The list of items are on the desk. => The list of items is on the desk. | The subject is "list."
+x One of my friends live in Paris. => One of my friends lives in Paris. | The subject is "one."
+r Subjects joined by and | strict | Two subjects joined by "and" take a plural verb, unless they name a single thing or idea.
++ Tom and Lisa are engaged.
++ Macaroni and cheese is my favorite dish.
+x My mother and father lives in Ohio. => My mother and father live in Ohio. | Two people take a plural verb.
+r Either/or and neither/nor | convention | The verb agrees with the nearer subject (the proximity rule). Many writers put the plural subject second to avoid awkwardness.
++ Either my brother or my parents are coming.
++ Neither the lamps nor the radio works.
+m Neither the students nor the teacher ___ the answer. | *knows | know | are knowing | have known | The nearer subject, "teacher," is singular.
+b Each of the rooms ___ (have) a balcony. | has | The subject "each" is singular.
+# agree-quantity | 17 | Difficult cases | Agreement with quantities, titles, and indefinite pronouns | B2 | 4 | agree-complex,pron-indefinite
+i Amounts, fractions, titles, and pronouns such as each and some follow special patterns.
+o Choose verbs with measurements, fractions, and percentages
+a Reports with numbers need these patterns.
+r Amounts as units | strict | Distances, prices, and periods take a singular verb when seen as one amount.
++ Ten miles is a long way to walk.
++ Twenty dollars is enough.
+? Is two weeks long enough for the trip?
+r Fractions, percentages, and quantifiers | strict | With some, all, most, half, and percentages, the verb agrees with the noun after "of."
++ Half of the cake is gone.
++ Half of the cookies are gone.
++ Thirty percent of the students live on campus.
+x Most of the students lives nearby. => Most of the students live nearby. | "Students" is plural.
+r Titles, names, and fields of study | strict | A title or the name of a subject takes a singular verb even when it looks plural.
++ "The Birds" is a famous movie.
++ Mathematics is my best subject.
+r A number and the number | strict | "A number of" takes a plural verb; "the number of" takes a singular verb.
++ A number of people have complained.
++ The number of complaints has fallen.
+x The number of students are growing. => The number of students is growing. | The subject is "number."
+m Three quarters of the water ___ polluted. | *is | are | were | have | "Water" is uncountable.
+# agree-special | 17 | Difficult cases | Notional, relative, and inverted agreement | C1 | 5 | agree-quantity,pron-relative
+i Agreement sometimes follows meaning rather than form (notional agreement), and it can be hidden by inversion or relative clauses.
+o Handle relative pronouns, inversion, and "one of those who"
+a These cases separate very careful writing from good writing.
+r Relative pronouns | strict | The verb in a relative clause agrees with the antecedent of who, which, or that.
++ I know a man who speaks six languages.
++ I know people who speak six languages.
+x She is a person who love music. => She is a person who loves music. | The antecedent "person" is singular.
+r One of those who | debated | Traditional usage prefers a plural verb ("one of those people who are always late") because "who" refers to "people." Singular verbs are also frequent.
++ He is one of those people who are always late.
+r Inverted subjects | strict | In inverted sentences, find the subject after the verb.
++ In the corner stand two old chairs.
++ Under the bed was a box of letters.
+- Never have the results been clearer.
+? Where are my gloves?
+x On the wall hangs two pictures. => On the wall hang two pictures. | The subject "two pictures" is plural.
+r Notional agreement | regional | Meaning may override form: "The couple are divorcing." It is far more usual in British than in American English.
++ The couple has three children.
+m On the shelf ___ three trophies. | *are | is | was | has been | The subject "three trophies" follows the verb.
+# gerund-basics | 18 | Basics | Gerunds as nouns | B1 | 3 | verbs-forms
+i A gerund is an -ing form used as a noun: "Swimming is fun." It can be a subject, an object, a complement, or the object of a preposition.
+o Form gerunds; use them in every noun position
+a Gerunds let you talk about activities as things.
+r Positions | strict | A gerund can fill any noun position and takes a singular verb as a subject.
++ Swimming is good exercise.
++ My hobby is collecting stamps.
++ I enjoy reading.
+- Not knowing the answer is no crime.
+? Do you mind waiting?
+x Swim is good exercise. => Swimming is good exercise. | An activity as a subject takes the -ing form.
+r After prepositions | strict | Every preposition, including "to" when it is a preposition, takes a gerund.
++ She left without paying.
++ He is good at solving problems.
+x She left without to pay. => She left without paying. | Use a gerund after a preposition.
+r Gerund phrases | strict | A gerund keeps verbal features: it can take an object and an adverb.
++ Writing clear reports quickly takes practice.
+r Fixed expressions | strict | Use a gerund after can't help, it's no use, be worth, have trouble, and go (go shopping).
++ I couldn't help laughing.
++ We went shopping on Saturday.
+x I have trouble to sleep. => I have trouble sleeping. | "Have trouble" takes -ing.
+b Thank you for ___ (come). | coming | A preposition takes a gerund.
+# gerund-advanced | 18 | Advanced | Perfect, passive, and possessive gerunds | C1 | 4 | gerund-basics,passive-basic
+i Gerunds can show earlier time, passive meaning, and their own subject.
+o Form complex gerunds; choose his or him before a gerund
+a These forms are common in legal, academic, and formal writing.
+r Perfect and passive forms | strict | Use having + past participle for an earlier action and being + past participle for the passive.
+f having done | being done | having been done
++ He denied having taken the money.
++ She hates being ignored.
++ He was proud of having been chosen.
+- They didn't mention having met before.
+? Do you remember being told about this?
+x She hates to being ignored. => She hates being ignored. / She hates to be ignored. | Do not combine "to" and -ing.
+r Subject of a gerund | register | A noun or pronoun before a gerund may be possessive (formal) or an object form (everyday).
++ I appreciate your helping us. // formal
++ I don't mind him staying here. // everyday
+g Traditional guides insist on the possessive, but both patterns are standard.
+r Gerund or participle | convention | A gerund acts as a noun; a participle acts as an adjective, adverb, or part of a verb. Many modern grammars use one term, "-ing form," for both.
++ Running is healthy. // gerund
++ I saw a running dog. // participle
+m He was accused of ___ the documents. | *having stolen | have stolen | to steal | being stole | A preposition takes a gerund; the perfect form shows earlier time.
+# ger-inf-choice | 18 | Advanced | Gerund or infinitive | B2 | 4 | gerund-basics,inf-basics
+i Some verbs take only a gerund, some only an infinitive, and some take both, with or without a change of meaning.
+o Choose the form a verb requires; explain changes of meaning
+a This is a classic area of testing and a real source of misunderstanding.
+r No real difference | convention | Begin, start, continue, like, love, and hate allow both forms with little difference.
++ It started raining.
++ It started to rain.
+r Different meaning | strict | With remember, forget, regret, stop, and try, the gerund looks back or names an activity, and the infinitive looks forward or names a purpose.
++ I remember locking the door. // I have a memory of it
++ Remember to lock the door. // do not forget
++ He stopped smoking. // quit
++ He stopped to smoke. // paused in order to smoke
+- I'll never forget meeting her.
+? Have you tried restarting it?
+x Please remember locking the door when you leave tonight. => Please remember to lock the door when you leave tonight. | A future duty takes the infinitive.
+r Allow, advise, recommend | strict | With a person as object, use an infinitive; without one, use a gerund.
++ They don't allow smoking here.
++ They don't allow people to smoke here.
+m "She stopped to talk to me" means that ___. | *she paused in order to talk | she no longer talks to me | she refused to talk | she had been talking | The infinitive expresses purpose.
+w I regret ___ (say) that yesterday. I'm sorry. | saying | The regret looks back at a past action.
+# inf-basics | 19 | Basics | The to-infinitive | A2 | 2 | verbs-forms
+i The to-infinitive is "to" + base verb. It expresses purpose and completes many verbs, adjectives, and nouns.
+o Use infinitives of purpose and after common verbs and adjectives
+a It is the simplest way to say why you do something.
+r Purpose | strict | Use a to-infinitive to say why. "In order to" and "so as to" are more formal.
++ I went to the store to buy milk.
++ She called to apologize.
+? Did you come here to study?
+x I went to the store for buy milk. => I went to the store to buy milk. | Purpose takes "to" + base verb.
+r After verbs, adjectives, and nouns | strict | want to go, easy to read, a chance to win.
++ I want to learn English.
++ It's nice to meet you.
++ I have a lot of work to do.
+x I want learn English. => I want to learn English. | "Want" takes a to-infinitive.
+r Negative infinitive | strict | Put "not" before "to."
+- He told me not to worry.
+- She decided not to go.
+x He told me to don't worry. => He told me not to worry. | "Not" comes before "to."
+r Subject position | convention | An infinitive subject usually moves to the end, and "it" fills the subject position.
++ It is important to sleep well.
++ To give up now would be a mistake.
+b She studies hard ___ order to pass the exam. | in | The phrase is "in order to."
+# inf-bare | 19 | Basics | The bare infinitive | B1 | 3 | inf-basics,modal-basics
+i The bare infinitive is the base verb without "to."
+o Recognize where "to" is dropped
+a A missing or extra "to" is a very common error.
+r Where it is used | strict | Use it after modals, after make, let, and have + object, after perception verbs, and after had better and would rather.
++ You must wait.
++ She let him go.
++ I'd rather walk.
+- They didn't make us pay.
+? Did you see him leave?
+x She let him to go. => She let him go. | "Let" takes a bare infinitive.
+r After why, except, and but | strict | Use it in "Why not...?" questions and after "do nothing but."
+? Why not ask her?
++ He does nothing but complain.
+b We heard her ___ (sing) the whole song. | sing | A complete event after "hear" takes the base verb.
+# inf-advanced | 19 | Advanced | Perfect, continuous, passive, and split infinitives | C1 | 4 | inf-basics,passive-basic
+i Infinitives have forms for earlier time, ongoing action, and the passive.
+o Form complex infinitives; judge split infinitives
+a They allow compact reporting: "He is said to have resigned."
+r Forms | strict | to do, to be doing, to have done, to have been doing, to be done, to have been done.
++ She seems to be working.
++ He claims to have met the president.
++ The work needs to be finished today.
++ They appear to have been waiting for hours.
+- He doesn't seem to have noticed.
+? Is there anything to be done?
+x He claims to met the president. => He claims to have met the president. | An earlier action takes the perfect infinitive.
+r Split infinitive | debated | Placing an adverb between "to" and the verb is grammatical and sometimes clearest. The rule against it is a nineteenth-century preference that modern guides have largely abandoned.
++ She decided to gradually reduce her hours.
++ We expect profits to more than double.
+r Infinitive with its own subject | strict | Use "for" + noun before the infinitive.
++ It is important for children to sleep well.
+x It is important that children to sleep well. => It is important for children to sleep well. / It is important that children sleep well. | Use "for" + noun + infinitive, or a that-clause.
+m The suspect is believed ___ the country last week. | *to have left | to leave | leaving | to be left | Leaving happened before the belief.
+# part-basics | 20 | Basics | Present, past, and perfect participles | B1 | 3 | verbs-irregular
+i Participles are verb forms used in compound tenses and as modifiers. The present participle ends in -ing; the past participle ends in -ed or is irregular.
+o Distinguish participles; choose -ing or -ed adjectives
+a The difference between bored and boring matters socially.
+r Two meanings | strict | A present participle modifying a noun is active or ongoing; a past participle is usually passive or completed.
++ We watched the falling leaves.
++ They cleaned up the broken glass.
+r Participial adjectives | strict | The -ing form describes what causes a feeling, and the -ed form describes who feels it.
++ The movie was boring.
++ I was bored.
+- She wasn't interested in the lecture.
+? Are you tired?
+x I am boring in this class. => I am bored in this class. | The person who feels it takes -ed.
+x The game was very excited. => The game was very exciting. | The cause of the feeling takes -ing.
+r Perfect participle | strict | Having + past participle shows that one action was finished before another.
++ Having finished her work, she went home.
+m The news was really ___. Everyone was talking about it. | *surprising | surprised | surprise | surprisingly | The news caused the feeling.
+# part-clauses | 20 | Participle clauses | Participial phrases and reduced relatives | B2 | 4 | part-basics,clauses-relative
+i A participial phrase modifies a noun or gives time, reason, or manner without a full clause.
+o Reduce clauses to participial phrases
+a Participial phrases make writing compact and varied.
+r Reduced relative clauses | strict | Drop the relative pronoun and "be," or change an active verb to -ing.
++ The man standing by the door is my uncle.
++ The cars made in this factory are electric.
+? Who is the woman talking to Sam?
+x The cars making in this factory are electric. => The cars made in this factory are electric. | A passive meaning takes a past participle.
+r Adverbial phrases | strict | The understood subject must be the subject of the main clause.
++ Walking home, I saw a fox.
++ Feeling tired, she went to bed.
++ Built in 1890, the house needs repairs.
+- Not wanting to be late, he took a taxi.
+x Feel tired, she went to bed. => Feeling tired, she went to bed. | The phrase needs a participle.
+t Reduce the clause: The people who live next door are noisy. | The people living next door are noisy. | "Who live" becomes "living."
+# part-dangling | 20 | Participle clauses | Dangling participles and absolute constructions | C1 | 4 | part-clauses
+i A participle dangles when its understood subject is not the subject of the main clause. An absolute construction avoids this by having its own subject.
+o Repair dangling participles; build absolute phrases
+a Dangling participles can be confusing or accidentally funny.
+r Dangling participles | convention | Make the subject of the main clause the one who does the action.
++ Walking down the street, I saw the trees in bloom.
+- Not having studied, Ben failed the test.
+s Walking down the street, the trees were in bloom. => Walking down the street, I saw the trees in bloom. | The trees were not walking. Careful writers revise this.
+e Some participles now work as prepositions or comments and may stand freely: considering, regarding, judging from, generally speaking.
+r Absolute constructions | register | A noun + participle forms an absolute phrase with its own subject. It is mostly literary.
+f noun + participle, main clause
++ The sun having set, we made camp.
++ Weather permitting, we'll eat outside.
++ She sat silently, her eyes closed.
+? All things considered, was it a good year?
+x The sun had set, we made camp. => The sun having set, we made camp. / The sun had set, so we made camp. / The sun had set, and we made camp. | Two finite clauses cannot be joined by a comma alone.
+m Which sentence has a dangling modifier? | *Running for the bus, my hat fell off. | Running for the bus, I lost my hat. | My hat fell off as I ran for the bus. | While I was running for the bus, my hat fell off. | The hat was not running.

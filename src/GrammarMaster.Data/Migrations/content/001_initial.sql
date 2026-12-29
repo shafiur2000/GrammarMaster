@@ -1,0 +1,41 @@
+CREATE TABLE ContentMeta (Key TEXT PRIMARY KEY, Value TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE ContentPacks (PackId TEXT PRIMARY KEY, Version TEXT NOT NULL, Title TEXT NOT NULL, ImportedUtc TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE CefrLevels (Level TEXT PRIMARY KEY, Rank INTEGER NOT NULL UNIQUE, Description TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE GrammarSources (Id TEXT PRIMARY KEY, Title TEXT NOT NULL, Kind TEXT NOT NULL, License TEXT NOT NULL, Url TEXT NOT NULL, UsageNote TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE GrammarDomains (Id TEXT PRIMARY KEY, Number INTEGER NOT NULL, Title TEXT NOT NULL, PartNumber INTEGER NOT NULL, Part TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE GrammarCategories (Id INTEGER PRIMARY KEY, DomainId TEXT NOT NULL REFERENCES GrammarDomains(Id), Title TEXT NOT NULL, UNIQUE (DomainId, Title));
+CREATE TABLE GrammarTopics (
+  Id TEXT PRIMARY KEY, CategoryId INTEGER NOT NULL REFERENCES GrammarCategories(Id), PackId TEXT NOT NULL REFERENCES ContentPacks(PackId),
+  Title TEXT NOT NULL, Level TEXT NOT NULL REFERENCES CefrLevels(Level), Difficulty INTEGER NOT NULL CHECK (Difficulty BETWEEN 1 AND 5),
+  SortOrder INTEGER NOT NULL, Verification TEXT NOT NULL);
+CREATE TABLE Lessons (TopicId TEXT PRIMARY KEY REFERENCES GrammarTopics(Id) ON DELETE CASCADE, Introduction TEXT NOT NULL, Objectives TEXT NOT NULL, Application TEXT NOT NULL, Revision TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE IndexEntries (Id TEXT PRIMARY KEY, DomainId TEXT NOT NULL REFERENCES GrammarDomains(Id), Title TEXT NOT NULL, Status TEXT NOT NULL, SortOrder INTEGER NOT NULL) WITHOUT ROWID;
+CREATE TABLE IndexEntryTopics (EntryId TEXT NOT NULL REFERENCES IndexEntries(Id) ON DELETE CASCADE, TopicId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, PRIMARY KEY (EntryId, TopicId)) WITHOUT ROWID;
+CREATE TABLE TopicPrerequisites (TopicId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, PrerequisiteId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, PRIMARY KEY (TopicId, PrerequisiteId), CHECK (TopicId <> PrerequisiteId)) WITHOUT ROWID;
+CREATE TABLE TopicRelations (TopicId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, RelatedId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, SortOrder INTEGER NOT NULL, PRIMARY KEY (TopicId, RelatedId)) WITHOUT ROWID;
+CREATE TABLE TopicSources (TopicId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, SourceId TEXT NOT NULL REFERENCES GrammarSources(Id), PRIMARY KEY (TopicId, SourceId)) WITHOUT ROWID;
+CREATE TABLE GrammarRules (Id TEXT PRIMARY KEY, TopicId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, SortOrder INTEGER NOT NULL, Title TEXT NOT NULL, Status TEXT NOT NULL, Statement TEXT NOT NULL, Pattern TEXT, RegisterNote TEXT, VariationNote TEXT);
+CREATE TABLE GrammarSubRules (Id TEXT PRIMARY KEY, RuleId TEXT NOT NULL REFERENCES GrammarRules(Id) ON DELETE CASCADE, SortOrder INTEGER NOT NULL, Text TEXT NOT NULL);
+CREATE TABLE GrammarExceptions (Id TEXT PRIMARY KEY, RuleId TEXT NOT NULL REFERENCES GrammarRules(Id) ON DELETE CASCADE, SortOrder INTEGER NOT NULL, Text TEXT NOT NULL);
+CREATE TABLE GrammarExamples (Id TEXT PRIMARY KEY, RuleId TEXT NOT NULL REFERENCES GrammarRules(Id) ON DELETE CASCADE, SortOrder INTEGER NOT NULL, Kind TEXT NOT NULL, Text TEXT NOT NULL, Note TEXT);
+CREATE TABLE GrammarMistakes (Id TEXT PRIMARY KEY, RuleId TEXT NOT NULL REFERENCES GrammarRules(Id) ON DELETE CASCADE, SortOrder INTEGER NOT NULL, Wrong TEXT NOT NULL, Correction TEXT NOT NULL, Why TEXT NOT NULL, IsStyle INTEGER NOT NULL);
+CREATE TABLE Exercises (Id TEXT PRIMARY KEY, TopicId TEXT NOT NULL UNIQUE REFERENCES GrammarTopics(Id) ON DELETE CASCADE, Title TEXT NOT NULL);
+CREATE TABLE Questions (Id TEXT PRIMARY KEY, ExerciseId TEXT NOT NULL REFERENCES Exercises(Id) ON DELETE CASCADE, TopicId TEXT NOT NULL REFERENCES GrammarTopics(Id) ON DELETE CASCADE, RuleId TEXT REFERENCES GrammarRules(Id) ON DELETE SET NULL, Format TEXT NOT NULL, Level TEXT NOT NULL REFERENCES CefrLevels(Level), Difficulty INTEGER NOT NULL, Prompt TEXT NOT NULL, Points INTEGER NOT NULL CHECK (Points > 0));
+CREATE TABLE AnswerOptions (QuestionId TEXT NOT NULL REFERENCES Questions(Id) ON DELETE CASCADE, Role TEXT NOT NULL CHECK (Role IN ('option','answer')), SortOrder INTEGER NOT NULL, Text TEXT NOT NULL, PRIMARY KEY (QuestionId, Role, SortOrder)) WITHOUT ROWID;
+CREATE TABLE AnswerExplanations (QuestionId TEXT PRIMARY KEY REFERENCES Questions(Id) ON DELETE CASCADE, Text TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE Terms (Id TEXT PRIMARY KEY, Name TEXT NOT NULL, Definition TEXT NOT NULL, Example TEXT NOT NULL, SeeAlso TEXT NOT NULL, TopicId TEXT REFERENCES GrammarTopics(Id) ON DELETE SET NULL);
+CREATE TABLE Comparisons (Id TEXT PRIMARY KEY, Title TEXT NOT NULL, Level TEXT NOT NULL REFERENCES CefrLevels(Level), KeyDifference TEXT NOT NULL, Body TEXT NOT NULL);
+CREATE INDEX IX_Topics_Level ON GrammarTopics(Level, SortOrder);
+CREATE INDEX IX_Topics_Category ON GrammarTopics(CategoryId, SortOrder);
+CREATE INDEX IX_Rules_Topic ON GrammarRules(TopicId, SortOrder);
+CREATE INDEX IX_SubRules_Rule ON GrammarSubRules(RuleId);
+CREATE INDEX IX_Exceptions_Rule ON GrammarExceptions(RuleId);
+CREATE INDEX IX_Examples_Rule ON GrammarExamples(RuleId);
+CREATE INDEX IX_Mistakes_Rule ON GrammarMistakes(RuleId);
+CREATE INDEX IX_Questions_Topic ON Questions(TopicId);
+CREATE INDEX IX_Questions_Filter ON Questions(Level, Difficulty, Format);
+CREATE INDEX IX_IndexEntries_Domain ON IndexEntries(DomainId, SortOrder);
+CREATE INDEX IX_EntryTopics_Topic ON IndexEntryTopics(TopicId);
+CREATE INDEX IX_Terms_Name ON Terms(Name COLLATE NOCASE);
+CREATE VIRTUAL TABLE SearchIndex USING fts5(Kind UNINDEXED, RefId UNINDEXED, TopicId UNINDEXED, Level UNINDEXED, DomainId UNINDEXED, Title, Body, tokenize = 'porter unicode61');
+INSERT INTO CefrLevels VALUES ('A1',0,'Foundational grammar and basic sentences'),('A2',1,'Elementary structures and everyday communication'),('B1',2,'Intermediate grammar and sentence expansion'),('B2',3,'Upper-intermediate structures and complex sentences'),('C1',4,'Advanced grammar, nuance, register, and style'),('C2',5,'Sophisticated structures and highly precise usage'),('SP',6,'Specialized linguistics beyond the CEFR scale');

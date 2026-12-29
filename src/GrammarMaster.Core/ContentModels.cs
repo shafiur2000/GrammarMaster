@@ -11,7 +11,11 @@ public enum QuestionFormat
 }
 
 public sealed record SourceInfo(string Id, string Title, string Kind, string License, string Url, string Use);
-public sealed record DomainInfo(string Id, string Code, string Title, string Summary, int Order);
+/// <summary>One of the 80 master-index sections. Part groups sections.</summary>
+public sealed record DomainInfo(string Id, int Number, string Title, int PartNumber, string Part);
+public enum CoverageStatus { Covered, Partial, Pending }
+/// <summary>An entry of the master index. Topics are linked many-to-many, so nothing is duplicated between sections.</summary>
+public sealed record IndexEntry(string Id, string DomainId, string Title, CoverageStatus Status, List<string> Topics);
 public sealed record Example(string Id, ExampleKind Kind, string Text, string? Note);
 public sealed record Mistake(string Id, string Wrong, string Right, string Why, bool IsStyle);
 public sealed record RuleException(string Id, string Text);
@@ -84,6 +88,7 @@ public sealed record ContentPack
     public required string Title { get; init; }
     public List<SourceInfo> Sources { get; init; } = [];
     public List<DomainInfo> Domains { get; init; } = [];
+    public List<IndexEntry> Index { get; init; } = [];
     public List<Topic> Topics { get; init; } = [];
     public List<Term> Terms { get; init; } = [];
     public List<Comparison> Comparisons { get; init; } = [];
@@ -92,7 +97,11 @@ public sealed record ContentPack
 public static class Cefr
 {
     public static readonly string[] Levels = ["A1", "A2", "B1", "B2", "C1", "C2"];
-    public static int Rank(string level) => Array.IndexOf(Levels, level);
+    /// <summary>"SP" marks specialized linguistics, which sits outside the CEFR scale.</summary>
+    public const string Specialized = "SP";
+    public static readonly string[] All = [.. Levels, Specialized];
+    public static int Rank(string level) => Array.IndexOf(All, level);
+    public static string Label(string level) => level == Specialized ? "Specialized" : level;
     public static string Describe(string level) => level switch
     {
         "A1" => "Foundational grammar and basic sentences",
@@ -101,6 +110,7 @@ public static class Cefr
         "B2" => "Upper-intermediate structures and complex sentences",
         "C1" => "Advanced grammar, nuance, register, and style",
         "C2" => "Sophisticated structures and highly precise usage",
+        "SP" => "Specialized linguistics beyond the CEFR scale",
         _ => ""
     };
 }

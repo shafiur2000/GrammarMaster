@@ -1,0 +1,638 @@
+# grammar-intro | 1 | Foundations | What grammar is | A2 | 2 |
+i Grammar is the system that combines words into meaningful sentences. Vocabulary gives you the words; grammar tells you how to change them and put them in order.
+o Separate grammar from vocabulary; tell a rule of the language from a convention or a preference
+a Knowing what kind of rule you are looking at tells you when you may break it.
+r Grammar and vocabulary | strict | "Dog" and "chase" are vocabulary. Word order, endings, and function words are grammar: they show who does what to whom, and when.
++ The dog chased the cat.
++ The cat chased the dog. // same words, different meaning
+- The dog did not chase the cat.
+? Did the dog chase the cat?
+x Chased cat the dog the. => The dog chased the cat. / The cat chased the dog. | Words without grammatical order do not make a sentence.
+r Descriptive and prescriptive grammar | convention | Descriptive grammar records how people actually use a language. Prescriptive grammar recommends some forms and discourages others. Many famous "rules" are prescriptive preferences, not facts about English.
++ Who are you waiting for? // descriptively normal in all varieties
++ For whom are you waiting? // prescriptively preferred in formal style
+r Grammatical, acceptable, and appropriate | convention | A sentence can be grammatical but odd in meaning, or grammatical but wrong for the situation. Standard English is the variety used in education and publishing; other varieties have their own consistent grammar.
++ Colorless green ideas sleep furiously. // a well-known example of a grammatical but meaningless sentence
+m Which statement is descriptive? | *Most speakers use "who" as an object in conversation. | Nobody should ever use "who" as an object. | "Whom" is more elegant than "who." | Good writers must avoid "who." | A descriptive statement reports usage without recommending anything.
+# register | 1 | Foundations | Formal, informal, spoken, and written English | B1 | 3 | grammar-intro
+i Register is the way language changes with the situation. The grammar of a text message, a conversation, and a legal contract are all English, but they make different choices.
+o Match grammar to the situation; recognize features of speech and writing
+a Choosing the right register matters in applications, business email, and exams.
+r Formal and informal choices | register | Contractions, phrasal verbs, and omitted words are typical of informal English. Full forms, single-word verbs, passives, and complex noun phrases are typical of formal English.
++ We're looking into the problem. // informal
++ We are investigating the problem. // more formal
+- We do not accept late applications.
+? Could you please confirm the date?
+s I wanna apply for the job. => I would like to apply for the job. | "Wanna" represents casual speech and does not belong in an application.
+r Speech and writing | convention | Conversation is planned as it is spoken, so it has short clauses, repairs, and incomplete sentences. Writing is planned and edited, so it has more subordination and denser noun phrases.
++ Coffee? // a complete turn in conversation
++ Would you like a cup of coffee?
+m Which sentence best suits a formal report? | *The results were analyzed carefully. | We kinda looked at the results. | The results? Yeah, we checked them. | So we took a good look at the results, you know. | The passive and the single-word verb are typical of formal writing.
+# pos-overview | 2 | Word classes | Introduction to parts of speech | A1 | 1 |
+i A part of speech, or word class, is a group of words that behave alike. English words are traditionally sorted into nouns, pronouns, verbs, adjectives, adverbs, determiners, prepositions, conjunctions, and interjections.
+o Name the main word classes; identify a word's class from its job in a sentence
+a Word classes help you use a dictionary, choose correct word forms, and follow every other lesson.
+r Class depends on use | strict | The class of a word is decided by its job in the sentence. Many English words belong to more than one class.
+u To find the class, ask what the word does: does it name, describe, link, or express an action or state?
++ We walk to school. // walk = verb
++ We went for a walk. // walk = noun
++ This is a fast car. // fast = adjective
++ She runs fast. // fast = adverb
+- The water is not cold.
+? Can you water the plants? // water = verb
+x She sings beautiful. => She sings beautifully. | An adverb, not an adjective, describes how someone sings.
+r Open and closed classes | strict | Nouns, verbs, adjectives, and adverbs are open classes that gain new members easily. Determiners, pronouns, prepositions, and conjunctions are closed classes with a small, stable membership.
++ I emailed the file to Sam. // "email" became a verb recently
+y What part of speech is "quickly" in "He quickly closed the door"? | *adverb | adjective | noun | verb | "Quickly" tells how he closed the door.
+y What part of speech is "answer" in "Please answer the phone"? | *verb | noun | adjective | preposition | Here "answer" is an action the listener should do.
+# numerals | 2 | Word classes | Numerals and fractions | A1 | 1 | pos-overview
+i Cardinal numbers count (three), ordinal numbers show order (third), and fractions show parts (one third).
+o Use cardinal and ordinal numbers; write compound numbers correctly
+a You need numerals for dates, prices, addresses, and instructions.
+r Cardinals and ordinals | strict | Cardinals answer "how many?" and ordinals answer "which one in order?" Ordinals usually follow "the" or a possessive.
+f three books | the third book
++ There are twelve students in the class.
++ My office is on the fifth floor.
+- This is not my first visit.
+? Is this your second cup of coffee?
+x I live on the two floor. => I live on the second floor. | Position in a series needs an ordinal number.
+e First, second, and third are irregular; most other ordinals add -th.
+r Hundred, thousand, million | strict | These take no -s after an exact number. Use the plural with "of" for a large, indefinite amount.
++ The hall holds three hundred people.
++ Hundreds of people came to the concert.
+x The car costs twenty thousands dollars. => The car costs twenty thousand dollars. | After an exact number, "thousand" has no -s.
+v American English usually says "two hundred fifty"; British English says "two hundred and fifty."
+r Hyphens in numbers | convention | Hyphenate numbers from twenty-one to ninety-nine and number modifiers before a noun. The noun inside the modifier is singular.
++ She has a five-year-old son.
+x It was a ten-minutes walk. => It was a ten-minute walk. | A measuring noun inside a modifier is singular.
+b The meeting is on the ___ (3) of May. | third / 3rd | Dates use ordinal numbers.
+m She paid two ___ dollars for the painting. | *thousand | thousands | thousands of | thousand of | After an exact number, "thousand" stays singular and takes no "of."
+# nouns-types | 3 | Kinds of nouns | Common, proper, concrete, and abstract nouns | A1 | 1 | pos-overview
+i Nouns name people, places, things, and ideas. Common nouns name categories (city); proper nouns name individuals (Chicago). Concrete nouns name physical things, including materials such as gold; abstract nouns name ideas and qualities.
+o Distinguish kinds of nouns; capitalize proper nouns
+a The kind of noun affects capitalization, articles, and agreement.
+r Common and proper nouns | strict | Proper nouns name a specific person, place, organization, day, or month and begin with a capital letter.
++ My teacher lives in Boston.
++ Maria works at a hospital.
+- Ken is not my brother.
+? Is Friday a holiday?
+x She was born in april. => She was born in April. | Months are proper nouns and need a capital letter.
+e The names of seasons are normally not capitalized.
+r Concrete, material, and abstract nouns | strict | Concrete nouns name things you can perceive, and material nouns name substances. Abstract nouns name ideas, feelings, and qualities, and many of them are uncountable.
++ Honesty is important in business.
++ The ring is made of gold.
+x She gave me an advice. => She gave me some advice. / She gave me advice. / She gave me a piece of advice. | "Advice" is uncountable, so it does not take "an."
+r Gender in nouns | convention | English nouns have no grammatical gender. A few pairs mark sex (king, queen; bull, cow), and neutral job titles such as firefighter, server, and chairperson are now standard.
++ The firefighter rescued two children.
++ The flight attendant brought us water.
+m Which word is an abstract noun? | *freedom | bridge | teacher | river | Freedom is an idea, not a physical thing.
+# nouns-countable | 3 | Number | Countable and uncountable nouns | A2 | 2 | nouns-types
+i Countable nouns have singular and plural forms (a chair, two chairs). Uncountable nouns name substances or ideas seen as a whole (water, information) and normally have no plural.
+o Classify nouns by countability; count uncountable nouns with unit phrases
+a Countability controls articles, quantifiers, and agreement in almost every sentence.
+r Forms | strict | A singular countable noun needs a determiner. An uncountable noun takes a singular verb and cannot directly follow a/an or a number.
+u Common uncountable nouns: advice, information, furniture, luggage, equipment, homework, news, knowledge, research, traffic.
++ I need a new chair.
++ The information was very useful.
+- We don't have much furniture.
+? Is there any milk in the fridge?
+x I have many homeworks tonight. => I have a lot of homework tonight. / I have much homework tonight. | "Homework" is uncountable.
+x The news are good. => The news is good. | "News" looks plural but takes a singular verb.
+x She bought new furnitures. => She bought new furniture. | "Furniture" has no plural form.
+r Unit phrases | strict | Count an uncountable noun with a unit phrase. The unit noun becomes plural.
+f number + unit noun + of + uncountable noun
++ He gave me three pieces of advice.
++ We bought two loaves of bread.
+r Nouns used both ways | strict | Many nouns are uncountable for a substance or idea in general but countable for a type, serving, or instance.
++ Glass breaks easily. // material
++ I broke a glass. // object
+g Ordering "two coffees" is normal in speech; "two cups of coffee" is more formal.
+m Could you give me ___ about the course? | *some information | an information | some informations | many information | "Information" is uncountable: no "an" and no plural.
+b She gave me two useful ___ of advice. | pieces / bits | "Advice" is counted with a unit noun such as "pieces."
+# nouns-plurals | 3 | Number | Regular and irregular plurals | A1 | 2 | nouns-types
+i Most nouns form the plural with -s, but spelling changes, older forms, and borrowed words create several patterns.
+o Spell regular plurals; use common irregular plurals
+a Correct plurals are among the first things readers notice.
+r Regular spelling | strict | Add -s to most nouns. Add -es after s, x, z, ch, and sh. Change consonant + y to -ies.
++ The boxes are in the kitchen.
++ Many cities have good parks.
+- There aren't any buses on Sunday.
+? How many countries have you visited?
+x Two familys live here. => Two families live here. | Consonant + y changes to -ies.
+e Nouns in consonant + o vary: potatoes, tomatoes, and heroes, but photos and pianos.
+r Irregular plurals | strict | A small group changes form: men, women, children, people, feet, teeth, mice, geese. Some nouns in -f or -fe change to -ves: knives, leaves, lives.
++ The children are playing outside.
++ Cats have sharp teeth.
+x Three womans are waiting. => Three women are waiting. | The plural of "woman" is "women."
+x The childrens are asleep. => The children are asleep. | "Children" is already plural.
+e Sheep, deer, species, series, and aircraft have the same singular and plural form.
+r Borrowed plurals | convention | Some Latin and Greek nouns keep foreign plurals: analyses, crises, phenomena, criteria. Others allow two forms: formulas or formulae.
++ The two analyses reached the same conclusion.
+v "Data" is plural in much scientific writing and singular in general use. Both are accepted.
+b There were five ___ (child) in the pool. | children | "Child" has the irregular plural "children."
+m Which plural is spelled correctly? | *knives | knifes | knifves | knive's | "Knife" changes -fe to -ves.
+# nouns-collective | 3 | Kinds of nouns | Collective nouns | B1 | 3 | nouns-plurals
+i Collective nouns (team, family, committee, staff) name a group as a unit. They are singular in form although they refer to several people.
+o Use collective nouns with natural agreement; recognize regional differences
+a Collective nouns are common in business, sports, and news.
+r Agreement with one group | regional | American English normally uses a singular verb when the group acts as a unit.
++ The team is winning.
++ The committee meets every Monday.
+- The audience was not happy.
+? Does your family live nearby?
+v British English freely uses plural verbs: "The team are winning." Each choice is correct in its own variety.
+r More than one group | strict | A collective noun can be made plural and then takes a plural verb.
++ Two teams are playing tonight.
+r Always plural | strict | Police, people, and cattle take a plural verb.
++ The police are here.
+x The police is outside. => The police are outside. | "Police" always takes a plural verb.
+m Which is the usual American form? | *The government has announced a new plan. | The government have announced a new plan. | The government are announce a new plan. | The government having announced a new plan. | American English treats the government as one unit.
+b Cattle ___ (be) raised on this farm today. | are | "Cattle" is always plural.
+# nouns-compound | 3 | Noun formation | Compound nouns | B1 | 2 | nouns-plurals
+i A compound noun joins two or more words into one naming unit: toothbrush, bus stop, mother-in-law.
+o Build and pluralize compound nouns
+a Compounds name things briefly: "a computer repair shop."
+r Form | convention | The last noun is usually the head; the first part narrows it. Compounds may be one word, hyphenated, or separate words, so check a dictionary.
++ I left my toothbrush in the hotel.
++ The bus stop is across the street.
+- This isn't a swimming pool.
+? Where is the post office?
+r First noun usually singular | strict | The modifying noun is normally singular even when the meaning is plural.
++ She works in a shoe store.
+x She works in a shoes store. => She works in a shoe store. | The first noun in a compound is normally singular.
+e Some first nouns stay plural: sports car, sales manager, customs officer.
+r Plural of compounds | strict | Make the head noun plural: bus stops, brothers-in-law, passersby.
++ Both of my sisters-in-law are doctors.
+x I have two brother-in-laws. => I have two brothers-in-law. | The head noun "brother" takes the plural.
+m What is the plural of "passerby"? | *passersby | passerbys | passerbies | passersbys | The head is "passer."
+# nouns-possessive | 3 | Possession | Possessive nouns | A2 | 2 | nouns-plurals
+i English shows possession and close connection by adding an apostrophe and usually -s to a noun: the dog's tail, my parents' house.
+o Form singular and plural possessives; avoid apostrophes in plain plurals
+a Possessives appear in family talk, names, and business writing every day.
+r Placing the apostrophe | strict | Add 's to a singular noun and to a plural that does not end in -s. Add only an apostrophe to a plural ending in -s.
+f sister's | parents' | children's
++ My sister's car is red.
++ My parents' house is small.
++ The children's room is upstairs.
+- This isn't Anna's bag.
+? Is that your teacher's book?
+x The childrens' toys are broken. => The children's toys are broken. | "Children" does not end in -s, so add 's.
+r Names ending in -s | convention | Style guides differ: James's book and James' book are both accepted. Choose one style and keep it.
++ James's office is on the left.
+r Shared and separate possession | convention | For shared possession mark the last name; for separate possession mark each name.
++ Kim and Lee's apartment is downtown. // one shared apartment
++ Kim's and Lee's cars are both blue. // two cars
+r No apostrophe in plain plurals | strict | A plural noun that possesses nothing takes no apostrophe.
++ We sell fresh apples.
+x We sell fresh apple's. => We sell fresh apples. | A simple plural never takes an apostrophe.
+b This is my ___ bike. (one brother) | brother's | One brother: add 's.
+m Several students share a lounge. It is the ___ lounge. | *students' | student's | students | students's | "Students" ends in -s, so add only an apostrophe.
+# nouns-genitive | 3 | Possession | 's, of, and the double genitive | B2 | 3 | nouns-possessive
+i English has two genitives: the city's history and the history of the city. They overlap, but each has natural territory.
+o Choose between 's and of; use the double genitive
+a The choice affects rhythm and emphasis, especially in formal writing.
+r Choosing 's or of | convention | Prefer 's with people, animals, groups, and time expressions. Prefer "of" with things, abstract ideas, and long possessor phrases.
++ The child's coat is on the chair.
++ The roof of the building needs repair.
++ Today's meeting has been canceled.
+- That isn't the end of the story.
+? Do you know the name of this street?
+s The leg of the dog is hurt. => The dog's leg is hurt. | Both are grammatical, but 's is more natural with animals.
+r Double genitive | strict | Use "of" + a possessive to mean "one of several."
+f a/some/this + noun + of + mine/Anna's
++ She is a friend of mine.
++ A colleague of Martin's wrote the report.
+x She is a friend of me. => She is a friend of mine. | The double genitive needs a possessive pronoun.
+x A my friend called. => A friend of mine called. | "A" and "my" cannot occur together.
+r Ambiguous of-phrases | strict | An of-phrase may express the doer or the receiver of an action. Rephrase if context does not decide.
++ The discovery of penicillin changed medicine. // receiver
++ The arrival of the guests delayed dinner. // doer
+m He is an old friend of ___. | *hers | her | she | her's | The double genitive uses a possessive pronoun, without an apostrophe.
+# np-structure | 26 | Noun phrases | Noun phrases and noun modifiers | B1 | 3 | nouns-types
+i A noun phrase is a noun with everything that belongs to it: determiners and modifiers before it, and phrases or clauses after it.
+o Identify the head noun; build noun phrases with pre- and postmodifiers
+a Expanding noun phrases is the main way to pack information into writing.
+r Order | strict | Determiner + adjectives + noun modifiers + head noun + phrase or clause.
+f det + adj + noun + HEAD + prepositional phrase / relative clause
++ The old stone bridge near the park is closed.
++ She bought a small kitchen table.
+- That isn't the book that I ordered.
+? Who is the tall man with the red umbrella?
+x The bridge old is closed. => The old bridge is closed. | Adjectives normally come before the noun.
+r Nouns modifying nouns | strict | A noun can modify another noun. It is normally singular and has no comparative form.
++ We need a new office chair.
+x It was a three hours meeting. => It was a three-hour meeting. | A measuring noun used as a modifier is singular and hyphenated.
+r The verb agrees with the head | strict | Ignore nouns inside modifiers when you choose the verb.
++ The price of these books is high.
+x The price of these books are high. => The price of these books is high. | The head noun "price" is singular.
+m What is the head noun in "the new manager of the downtown stores"? | *manager | new | downtown | stores | The whole phrase refers to a manager.
+# nominalization | 3 | Noun formation | Nominalization | C1 | 4 | np-structure
+i Nominalization turns a verb, adjective, or clause into a noun phrase: "They decided quickly" becomes "their quick decision."
+o Convert clauses to noun phrases; judge when nominalization helps or harms
+a Academic, legal, and technical writing uses it to make an earlier idea the topic of a new sentence.
+r How it works | strict | The verb or adjective takes a noun form, the subject often becomes a possessive or of-phrase, and adverbs become adjectives.
+f subject + verb + adverb → possessive + adjective + noun
++ The company's sudden collapse surprised investors.
++ Their refusal to negotiate ended the talks.
+- The rejection of the plan was not unexpected.
+? What caused the failure of the system?
+x Their sudden refuse surprised everyone. => Their sudden refusal surprised everyone. | The noun form of "refuse" is "refusal."
+r Overuse | style | Heavy nominalization hides who did what. When clarity matters more than density, prefer a verb.
++ We investigated the problem.
+s We conducted an investigation of the problem. => We investigated the problem. | The verb is shorter and more direct; both are grammatical.
+t Rewrite as a noun phrase beginning with "his": he arrived unexpectedly | his unexpected arrival | "Arrive" becomes "arrival" and the adverb becomes an adjective.
+m Which sentence contains a nominalization? | *The expansion of the airport took five years. | The airport expanded for five years. | They expanded the airport slowly. | The expanded airport opened. | "Expansion" is the noun form of "expand."
+# pron-personal | 4 | Personal pronouns | Subject and object pronouns | A1 | 1 | nouns-types
+i Personal pronouns replace nouns we already know about. I, he, she, we, they are subject forms; me, him, her, us, them are object forms. You and it do not change.
+o Choose subject or object forms; use it as an empty subject
+a Pronouns let you avoid repeating names in every sentence.
+r Subject and object forms | strict | Use a subject pronoun as the subject of a verb. Use an object pronoun after a verb or a preposition.
+f I/he/she/we/they + verb | verb or preposition + me/him/her/us/them
++ She likes music.
++ I called him yesterday.
++ They sat next to us.
+- He doesn't know me.
+? Do they live here?
+x Me like pizza. => I like pizza. | The subject of a verb must be a subject pronoun.
+x I saw he at the station. => I saw him at the station. | After a verb, use the object form.
+r Dummy it | strict | Statements need an expressed subject, even when it adds no meaning. Use "it" for weather, time, and distance.
++ It is raining.
++ It is five o'clock.
+x Is very cold today. => It is very cold today. | The sentence needs the subject "it."
+e Commands omit the subject "you," and informal notes may drop "I."
+r Generic pronouns | register | You, one, we, and they can refer to people in general. "One" is formal; "you" is the everyday choice.
++ You can't smoke in here.
++ One must consider the consequences. // formal
+b Where are the keys? I can't find ___. | them | "Keys" is plural and is the object of "find."
+m My brother and ___ share a room. | *I | me | my | mine | The pronoun is part of the subject.
+# pron-case | 4 | Personal pronouns | Pronoun case in difficult positions | B2 | 3 | pron-personal
+i Pronoun choice becomes harder in compounds (you and I), after "be," and after "than." Formal and informal English sometimes differ.
+o Test case in compounds; recognize register differences after be and than
+a These choices are noticed in applications, interviews, and formal letters.
+r Compounds | strict | Joining a pronoun with "and" does not change its case. Remove the other person to test the form.
+u "The boss invited Ana and ___" → "The boss invited me."
++ The boss invited Ana and me.
++ Ana and I were invited.
+- They didn't call you and him.
+x This is between you and I. => This is between you and me. | "Between" is a preposition and takes object forms.
+x Him and me went home. => He and I went home. | Both pronouns are part of the subject in standard English.
+r After be | register | "It's me" is standard in everyday English. "It is I" survives in very formal style.
++ It's me.
+? Is that you?
+r After than and as | debated | "Taller than me" is normal and widely accepted; traditional formal usage prefers "taller than I am."
++ She is taller than I am.
++ She is taller than me.
+m The prize was shared between Leo and ___. | *me | I | myself | mine | "Between" is a preposition, so the object form is required.
+# pron-possessive | 4 | Personal pronouns | Possessive determiners and pronouns | A1 | 1 | pron-personal
+i My, your, his, her, its, our, and their come before a noun. Mine, yours, his, hers, ours, and theirs replace the whole noun phrase.
+o Choose my or mine; spell its and their correctly
+a You use these words whenever you talk about family, belongings, and work.
+r Before a noun or alone | strict | Use the determiner before a noun and the pronoun when no noun follows.
+f my book = mine | her idea = hers
++ This is my coat.
++ This coat is mine.
+- That isn't her phone.
+? Is this seat yours?
+x This is mine book. => This is my book. | Use "my" before a noun.
+r No apostrophe | strict | Possessive pronouns never take an apostrophe. "It's" means "it is" or "it has."
++ The dog hurt its leg.
++ It's a beautiful day.
+x The dog hurt it's leg. => The dog hurt its leg. | "Its" is possessive; "it's" means "it is" or "it has."
+x The house is their's. => The house is theirs. | Possessive pronouns have no apostrophe.
+r Agreement with the owner | strict | His and her agree with the owner, not with the thing owned.
++ Maria lost her brother's keys.
++ Tom called his mother.
+m Is this umbrella ___? | *yours | your | your's | you | No noun follows, so use the pronoun, without an apostrophe.
+b The cat is washing ___ face. | its | The possessive form of "it" is "its."
+# pron-reflexive | 4 | Reflexive and reciprocal | Reflexive and intensive pronouns | B1 | 3 | pron-personal
+i Pronouns in -self or -selves show that subject and object are the same person, or add emphasis.
+o Use reflexives when subject and object match; use intensive pronouns for emphasis
+a They help you talk about independence, injuries, and emphasis.
+r Same subject and object | strict | Use a reflexive when the object refers to the subject of the same clause.
++ I cut myself while cooking.
++ They taught themselves Italian.
+- She didn't hurt herself.
+? Did you enjoy yourselves?
+x He hurt hisself. => He hurt himself. | The standard form is "himself."
+x They blamed theirselves. => They blamed themselves. | The standard form is "themselves."
+e After a preposition of place, use an ordinary object pronoun: "She put the bag next to her."
+r Intensive use | strict | A pronoun in -self can emphasize a noun; the sentence is complete without it. "By myself" means "alone."
++ The president herself answered the letter.
++ He lives by himself.
+r Verbs that need no reflexive | strict | English usually has no reflexive with feel, relax, concentrate, meet, wash, shave, and dress.
++ I feel tired today.
+x I feel myself tired today. => I feel tired today. | "Feel" + adjective takes no reflexive.
+r Myself instead of I or me | debated | "Myself" used only to sound polite is widely criticized. Use I or me in careful writing.
++ Please contact Dana or me.
+s Please contact Dana or myself. => Please contact Dana or me. | No matching subject; many readers object to it.
+b The computer turns ___ off after ten minutes. | itself | Subject and object are the same thing.
+# pron-reciprocal | 4 | Reflexive and reciprocal | Each other and one another | B1 | 2 | pron-personal
+i Each other and one another show that the members of a group do something to the others.
+o Use reciprocal pronouns; distinguish them from reflexives
+a Reciprocals describe relationships and teamwork.
+r Reciprocal meaning | strict | Use them when the action goes in both directions. The subject must be plural.
++ Mia and Jo help each other.
++ The students read one another's essays.
+- They don't trust each other.
+? Do you two know each other?
+x They borrowed each others' notes. => They borrowed each other's notes. | The possessive form is "each other's."
+r Reciprocal or reflexive | strict | "They saw themselves" and "they saw each other" mean different things.
++ We looked at ourselves in the mirror.
++ We looked at each other and laughed.
+r Two or more than two | debated | An old rule limits "each other" to two and "one another" to more. Good writers have never followed it consistently.
++ All four sisters call each other every week.
+m Romeo and Juliet loved ___. | *each other | themselves | theirselves | each others | The love went in both directions.
+# pron-demonstrative | 4 | Pointing and asking | This, that, these, those | A1 | 1 | nouns-plurals
+i This and these point to things that are near; that and those point to things farther away in space or time.
+o Match demonstratives with number and distance
+a You need demonstratives for shopping, introductions, and phone calls.
+r Number and distance | strict | This and that are singular; these and those are plural. They stand alone as pronouns or come before a noun as determiners.
+f near: this → these | far: that → those
++ This is my friend Rosa.
++ Those are my shoes over there.
++ These apples are fresh.
+- That isn't my car.
+? Are these your keys?
+x This books are heavy. => These books are heavy. | A plural noun needs "these."
+r Pointing back in a text | style | "This" can refer to a whole idea. In careful writing, add a noun if the reference could be unclear.
++ Sales fell sharply. This decline worried the board.
+b Look at ___ birds way up there! | those | Several birds, far away: "those."
+m ___ is my sister, Elena. Elena, meet Paul. | *This | These | Those | She | Use "this" to introduce a person who is present.
+# pron-relative | 4 | Pointing and asking | Who, whom, whose, which, that | B1 | 3 | pron-personal
+i Relative pronouns begin relative clauses, which give information about a noun: "the woman who lives next door."
+o Choose the right relative pronoun; know when it may be omitted
+a Relative pronouns let you identify people and things precisely.
+r People, things, possession | strict | Use who for people, which for things, that for people or things in defining clauses, and whose for possession.
++ The woman who called is my aunt.
++ I met a man whose son plays chess.
+- This isn't the key that opens the door.
+? Is she the doctor who treated you?
+x The man which lives here is a pilot. => The man who lives here is a pilot. / The man that lives here is a pilot. | Use "who" or "that" for people.
+x The book what I read was long. => The book that I read was long. / The book I read was long. / The book which I read was long. | "What" cannot follow a noun as a relative pronoun.
+r Who and whom | register | "Whom" is the object form. It is expected after a preposition in formal English; elsewhere "who" is normal in everyday English.
++ The person to whom I spoke was helpful. // formal
++ The person who I spoke to was helpful. // everyday
+r Leaving out the pronoun | strict | You may omit the pronoun when it is the object of a defining clause, but not when it is the subject.
++ The movie we watched was great.
+x This is the house that I bought it. => This is the house that I bought. / This is the house I bought. | "That" is already the object of "bought."
+b I have a friend ___ father is a judge. | whose | "Whose" shows possession.
+m In which sentence can the relative pronoun be left out? | *The cake that she made was delicious. | The cake that won was delicious. | The girl who won is my niece. | The train that leaves at six is full. | Only here is the pronoun an object: "she made it."
+# pron-interrogative | 4 | Pointing and asking | Question pronouns | A2 | 2 | pron-personal
+i Interrogative pronouns ask for a person or thing: who, whom, whose, what, and which.
+o Select the right question pronoun
+a You use these words every time you ask for information.
+r Choosing the word | strict | Who asks about people, what about things, which about a limited set, and whose about possession.
++ Who is at the door?
++ What are you reading?
++ Whose is this jacket?
++ Which do you prefer, tea or coffee?
+- Who didn't sign the form?
+x Who's bag is this? => Whose bag is this? | "Who's" means "who is"; "whose" shows possession.
+r What or which | convention | Use "which" when the choices are few and known; use "what" when the possibilities are open.
++ Which of these two songs is better?
+m ___ of the three brothers is the oldest? | *Which | What | Who's | Whose | The choice is limited, and "of" follows.
+b ___ shoes are these? They're mine. | Whose | The answer shows the question is about possession.
+# pron-indefinite | 4 | Indefinite pronouns | Some-, any-, no-, and every- words | A2 | 2 | pron-personal
+i Indefinite pronouns refer to people or things without naming them: someone, anything, nobody, everyone, none.
+o Choose some-, any-, no-, and every- words; use singular verbs with them
+a They help you make offers, general statements, and polite requests.
+r Choosing the prefix | strict | Use some- in affirmative statements and offers; any- in negatives, most questions, and for "it doesn't matter which"; no- with an affirmative verb.
++ Someone left a message for you.
++ Nobody was at home.
+- I don't know anyone here.
+? Would you like something to drink?
+x I don't know nobody here. => I don't know anybody here. / I don't know anyone here. / I know nobody here. | Standard English uses only one negative word here.
+r Adjectives come after | strict | An adjective follows an indefinite pronoun.
++ I want something sweet.
+x I want sweet something. => I want something sweet. | Adjectives follow indefinite pronouns.
+r Singular verb | strict | Words in -one, -body, and -thing take a singular verb.
++ Everyone is ready.
+x Everybody are here. => Everybody is here. | "Everybody" takes a singular verb.
+r None | debated | "None of" + plural noun is used with both singular and plural verbs. The claim that it must be singular is not supported by usage.
++ None of the seats are taken.
+m There's ___ wrong with the printer. It won't start. | *something | anything | nothing | everyone | The statement is affirmative and the printer has a problem.
+# pron-distributive | 4 | Indefinite pronouns | Each, either, neither, both, all | B1 | 3 | pron-indefinite
+i Distributive words refer to the members of a group: each, every, either, neither, both, and all.
+o Use both, either, and neither for two; use all and none for three or more
+a They are useful for comparing options and describing groups exactly.
+r Two or more | strict | Both, either, and neither refer to two. All, any, and none refer to three or more. Each works with two or more.
++ Both of my parents are teachers.
++ Either day is fine with me.
+- Neither of the answers is correct.
+? Do you like either of these two shirts?
+r Structure with of | strict | Use "of" before a determiner or pronoun (each of the students). Use no "of" before a bare noun (each student).
++ Each student has a locker.
++ Each of the players has a number.
+x Each of student has a locker. => Each student has a locker. / Each of the students has a locker. | "Each of" needs a determiner and a plural noun.
+r Every | strict | "Every" is only a determiner. It takes a singular noun and verb.
++ Every child needs love.
+x Every children need love. => Every child needs love. | "Every" takes a singular noun and verb.
+b There are two doors, but ___ of them is open. They're both locked. | neither | "Neither" is the negative word for two.
+m ___ of the two proposals was accepted. | *Neither | None | All | No | "Neither" is used for two, and the verb is singular.
+# pron-agreement | 4 | Agreement and reference | Pronoun agreement | B1 | 3 | pron-indefinite
+i A pronoun must match its antecedent, the noun it refers to, in number and person.
+o Match pronouns to antecedents; use singular they
+a Consistent pronouns keep instructions, essays, and policies clear.
+r Number and person | strict | Use a singular pronoun for a singular antecedent and a plural pronoun for a plural one. Do not change person without a reason.
++ The company changed its logo.
++ The girls packed their bags.
+- The team did not lose its focus.
+? Did the students finish their projects?
+s When one travels, you should carry a map. => When you travel, you should carry a map. | Do not shift from "one" to "you."
+r Singular they | convention | "They" with a singular antecedent of unknown or unspecified gender has centuries of use and is accepted by major current style guides. It is also used for people who identify it as their pronoun.
++ Someone left their umbrella.
++ Everyone brought their own lunch.
+g Some traditional readers still prefer "his or her" in formal texts.
+r Compound antecedents | strict | Antecedents joined by "and" take a plural pronoun. With "or" or "nor," match the nearer one.
++ Ana and Luis sold their house.
++ Neither the coach nor the players gave their opinion.
+b The hospital has improved ___ emergency room. | its | "Hospital" is singular and not a person.
+m Which sentence uses singular "they" correctly? | *If anyone calls, tell them I'm busy. | If anyone calls, tell they I'm busy. | If anyone call, tell them I'm busy. | If anyone calls, tell theirs I'm busy. | "Anyone" takes a singular verb, and the object form is "them."
+# pron-reference | 4 | Agreement and reference | Pronoun reference and ambiguity | B2 | 4 | pron-agreement
+i A reader must be able to tell which noun a pronoun refers to. Unclear reference is common in student and professional writing.
+o Detect ambiguous and vague reference; repair it
+a Clear reference prevents misunderstanding in instructions, contracts, and email.
+r One clear antecedent | style | If two nouns could be the antecedent, repeat the noun or restructure the sentence.
++ When Lisa met Karen, Karen was working in Rome.
++ Sam told Leo, "You need a haircut."
+- The report doesn't name its author.
+? Which manager do you mean?
+s When Lisa met Karen, she was working in Rome. => When Lisa met Karen, Karen was working in Rome. | "She" could refer to either woman.
+r Vague it, they, this | style | In formal writing, avoid pronouns that refer to nothing specific.
++ The website says that the store is closed.
+s They say on the website that the store is closed. => The website says that the store is closed. | "They" has no clear antecedent.
+r Forward reference | strict | A pronoun may come before its noun when it is in a subordinate clause.
++ When she arrived, Maria sat down at once.
+m Which sentence has an unclear pronoun? | *Tom told Bill that he had won. | Tom said that he himself had won. | Tom congratulated Bill, who had won. | Bill told his sister that she had won. | "He" could mean either Tom or Bill.
+# art-indefinite | 5 | Basic articles | The indefinite article: a and an | A1 | 1 | nouns-types
+i A and an introduce one member of a class that the listener cannot yet identify. They go with singular countable nouns.
+o Choose a or an by sound; use an article with jobs and first mentions
+a You use a/an every time you say what something or someone is.
+r A or an | strict | Use "a" before a consonant sound and "an" before a vowel sound. The sound matters, not the letter.
++ She has a dog and an old cat.
++ He waited for an hour. // silent h
++ She goes to a university in Ohio. // "yoo" sound
+- I don't have an umbrella.
+? Do you have a pen?
+x He is an university student. => He is a university student. | "University" begins with a consonant "y" sound.
+x I waited for a hour. => I waited for an hour. | The h in "hour" is silent.
+v Most speakers say "a historic event"; "an historic event" is an older, still accepted alternative.
+r First mention and classification | strict | Use a/an to mention something for the first time and to say what someone or something is, including jobs.
++ My mother is a nurse.
++ I saw a movie last night.
+x My brother is engineer. => My brother is an engineer. | A singular job title needs an article after "be."
+r Rate | strict | A/an can mean "each" or "per."
++ She works forty hours a week.
+b I ate ___ apple for lunch. | an | "Apple" begins with a vowel sound.
+m She is ___ honest person. | *an | a | the a | one a | The h in "honest" is silent.
+# art-definite | 5 | Basic articles | The definite article: the | A1 | 2 | art-indefinite
+i The marks a noun the listener can identify: because it was mentioned, is obvious from the situation, is unique, or is explained by what follows.
+o Use the for shared and unique reference
+a The is the most frequent word in English, and choosing it shows listeners what you assume they know.
+r Known or identifiable | strict | Use "the" for second mention, for things clear from the situation, and for nouns identified by a following phrase.
++ I bought a shirt and a hat. The hat was cheap.
++ Please close the door.
++ The man in the blue coat is my uncle.
+- The keys aren't on the table.
+? Where is the bathroom?
+x I have a cat. A cat is black. => I have a cat. The cat is black. | On second mention the cat is known.
+r Unique things, superlatives, and ordinals | strict | Use "the" with one-of-a-kind things and before superlatives and ordinals.
++ The sun rises in the east.
++ It was the best meal of the trip.
+x She is best student in the class. => She is the best student in the class. | A superlative before a noun needs "the."
+r The + adjective | strict | "The" + adjective can name a whole group of people. It takes a plural verb and no -s.
++ The rich pay higher taxes.
+x The poors need help. => The poor need help. | The adjective takes no plural ending.
+b We saw a play. ___ play was very funny. | The | The play has already been mentioned.
+m Which sentence needs "the"? | *___ moon is bright tonight. | I like ___ music. | She speaks ___ French. | They had ___ breakfast at eight. | There is one moon that we all know.
+# art-zero | 5 | Basic articles | Zero article and general meaning | A2 | 3 | art-definite,nouns-countable
+i Many noun phrases have no article at all. This zero article is normal with plural and uncountable nouns used in a general sense.
+o Omit articles in general statements; contrast general and specific meaning
+a Overusing "the" is one of the most common signs of a learner's English.
+r General statements | strict | Use no article with plural or uncountable nouns when you mean things in general.
++ Dogs are loyal animals.
++ Life is short.
++ Water boils at 100 degrees Celsius.
+- I don't like coffee.
+? Do children need vitamins?
+x The life is short. => Life is short. | "Life" in general takes no article.
+r General and specific | strict | Add "the" when the noun is limited to particular items.
++ I love music.
++ I love the music in this movie.
+r Three ways to be generic | strict | A plural noun is the most natural generic form. A/an gives a typical member; "the" + singular names a species or invention and sounds formal.
++ Tigers are in danger.
++ A tiger needs space.
++ The tiger is in danger. // formal, scientific
+x The tigers is a dangerous animal. => The tiger is a dangerous animal. / Tigers are dangerous animals. / A tiger is a dangerous animal. | Generic nouns must match the verb in number.
+m ___ is good for your health. | *Exercise | The exercise | An exercise | Exercises the | General meaning with an uncountable noun takes no article.
+b Correct or not needed? Write "the" or "x": She hates ___ spiders. All of them. | x | Spiders in general take no article.
+# art-names | 5 | Articles in special contexts | Articles with names and places | B1 | 3 | art-zero
+i Most names take no article, but many geographical names and institutions do. The patterns are regular enough to learn.
+o Use articles correctly with geographical names and institutions
+a You need these patterns for travel, addresses, and news.
+r No article | convention | Use no article with most countries, cities, streets, single mountains, lakes, and continents.
++ They live in Brazil.
++ We climbed Mount Fuji.
+- She has never visited Asia.
+? Have you been to Lake Michigan?
+x I visited the Paris last year. => I visited Paris last year. | City names take no article.
+r The with names | convention | Use "the" with rivers, oceans, mountain ranges, island groups, deserts, and countries whose names contain a common noun or are plural.
++ The Nile flows north.
++ We flew over the Rocky Mountains.
++ She lives in the United States.
+x She lives in United States. => She lives in the United States. | The name contains the common noun "states."
+r Institutions and routines | convention | With school, college, church, bed, prison, and home, use no article when you mean the normal purpose. Use "the" for the building itself.
++ The children are at school. // as students
++ The plumber is at the school. // the building
++ I went home early.
+x She goes to the bed at ten. => She goes to bed at ten. | "Go to bed" expresses the routine and takes no article.
+v American English: "in the hospital," "at the university." British English often says "in hospital," "at university."
+m Which is correct? | *The Amazon is a long river. | Amazon is a long river. | The Amazon River is in the Brazil. | An Amazon is a long river. | River names take "the."
+# art-special | 5 | Articles in special contexts | Special and omitted articles | C1 | 4 | art-names
+i Fixed phrases, titles, headlines, and abstract nouns with modifiers follow special article patterns.
+o Use articles in fixed phrases; choose articles with modified abstract nouns
+a These details give advanced writing its polish.
+r Fixed and parallel phrases | convention | Many prepositional phrases and paired nouns have no article: by car, at night, on foot, face to face, day after day.
++ We went there by bus.
++ They worked day after day.
+- He didn't arrive on time.
+? Did you travel by train?
+x We came by the car. => We came by car. | Means of transport after "by" take no article.
+r Modified abstract nouns | convention | An abstract noun that is normally uncountable may take a/an when an adjective describes a particular kind.
++ She has a deep knowledge of history.
++ He received a good education.
+r Titles and roles | convention | A unique role after be, become, elect, or appoint often has no article.
++ She was elected president in 2020.
++ They made him captain of the team.
+r Headlines, labels, and notes | register | Headlines and instructions often drop articles to save space. Do not copy this in full sentences.
+~ Man rescued from river
+s Insert battery and close cover. => Insert the battery and close the cover. | Telegraphic style is limited to labels and brief instructions.
+m Choose the best sentence. | *They traveled on foot. | They traveled on the foot. | They traveled on a foot. | They traveled on feet the. | "On foot" is a fixed phrase without an article.
+# det-order | 6 | The determiner system | Determiners and their order | B1 | 3 | art-definite,pron-possessive
+i Determiners come at the front of a noun phrase and show which or how many: the, my, this, some, every, three.
+o Recognize determiner types; combine determiners in the right order
+a A noun phrase with two clashing determiners is an error readers notice at once.
+r One central determiner | strict | Articles, demonstratives, possessives, and words such as every, each, some, any, no, which, and whose are central determiners. A noun phrase can have only one.
++ My phone is new.
++ This phone is new.
+- I haven't read every page.
+? Which bus goes downtown?
+x The my phone is new. => My phone is new. | "The" and "my" are both central determiners.
+x I like this your idea. => I like this idea of yours. / I like your idea. / I like this idea. | Two central determiners cannot stand together.
+r Predeterminers and postdeterminers | strict | All, both, half, such, what, and multipliers (twice) come before the central determiner. Numbers, many, few, other, and last come after it.
+f predeterminer + central determiner + postdeterminer + noun
++ All my three sisters live abroad.
++ Half the class was absent.
++ It was such a good idea.
++ The last few days have been busy.
+x It was a such good idea. => It was such a good idea. | "Such" comes before the article.
+r When a determiner is required | strict | A singular countable noun needs a determiner. Plural and uncountable nouns can stand alone.
++ I need a pen.
+x I need pen. => I need a pen. / I need the pen. / I need my pen. | A singular countable noun cannot stand alone.
+m Which noun phrase is correct? | *both my brothers | my both brothers | the both my brothers | both brothers my | "Both" is a predeterminer and comes before "my."
+# quantifiers | 53 | Quantifiers | Some, any, much, many, few, little | A2 | 3 | nouns-countable
+i Quantifiers tell how much or how many. The choice depends on countability, sentence type, and attitude.
+o Match quantifiers with countable and uncountable nouns; contrast few and a few
+a Quantifiers are essential for shopping, cooking, reporting, and arguing.
+r Some and any | strict | Use "some" in affirmative statements, offers, and requests. Use "any" in negatives, most questions, and to mean "it doesn't matter which."
++ I have some questions.
++ Any seat is fine.
+- We don't have any eggs.
+? Would you like some tea?
+x I don't have some money. => I don't have any money. | Use "any" after a negative verb.
+r Much, many, and a lot of | strict | Use "many" with countable plurals, "much" with uncountable nouns, and "a lot of" with both. "Much" is rare in everyday affirmative statements.
++ There are a lot of cars today.
+? How much time do we have?
+x How much books do you own? => How many books do you own? | "Books" is countable.
+s I have much work. => I have a lot of work. | "Much" sounds stiff in affirmative statements.
+r Few and little | strict | Few (countable) and little (uncountable) stress shortage. "A few" and "a little" mean "some."
++ I have a few friends here. // some
++ He has few friends. // not enough
++ We have a little time.
+x I have a little coins. => I have a few coins. | "Coins" is countable.
+r Enough, several, plenty | strict | "Enough" comes before a noun but after an adjective. "Several" takes a countable plural.
++ We have enough chairs.
++ This box is big enough.
+x This box is enough big. => This box is big enough. | "Enough" follows an adjective.
+m We're almost out of gas. There's very ___ left. | *little | few | a little | a few | "Gas" is uncountable and the meaning is "not enough."
+b How ___ people came to the party? | many | "People" is a countable plural.
+# quantifiers-advanced | 53 | Quantifiers | Universal, distributive, and proportional quantifiers | B2 | 4 | quantifiers,pron-distributive
+i All, every, each, no, most, and half say what share of a set the statement covers. Their interaction with other words can change meaning.
+o Contrast all, every, and each; interpret quantifier scope
+a Precise quantifiers prevent false generalizations in reports and research.
+r All, every, each | strict | "All" sees a group as a whole, "every" sees each member without exception, and "each" looks at members one by one. Every and each take singular verbs.
++ All the students passed.
++ Every student passed.
++ Each student received a different question.
+? Does every member have a vote?
+x All student passed the exam. => All students passed the exam. / All the students passed the exam. / Every student passed the exam. | "All" takes a plural countable noun.
+r Most and most of | strict | Use "most" before a bare noun and "most of" before a determiner or pronoun.
++ Most people like chocolate.
++ Most of the guests left early.
+x Most of people like chocolate. => Most people like chocolate. | "Most of" needs a determiner after it.
+r Scope | strict | With a quantifier and "not," word order affects what is denied. "Not all" denies "all"; "none" denies every case.
+- Not all birds can fly. // some can
+- None of the lights work.
+g "All birds can't fly" is ambiguous; careful writers use "not all."
+s All that glitters is not gold. => Not all that glitters is gold. | The proverb is traditional, but the second form is unambiguous.
+m Which sentence means "some passed and some failed"? | *Not all the students passed. | None of the students passed. | All the students failed. | Every student passed. | "Not all" leaves room for some who passed.

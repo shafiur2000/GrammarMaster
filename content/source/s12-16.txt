@@ -1,0 +1,633 @@
+# verbs-main-aux | 12 | Verb classes | Main and auxiliary verbs | A2 | 2 | pos-overview
+i A main (lexical) verb carries the meaning; auxiliary verbs help it form tenses, questions, negatives, and passives. Be, have, and do are the primary auxiliaries.
+o Identify main and auxiliary verbs; use do-support
+a Questions and negatives depend on the first auxiliary.
+r What auxiliaries do | strict | Auxiliaries come before the main verb. They take "not" directly and move before the subject in questions.
+f subject + auxiliary (+ not) + main verb
++ She is reading a book.
++ They have finished the work.
+- He does not eat meat.
+? Have you seen my glasses?
+x He not eats meat. => He does not eat meat. / He doesn't eat meat. | A main verb needs "do/does" to form a negative.
+r Do-support | strict | If there is no other auxiliary, use do, does, or did. The main verb then returns to its base form.
+? Do you like pizza?
+- We didn't see the sign.
+x Did you went to school? => Did you go to school? | After "did," use the base form.
+r Be, have, and do as main verbs | strict | These three can also be main verbs. Main-verb "have" and "do" need do-support; "be" does not.
++ I have a car.
+? Do you have a car?
+? Are you ready?
+v "Have you a car?" is old-fashioned British usage.
+m In "She has been working all day," which word is the main verb? | *working | has | been | day | "Has" and "been" are auxiliaries.
+# verbs-forms | 13 | Forms | The five verb forms and spelling | A2 | 2 | verbs-main-aux
+i A regular verb has a base form, an -s form, a past form, an -ing form (present participle), and a past participle.
+o Name and spell the forms of regular verbs
+a Every tense is built from these forms.
+r The forms | strict | work, works, worked, working, worked. Only "be" has more: be, am, is, are, was, were, being, been.
++ I work downtown.
++ She works downtown.
++ They are working today.
+- He hasn't worked here for long.
+? Did you work last night?
+r Spelling | strict | Drop silent e before -ing and -ed (make → making). Double the final consonant after one stressed short vowel (stop → stopped). Change consonant + y to i before -es and -ed (study → studied).
++ She stopped the car.
++ He is making dinner.
++ They studied all night.
+x She is writting a letter. => She is writing a letter. | Drop the silent e; do not double the consonant.
+x He studyed law. => He studied law. | Change y to i before -ed.
+v American English does not double the l in an unstressed syllable: traveled, canceled. British English does: travelled, cancelled.
+r Defective verbs | strict | Modal verbs lack several forms: they have no -s, -ing, infinitive, or participle. Use a substitute such as "be able to" or "have to."
++ I hope to be able to come.
+x I hope to can come. => I hope to be able to come. | "Can" has no infinitive.
+w They are ___ (plan) a trip. | planning | Double the n after a stressed short vowel.
+w He ___ (carry) my bag upstairs yesterday. | carried | Change y to i and add -ed.
+# verbs-irregular | 13 | Forms | Irregular verbs | A2 | 3 | verbs-forms
+i Irregular verbs do not form the past with -ed. They fall into patterns that make them easier to learn.
+o Use the past and past participle of common irregular verbs
+a Many of the most frequent verbs in English are irregular.
+r Patterns | strict | Some verbs never change (cut, cut, cut). Some have the same past and participle (buy, bought, bought). Others have three forms (write, wrote, written).
+f base – past – past participle
++ I bought a new coat.
++ She has written three books.
++ He cut his finger yesterday.
+- We didn't take the bus.
+? Have you eaten lunch?
+x I buyed a coat. => I bought a coat. | The past of "buy" is "bought."
+r Do not mix past and participle | strict | Use the past form alone and the past participle after have or be.
++ I saw the movie.
++ I have seen the movie.
+x I seen the movie. => I saw the movie. / I have seen the movie. | "Seen" needs an auxiliary.
+x She has wrote a letter. => She has written a letter. | Use the past participle after "has."
+v American "gotten" (become, obtain) and British "got": "It has gotten colder." Learned, burned, and dreamed are usual in American English; learnt, burnt, and dreamt also occur in British English.
+r Lay and lie, raise and rise | strict | Lay (laid, laid) and raise (raised) take an object. Lie (lay, lain) and rise (rose, risen) do not.
++ Lay the book on the table.
++ I lay down for an hour yesterday.
++ Prices rose last year.
+x I'm going to lay down. => I'm going to lie down. | "Lie" takes no object. ("Lay down" is common in speech but nonstandard in edited writing.)
+w Have you ever ___ (drive) a truck? | driven | The past participle of "drive" is "driven."
+w The company ___ (raise) its prices last month. | raised | "Raise" is regular and takes an object.
+# verbs-linking | 12 | Verb classes | Linking verbs | A2 | 2 | adj-basics
+i Linking verbs connect the subject to a description or identity: be, become, seem, appear, look, feel, sound, taste, smell, remain, get.
+o Use adjectives after linking verbs
+a They help you describe people, food, and feelings.
+r Complement, not object | strict | A linking verb is followed by a complement that describes or renames the subject.
++ The sky became dark.
++ My sister is a lawyer.
++ That sounds great.
+- He doesn't seem happy.
+? Does this milk smell bad?
+x He seems happily. => He seems happy. | Use an adjective after a linking verb.
+r Same verb, two uses | strict | Look, feel, taste, smell, and grow can also be action verbs, which take adverbs.
++ She looked angry. // linking
++ She looked angrily at the clerk. // action
+r Feel bad or badly | debated | "I feel bad" is the standard choice for emotion and health. "I feel badly" is widespread in American speech, but many guides reject it.
++ I feel bad about the mistake.
+m The cake smells ___. | *wonderful | wonderfully | wonder | wondering | "Smells" links the subject to an adjective.
+# verbs-stative | 12 | Verb classes | Stative and dynamic verbs | B1 | 3 | tense-present-continuous
+i Dynamic (action) verbs describe activities; stative verbs describe states such as knowledge, emotion, possession, and perception.
+o Avoid unnatural progressives; recognize meaning changes
+a This distinction explains many tense errors.
+r States and the simple form | convention | Stative verbs are normally used in simple tenses: know, believe, understand, like, want, need, own, belong, seem.
++ I know the answer.
++ This book belongs to me.
+- She doesn't understand the question.
+? Do you want some help?
+x I am knowing him well. => I know him well. | "Know" describes a state.
+x I am wanting a new phone. => I want a new phone. | "Want" normally takes a simple tense.
+r Verbs with two meanings | strict | Think, have, see, and be can be stative or dynamic with different meanings.
++ I think you're right. // opinion
++ I'm thinking about the problem. // mental activity
++ We are having lunch. // activity
++ You're being rude. // temporary behavior
+r Extended uses | register | Informal English and advertising use some stative verbs in the progressive for emphasis or a temporary feeling: "I'm loving this show."
++ I'm loving this weather.
+m Which sentence is natural? | *I have a headache. | I am having a headache right now since morning. | I am having two brothers. | She is belonging to a club. | "Have" for possession or condition normally takes the simple form.
+# verbs-transitivity | 12 | Verb classes | Transitive, intransitive, ditransitive, and complex transitive verbs | B1 | 3 | sent-elements
+i Verbs differ in the number and type of elements that must follow them.
+o Classify verbs by the objects they take
+a A dictionary's [T] and [I] labels refer to this property.
+r Transitive and intransitive | strict | A transitive verb needs an object; an intransitive verb has none. Many verbs can be both.
++ She closed the door. // transitive
++ The baby slept. // intransitive
++ The door opened. // intransitive use
+- He didn't arrive on time.
+? Did they enjoy the concert?
+x I enjoyed at the party. => I enjoyed the party. / I enjoyed myself at the party. | "Enjoy" needs an object.
+r Two objects | strict | Ditransitive verbs such as give, send, and tell take an indirect and a direct object.
+f verb + person + thing | verb + thing + to/for + person
++ She gave me a present.
++ She gave a present to me.
+x She explained me the rule. => She explained the rule to me. | "Explain" does not allow two objects without "to."
+x She gave to me a present. => She gave me a present. / She gave a present to me. | Use no preposition when the person comes first.
+r Object + complement | strict | Complex transitive verbs take an object and a word or phrase that describes the object.
++ They elected her president.
++ The news made him angry.
+m Which verb is intransitive in its sentence? | *The guests arrived. | The guests ate dinner. | The guests brought flowers. | The guests thanked us. | "Arrived" has no object.
+# verbs-phrasal | 21 | Multi-word verbs | Phrasal verbs | B1 | 3 | particles
+i A phrasal verb is a verb plus a particle that together form one meaning: turn down, give up, look after. The meaning may be literal (sit down) or idiomatic (put off = postpone).
+o Separate or join phrasal verbs correctly; recognize idiomatic meaning
+a Everyday English is full of phrasal verbs.
+r Separable verbs | strict | With a transitive phrasal verb, a noun object may come before or after the particle. A pronoun object must come in the middle.
+f turn off the TV | turn the TV off | turn it off
++ Please turn off the TV.
++ Please turn it off.
++ I'll pick you up at six.
+- They didn't call off the meeting.
+? Did you write down the address?
+x Please turn off it. => Please turn it off. | A pronoun object goes before the particle.
+r Intransitive phrasal verbs | strict | Some take no object: wake up, grow up, break down, show up.
++ The car broke down on the highway.
++ I grew up in Texas.
+r Register | register | Formal writing often prefers a single verb: postpone for put off, discover for find out, tolerate for put up with.
++ The meeting was postponed.
+m She found an old photo and wanted to throw ___. | *it away | away it | away from it | it to away | The pronoun goes between the verb and the particle.
+# verbs-prepositional | 21 | Multi-word verbs | Prepositional and three-word verbs | B2 | 3 | verbs-phrasal,prep-dependent
+i A prepositional verb is a verb plus a preposition whose object must follow it (look after the baby). A phrasal-prepositional verb has both a particle and a preposition (put up with noise).
+o Tell inseparable from separable verbs; use three-word verbs
+a Knowing which verbs cannot be split prevents common errors.
+r Inseparable | strict | The object follows the preposition, even when it is a pronoun.
++ She looks after her nephew.
++ She looks after him.
+- We didn't come across any problems.
+? Can you deal with this?
+x She looks him after. => She looks after him. | "After" is a preposition, so it comes before its object.
+r Three-word verbs | strict | Verb + particle + preposition + object: get along with, look forward to, run out of, put up with, cut down on.
++ We ran out of milk.
++ I get along with my neighbors.
++ He is trying to cut down on sugar.
+x We ran out milk. => We ran out of milk. | The three-word verb needs "of."
+r Tests | strict | Only a preposition can move to the front in a formal question or relative clause: "the child after whom she looked." A particle cannot.
++ Which form did you fill out?
+b I can't put up ___ this noise any longer. | with | "Put up with" means "tolerate."
+# verbs-causative | 45 | Causatives | Make, let, have, get, help | B1 | 3 | inf-bare
+i Causative verbs say that one person causes another to do something. Each has its own pattern.
+o Use the correct verb form after make, let, have, get, and help
+a You need them to talk about rules, services, and influence.
+r Bare infinitive or to-infinitive | strict | Make, let, and have take object + base verb. Get takes object + to-infinitive. Help takes either.
+f make/let/have + object + base | get + object + to + base
++ The movie made me cry.
++ Let me help you.
++ I had the mechanic check the brakes.
++ She got her brother to drive her.
+- My parents didn't let me go.
+? Did they make you wait?
+x She made me to wait. => She made me wait. | "Make" takes a base verb without "to."
+x I got him fix the car. => I got him to fix the car. | "Get" takes a to-infinitive.
+r Meaning | strict | Make = force or cause; let = allow; have = arrange or ask as a duty; get = persuade.
++ The guard made us leave.
+r Passive of make | strict | In the passive, "make" takes "to."
++ We were made to wait.
+b The teacher let us ___ (leave) early. | leave | "Let" takes a base verb without "to."
+# have-something-done | 45 | Causatives | Have and get something done | B2 | 3 | verbs-causative,passive-basic
+i Use have or get + object + past participle when someone else does a job for you.
+o Describe services and unwanted events
+a This is the normal way to talk about haircuts, repairs, and professional services.
+r Arranged services | strict | The object receives the action, so the verb is a past participle.
+f have/get + object + past participle
++ I had my hair cut yesterday.
++ We're getting the roof repaired.
+- I haven't had the car serviced.
+? Where do you get your suits cleaned?
+x I cut my hair at the salon. => I had my hair cut at the salon. / I got my hair cut at the salon. | Someone else cut it.
+x I had my car repair. => I had my car repaired. | The object needs a past participle.
+r Unwanted events | strict | The same pattern can report something bad that happened to the subject.
++ She had her wallet stolen on the train.
+g "Get something done" is more informal and may suggest effort or accomplishment.
+t Rewrite with "have": A painter painted our house. | We had our house painted./We had our house painted by a painter. | Have + object + past participle.
+# verbs-perception | 45 | Perception | See, hear, watch, feel, notice | B2 | 4 | inf-bare,part-basics
+i Verbs of perception take an object and then either a base verb or an -ing form, with a difference in meaning.
+o Contrast complete and ongoing events after perception verbs
+a Eyewitness reports and stories rely on this contrast.
+r Whole event or part of it | strict | Use the base verb for a complete event and the -ing form for an action in progress.
+f see/hear/watch + object + base | + verb-ing
++ I saw her cross the street. // the whole crossing
++ I saw her crossing the street. // in the middle of it
+- We didn't hear the phone ring.
+? Did you notice anyone leaving?
+x I saw him to leave. => I saw him leave. / I saw him leaving. | No "to" after an active perception verb.
+r Passive | strict | In the passive, the base verb becomes a to-infinitive.
++ He was seen to enter the building.
++ He was seen entering the building.
+m Which sentence says we heard the complete song? | *We heard her sing the song. | We heard her singing the song when we passed. | We heard she sings. | We heard about her singing. | The base verb presents the event as complete.
+# verb-patterns | 22 | Complementation | Verb patterns and complementation | B1 | 4 | verbs-transitivity,inf-basics,gerund-basics
+i Each verb controls what may follow it: an object, an infinitive, an -ing form, a that-clause, or a combination.
+o Choose the pattern a verb requires
+a Learning a verb together with its pattern prevents many errors.
+r Verb + to-infinitive or -ing | strict | Want, decide, hope, plan, agree, and refuse take a to-infinitive. Enjoy, finish, avoid, mind, suggest, and keep take -ing.
++ I decided to stay.
++ She enjoys cooking.
+- I don't mind waiting.
+? Do you want to come?
+x I enjoy to swim. => I enjoy swimming. | "Enjoy" takes -ing.
+x I want going home. => I want to go home. | "Want" takes a to-infinitive.
+r Verb + object + to-infinitive | strict | Ask, tell, want, expect, allow, encourage, and persuade take a person and a to-infinitive.
++ She asked me to wait.
+x I want that you help me. => I want you to help me. | "Want" takes object + to-infinitive.
+r Verb + clause | strict | Think, know, say, hope, and suggest take a that-clause; wonder and ask take a wh- or if-clause.
++ I think that he is right.
++ I wonder where she lives.
+x She suggested me to go. => She suggested that I go. / She suggested going. / She suggested I go. | "Suggest" does not take object + infinitive.
+m She avoided ___ the question. | *answering | to answer | answer | that answer | "Avoid" takes -ing.
+# verb-catenative | 22 | Complementation | Catenative, raising, and light verbs | C1 | 4 | verb-patterns
+i Catenative verbs form chains (want to try to stop). Raising verbs such as seem describe a whole situation. Light verbs (take a walk) leave the meaning to a noun.
+o Analyze verb chains; contrast raising and ordinary verbs; use light verbs idiomatically
+a These patterns explain long verb sequences in natural English.
+r Verb chains | strict | Each verb decides the form of the next one.
++ She wants to try to stop smoking.
++ He seems to have forgotten to call.
+- I don't intend to keep waiting.
+? Did you manage to finish painting?
+r Raising verbs | strict | The subject of seem, appear, happen, and tend belongs in meaning to the lower verb, so dummy "it" and "there" are possible.
++ He seems to know the answer.
++ It seems that he knows the answer.
++ There seems to be a problem.
+r Light verbs | convention | Have, take, make, give, and do combine with nouns: take a break, make a decision, do the dishes. The choice of verb is fixed by custom.
++ Let's take a break.
++ She made a decision.
+x I did a mistake. => I made a mistake. | The fixed combination is "make a mistake."
+m We need to ___ a decision today. | *make | do | give | get | English says "make a decision."
+# tense-present-simple | 14 | Present | Present simple | A1 | 1 | pron-personal
+i The present simple describes habits, facts, and permanent situations.
+o Form statements, negatives, and questions; add -s with he, she, and it
+a You use it to talk about your daily life.
+r Form | strict | Use the base verb, and add -s or -es with he, she, it, and singular nouns. Use do or does in negatives and questions.
+f I/you/we/they work | he/she/it works | do/does not work | Do/Does ... work?
++ She works in a bank.
++ They live in Miami.
+- He doesn't like fish.
+? Do you speak Spanish?
+x She work in a bank. => She works in a bank. | Add -s with he, she, and it.
+x He doesn't likes fish. => He doesn't like fish. | After "does," use the base form.
+x Does she works here? => Does she work here? | After "does," use the base form.
+e Have becomes "has," do becomes "does," go becomes "goes." "Be" is am, is, are.
+r Habits and facts | strict | Use it for repeated actions, general truths, and long-term states.
++ I get up at seven every day.
++ Water freezes at 0 degrees Celsius.
+r Schedules | strict | Timetables use the present simple for the future.
++ The train leaves at 6:15 tomorrow.
+w My father ___ (watch) the news every night. | watches | Verbs ending in -ch add -es.
+w ___ your sister ___ (live) with you? Write both words. | Does live / does ... live / Does, live | Questions with she use "does" + base verb.
+# tense-present-continuous | 14 | Present | Present continuous | A1 | 2 | tense-present-simple
+i The present continuous (progressive) describes actions in progress now, temporary situations, and arranged plans.
+o Form am/is/are + -ing; contrast it with the present simple
+a Use it to say what is happening at this moment.
+r Form | strict | Use am, is, or are plus the -ing form.
+f am/is/are (+ not) + verb-ing
++ I am reading a good book.
++ They are waiting outside.
+- She isn't sleeping.
+? Are you listening?
+x She reading a book now. => She is reading a book now. | The auxiliary "is" is missing.
+x I am work now. => I am working now. | Use the -ing form after "am."
+r Now, temporary, arranged | strict | Use it for actions happening now, for temporary periods, and for fixed future arrangements.
++ He is staying with friends this week.
++ We're meeting Sam at noon tomorrow.
+r Always + continuous | convention | With "always," it can express annoyance at a repeated action.
++ You're always losing your keys!
+m Be quiet! The baby ___. | *is sleeping | sleeps | sleeping | sleep | The action is in progress now.
+w Look! It ___ (snow). | is snowing / 's snowing | The action is happening now.
+# tense-past-simple | 14 | Past | Past simple | A1 | 2 | tense-present-simple
+i The past simple describes finished actions and states at a definite time in the past.
+o Form regular and irregular past statements, negatives, and questions
+a It is the basic tense for telling what happened.
+r Form | strict | Use the past form for all persons. Use did + base verb in negatives and questions. "Be" uses was and were.
+f worked / went | did not work | Did ... work?
++ We visited my aunt on Sunday.
++ She went home early.
+- I didn't see him yesterday.
+? Did you call your mother?
+x I didn't went there. => I didn't go there. | After "didn't," use the base form.
+x Yesterday I go to the market. => Yesterday I went to the market. | "Yesterday" requires a past form.
+x They was tired. => They were tired. | "They" takes "were."
+r Finished time | strict | Use it with yesterday, last week, in 2010, and two days ago.
++ They moved here in 2010.
++ I finished the report two hours ago.
+w He ___ (break) his arm last summer. | broke | The past of "break" is "broke."
+w We ___ (not / see) the sign. | didn't see / did not see | Use did not + base verb.
+# tense-past-continuous | 14 | Past | Past continuous | A2 | 2 | tense-past-simple,tense-present-continuous
+i The past continuous describes an action in progress at a past moment. It often gives the background for a shorter event.
+o Combine past continuous and past simple
+a Stories and accident reports use this combination.
+r Form and use | strict | Use was or were + -ing.
+f was/were (+ not) + verb-ing
++ I was cooking dinner at six.
++ They were living in Rome then.
+- We weren't talking about you.
+? What were you doing last night?
+x They was playing chess. => They were playing chess. | "They" takes "were."
+r Interrupted action | strict | The longer action is past continuous; the event that interrupts it is past simple.
+f while + past continuous | when + past simple
++ I was taking a shower when the phone rang.
++ While we were eating, the lights went out.
+x I took a shower when the phone was ringing suddenly. => I was taking a shower when the phone rang suddenly. | The background action takes the continuous; the sudden event takes the simple past.
+w While she ___ (drive) home, she saw an accident. | was driving | The longer background action is past continuous.
+# tense-present-perfect | 14 | Perfect tenses | Present perfect | A2 | 3 | tense-past-simple,verbs-irregular
+i The present perfect connects the past with now. It describes experience, recent results, and situations that began in the past and continue.
+o Form have/has + past participle; contrast it with the past simple
+a Use it for news, experience, and progress so far.
+r Form | strict | Use have or has plus a past participle.
+f have/has (+ not) + past participle
++ I have lost my keys.
++ She has visited Japan twice.
+- We haven't finished yet.
+? Have you ever ridden a horse?
+x She have finished. => She has finished. | "She" takes "has."
+r No finished time | strict | Do not use it with a finished time expression such as yesterday or in 2010.
++ I saw that movie yesterday.
++ I have seen that movie.
+x I have seen that movie yesterday. => I saw that movie yesterday. | "Yesterday" is finished time and needs the past simple.
+r Continuing situations | strict | Use it with for and since for states that are still true.
++ I have known her for years.
+x I know her since 2010. => I have known her since 2010. | A state continuing from the past needs the present perfect.
+v With just, already, and yet, American English often allows the past simple ("Did you eat yet?"); British English prefers the present perfect.
+r Been and gone | strict | "Has gone" means the person is still away; "has been" means the visit is over.
++ He has gone to the bank. He'll be back soon.
++ I have been to Paris three times.
+w She ___ (work) here since May. | has worked / has been working | The situation began in May and continues.
+m Which sentence is correct? | *I met him last year. | I have met him last year. | I have meet him. | I did met him last year. | "Last year" is finished time.
+# tense-present-perfect-continuous | 14 | Perfect tenses | Present perfect continuous | B1 | 3 | tense-present-perfect
+i This tense emphasizes the duration or recent activity of something that began in the past.
+o Choose between simple and continuous perfect forms
+a Use it to explain how long, or why something looks the way it does now.
+r Form | strict | Use have or has + been + -ing.
+f have/has been + verb-ing
++ I have been waiting for an hour.
++ She has been studying all day.
+- He hasn't been feeling well.
+? How long have you been learning English?
+x I am waiting for two hours. => I have been waiting for two hours. | An activity continuing up to now needs a perfect form.
+r Activity or result | strict | The continuous stresses the activity; the simple stresses the completed result or amount.
++ I have been reading your book. // perhaps unfinished
++ I have read your book. // finished
++ She has written six emails this morning.
+x She has been writing six emails this morning. => She has written six emails this morning. | A completed number takes the simple form.
+r Stative verbs | strict | Know, own, and similar verbs stay in the simple form.
++ We have known each other since school.
+x We have been knowing each other since school. => We have known each other since school. | "Know" is stative.
+w Your eyes are red. ___ you ___ (cry)? Write the full question. | Have you been crying? | Recent activity explains the present result.
+# tense-past-perfect | 14 | Perfect tenses | Past perfect | B1 | 3 | tense-present-perfect
+i The past perfect shows that one past event happened before another.
+o Order past events; use the tense only when needed
+a It keeps the sequence clear in stories and reports.
+r Form and use | strict | Use had + past participle for the earlier event.
+f had (+ not) + past participle
++ The train had left when we arrived.
++ She was tired because she had worked all night.
+- I hadn't met him before the party.
+? Had you eaten before you left?
+x When I arrived, they already left. => When I arrived, they had already left. | The leaving happened first.
+r When it is optional | convention | With before and after, the order is already clear, so the past simple is often enough.
++ She called before she left.
++ After he finished the book, he went to bed.
+r Do not overuse it | convention | A past event with no later past reference point takes the past simple.
++ I went to Rome in 2015.
+s I had gone to Rome in 2015. => I went to Rome in 2015. | There is no second past event to look back from.
+w By the time we got there, the movie ___ (start). | had started | It started before we got there.
+# tense-past-perfect-continuous | 14 | Perfect tenses | Past perfect continuous | B2 | 3 | tense-past-perfect,tense-present-perfect-continuous
+i This tense describes an activity that continued up to a point in the past.
+o Express duration before a past event
+a Use it to explain past conditions and their causes.
+r Form and use | strict | Use had been + -ing.
+f had been + verb-ing
++ They had been driving for hours when they stopped.
++ His hands were dirty because he had been gardening.
+- She hadn't been sleeping well before the trip.
+? How long had you been waiting when I called?
+x They were driving for six hours when they finally stopped to rest. => They had been driving for six hours when they finally stopped to rest. | Duration up to a past point needs the past perfect continuous.
+r Compared with other forms | strict | Use the past perfect simple for a completed amount and with stative verbs.
++ He had painted three rooms by noon.
+w She was out of breath because she ___ (run). | had been running | The activity continued up to that moment.
+# future-forms | 14 | Future | Talking about the future | A2 | 3 | tense-present-continuous
+i English has no single future tense. It uses will, be going to, the present continuous, and the present simple, each with its own flavor.
+o Choose among will, going to, and present forms
+a You need these to talk about plans, predictions, and promises.
+r Will | strict | Use will + base verb for predictions, instant decisions, offers, and promises.
+f will (+ not) + base verb
++ I think it will rain.
++ I'll carry that for you.
+- They won't be late.
+? Will you help me?
+x I will to call you. => I will call you. | No "to" after "will."
+r Be going to | strict | Use be going to for intentions already formed and for predictions from present evidence.
+f am/is/are going to + base verb
++ We're going to buy a house.
++ Look at those clouds! It's going to rain.
+x I going to buy a car. => I am going to buy a car. / I'm going to buy a car. | The verb "be" is missing.
+r Arrangements and timetables | strict | Use the present continuous for arrangements and the present simple for timetables.
++ I'm seeing the dentist at four.
++ The store opens at nine tomorrow.
+r Present after when and if | strict | In time and condition clauses, use a present form, not will.
++ I'll call you when I get home.
+x I'll call you when I will get home. => I'll call you when I get home. | Use the present simple in a future time clause.
+m "The phone's ringing." "OK, I ___ it." | *'ll answer | 'm going to answer | answer | 'm answering since | An instant decision takes "will."
+# future-continuous-perfect | 14 | Future | Future continuous and future perfect | B2 | 3 | future-forms,tense-present-perfect
+i These forms view an action as in progress at a future time or as completed before it.
+o Use will be doing, will have done, and will have been doing
+a They are useful for schedules, projects, and polite questions.
+r Future continuous | strict | Use will be + -ing for an action in progress at a future time, or as a polite way to ask about plans.
+f will be + verb-ing
++ This time tomorrow I'll be flying to Chicago.
+- We won't be using the car tonight.
+? Will you be joining us for dinner?
+r Future perfect | strict | Use will have + past participle for something completed before a future time, often with "by."
+f will have + past participle | will have been + verb-ing
++ By June, she will have finished her degree.
++ By next year, I will have been working here for ten years.
+x By next month I will finish ten books already. => By next month I will have finished ten books. | Completion before a future time takes the future perfect.
+w By 2030, the city ___ (build) three new schools. | will have built | The action is complete before a future time.
+# future-in-past | 14 | Future | Future in the past | B2 | 4 | future-forms,tense-past-continuous
+i Sometimes we look forward from a point in the past: what was still to come then.
+o Use would, was going to, and was to
+a Narratives and biographies use this often.
+r Forms | strict | Use would, was/were going to, or was/were about to for the future seen from the past.
++ She knew that he would come.
++ I was going to call you, but I forgot.
++ They were about to leave when the phone rang.
+- He didn't say that he would be late.
+? Were you going to tell me?
+r Was to | register | "Was to" states what destiny or a plan held. It is typical of formal narrative.
++ He was to become the country's youngest president.
+x I was going to called you. => I was going to call you. | Use the base verb after "going to."
+m "I was going to study medicine" suggests that ___. | *the plan probably did not happen | the person studied medicine | the person is studying medicine now | the person will study medicine | "Was going to" often describes an unfulfilled plan.
+# tense-narrative | 14 | Tenses in texts | Narrative tenses, consistency, and sequence of tenses | B2 | 4 | tense-past-perfect,tense-past-continuous
+i Texts choose one main time frame and shift from it only for a reason.
+o Keep tenses consistent; use the historical present and sequence of tenses
+a Unmotivated tense shifts confuse readers of essays and stories.
+r Narrative tenses | strict | The past simple moves the story forward, the past continuous sets the scene, and the past perfect looks back.
++ The sun was setting. Ana, who had walked all day, sat down.
+r Consistency | convention | Do not shift tense without a change in time.
++ He opened the door and saw a stranger.
+- She did not turn around when he called.
+? What did he do when he saw her?
+x He opened the door and sees a stranger. => He opened the door and saw a stranger. / He opens the door and sees a stranger. | Both actions belong to the same time frame.
+r Historical and literary present | convention | The present tense can narrate past events vividly, in jokes and anecdotes, and it is conventional for describing the plot of a book.
++ In the final scene, Hamlet dies.
+r Sequence of tenses | convention | After a past main verb, a dependent verb usually shifts to a past form. A present form is possible for something still true.
++ He said that he was tired.
++ Galileo argued that the earth moves around the sun.
+m Which sentence keeps a consistent time frame? | *She picked up the phone and dialed. | She picked up the phone and dials. | She picks up the phone and dialed. | She has picked up the phone and dials yesterday. | Both verbs are past simple.
+# aspect-grammatical | 15 | Aspect | Simple, progressive, and perfect aspect | B2 | 4 | tense-present-perfect-continuous
+i Tense locates an event in time; aspect shows how the speaker views it: as a whole, in progress, or as having results.
+o Distinguish tense from aspect; explain the meaning of each aspect
+a Aspect explains why "I've lost it" and "I lost it" feel different.
+r Two choices | strict | English combines two tenses with progressive and perfect aspect, giving four aspect forms. "Continuous" and "progressive" are two names for the same thing.
+f simple: works | progressive: is working | perfect: has worked | perfect progressive: has been working
++ She writes novels. // simple: a general fact
++ She is writing a novel. // progressive: in progress
++ She has written a novel. // perfect: result now
+- She hasn't been writing lately.
+? Have you been waiting long?
+r Perfect meaning | strict | The perfect presents an earlier event as relevant to a later time.
++ I have broken my glasses, so I can't read this.
+x I am living here since 2012. => I have been living here since 2012. / I have lived here since 2012. | A situation continuing from the past needs perfect aspect.
+m Which form shows both duration and relevance to now? | *She has been teaching for years. | She teaches. | She taught for years. | She is teaching. | The perfect progressive combines the two meanings.
+# aspect-lexical | 15 | Aspect | Lexical aspect and habitual meaning | C1 | 5 | aspect-grammatical,verbs-stative
+i Verbs have built-in time profiles: states (know), activities (run), accomplishments (build a house), and achievements (notice). These interact with grammatical aspect.
+o Classify situations by lexical aspect; predict their behavior with progressive forms and time phrases
+a This explains why some verbs resist certain tenses or time expressions.
+r In or for | strict | Activities and states take "for" phrases. Accomplishments, which have an end point, take "in" phrases for completion.
++ She ran for an hour.
++ They built the house in a year.
+? How long did it take to build the house?
+r Repetition and start | strict | The progressive of a momentary verb suggests repetition (iterative). Begin, start, and get mark the start of a situation (ingressive), and end up or become can present a result (resultative).
++ Someone was knocking at the door.
++ It started to rain.
++ He's getting tired.
+r Past habits | strict | "Used to" describes past habits and states. "Would" describes repeated past actions only, not states.
++ I used to live in Ohio.
++ Every summer we would go to the lake.
+- She didn't use to like olives.
+x I would live in Ohio when I was a child. => I used to live in Ohio when I was a child. / I lived in Ohio when I was a child. | "Would" does not describe past states.
+r Used to and be used to | strict | "Be used to" means "be accustomed to" and takes a noun or -ing form.
++ I'm used to getting up early.
+x I'm used to get up early. => I'm used to getting up early. | In "be used to," to is a preposition.
+m Which sentence describes a past state? | *She used to own a horse. | She would ride every day. | She is used to riding. | She used a horse to travel. | "Own" is a state, so "used to" is needed.
+# modal-basics | 16 | Modal system | How modal verbs work | A2 | 2 | verbs-main-aux
+i Modal verbs (can, could, may, might, must, shall, should, will, would) add meanings such as ability, permission, and probability to a main verb.
+o Form sentences with modals
+a One small set of verbs lets you request, advise, and predict.
+r Form | strict | A modal has no -s, takes "not" directly, comes before the subject in questions, and is followed by a base verb without "to."
+f modal (+ not) + base verb
++ She can swim.
++ You should see a doctor.
+- He might not agree.
+? Could you open the window?
+x She cans swim. => She can swim. | Modals never take -s.
+x You must to go. => You must go. | No "to" after a modal.
+x He should goes home. => He should go home. | Use the base form after a modal.
+r One modal at a time | strict | Standard English does not combine two modals. Use be able to or have to for the second meaning.
++ I will be able to help you tomorrow.
+x I will can help you tomorrow. => I will be able to help you tomorrow. | Two modals cannot stand together.
+r Three kinds of meaning | convention | Linguists distinguish epistemic modality (how likely), deontic modality (permission and duty), and dynamic modality (ability or willingness). One modal can express more than one.
++ You must be tired. // epistemic
++ You must leave now. // deontic
++ She can lift 100 pounds. // dynamic
+b My son can ___ (play) the piano. | play | Use the base form after a modal.
+# modal-ability-permission | 16 | Meanings | Ability and permission: can, could, may, be able to | A2 | 2 | modal-basics
+i Can expresses present ability and permission; could expresses past ability and polite requests; be able to fills the gaps.
+o Express ability and permission in all times
+a These are the verbs of everyday requests.
+r Ability | strict | Use can for the present, could for general past ability, and be able to for other forms. For success on one past occasion, use was able to or managed to.
++ I can drive.
++ She could read when she was four.
++ They were able to put out the fire.
+- I couldn't find my shoes.
+? Can you hear me?
+x I could catch the last bus yesterday, so I got home. => I was able to catch the last bus yesterday, so I got home. | One past success takes "was able to." (Negative "couldn't" is fine.)
+r Permission and requests | register | Can is normal; could is more polite; may is formal. The claim that "can" may never ask permission is a prescriptive preference.
+? Can I sit here?
+? May I ask a question?
+- You may not enter this area.
++ You can leave your coat here.
+r Be allowed to | strict | Use be allowed to for rules, especially about the past.
++ We were allowed to stay up late.
+m When he was younger, he ___ run five miles. | *could | can | may | is able to | General past ability takes "could."
+# modal-obligation | 16 | Meanings | Obligation and advice: must, have to, should, had better | B1 | 3 | modal-basics
+i These verbs express duty, necessity, and advice of different strengths.
+o Contrast must not and don't have to; give advice
+a Rules, instructions, and recommendations all use these forms.
+r Must and have to | convention | Both express strong obligation. "Must" often gives the speaker's own authority or appears in written rules; "have to" is more common in speech and has all tenses.
++ You must wear a seat belt.
++ I have to work on Saturday.
++ We had to wait for an hour.
+? Do you have to leave now?
+x I musted leave early. => I had to leave early. | "Must" has no past form for obligation.
+r Must not and don't have to | strict | "Must not" forbids. "Don't have to" means that something is not necessary.
+- You must not touch that wire. // forbidden
+- You don't have to come. // your choice
+r Advice | strict | Should and ought to give advice; "had better" warns of a bad result. "Be supposed to" reports what is expected.
++ You should drink more water.
++ You'd better hurry, or you'll miss the train.
++ We're supposed to be there at eight.
+x You ought drink more water. => You ought to drink more water. | "Ought" is followed by "to."
+x You had better to hurry. => You had better hurry. | "Had better" takes a base verb.
+m It's a holiday tomorrow. We ___ get up early. | *don't have to | must not | shouldn't to | can't to | Getting up early is not necessary.
+# modal-probability | 16 | Meanings | Possibility, probability, and deduction | B1 | 3 | modal-basics
+i May, might, could, must, and can't show how certain we are.
+o Rank certainty; draw logical conclusions
+a You use them whenever you guess or reason aloud.
+r Possibility | strict | May, might, and could mean "it is possible." Might is often slightly less certain than may, but many speakers use them interchangeably.
++ It may rain later.
++ She might be at home.
+- They might not come.
+? Could it be a mistake?
+s It maybe rain later. => It may rain later. | "Maybe" is an adverb; "may" is the verb.
+r Deduction | strict | Use must for a confident conclusion and can't for a confident denial. Do not use "mustn't" for deduction.
++ You've worked all day. You must be tired.
+- That can't be true.
+x That mustn't be true; it's impossible. => That can't be true; it's impossible. | A negative deduction takes "can't."
+r Expectation | strict | Should and ought to can mean "I expect."
++ The package should arrive tomorrow.
+m The lights are on, so they ___ be home. | *must | can't | shall | need | The evidence supports a confident conclusion.
+# modal-will-would-shall | 16 | Meanings | Will, would, and shall | B1 | 3 | modal-basics,future-forms
+i Will expresses willingness and prediction; would is its past and polite or hypothetical partner; shall is now limited.
+o Use would for politeness and past habits; recognize shall
+a "Would" is the key to polite English.
+r Would | strict | Use would for polite requests, preferences, hypothetical situations, and repeated past actions.
++ I would like a coffee.
++ She would travel more if she had time.
+- He wouldn't help me.
+? Would you mind closing the door?
+x I would like having a coffee, please. => I would like to have a coffee, please. / I would like a coffee, please. | "Would like" takes a to-infinitive.
+r Would rather | strict | "Would rather" takes a base verb, and "than" introduces the alternative.
++ I'd rather stay home than go out.
+x I'd rather to stay home. => I'd rather stay home. | No "to" after "would rather."
+r Shall | regional | In American English, "shall" is mainly used in legal language and in offers with I or we. The old rule assigning shall to I/we and will to other persons does not describe modern usage.
+? Shall we go?
++ The tenant shall pay rent monthly. // legal
+m Which is the most polite? | *Would you mind helping me? | Help me. | You will help me. | Can't you help me? | "Would you mind" softens the request.
+# modal-need-dare | 16 | Meanings | Need and dare | B2 | 4 | modal-obligation
+i Need and dare can behave like main verbs or, mostly in negatives and questions, like modals.
+o Use both patterns of need and dare
+a Recognizing both patterns helps you read British and formal texts.
+r Main verb pattern | strict | As main verbs they take do-support and a to-infinitive. This is the usual American pattern.
++ I need to talk to you.
+- You don't need to pay.
+? Do you need to leave?
+x I need talk to you. => I need to talk to you. | Affirmative "need" takes a to-infinitive.
+r Modal pattern | regional | As modals they take no -s and no "to," mostly in negatives and questions. This is more common in British and formal English.
+- You needn't worry.
+- He dare not speak.
++ How dare you say that!
+r Needn't have and didn't need to | strict | "Needn't have done" means it was done unnecessarily. "Didn't need to do" only says it was unnecessary.
+- You needn't have cooked; we've eaten.
+- I didn't need to cook, so I didn't.
+b You ___ need to bring anything. We have plenty. | don't | The main verb "need" uses do-support.
+# modal-perfect | 16 | Modal perfect | Modal perfect: should have, must have, could have | B2 | 4 | modal-probability,tense-present-perfect
+i A modal + have + past participle refers to the past: regret, criticism, deduction, or an unreal possibility.
+o Express past deduction, criticism, and missed possibility
+a You need it to talk about mistakes and mysteries.
+r Form | strict | The form is always have, never "of" or "has."
+f modal (+ not) + have + past participle
++ You should have told me.
++ She must have forgotten.
+- He can't have seen us.
+? Could they have taken the wrong bus?
+x You should of told me. => You should have told me. | "Should've" sounds like "should of," but the word is "have."
+x She must has forgotten. => She must have forgotten. | Use the base form "have" after a modal.
+r Meanings | strict | Should have = it was right but did not happen; must have = I conclude it happened; could have = it was possible; might have = perhaps it happened.
++ We could have won, but we made mistakes.
++ They might have missed the train.
+- You shouldn't have said that.
+m The street is wet. It ___ during the night. | *must have rained | should have rained | can't have rained | must rain | The evidence leads to a past conclusion.
+t Rewrite with "should have": It was wrong that you didn't call me. | You should have called me. | "Should have" + past participle criticizes a past omission.

@@ -1,0 +1,143 @@
+Absolute construction|A noun phrase plus a participle or other modifier that comments on a whole sentence and has its own subject.|Weather permitting, we'll eat outside.|part-dangling|Participle, Dangling modifier
+Active voice|The verb form used when the subject performs the action.|The chef cooked the meal.|active-voice|Passive voice
+Adjective|A word that describes a noun or pronoun.|a quiet street|adj-basics|Adverb, Attributive adjective
+Adjunct|An optional element that adds time, place, manner, or reason to a clause.|She left early.|sent-elements|Adverbial, Complement
+Adverb|A word that modifies a verb, adjective, other adverb, or sentence.|He spoke softly.|adv-basics|Adjective
+Adverbial|Any word, phrase, or clause that works like an adverb in the sentence.|We met in the park.|sent-elements|Adjunct
+Affix|A morpheme attached to a root or stem: a prefix or a suffix.|un- and -ness in "unhappiness"|morph-basics|Prefix, Suffix
+Agent|The participant who performs an action.|The cake was made by Lea.|semantic-roles|Patient, Passive voice
+Agreement|Matching of forms, such as a verb with its subject in number and person.|She works; they work.|agree-basic|Subject
+Allomorph|One of the different forms of a single morpheme.|the plural endings in cats, dogs, and horses|morph-basics|Morpheme
+Anaphora|Reference back to something mentioned earlier.|Ana called. She was late.|reference-types|Cataphora
+Antecedent|The word or phrase that a pronoun refers to.|In "Leo lost his key," Leo is the antecedent of his.|pron-agreement|Pronoun
+Apposition|Placing one noun phrase next to another to rename it.|Lima, the capital of Peru|phrases-appositive|Noun phrase
+Article|A determiner that marks a noun phrase as definite or indefinite: the, a, an.|the sun; an egg|art-definite|Determiner
+Aspect|The way a verb form presents an event: as a whole, in progress, or with results.|She has left. She is leaving.|aspect-grammatical|Tense
+Attributive adjective|An adjective placed before the noun it modifies.|a red car|adj-basics|Predicative adjective
+Auxiliary verb|A helping verb used with a main verb to form tenses, questions, negatives, and passives.|She has finished.|verbs-main-aux|Main verb, Modal verb
+Backshift|Moving a tense one step into the past in reported speech.|"I'm tired" → She said she was tired.|reported-statements|Reported speech
+Bare infinitive|The base verb without "to" used as an infinitive.|Let me go.|inf-bare|Infinitive
+Binding|The set of conditions on which nouns pronouns and reflexives may refer to.|Ana saw herself.|ling-syntax-dependencies|Reflexive pronoun
+Cataphora|Reference forward to something mentioned later.|When he arrived, Tom sat down.|reference-types|Anaphora
+Catenative verb|A verb that is followed directly by another verb form, making a chain.|I want to try to stop.|verb-catenative|Infinitive, Gerund
+Clause|A group of words built around a verb, usually with a subject.|because it rained|clauses-overview|Independent clause, Dependent clause
+Cleft sentence|A sentence divided into two clauses to focus on one element.|It was Ana who called.|cleft-it|Focus
+Clipping|Making a new word by shortening a longer one.|exam from examination|word-formation-other|Blend
+Blend|A word formed by combining parts of two words.|brunch|word-formation-other|Clipping
+Coherence|The logical unity that makes a text make sense as a whole.|Ideas follow from one another.|cohesion|Cohesion
+Cohesion|The visible links between sentences made by grammar and vocabulary.|I bought a lamp. It broke.|cohesion|Coherence, Anaphora
+Collective noun|A noun that names a group as a unit.|team, family|nouns-collective|Agreement
+Collocation|A combination of words that occur together more often than chance predicts.|strong tea|ling-corpus|Corpus
+Comma splice|Two independent clauses joined only by a comma.|It was late, we left.|errors-boundaries|Run-on sentence
+Comparative|The form of an adjective or adverb that compares two things.|taller; more useful|comp-basic|Superlative
+Complement|An element needed to complete the meaning of a verb, adjective, noun, or preposition.|She is a doctor.|sent-elements|Object, Adjunct
+Complex sentence|A sentence with one independent clause and at least one dependent clause.|I left because I was tired.|sent-types-structure|Compound sentence
+Compound|A word made by joining two or more words.|toothbrush|nouns-compound|Affix
+Compound sentence|A sentence with two or more independent clauses.|She sang, and he danced.|sent-types-structure|Complex sentence
+Concession|A relationship in which one fact is surprising in view of another.|Although it rained, we went.|conj-meaning|Subordinating conjunction
+Conditional|A sentence that states a condition and its result.|If it rains, we'll stay.|cond-real|Subjunctive
+Conjunction|A word that joins words, phrases, or clauses.|and, because|conj-coordinating|Subordinating conjunction
+Conjunctive adverb|An adverb that links sentences logically but does not join them grammatically.|however, therefore|conj-adverbs|Conjunction
+Connotation|The feelings or associations a word carries.|"Stingy" is negative; "thrifty" is positive.|semantics-basics|Denotation
+Constituent|A word or group of words that behaves as a unit.|the old man|ling-structural|Phrase
+Contraction|A shortened form with an apostrophe marking missing letters.|don't, it's|punct-apostrophes|Register
+Conversion|Changing a word's class without adding an affix; also called zero derivation.|to email from an email|word-conversion|Derivation
+Coordination|Joining elements of equal grammatical rank.|bread and butter|coordination|Subordination
+Corpus|A large, principled collection of real language stored for study.|a corpus of news articles|ling-corpus|Collocation
+Count noun|A noun with singular and plural forms; also called a countable noun.|one chair, two chairs|nouns-countable|Uncountable noun
+Dangling modifier|A modifier whose understood subject is not the subject of the main clause.|Walking home, the rain began.|part-dangling|Participle
+Declarative|A sentence type used mainly to make statements.|The door is open.|sent-types-purpose|Interrogative, Imperative
+Defective verb|A verb that lacks some of the usual forms.|must, can|verbs-forms|Modal verb
+Definite article|The word "the," which marks an identifiable noun.|the moon|art-definite|Indefinite article
+Deixis|Words whose meaning depends on who speaks, where, and when.|I, here, now|pragmatics-implicature|Reference
+Demonstrative|A word that points to something: this, that, these, those.|these apples|pron-demonstrative|Determiner
+Denotation|The literal meaning of a word.|A "home" is a place where one lives.|semantics-basics|Connotation
+Dependent clause|A clause that cannot stand alone as a sentence.|when she arrived|clauses-overview|Independent clause
+Derivation|Making a new word by adding an affix.|kind → kindness|morph-basics|Inflection
+Determiner|A word at the front of a noun phrase that shows which or how many.|my, some, the|det-order|Article, Quantifier
+Direct object|The noun phrase that receives the action of the verb.|She wrote a letter.|sent-elements|Indirect object
+Discourse marker|A word or phrase that organizes talk or text or shows attitude.|by the way; well|discourse-markers|Conjunctive adverb
+Ditransitive verb|A verb with both an indirect and a direct object.|He gave me a book.|verbs-transitivity|Transitive verb
+Do-support|The use of do, does, or did to form questions and negatives when there is no other auxiliary.|Do you know?|verbs-main-aux|Auxiliary verb
+Dummy subject|A subject with no meaning that fills the subject position: it or there.|It is raining.|pron-personal|Extraposition
+Dynamic verb|A verb that describes an action or event.|run, build|verbs-stative|Stative verb
+Ellipsis|Leaving out words that can be understood from context.|She can swim, but I can't.|ellipsis|Substitution
+Extraposition|Moving a clause to the end of the sentence and putting "it" in its place.|It is clear that he lied.|sent-inversion-fronting|Dummy subject
+Finite clause|A clause whose verb shows tense or contains a modal.|she sings|clauses-overview|Non-finite clause
+Focus|The part of a sentence presented as most important or new.|It was Leo who won.|info-structure|Theme
+Fragment|An incomplete sentence punctuated as if it were complete.|Because it was late.|errors-boundaries|Dependent clause
+Fronting|Moving an element to the beginning of a sentence.|This one I like.|sent-inversion-fronting|Inversion
+Gapping|Omitting a repeated verb in the middle of a coordinated clause.|Ana had fish, and Ben chicken.|ellipsis|Ellipsis
+Genitive|A form that shows possession or a similar relationship.|the city's history|nouns-genitive|Possessive
+Gerund|An -ing form used as a noun.|Swimming is fun.|gerund-basics|Participle, Infinitive
+Grammaticalization|The historical process by which a word becomes a grammatical marker.|going to as a future form|hist-english|Auxiliary verb
+Head|The central word of a phrase, which determines the phrase's type.|"car" in "the old car"|phrases-overview|Phrase
+Imperative|The form used for commands and instructions.|Sit down.|sent-types-purpose|Declarative
+Implicature|A meaning that is suggested rather than stated.|"Some passed" suggests "not all."|pragmatics-implicature|Presupposition
+Indefinite article|The words "a" and "an."|an orange|art-indefinite|Definite article
+Independent clause|A clause that can stand alone as a sentence; also called a main clause.|We went home.|clauses-overview|Dependent clause
+Indirect object|The person or thing that receives the direct object.|She sent me a card.|sent-elements|Direct object
+Infinitive|The base form of a verb, usually with "to."|to learn|inf-basics|Bare infinitive, Split infinitive
+Inflection|A change in a word's form that shows grammar, such as number or tense, without making a new word.|walk → walked|morph-basics|Derivation
+Interjection|A word that expresses a reaction and stands outside the clause.|Ouch!|interjections|Discourse marker
+Interrogative|A sentence type used mainly to ask questions.|Is it late?|sent-types-purpose|Declarative
+Intransitive verb|A verb that has no object.|The baby slept.|verbs-transitivity|Transitive verb
+Inversion|Putting a verb or auxiliary before the subject.|Never have I seen that.|inversion-negative|Fronting
+Island|A structure from which a question word cannot normally be extracted.|a relative clause|ling-extraction|Wh-movement
+Linking verb|A verb that connects a subject to a description of it; also called a copular verb.|She seems tired.|verbs-linking|Complement
+Main verb|The verb that carries the main meaning in a verb phrase; also called a lexical verb.|She has eaten.|verbs-main-aux|Auxiliary verb
+Modal verb|An auxiliary that expresses ability, permission, obligation, or probability.|can, must, might|modal-basics|Auxiliary verb
+Morpheme|The smallest unit of meaning in a language.|un + happy + ness|morph-basics|Affix, Allomorph
+Nominalization|Turning a verb, adjective, or clause into a noun phrase.|decide → decision|nominalization|Derivation
+Non-finite clause|A clause whose verb is an infinitive or participle and shows no tense.|to win the game|clauses-overview|Finite clause
+Noun|A word that names a person, place, thing, or idea.|teacher, Paris, freedom|nouns-types|Pronoun
+Noun phrase|A noun or pronoun together with its determiners and modifiers.|the tall man in black|np-structure|Head
+Object|A noun phrase that follows a transitive verb or a preposition.|I saw her.|sent-elements|Direct object
+Parallelism|Using the same grammatical form for items in a list or comparison.|reading, writing, and speaking|parallelism|Coordination
+Parsing|Analyzing the grammatical structure of a sentence.|finding the subject and verb|ling-traditional|Constituent
+Participle|A verb form ending in -ing or -ed (or irregular), used in compound tenses and as a modifier.|broken; running|part-basics|Gerund
+Particle|A short word that combines with a verb to form a phrasal verb, or the "to" of an infinitive.|give up|particles|Preposition
+Passive voice|The verb form (be + past participle) used when the subject receives the action.|The window was broken.|passive-basic|Active voice, Agent
+Patient|The participant affected by an action.|The storm destroyed the barn.|semantic-roles|Agent
+Phrasal verb|A verb and particle that together have one meaning.|turn down = refuse|verbs-phrasal|Particle
+Phrase|A group of words built around a head, without its own subject and verb.|in the garden|phrases-overview|Clause, Head
+Possessive|A form that shows ownership or connection.|Ana's; my; mine|nouns-possessive|Genitive
+Predicate|The part of a sentence that says something about the subject.|The dog chased the cat.|sent-elements|Subject
+Predicative adjective|An adjective that follows a linking verb.|The car is red.|adj-basics|Attributive adjective
+Prefix|An affix added to the beginning of a word.|re- in rewrite|word-prefixes|Suffix
+Preposition|A word that shows the relationship of a noun phrase to the rest of the sentence.|on the table|prep-basics|Particle
+Preposition stranding|Leaving a preposition at the end of its clause, away from its object.|Who did you talk to?|prep-stranding|Preposition
+Prescriptive grammar|An approach that recommends some forms and rejects others.|"Never split an infinitive."|grammar-intro|Descriptive grammar
+Descriptive grammar|An approach that records how speakers actually use a language.|Most speakers say "Who did you see?"|grammar-intro|Prescriptive grammar
+Presupposition|Something a sentence takes for granted.|"She stopped smoking" assumes she once smoked.|pragmatics-implicature|Implicature
+Pronoun|A word that stands in for a noun phrase.|she, it, someone|pron-personal|Antecedent
+Quantifier|A word or phrase that shows amount.|some, many, a few|quantifiers|Determiner
+Raising verb|A verb whose subject belongs in meaning to the verb that follows.|She seems to know.|verb-catenative|Catenative verb
+Reference|The relation between an expression and what it points to.|the president|reference-types|Deixis, Anaphora
+Reflexive pronoun|A pronoun in -self or -selves that refers back to the subject.|I hurt myself.|pron-reflexive|Pronoun
+Register|The variety of language suited to a particular situation.|formal; conversational|register|Discourse marker
+Relative clause|A clause that modifies a noun.|the man who called|clauses-relative|Dependent clause
+Reported speech|Giving the content of what someone said without quoting exactly; also called indirect speech.|She said that she was ill.|reported-statements|Backshift
+Rheme|The part of a clause that says something about the theme, usually new information.|Lea won the race.|info-structure|Theme
+Run-on sentence|Two independent clauses with no punctuation or conjunction between them.|It was late we left.|errors-boundaries|Comma splice
+Sluicing|Reducing an embedded question to its question word.|Someone called, but I don't know who.|ellipsis|Ellipsis
+Small clause|A subject and predicate with no verb, inside a larger clause.|I consider him a friend.|ling-syntax-dependencies|Clause
+Speech act|What a speaker does by saying something, such as requesting or promising.|I promise to call.|pragmatics-speech-acts|Implicature
+Split infinitive|An infinitive with a word between "to" and the verb.|to boldly go|inf-advanced|Infinitive
+Stative verb|A verb that describes a state rather than an action.|know, own|verbs-stative|Dynamic verb
+Subject|The noun phrase that the verb agrees with and that the sentence is usually about.|The dog barked.|sent-elements|Predicate, Agreement
+Subjunctive|A verb form used for demands, wishes, and unreal situations.|I suggest that he go.|subjunctive|Conditional
+Subordinating conjunction|A word that introduces a dependent clause.|because, although, if|conj-subordinating|Conjunction
+Subordination|Making one clause depend on another.|I left because I was tired.|coordination|Coordination
+Substitution|Replacing a word or clause with a short form.|I think so.|substitution|Ellipsis
+Suffix|An affix added to the end of a word.|-ness in kindness|word-suffixes|Prefix
+Superlative|The form that picks out one member of a group.|the tallest|comp-basic|Comparative
+Tag question|A short question added to a statement.|It's cold, isn't it?|q-tag|Interrogative
+Tense|A verb form that locates an event in time.|walk, walked|time-reference|Aspect
+Theme|In information structure, the starting point of a clause; in semantic roles, the thing moved or described.|Yesterday we met.|info-structure|Rheme
+Transitive verb|A verb that takes a direct object.|She opened the box.|verbs-transitivity|Intransitive verb
+Uncountable noun|A noun that normally has no plural and cannot follow a or an; also called a mass noun.|water, advice|nouns-countable|Count noun
+Verb|A word that expresses an action, event, or state.|run, happen, know|verbs-main-aux|Main verb
+Verb phrase|A main verb together with its auxiliaries; in some grammars, also its objects and complements.|has been working|phrases-overview|Predicate
+Wh-movement|The placing of a question word at the front of a clause, away from the position where it is understood.|What did you buy?|ling-extraction|Island
+Zero article|The absence of an article before a noun.|Dogs bark.|art-zero|Article

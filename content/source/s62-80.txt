@@ -1,0 +1,371 @@
+# var-american-british | 62 | Major varieties | American and British grammar compared | B1 | 3 | tense-present-perfect,nouns-collective
+i American and British English share almost all their grammar. The differences are few, and neither variety is more correct.
+o Recognize the main grammatical differences; stay consistent in one variety
+a You will read and hear both varieties, so recognize both and write in one.
+r Verb forms | regional | American: gotten, learned, burned, dove. British: got, learnt or learned, burnt or burned, dived.
++ She has gotten taller. // American
++ She has got taller. // British
+- He hasn't learned to drive.
+? Have you gotten used to the weather?
+r Perfect and past | regional | With just, already, and yet, American English allows the past simple where British English prefers the present perfect.
++ I just ate. // American
++ I've just eaten. // both
+r Prepositions and articles | regional | American: on the weekend, in the hospital, Monday through Friday. British: at the weekend, in hospital, Monday to Friday.
++ The store is open Monday through Friday.
+r Collective nouns and have | regional | American English prefers "The team is"; British English also uses "The team are." "Have you got...?" is more typical of British English and "Do you have...?" of American.
+? Do you have a pen?
+? Have you got a pen?
+m Which sentence is typically British? | *The committee have decided. | The committee has decided. | I've gotten a letter. | We're open Monday through Friday. | Plural agreement with a collective noun is typical of British English.
+# var-american-informal | 62 | Major varieties | Informal American grammar | B2 | 3 | var-american-british,register
+i Everyday American speech has features that are common and natural but usually avoided in formal writing.
+o Recognize informal American forms; supply formal equivalents
+a Movies, meetings, and messages are full of them.
+r Common informal features | register | Real as an adverb (real good), like as a conjunction, ain't, gonna and wanna, and "so" + noun or verb phrase.
++ That's really good.
+s That's real good. => That's really good. | "Real" as an adverb is informal American usage.
+s I ain't ready. => I'm not ready. | "Ain't" is widespread but nonstandard in formal use.
+r You all | regional | "Y'all" fills a gap in the pronoun system: a clear plural "you." It is standard in Southern speech.
+? Are you all coming?
++ You all did a great job.
+- You guys don't have to wait.
+r Go and see | regional | American English often omits "and" after go or come before a base verb.
++ Let's go see a movie.
+b Formal version of "gonna": I am ___ to call her. | going | "Gonna" represents "going to" in fast speech.
+# var-british-informal | 63 | Major varieties | British grammar: distinctive features | B2 | 3 | var-american-british
+i British English has several constructions that American learners meet in books, films, and news.
+o Understand British forms and their American equivalents
+a This helps you follow British media and correspondence.
+r Substitute do | regional | British English can add "do" after an auxiliary: "I might do." American English says "I might."
++ Will you come? I might do. // British
++ Will you come? I might. // both
+r Shall, needn't, and have got to | regional | These are more frequent in Britain than in the United States.
+? Shall I open the window?
+- You needn't wait.
++ I've got to go.
+r Suggestions with should | regional | British English often uses "should" where American English uses the subjunctive.
++ They suggested that he should apply. // British
++ They suggested that he apply. // American
+r Spelling of verb forms | regional | travelled, cancelled, and learnt are British; traveled, canceled, and learned are American.
++ They travelled by train. // British spelling
+m What is the usual American equivalent of "at the weekend"? | *on the weekend | in weekend | by the weekend | to the weekend | American English uses "on."
+# var-world | 64 | World Englishes | Other varieties of English | C1 | 4 | var-american-british
+i English is used on every continent. National varieties share a standard core and add regular features of their own.
+o Describe features of several varieties without ranking them
+a International communication rewards respect for and familiarity with other varieties.
+r Shared standard, local features | regional | Canadian English mixes American and British conventions. Australian and New Zealand English are close to British English in grammar. Written standards in all these countries differ very little.
++ Canadian spelling accepts both American and British forms.
++ Australian English is close to British English in grammar.
+r Distinctive constructions | regional | Irish English has the "after" perfect. Indian English often uses the progressive more widely. Colloquial Singapore English uses particles such as "lah." South African English uses "just now" for "in a little while."
++ I'm after losing my keys. // Irish English: I have just lost my keys
+- These features are not random mistakes.
+? Which varieties of English do you hear at work?
+r Standard and nonstandard | convention | Linguists call a variety nonstandard when it is not used in formal education and publishing. The word is not a judgment of quality.
++ Every variety has its own grammar.
+m "I'm after eating" in Irish English means ___. | *I have just eaten | I want to eat | I will eat later | I never eat | The "after" construction expresses a recent event.
+# hist-english | 65 | History | How English grammar changed | C1 | 4 | var-world
+i English began as an inflected Germanic language and became one that depends on word order and small function words.
+o Outline the main periods; read archaic forms
+a This explains irregular verbs, old texts, and odd spellings.
+r Periods | convention | Old English (about 450–1100) had case endings and three genders. Middle English (about 1100–1500) lost most endings. Early Modern English (about 1500–1700) is the language of Shakespeare. Dates are approximate and vary among authors.
++ Old English nouns had case endings.
++ Middle English lost most of these endings.
+r Archaic pronouns and endings | strict | Thou (subject), thee (object), thy and thine (possessive) were singular; ye and you were plural. Verbs took -est with thou and -eth with he or she.
++ Thou art my friend. // = You are my friend.
++ She speaketh well. // = She speaks well.
+? Know you this man? // = Do you know this man?
+- I know not. // = I don't know.
+r Grammaticalization | strict | Words become grammatical over time: "going to" changed from movement to a marker of the future, and "will" once meant "want."
++ It is going to rain.
+r Historical modals | strict | The modals were once full verbs with objects. "Can" meant "know," "may" meant "be able," and "shall" meant "owe." They later lost their infinitives and other forms.
++ In older English, "I can French" meant "I know French."
+r Fossils | strict | Modern irregular plurals (feet, oxen) and vowel-changing verbs (sing, sang, sung) preserve older patterns.
++ The oxen pulled the cart.
+m In "I saw thee," the modern equivalent of "thee" is ___. | *you | your | he | they | "Thee" was the singular object form.
+# var-nonstandard | 66 | Variation | Dialect, nonstandard, and informal grammar | C1 | 4 | register,neg-words
+i Dialects follow rules, but not always the rules of the standard. Sociolinguists study how grammar varies with region, group, and situation.
+o Describe nonstandard features accurately; shift between styles
+a Understanding variation improves listening and prevents unfair judgments.
+r Systematic patterns | strict | Negative concord, leveled agreement ("we was"), and habitual "be" in African American English follow consistent rules in their varieties. They are not part of the standard written language.
++ In the standard variety, "we were" is the expected form.
+- Dialect forms are not careless speech.
+? Do people in your region use double negatives?
+s We was at home. => We were at home. | The standard form is "were"; the first is a regional and social variant.
+r Style shifting | convention | Most speakers move between informal and formal grammar depending on audience.
++ I'm gonna head out. // to a friend
++ I will be leaving shortly. // to a client
+r Overcorrection | strict | Trying too hard to sound correct can produce new errors.
++ She invited my wife and me.
+x She invited my wife and I. => She invited my wife and me. | The pronoun is an object. "And I" here is a hypercorrection.
+m Linguists regard dialects as ___. | *rule-governed varieties | failed attempts at the standard | slang only | random errors | Each dialect has consistent patterns.
+# ling-traditional | 67 | Analysis | Traditional sentence analysis and parsing | SP | 4 | clauses-overview,phrases-overview
+i Traditional analysis assigns each word a part of speech and each group a function such as subject or object.
+o Parse a sentence step by step
+a It is still the most common form of analysis in schools.
+r Procedure | convention | Find the verb, then the subject, then objects and complements, then modifiers, and finally the clause boundaries.
++ The tired hikers found a small cabin in the woods.
+~ subject: the tired hikers; predicate: found a small cabin in the woods
+~ verb: found; direct object: a small cabin in the woods
+- Traditional parsing does not always handle ambiguous words well.
+? What is the subject of this sentence?
+r Form and function | strict | Keep the two apart. "Noun phrase" is a form; "subject" is a function. The same form can have many functions.
++ This morning was cold. // noun phrase as subject
++ I left this morning. // noun phrase as adverbial
++ We enjoyed this morning. // noun phrase as object
+r Diagrams | convention | Reed-Kellogg diagrams, popular in American schools since the 1870s, place subject and predicate on a horizontal line with modifiers below. Tree diagrams show phrases inside phrases.
++ A tree diagram shows phrases inside phrases.
+m "Noun phrase" is the name of a ___. | *form | function | meaning | sound | Function labels are terms such as subject and object.
+# ling-structural | 68 | Theory | Structural grammar | SP | 5 | ling-traditional
+i Structural linguistics (early and mid twentieth century) describes a language by the distribution of its units rather than by meaning.
+o Use substitution and immediate constituent analysis
+a Its tests for phrases are still used every day.
+r Constituents | strict | A constituent is a group of words that behaves as a unit. Tests include substitution, movement, coordination, and use as an answer.
++ The boy next door sings. // He sings.
++ Up the hill ran the dog. // movement
++ She sings and dances. // coordination
+- "Boy next" is not a constituent.
+? Which words can be replaced by a pronoun?
+r Immediate constituents | convention | Divide a sentence into its two largest parts, then divide each part, until you reach single words.
+~ [The old man] [slept in the chair] → [The] [old man] / [slept] [in the chair]
+r Syntagmatic and paradigmatic | strict | Syntagmatic relations hold between items in a sequence; paradigmatic relations hold between items that can replace one another.
++ In "the red car," the words "the" and "car" are related syntagmatically.
+m Words that can replace each other in the same slot are in a ___ relationship. | *paradigmatic | syntagmatic | phonetic | historical | "Red," "blue," and "old" can all fill the slot before "car."
+# ling-generative | 69 | Theory | Generative grammar: an overview | SP | 5 | ling-structural
+i Generative grammar, begun by Noam Chomsky in the 1950s, seeks explicit rules that define all and only the possible sentences of a language and explain how children learn them.
+o Explain the central ideas and their history
+a You need this vocabulary to read much of modern syntax.
+r Phrase structure rules | convention | Early models used rewriting rules such as S → NP VP and NP → Det N. Transformations then related structures, such as active and passive.
+~ S → NP VP; VP → V NP; NP → Det N
++ The dog chased the cat.
+r Deep and surface structure | debated | In the 1960s model, deep structure fed meaning and surface structure fed sound. Later versions of the theory abandoned these levels, so treat them as historical terms.
++ The active and passive versions of a sentence were derived from related deep structures.
+r Later developments | debated | X-bar theory gave all phrases a common shape. Principles and Parameters explained differences among languages by a few settings. The Minimalist Program reduces the system to a basic operation, Merge, with features that drive movement.
++ Which book did you read? // "which book" is interpreted as the object of "read"
+- Not all linguists accept generative assumptions.
+r Government, case, and features | debated | In the 1980s model, a head governed its complement and assigned it case, which explained "for him to leave." Later work replaced government with feature checking, in which matching features on two elements must be compared and removed. These are theory-internal ideas, not facts agreed on by all linguists.
++ In "for him to leave," the pronoun has object case.
+? What does a child know about language at birth?
++ Many syntacticians draw sentences as trees.
+m Which term belongs to the 1960s model and is now historical? | *deep structure | Merge | feature | phrase | Later generative theories no longer use a level called deep structure.
+# ling-functional | 70 | Theory | Functional grammar | SP | 5 | ling-traditional,info-structure
+i Functional approaches explain grammar by what speakers do with it. The best-known is M. A. K. Halliday's Systemic Functional Grammar.
+o Describe the three metafunctions; relate grammar to register and genre
+a It is widely used in education and text analysis.
+r Three metafunctions | convention | Ideational: representing experience. Interpersonal: acting on others. Textual: organizing the message. Every clause does all three at once.
++ The committee rejected the plan yesterday.
++ Did the committee reject the plan? // interpersonal choice: question
++ Yesterday the committee rejected the plan. // textual choice: theme
+- Functional grammar does not separate grammar from use.
+? Who is the actor in this clause?
+r Transitivity and mood | convention | Transitivity here means types of process: material (doing), mental (sensing), relational (being), and others. Mood is the choice of statement, question, or command.
++ She thought about the problem. // mental process
+r Grammatical metaphor | convention | A meaning is expressed by an unusual form, most often a process expressed as a noun.
++ Their departure surprised us. // for "they departed"
+m "Yesterday" in "Yesterday we met" is the ___ of the clause. | *theme | rheme | actor | process | In this model, the theme is the starting point of the message.
+# ling-cognitive | 71 | Theory | Cognitive and construction grammar | SP | 5 | ling-functional
+i Cognitive approaches treat grammar as meaningful and as learned from use. A construction is any pairing of form and meaning, from a word to a sentence pattern.
+o Explain construal and constructions
+a It explains why a pattern can have meaning beyond its words.
+r Construal | convention | The same scene can be viewed in different ways, by choosing what to profile and what to treat as background (figure and ground).
++ The lamp is above the table.
++ The table is below the lamp.
+- The two sentences don't present the scene in the same way.
+? Which object is the figure?
+r Conceptualization | convention | In this view, meaning is conceptualization: the way a speaker mentally structures a scene, not only the facts of the scene.
++ "The road runs along the coast" describes a still road as if it moved.
+r Constructions | convention | A pattern can contribute meaning. The caused-motion pattern gives "sneeze" a sense of movement.
++ She sneezed the napkin off the table.
++ He talked his way out of trouble.
+r Usage-based learning | debated | Frequency shapes knowledge of grammar. How much of grammar is learned from use and how much is innate remains disputed.
++ Frequent patterns are learned early.
+m In construction grammar, a construction is ___. | *a pairing of form and meaning | a rule that moves words | a list of endings | a type of punctuation | Constructions range from words to sentence patterns.
+# ling-corpus | 72 | Methods | Corpus grammar | SP | 4 | register
+i A corpus is a large, principled collection of real texts stored on a computer. Corpus grammar describes what speakers actually do and how often.
+o Use corpus terms; judge a frequency claim
+a Corpora let you check a usage claim instead of guessing.
+r Core tools | strict | A concordance shows a word in context. An n-gram is a sequence of n words. Collocations are words that occur together more often than chance predicts.
++ "Strong tea" is a frequent collocation.
+- "Powerful tea" is not a usual combination.
+? Which verb goes with "a decision"?
+s We drank some powerful tea. => We drank some strong tea. | Grammatical, but not the expected collocation.
+r Annotation and variation | strict | Annotated corpora mark parts of speech or sentence structure. Comparing spoken and written corpora shows register differences.
++ Contractions are far more common in speech than in academic writing.
+r Limits | convention | Absence from a corpus does not prove that a form is impossible, and frequency alone does not make it standard.
++ A rare form can be perfectly grammatical.
++ Corpus evidence supports careful description.
+m "On the other hand" is a ___. | *4-gram | bigram | morpheme | phoneme | It is a sequence of four words.
+# ling-computational | 73 | Methods | Computational grammar | SP | 5 | ling-corpus,phrases-overview
+i Computers analyze grammar by assigning tags and structures to sentences. GrammarMaster's own Sentence Analyzer works this way.
+o Explain tagging, parsing, and grammar checking and their limits
+a Understanding these tools helps you judge their suggestions.
+r Tagging and parsing | strict | A tagger gives each word a part of speech. A dependency parser links each word to its head; a constituency parser groups words into phrases.
++ The tagger marked "run" as a noun.
+~ She ← reads → books: "reads" is the head of both words
+r Rules and statistics | convention | Some systems use handwritten rules; others learn from annotated text. Many combine both.
++ Most modern parsers learn from examples.
+- No parser is always right.
+? How did the program analyze this sentence?
+r Automated error detection | convention | A grammar checker can miss errors and flag correct sentences. Treat its output as advice.
++ The checker flagged a correct sentence.
+m In dependency parsing of "Dogs bark," the head of "dogs" is ___. | *bark | dogs | the period | there is none | The subject depends on the verb.
+# ling-acquisition | 74 | Learning | How grammar is learned | SP | 4 | grammar-intro
+i Children master most of the grammar of their first language in a few years. Second-language learners pass through developing systems known as interlanguage.
+o Describe developmental sequences; interpret learner errors
+a It helps learners be patient and teachers set realistic goals.
+r First language | strict | Children overgeneralize rules, which shows that they are learning patterns, not only copying.
++ A child may say "goed" before learning "went."
+- Children don't simply repeat what they hear.
+? At what age do children begin to combine words?
+r Second language | debated | Learners tend to acquire some structures in a similar order, whatever their first language. How far teaching can change that order is debated.
++ Third-person -s is often learned late.
+r Error analysis and transfer | strict | Some errors come from the first language (transfer), others from overgeneralizing the new one. Contrastive analysis compares two languages to predict difficulty.
++ A Spanish speaker may leave out the subject pronoun.
++ Many errors are signs of progress.
+r Competence and performance | debated | Grammatical competence is what a speaker knows; performance is what the speaker does in real time, with slips and pauses. How sharply the two can be separated is disputed.
++ A tired speaker may make slips without lacking competence.
+m "She goed home," said by a child, is an example of ___. | *overgeneralization | transfer | borrowing | ellipsis | The regular -ed rule is applied to an irregular verb.
+# ling-syntax-dependencies | 75 | Advanced syntax | Binding, control, and raising | SP | 5 | ling-generative,verb-catenative
+i Some relationships in a sentence cannot be seen on the surface: who a pronoun may refer to, and who does the action of an infinitive.
+o Apply binding principles; separate control from raising
+a These puzzles are standard topics in linguistics courses.
+r Binding | convention | In the classic theory, a reflexive needs an antecedent in its own clause, and an ordinary pronoun must not have one there.
++ Ana thinks that Bea likes herself. // herself = Bea
++ Ana thinks that Bea likes her. // her = Ana or someone else, not Bea
+- Leo doesn't trust himself.
+? Who does "him" refer to?
+x Ana thinks that Bob likes herself. => Ana thinks that Bob likes her. / Ana thinks that Bob likes himself. | The reflexive has no matching antecedent in its own clause.
+r Control and raising | convention | In "She tried to leave," the subject has a role with both verbs (control). In "She seemed to leave," it has a role only with the lower verb (raising).
++ There seem to be two problems. // raising allows "there"
++ She tried to leave. // control
+r Exceptional case marking | convention | In "I believe him to be honest," "him" is the understood subject of the infinitive but has object form.
++ I believe him to be honest.
+r Small clauses | debated | A subject and predicate without a verb, as in "I consider him a friend," are analyzed by many linguists as a small clause.
++ I consider him a friend.
+m Which verb is a raising verb? | *seem | try | promise | persuade | Only "seem" allows "There seems to be a problem."
+# ling-extraction | 75 | Advanced syntax | Wh-movement, extraction, and islands | SP | 5 | ling-syntax-dependencies
+i A question word can be understood far from where it is pronounced: "What do you think that she said that he bought?" Some structures, called islands, block this.
+o Recognize long-distance dependencies and island constraints
+a They reveal hidden structure that no one teaches explicitly.
+r Long-distance dependencies | strict | The wh-word is linked to a gap, which can be several clauses away.
+? What do you think she bought? // bought ___
+? Who did you say that you met?
++ This is the man that I believe you know.
+r Islands | debated | Extraction out of relative clauses, many adjunct clauses, and coordinated phrases is normally unacceptable. Whether the cause is grammar, processing, or both is debated.
+x What did you meet the man who bought? => You met the man who bought what? | A relative clause is an island for extraction.
+- We didn't leave because of the noise.
+r Expletives | strict | "It" and "there" can fill a subject position without referring to anything.
++ There are two exits.
++ It seems that nobody knows.
+m In "Which film did you say that you saw?" the gap is after ___. | *saw | say | did | film | "Which film" is understood as the object of "saw."
+# ref-irregular | 76 | Reference collections | Irregular forms reference | B1 | 2 | verbs-irregular,nouns-plurals,comp-basic
+i This lesson collects the main irregular patterns. The Practice Center can generate unlimited drills on irregular verbs.
+o Review irregular verbs, plurals, and comparisons by pattern
+a Learning by pattern is faster than learning by alphabet.
+r Verb patterns | strict | No change: cut, put, hit, let, set, shut. Vowel change i-a-u: sing-sang-sung, drink-drank-drunk, begin-began-begun. Past in -ought or -aught: buy-bought, think-thought, teach-taught. Participle in -en: take-took-taken, break-broke-broken.
++ She sang a song that I had never sung.
++ He has drunk all the milk.
+- They haven't begun yet.
+? Who taught you to swim?
+x He has drank all the milk. => He has drunk all the milk. | The participle is "drunk."
+r Plural patterns | strict | Vowel change: foot-feet, goose-geese, mouse-mice. In -en: child-children, ox-oxen. Unchanged: sheep, deer, series.
++ The geese flew south.
+r Comparison patterns | strict | good-better-best, bad-worse-worst, far-farther-farthest.
++ This is the worst storm in years.
+r Two accepted forms | regional | dreamed/dreamt, proved/proven, dived/dove, and hanged (executed) versus hung (suspended).
++ We hung the picture on the wall.
+w The phone has ___ (ring) three times. | rung | ring-rang-rung.
+w He ___ (teach) math for thirty years before he retired. | taught | teach-taught-taught.
+# conf-pairs-1 | 77 | Confusing structures | Its/it's, who/whom, few/a few, and other pairs | B1 | 3 | pron-possessive,quantifiers
+i Some pairs look or sound alike but do different jobs. This lesson reviews the pairs that cause the most trouble.
+o Choose correctly in common confusing pairs
+a These are the errors spell-checkers often miss.
+r Sound-alikes | strict | its/it's, your/you're, their/there/they're, then/than, to/too/two, whose/who's.
++ They're waiting over there with their dog.
++ It's lost its cover.
+- That isn't your coat.
+? Who's going, and whose car is this?
+x There going to be late. => They're going to be late. | "They're" means "they are."
+x I am taller then you. => I am taller than you. | Comparisons take "than."
+x I want to come to. => I want to come too. / I want to come, too. | "Too" means "also."
+r Affect and effect | strict | "Affect" is usually a verb; "effect" is usually a noun.
++ The noise affects my sleep.
++ The noise has an effect on my sleep.
+x The rain had no affect on the game. => The rain had no effect on the game. | The noun is "effect."
+r Lose and loose | strict | "Lose" is a verb; "loose" is an adjective.
++ Don't lose your ticket.
+x Don't loose your ticket. => Don't lose your ticket. | The verb is spelled "lose."
+m ___ book is this? | *Whose | Who's | Whos | Whom | "Whose" shows possession.
+# conf-pairs-2 | 77 | Confusing structures | Say/tell, bring/take, used to, like/as, and other structures | B2 | 3 | conf-pairs-1,clauses-adverbial
+i These pairs differ in grammar and meaning, not only in spelling.
+o Choose between similar verbs and connectors
+a They distinguish an intermediate speaker from an advanced one.
+r Say and tell | strict | "Tell" takes a person; "say" does not.
++ She told me the truth.
++ She said that she was sorry.
+x She said me the truth. => She told me the truth. | A person object needs "tell."
+r Bring and take, borrow and lend | convention | Bring something here; take something there. You borrow from someone and lend to someone.
++ Can I borrow your pen?
+? Could you lend me ten dollars?
+x Can you borrow me your pen? => Can you lend me your pen? | The owner lends; the other person borrows.
+r As and like | strict | "As" means "in the role of"; "like" means "similar to."
++ She works as a lawyer. // she is a lawyer
++ She talks like a lawyer. // she isn't one
+- He doesn't look like his brother.
+r So do I and me too, do and make | convention | Use "do" for tasks and "make" for things you create.
++ I did my homework and made dinner.
+x I made my homework. => I did my homework. | "Homework" goes with "do."
+m He works ___ a waiter during the summer. | *as | like | so | than | It is his real job.
+# errors-common | 78 | Error patterns | The most common learner errors | B1 | 3 | art-zero,prep-dependent,tense-present-perfect
+i This review collects frequent errors with articles, prepositions, tenses, word order, and word form.
+o Find and correct frequent errors
+a Use it as a final checklist before you submit your writing.
+r Articles and nouns | strict | Check that singular countable nouns have a determiner and that uncountable nouns have no plural.
++ I bought a new laptop.
+x I bought new laptop. => I bought a new laptop. | A singular countable noun needs a determiner.
+r Verb forms | strict | Check auxiliaries: do + base, have + participle, be + -ing, modal + base.
++ She doesn't know him.
+? Did he call you?
+x She don't know him. => She doesn't know him. | "She" takes "doesn't."
+x I am agree with you. => I agree with you. | "Agree" is a verb and needs no "am."
+x He is work now. => He is working now. | "Be" + -ing forms the progressive.
+r Prepositions and patterns | strict | Learn verbs together with their prepositions.
++ I explained the plan to my boss.
+x She is married with an engineer. => She is married to an engineer. | "Married" takes "to."
+r Word order | strict | Keep verb and object together, and put time at the beginning or end.
+- I didn't see him yesterday.
++ I like this city very much.
+x I yesterday saw him. => I saw him yesterday. / Yesterday I saw him. | A time expression goes at the beginning or end.
+m Which sentence is correct? | *People are waiting outside. | People is waiting outside. | The people is waiting outside. | Peoples are waiting outside. | "People" is plural.
+# errors-myths | 79 | Rules and exceptions | Grammar myths and disputed rules | C1 | 4 | prep-stranding,inf-advanced,pron-agreement
+i Some "rules" taught in school were never rules of English. Others are real but only for certain situations.
+o Separate myths, conventions, and rules; decide when to follow a disputed rule
+a It lets you defend your choices and respect house style.
+r Myths | debated | It is not an error to split an infinitive, end a sentence with a preposition, begin with "and" or "but," or use "since" to mean "because."
++ To boldly go is a famous split infinitive.
++ That's something I won't put up with.
++ But there is one problem.
+r Real rules with exceptions | strict | Many true rules have a small set of exceptions, such as irregular forms. Learn the rule first, then the exceptions.
++ Most plurals end in -s, but "children" does not.
+r Optional and context-dependent choices | convention | Some choices are free (I think that he is right / I think he is right), and others depend on register or region.
++ I think he is right.
+- I don't think that he is right.
+? Is this rule about grammar or about style?
+r When to follow a disputed rule | style | If a teacher, employer, or publisher requires a rule, follow it for that audience.
++ Our style guide does not allow split infinitives, so we avoid them.
+s Between you and I, the rule is silly. => Between you and me, the rule is silly. | This one is a real case rule in standard English, not a myth.
+m Which statement is a myth? | *A sentence must never end with a preposition. | A verb agrees with its subject. | "Children" is an irregular plural. | Modals are followed by a base verb. | Final prepositions are normal in standard English.
+# ref-terminology | 80 | Reference | Reading grammar terminology and symbols | B1 | 2 | pos-overview
+i Grammar books use short labels and symbols. This lesson explains the ones you will meet most often. The Grammar Dictionary defines each term.
+o Read common abbreviations and symbols
+a You can then use any reference book or dictionary with confidence.
+r Abbreviations | convention | S subject, V verb, O object, C complement, A adverbial, NP noun phrase, VP verb phrase, PP prepositional phrase, sb somebody, sth something.
+~ S + V + O
++ In "tell sb sth," the letters "sb" stand for "somebody."
++ NP is short for "noun phrase."
+- Not every book uses the same labels.
+? What does VP mean?
+r Symbols | convention | An asterisk (*) marks an ungrammatical form, a question mark (?) a doubtful one, square brackets [ ] show the edges of a phrase, and Ø shows a zero article or missing element.
+~ *She go home.
++ The asterisk marks an impossible form.
+r Terms differ | convention | Books may use different names for one thing: progressive and continuous, adverbial and adjunct, defining and restrictive.
++ "Progressive" and "continuous" mean the same thing.
+m In linguistics, an asterisk before a sentence means that it is ___. | *ungrammatical | formal | a question | very common | Linguists mark unacceptable forms with an asterisk.

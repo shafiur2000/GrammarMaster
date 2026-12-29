@@ -1,0 +1,450 @@
+# morph-basics | 46 | Morphemes | Morphemes, roots, and affixes | B2 | 3 | verbs-forms,nouns-plurals
+i A morpheme is the smallest unit of meaning. "Unhappiness" has three: un-, happy, and -ness.
+o Divide words into morphemes; distinguish inflection from derivation
+a Word analysis lets you guess the meaning of unfamiliar words.
+r Free and bound | strict | A free morpheme can stand alone (happy); a bound morpheme cannot (un-, -ness). The root is the core; a stem is whatever an ending is added to.
+~ un + happy + ness
++ The word "teachers" has three morphemes.
++ "Cat" is a free morpheme.
+- The ending "-ed" is not a word by itself.
+? How many morphemes are there in "rewrite"?
+r Inflection and derivation | strict | English has eight regular inflectional endings: plural -s, possessive 's, third-person -s, past -ed, participle -en/-ed, -ing, -er, -est. Derivation makes a new word, often in a new class.
++ "Walks" is an inflected form of "walk."
++ "Walker" is a new word derived from "walk."
+r Allomorphs and productivity | strict | One morpheme may have several forms: the plural sounds different in cats, dogs, and horses. A productive affix, such as -ness or un-, freely forms new words.
+~ cats /s/, dogs /z/, horses /ɪz/
+m Which word contains a derivational suffix? | *kindness | kinder | kindest | walked | "-ness" turns an adjective into a noun; the others are inflections.
+# word-prefixes | 47 | Building words | Prefixes | B1 | 2 | pos-overview
+i A prefix is added to the beginning of a word and usually changes its meaning, not its class.
+o Use common negative, time, and degree prefixes
+a A few prefixes unlock thousands of words.
+r Negative prefixes | convention | un- (unfair), in-/im-/il-/ir- (invisible, impossible, illegal, irregular), dis- (disagree), non- (nonstop). The choice is fixed by custom, so learn each word.
++ It is impossible to say.
++ That decision was unfair.
+- I don't disagree with you.
+? Is parking here illegal?
+x It is unpossible to say. => It is impossible to say. | "Possible" takes im-.
+r Other prefixes | strict | re- (again), pre- (before), mis- (wrongly), over- (too much), under- (too little), co- (together).
++ Please rewrite the last paragraph.
++ I misunderstood the question.
+r Spelling | strict | A prefix does not change the spelling of the base: mis + spell = misspell, un + necessary = unnecessary.
++ I misspelled your name.
+x I mispelled your name. => I misspelled your name. | Keep both s's: mis + spell.
+b The opposite of "legal" is ___. | illegal | Words in l- take il-.
+# word-suffixes | 47 | Building words | Suffixes, word families, and derivation | B1 | 3 | word-prefixes
+i A suffix is added to the end of a word and usually changes its class: teach (verb) → teacher (noun).
+o Form nouns, adjectives, verbs, and adverbs with suffixes
+a Choosing the right member of a word family is essential in writing.
+r Typical suffixes | strict | Nouns: -tion, -ment, -ness, -ity, -er. Adjectives: -ful, -less, -able, -ous, -al, -ive. Verbs: -ize, -en, -ify. Adverb: -ly.
+f decide → decision → decisive → decisively
++ The decision was difficult.
++ She is a careful driver.
++ They plan to modernize the factory.
+- His explanation wasn't helpful.
+? Is there any improvement?
+x She is a beauty singer. => She is a beautiful singer. | An adjective is needed before the noun.
+x His succeed surprised us. => His success surprised us. | The noun is "success."
+r Category-changing and category-preserving | strict | Some suffixes keep the class: friend → friendship (noun → noun), green → greenish (adjective → adjective).
++ Their friendship lasted fifty years.
+r Spelling changes | strict | Drop silent e before a vowel (use → usable), change y to i (happy → happiness), and expect some sound changes (permit → permission).
++ You need permission to enter.
+b Thank you for your ___ (kind). | kindness | "-ness" makes a noun from an adjective.
+m Choose the correct word: The new system is very ___. | *effective | effect | effectively | effectiveness | An adjective follows "is very."
+# word-formation-other | 47 | Building words | Compounding, conversion, clipping, blends, and borrowing | B2 | 3 | word-suffixes,nouns-compound
+i English makes new words by joining, shortening, mixing, borrowing, and simply changing a word's class.
+o Identify word-formation processes
+a You will recognize how new words enter the language.
+r Compounding and conversion | strict | Compounding joins words (rain + coat). Conversion (zero derivation) changes the class with no ending: to email, a must, to bottle.
++ Can I borrow your raincoat?
++ She googled the address. // name used as a verb
++ This book is a must.
+- He didn't text me back.
+? Did you butter the bread?
+r Shortening | strict | Clipping: exam, gym. Blending: brunch, smog. Acronyms are pronounced as words (NASA); initialisms are read letter by letter (FBI). Back-formation removes a supposed suffix: editor → edit.
++ We had brunch at eleven.
++ The FBI is investigating the case.
+r Other sources | strict | Borrowing: café, tsunami. Coinage: a completely new word. Reduplication: zigzag, chitchat. New words are called neologisms.
++ They walked in a zigzag.
+r Stress in conversion | strict | Many two-syllable pairs stress the first syllable as a noun and the second as a verb: a REcord, to reCORD.
++ They will record a new record.
+m "Brunch" is an example of ___. | *blending | clipping | an acronym | conversion | It mixes breakfast and lunch.
+# spelling-inflection | 48 | Spelling | Spelling rules for endings | A2 | 3 | verbs-forms,nouns-plurals
+i A handful of rules covers the spelling of most endings: -s, -ed, -ing, -er, and -est.
+o Apply y-to-i, silent-e, and doubling rules
+a These rules prevent most everyday spelling errors.
+r Y to i | strict | After a consonant, y becomes i before most endings, but not before -ing.
+f try → tries, tried, trying | happy → happier
++ She tries hard.
++ He is trying to sleep.
++ I am happier now.
+x She trys hard. => She tries hard. | Consonant + y changes to -ies.
+r Silent e | strict | Drop a final silent e before an ending that begins with a vowel.
++ We are hoping for good news.
+- They aren't making any noise.
+x I am useing your pen. => I am using your pen. | Drop the silent e before -ing.
+e Keep the e in seeing, agreeing, and dyeing (coloring).
+r Doubling | strict | Double a final single consonant after a single stressed vowel: big → bigger, stop → stopping, begin → beginning.
++ The game is beginning.
+? Is your room bigger than mine?
+x The bus is stoping. => The bus is stopping. | Double the p after a stressed short vowel.
+e Do not double w, x, or y, or a consonant after an unstressed syllable: visiting, opened.
+w She ___ (plan) the whole party last year. | planned | Double the n before -ed.
+# word-conversion | 49 | Class change | Changing word class | B2 | 3 | word-suffixes
+i Words move from one class to another with a suffix (derivation) or without one (conversion).
+o Move among noun, verb, adjective, and adverb forms
+a This skill lets you rephrase and avoid repetition.
+r With a suffix | strict | decide → decision, weak → weaken, easy → easily, danger → dangerous.
++ They widened the road.
++ She answered easily.
+- The announcement did not surprise us.
+? Is the snake dangerous?
+r Without a suffix | strict | Verb to noun: a run, a look. Noun to verb: to water, to chair. Adjective to noun: the poor, a regular.
++ Let's have a look.
++ Dr. Lee will chair the meeting.
+r Advice and advise | strict | Some pairs change a consonant: advice/advise, belief/believe, proof/prove, use/use.
++ She gave me good advice.
++ She advised me to wait.
+x She gave me good advise. => She gave me good advice. | "Advice" is the noun; "advise" is the verb.
+b The rain will ___ (weak) by evening. | weaken | "-en" makes a verb.
+# semantics-basics | 50 | Meaning | Meaning, reference, and ambiguity | C1 | 4 | sent-elements
+i Semantics studies meaning. Words have a literal meaning (denotation) and associations (connotation); sentences can have more than one reading.
+o Distinguish kinds of meaning; detect ambiguity
+a Careful readers and writers notice double meanings before others do.
+r Denotation and connotation | convention | "Thrifty" and "stingy" refer to similar behavior but carry opposite attitudes.
++ My aunt is thrifty.
++ My aunt is stingy.
+r Sense and reference | strict | Sense is a phrase's meaning; reference is the thing it picks out. "The morning star" and "the evening star" differ in sense but refer to the same planet.
++ The morning star is Venus.
+r Lexical and structural ambiguity | strict | Lexical ambiguity comes from a word with two meanings; structural ambiguity comes from two possible analyses.
++ We went to the bank. // money or river?
++ I saw the man with the telescope. // who had it?
+- They aren't visiting relatives.
+? Is "flying planes can be dangerous" ambiguous?
+r Lexical and grammatical meaning | strict | Lexical meaning belongs to content words such as "dog." Grammatical meaning is carried by endings, function words, and word order: plural, past, definite, subject.
++ The -s in "dogs" has the grammatical meaning "more than one."
+m "The chicken is ready to eat" is ambiguous because ___. | *the chicken may be eating or being eaten | "chicken" is plural | "ready" is an adverb | it has no verb | The understood subject of "eat" is unclear.
+# semantic-roles | 50 | Meaning | Semantic roles | C1 | 4 | passive-basic,sent-elements
+i Semantic (thematic) roles say what part a participant plays in an event, whatever its grammatical position.
+o Identify agent, patient, theme, experiencer, recipient, instrument, and beneficiary
+a Roles explain why active and passive sentences describe the same event.
+r The main roles | convention | Agent: the doer. Patient: the one affected. Theme: the thing moved or described. Experiencer: the one who feels or perceives. Recipient: the receiver. Instrument: the tool. Beneficiary: the one helped.
++ Lea opened the door with a key. // agent, theme, instrument
++ The key opened the door. // instrument as subject
++ The door opened. // theme as subject
++ I gave Omar a book. // agent, recipient, theme
+- Dan didn't hear the noise. // experiencer
+? Who baked the cake for the children? // beneficiary
+r Role and function differ | strict | The subject is not always the agent. In a passive, it is usually the patient or theme.
++ The window was broken by the storm.
+m In "The storm frightened the horses," the horses are the ___. | *experiencer | agent | instrument | beneficiary | They feel the fear.
+# time-reference | 51 | Time and modality | Tense versus time | C1 | 5 | aspect-grammatical,modal-probability
+i Tense is a verb form; time is reality. The two do not always match: "The train leaves tomorrow" uses a present form for the future.
+o Separate tense from time; explain hypothetical past forms
+a This idea removes many puzzles about English verbs.
+r Mismatches | strict | Present forms can refer to the future, past forms to the unreal present, and present forms to the past.
++ We fly to Lima on Friday. // future
++ I wish I knew. // unreal present
++ So this guy walks in and says hello. // past, in a story
+- It's time we didn't argue anymore.
+? What if you lost your job?
+r It's time and suppose | strict | "It's (high) time" and "suppose" take a past form for present or future meaning.
++ It's time you went to bed.
+x It's time you are going to bed. => It's time you went to bed. / It's time for you to go to bed. | A past form expresses what should already be happening.
+r Absolute and relative tense | strict | Absolute tense is measured from now; relative tense from another event. The past perfect is a relative tense.
++ She had left before I called.
+r Modal certainty | convention | Modals form a scale from possible (might) through probable (should) to certain (must, will).
++ That might be true, but it should be checked.
+m In "If I had a car now, I would drive you," the past form "had" expresses ___. | *an unreal present | a finished past | a future plan | a habit | "Had" marks distance from reality, not past time.
+# reference-types | 52 | Reference | Definite, generic, anaphoric, and deictic reference | C1 | 4 | art-zero,pron-reference
+i Noun phrases point to things in different ways: to something known, to a whole class, back in the text, or to the situation.
+o Classify types of reference
+a Reference is the glue of connected text.
+r Within the text | strict | Anaphoric reference points back; cataphoric reference points forward.
++ I met a doctor. She was from Kenya. // anaphoric
++ Here is the news: we won. // cataphoric
+- Before she spoke, Ana did not smile.
+? Did Tom lose his phone?
+r To the situation | strict | Deictic words such as here, now, I, you, and this depend on who is speaking, when, and where.
++ Put it here, please.
+r Specific, non-specific, and generic | strict | "A dog" may mean a particular dog, any dog, or dogs in general.
++ A dog bit me. // specific
++ I want to buy a dog. // non-specific
++ A dog needs exercise. // generic
+m In "When he woke up, Raj felt better," the pronoun "he" is ___. | *cataphoric | anaphoric | deictic only | generic | It points forward to "Raj."
+# info-structure | 54 | Information | Given and new information, end-weight, and end-focus | C1 | 4 | passive-basic,sent-inversion-fronting
+i Sentences usually start with what the listener knows and end with what is new. Long, heavy phrases also tend to come last.
+o Arrange information for flow
+a This one principle improves almost any paragraph.
+r Given before new | style | Begin with the topic (theme) and end with the comment or new point (rheme).
++ We visited a small museum. It was founded by a teacher.
+s We visited a small museum. A teacher founded it. => We visited a small museum. It was founded by a teacher. | The passive keeps the known topic first.
+r End-focus | convention | The last stressed element normally carries the main news.
++ Maria gave the money to charity. // where did it go?
++ Maria gave charity the money. // what did it get?
+r End-weight | style | Put long elements at the end.
++ It is surprising that so many people came.
+- She didn't return the book that I had lent her.
+? Did he explain why he was late?
+s That so many people came is surprising. => It is surprising that so many people came. | Extraposition moves the heavy clause to the end.
+m Which version flows best after "I have a new neighbor"? | *She works at the zoo. | The zoo is where works she. | At the zoo works she. | The zoo employs her there. | The known person comes first.
+# pragmatics-speech-acts | 55 | Pragmatics | Speech acts and politeness | B2 | 3 | q-indirect,modal-will-would-shall
+i Pragmatics studies what people mean in context. "It's cold in here" can be a request to close the window.
+o Recognize indirect speech acts; choose polite forms
+a Politeness errors are often judged more harshly than grammar errors.
+r Direct and indirect | convention | A direct speech act matches form and function; an indirect one does not.
++ Close the window, please. // direct request
+? Could you close the window? // indirect request in question form
++ It's a bit cold in here. // hint
+r Requests, offers, suggestions, apologies | convention | Past forms and questions sound more tentative and therefore more polite.
+? I was wondering if you could help me?
+? Shall I carry that for you?
++ I'm sorry for being late.
+- I'm afraid I can't come.
++ I promise that I'll pay you back. // a promise is made by saying it
+s Give me the report. => Could you give me the report, please? | The bare imperative may sound rude to a colleague.
+r Saving face | convention | Softeners such as "a bit," "I'm afraid," and "perhaps" reduce the threat of criticism or refusal.
++ Perhaps we could look at it again.
+c You need to refuse an invitation politely. You say: "___" | *I'm afraid I can't make it. | No. | I don't want to come. | You should not invite me. | "I'm afraid" softens the refusal.
+# pragmatics-implicature | 55 | Pragmatics | Implicature, presupposition, and deixis | C1 | 5 | pragmatics-speech-acts
+i Speakers communicate more than they say. Listeners infer the rest from context and shared expectations.
+o Distinguish what is said, implied, and presupposed
+a These ideas help you read arguments, advertising, and testimony critically.
+r Implicature | strict | An implicature is suggested, not stated, and can be canceled. "Some students passed" suggests that not all did.
++ Some students passed. In fact, all of them did. // canceled
+- Not everyone liked it.
+? "Is she a good cook?" "She's very friendly."
+r Presupposition | strict | A presupposition is taken for granted and survives negation. "She stopped smoking" and "She didn't stop smoking" both assume that she used to smoke.
++ She stopped smoking.
+- She didn't stop smoking.
+r Deixis | strict | Personal (I, you), spatial (here, come), and temporal (now, tomorrow) expressions take their meaning from the situation.
++ I'll be here tomorrow.
+m "Did you like Ken's new car?" presupposes that ___. | *Ken has a new car | you like cars | Ken is rich | the car is good | The possessive phrase takes this for granted.
+# discourse-markers | 56 | Cohesion | Discourse markers | B2 | 3 | conj-adverbs
+i Discourse markers such as actually, by the way, and in fact organize talk and show attitude without changing the facts.
+o Use markers to change topic, correct, and concede
+a They make speech easier to follow.
+r Functions | convention | "Anyway" returns to a topic, "by the way" adds a side topic, "in fact" strengthens, and "actually" corrects or surprises.
++ By the way, your sister called this morning.
++ Anyway, let's get back to the budget.
++ He's not lazy. In fact, he works harder than anyone here.
+- Actually, I don't eat meat.
+? So, what do you think of the plan?
+r Register | register | You know, I mean, and like are conversational; moreover, nevertheless, and in particular belong to formal writing.
++ Nevertheless, the committee approved the proposal.
+s Like, the results were kind of significant. => The results were moderately significant. | Fillers weaken formal writing.
+c Tom: "I thought you were from Canada." Ana: "___, I'm from Brazil." | *Actually | Moreover | Anyway | By the way | "Actually" politely corrects a mistaken belief.
+# cohesion | 56 | Cohesion | Cohesion and coherence | C1 | 4 | conj-adverbs,substitution,pron-reference
+i Cohesion is the visible linking of sentences by grammar and vocabulary. Coherence is the logical sense of the whole.
+o Use reference, substitution, ellipsis, and lexical links
+a These tools turn separate sentences into a text.
+r Grammatical cohesion | strict | Pronouns, articles, substitution, ellipsis, and conjunctions connect sentences.
++ I bought a lamp. It broke the next day.
++ Do you need a pen? Here is one.
+- She called twice. He did not answer.
+? He refused. Why did he do that?
+r Lexical cohesion | style | Repetition, synonyms, and general nouns form chains through a text.
++ The city banned cars from the center. The measure was popular.
+r Cohesion is not enough | style | Linking words cannot rescue ideas that do not belong together.
++ I like tea, so I bought a teapot.
+s I like tea. Therefore, my car is blue. => I like tea. My car is blue. | "Therefore" claims a logical link that does not exist.
+m In "The mayor resigned. The decision shocked the city," what links the sentences? | *a general noun that sums up the event | ellipsis | a conjunction | a relative pronoun | "The decision" refers to the resignation.
+# spoken-grammar | 57 | Speech | The grammar of conversation | B2 | 3 | register,ellipsis
+i Conversation is produced in real time. Its short units, repairs, and fillers are normal features, not mistakes.
+o Recognize features of spoken grammar
+a You will understand natural speech better and sound less like a textbook.
+r Typical features | convention | Contractions, ellipsis, tags, vague language (stuff, sort of), fillers (um, well), and heads and tails (That car, it's fast).
++ It's sort of a family thing.
++ Um, let me think.
+- Not bad.
+? You coming? // = Are you coming?
+r Repairs | convention | Speakers stop, correct, and restart.
++ I'll see you on Tues... I mean, Wednesday.
+r Response words and turn-taking | convention | Yeah, right, I see, and mm-hmm show attention without taking the turn. "Well" often signals a hesitant answer.
++ Right, I see what you mean.
+s Gonna be late. => I am going to be late. | "Gonna" and the missing subject belong to speech and informal messages.
+c "How was the movie?" "___, it was OK, I guess." | *Well | Therefore | Moreover | Whom | "Well" signals a less than enthusiastic answer.
+# written-grammar | 58 | Writing | The grammar of formal and academic writing | C1 | 4 | nominalization,passive-basic,coordination
+i Formal writing packs information into noun phrases, states claims cautiously, and links ideas explicitly.
+o Write in a formal register; hedge claims; vary sentences
+a University and business readers expect these conventions.
+r Formal choices | register | Avoid contractions, slang, and vague words. Prefer precise verbs and full forms.
++ The experiment did not produce clear results.
+- This study does not examine cost.
+s The experiment didn't work out and stuff. => The experiment did not succeed. | Vague and conversational wording is out of place.
+r Hedging | convention | Use may, appear to, suggest, and tend to when evidence is limited.
++ These findings suggest that sleep improves memory.
++ Prices tend to rise in summer.
+r First person | debated | Some teachers forbid "I" in academic writing, but many journals and style guides accept it.
++ I argue that the law is outdated.
+? What do these results mean?
+r Sentence variety | style | Mix short and long sentences and different openings.
++ The test failed. After three more attempts, the team found the cause.
+m Which sentence is best for an academic paper? | *The data suggest a link between diet and mood. | The data totally prove that diet = mood. | I guess food kinda changes your mood. | Diet and mood, there's a link. | It is precise, cautious, and formal.
+# parallelism | 58 | Writing | Parallel structure | B2 | 3 | conj-correlative
+i Items in a list, comparison, or pair should have the same grammatical form.
+o Repair faulty parallelism
+a Parallel structure makes lists, résumés, and speeches clear and memorable.
+r Lists and pairs | convention | Match noun with noun, -ing with -ing, clause with clause.
++ She likes hiking, swimming, and reading.
++ The job requires patience, skill, and energy.
+- He is neither rich nor famous.
+? Do you prefer cooking or eating out?
+x She likes hiking, swimming, and to read. => She likes hiking, swimming, and reading. | All three items should be -ing forms.
+r Repeated words | style | Repeat a preposition or "to" with every item or use it only once.
++ I want to rest, to read, and to think.
++ I want to rest, read, and think.
+r Comparisons | convention | Both sides of a comparison should match.
++ I like swimming more than running.
+x I like swimming more than to run. => I like swimming more than running. | Compare one -ing form with another.
+m Choose the parallel sentence. | *He is honest, hardworking, and reliable. | He is honest, hardworking, and has reliability. | He is honest, works hard, and reliable. | He has honesty, hardworking, and reliable. | All items are adjectives.
+# punct-end | 59 | Sentence punctuation | Periods, question marks, and exclamation points | A1 | 1 | sent-types-purpose
+i Every sentence ends with a period, a question mark, or an exclamation point.
+o End sentences correctly
+a End marks tell the reader how to read your words.
+r Which mark | strict | A statement or mild command takes a period; a direct question takes a question mark; strong feeling takes an exclamation point.
++ The train is late.
++ What a surprise!
+- We don't have time.
+? Is the train late?
+x Where do you live. => Where do you live? | A direct question needs a question mark.
+r Indirect questions | strict | An indirect question is a statement and takes a period.
++ She asked where I lived.
+x She asked where I lived? => She asked where I lived. | The sentence is a statement.
+r One mark only | convention | Use one end mark in formal writing. If a sentence ends with an abbreviation, do not add a second period.
++ The class begins at 9 a.m.
+p Do you like music | Do you like music? | A direct question needs a question mark.
+# punct-commas | 59 | Commas | Commas | A2 | 3 | conj-coordinating,conj-subordinating
+i Commas separate items and set off information that is not essential.
+o Use commas in lists, with clauses, and around extra information
+a Commas are the most frequent and most misused punctuation mark.
+r Lists | convention | Separate three or more items with commas. The comma before the final "and" (the serial or Oxford comma) is standard in most American book publishing and optional elsewhere.
++ We need eggs, milk, and bread.
+? Would you like rice, pasta, or salad?
+r Clauses and openers | convention | Use a comma after an introductory clause or long phrase and before a conjunction joining two independent clauses.
++ When the bell rang, everyone left.
++ I called, but no one answered.
+- If you don't mind, I'll sit here.
+p When the bell rang everyone left. | When the bell rang, everyone left. | An introductory clause takes a comma.
+r Extra information and direct address | convention | Put commas around non-essential information and names used in address.
++ My cousin, a pilot, lives in Reno.
++ Let's eat, Grandma!
+p Thank you Dr. Lee for your help. | Thank you, Dr. Lee, for your help. | A name used in address is set off by commas.
+r No comma | strict | Do not separate a subject from its verb or a verb from its object with one comma.
++ My older brother lives in Reno.
+x My older brother, lives in Reno. => My older brother lives in Reno. | One comma may not separate subject and verb.
+# punct-semicolon-colon | 59 | Sentence punctuation | Semicolons and colons | B2 | 3 | conj-adverbs
+i A semicolon joins closely related independent clauses. A colon introduces a list, explanation, or quotation.
+o Use semicolons and colons
+a These marks help you control rhythm and logic.
+r Semicolon | convention | Use it between independent clauses without a conjunction and between list items that already contain commas.
++ The lights were on; nobody was home.
++ We visited Paris, France; Rome, Italy; and Bern, Switzerland.
+- It didn't rain; the ground was dry.
+x The lights were on; but nobody was home. => The lights were on, but nobody was home. | Use a comma, not a semicolon, before a coordinating conjunction.
+r Colon | convention | The words before a colon should form a complete sentence.
++ Bring three things: a pen, a pad, and an ID.
++ She had one goal: to win.
+? Do you know the rule: no phones?
+s My favorite colors are: red, blue, and green. => My favorite colors are red, blue, and green. | Careful writers do not separate a verb from its complement with a colon.
+p The museum is closed it opens again on Monday. | The museum is closed; it opens again on Monday./The museum is closed. It opens again on Monday. | Two independent clauses need a semicolon or a period.
+# punct-apostrophes | 59 | Within words | Apostrophes and contractions | A2 | 2 | nouns-possessive,pron-possessive
+i The apostrophe has two main jobs: it shows possession and marks missing letters.
+o Use apostrophes in possessives and contractions
+a Apostrophe errors are among the most visible in public writing.
+r Contractions | strict | Put the apostrophe where letters are missing: do not → don't, it is → it's.
++ It's raining.
++ They're late.
+- I don't know.
+? Who's calling?
+x Their late again. => They're late again. | "They're" means "they are."
+x Your welcome. => You're welcome. | "You're" means "you are."
+r Not for plurals | strict | Do not use an apostrophe to form ordinary plurals, plural names, or decades.
++ The Garcias live here.
++ She grew up in the 1990s.
+x The Garcia's live here. => The Garcias live here. | The plural of a name takes no apostrophe.
+e Lowercase letters may take an apostrophe for clarity: "Mind your p's and q's."
+p Its my sisters birthday. (one sister) | It's my sister's birthday. | A contraction and a singular possessive both need an apostrophe.
+# punct-quotes | 59 | Around words | Quotation marks | B1 | 3 | punct-commas,reported-statements
+i Quotation marks enclose exact words, titles of short works, and words discussed as words.
+o Punctuate direct speech in American style
+a You need them for stories, essays, and reports.
+r Direct speech | convention | Use a comma between the reporting clause and the quotation. Begin a quoted sentence with a capital letter.
++ She said, "I'm ready."
++ "I'm ready," she said.
+- He said, "I don't care."
+? Did she say, "I'm ready"?
+p He said I am hungry. (exact words) | He said, "I am hungry." | Exact words take quotation marks, a comma, and a capital letter.
+r Periods and commas | regional | American style puts periods and commas inside the closing marks. British style places them according to sense and often uses single quotation marks.
++ The sign said "Closed."
+r Quotation within a quotation | convention | American style uses single marks inside double marks.
++ "He told me, 'Wait here,'" she said.
+m Which follows American style? | *"I'm tired," he said. | "I'm tired", he said. | "I'm tired" he said. | "I'm tired." he said. | The comma goes inside the closing quotation mark.
+# punct-dashes-brackets | 59 | Around words | Dashes, hyphens, parentheses, brackets, ellipses, and slashes | B2 | 3 | punct-commas
+i These marks interrupt, enclose, join, or show omission.
+o Choose among dashes, parentheses, and hyphens
+a They let you add side comments with the right emphasis.
+r Dashes | convention | An em dash (—) marks a strong break or emphasis. An en dash (–) shows a range.
++ My brother—the one in Texas—is visiting.
++ See pages 10–15.
+r Hyphens | convention | A hyphen (-) joins words into one unit. It is shorter than a dash.
++ It's a well-known story.
+r Parentheses and square brackets | convention | Parentheses enclose less important information. Square brackets enclose an editor's additions inside a quotation. Braces are used in mathematics and computing.
++ The meeting (which lasted three hours) was dull.
+- The report (see page 4) isn't finished.
+? Is Dr. Ortiz (the dentist) in today?
+r Ellipses and slashes | convention | An ellipsis (...) shows omitted words or a pause. A slash can mean "or" in notes but is avoided in formal prose.
++ "We hold these truths ... that all men are created equal."
+m Which mark joins the parts of "a ten-year-old boy"? | *hyphens | em dashes | slashes | semicolons | Hyphens make one modifier.
+# caps-typography | 60 | Conventions | Capitalization, abbreviations, and titles | A2 | 2 | nouns-types,punct-end
+i Capital letters mark the beginning of sentences and proper names. Italics, abbreviations, and number style follow conventions.
+o Capitalize correctly; format titles, numbers, and dates
+a Consistent mechanics make a document look professional.
+r Capitals | strict | Capitalize the first word of a sentence, the pronoun I, names, days, months, languages, and nationalities.
++ On Monday, I met a French artist.
+- My cousin doesn't speak Italian.
+? Does Aunt Rosa speak Polish?
+x i live in new york. => I live in New York. | Capitalize "I" and place names.
+r Titles of people and works | convention | Capitalize a title before a name, not after it. Put titles of long works in italics and short works in quotation marks.
++ We met President Lincoln's biographer.
++ The president gave a speech.
+r Abbreviations | convention | Use periods in a.m., p.m., and Dr. in American style; most initialisms, such as FBI, have none.
++ Dr. Lee arrives at 9 a.m.
+v British style usually omits the period in Dr, Mr, and Mrs.
+r Numbers, dates, and times | regional | American dates are month-day-year (May 3, 2026); British dates are usually day-month-year (3 May 2026). Many guides spell out small numbers.
++ The meeting is on May 3, 2026, at 9:30 a.m.
+p my friend lives in chicago. | My friend lives in Chicago. | Capitalize the first word and the city name.
+r Headings and emphasis | convention | Headings use either title case or sentence case; choose one and be consistent. Use italics or bold for emphasis sparingly. Underlining is a typewriter substitute for italics and now usually suggests a link.
++ The heading "How to Apply" is in title case.
+# errors-boundaries | 61 | Sentence errors | Fragments, run-ons, and comma splices | B1 | 3 | clauses-overview,punct-commas
+i A sentence boundary error joins too much or too little: a fragment is incomplete, a run-on has no punctuation between clauses, and a comma splice has only a comma.
+o Recognize and repair boundary errors
+a These are the errors teachers and employers mark most often.
+r Run-ons and comma splices | convention | Join two independent clauses with a period, a semicolon, or a comma + conjunction. In informal writing and literature, short comma splices do occur.
++ It was late, so we left.
++ It was late; we left.
+- We didn't stay. It was late.
+? It was late. Did you leave?
+x It was late, we left. => It was late, so we left. / It was late; we left. / It was late. We left. | A comma alone cannot join two independent clauses in formal writing.
+r Fragments | convention | Attach a dependent clause or phrase to a main clause.
++ We left because it was late.
+x We left early. Because it was raining. => We left early because it was raining. | "Because" begins a dependent clause.
+p The movie ended we went home. | The movie ended, and we went home./The movie ended; we went home./The movie ended. We went home./The movie ended, so we went home. | Two independent clauses run together.
+k Which is a comma splice? | *I love this song, it makes me happy. | I love this song because it makes me happy. | I love this song; it makes me happy. | I love this song, and it makes me happy. | Two independent clauses are joined by a comma alone.
+# errors-style | 61 | Sentence errors | Redundancy, wordiness, and unclear structure | B2 | 3 | sent-types-structure
+i A sentence can be grammatical and still weak because it repeats itself or takes too many words.
+o Remove redundancy; simplify wordy phrases; fix faulty coordination
+a Concise writing saves readers time.
+r Redundancy | style | Cut words that repeat a meaning already expressed: free gift, return back, past history.
++ Please return the form.
++ We made plans for the summer.
+- They didn't repeat the question.
+? Did he return the book?
+s Please return back the form. => Please return the form. | "Return" already means "give back."
+s She is a person who is generous. => She is generous. | The extra words add nothing.
+r Wordy phrases | style | due to the fact that → because; at this point in time → now; in order to → to.
++ We stayed because it was raining.
+s We stayed due to the fact that it was raining. => We stayed because it was raining. | One word does the work of five.
+r Faulty coordination and subordination | style | Do not join unrelated ideas with "and," and do not bury the main idea in a dependent clause.
++ While I was walking home, a car hit me.
+s I was walking home when a car hit me and it was blue. => While I was walking home, a blue car hit me. | Put the main event in the main clause.
+m Which is the most concise? | *We canceled the picnic because it rained. | We canceled the picnic due to the fact that it rained. | The reason why we canceled the picnic was because of rain. | The picnic was something that was canceled by us because of the rain. | It says everything in the fewest words.
