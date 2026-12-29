@@ -69,6 +69,9 @@ dotnet run --project src/GrammarMaster.Content -- build .
 - **Learners.** `learners.json` lists them. The first learner uses the data folder itself, others use `learners/pN`; each has a `user.db` and backups. Switching rebuilds all services (`App.ReopenAsync`), so no page can keep another learner's data.
 - **Own lessons** are an ordinary content pack with the ID `my-lessons`.
 - **Start options.** `--remind` shows the reminder if the goal is open; `--remove-reminder` deletes the scheduled task and is used by the uninstaller.
+- **Unfinished tests** (`UnfinishedTests`) hold the whole test as JSON, including its questions, and are saved after every answer, when the page is left, and when the phone app is paused. `SaveSession` removes the entry in the same transaction that stores the result. An entry that cannot be read is removed when it is opened.
+- **Practice for me**: `PracticePlan` (Core) divides 15 questions among due topics, mistakes, weak topics, and new topics; `TestBuilder` (App) finds the questions.
+- **Flashcards** use the same scheduler as the lessons. Card ids are the term id, or `verb-` and the base form; never change them.
 - **Migrations** are numbered SQL files in `src/GrammarMaster.Data/Migrations/{content,user}`. Each runs in a transaction and sets `PRAGMA user_version`. Never edit a released migration; add a new one. A file from a newer version is refused.
 - **IDs** are permanent, because progress refers to them. Add at the end; never renumber or reuse.
 - **Security.** All SQL values are parameters. Packs are limited to 64 MB, validated in full, and applied in one transaction. The only network code is `LocalModel.cs`, which accepts loopback IP addresses only; a test enforces this.

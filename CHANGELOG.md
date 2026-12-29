@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.0, for Windows and Android
+
+New
+
+- **Unfinished tests are saved.** Leave a test, or let the phone close the app, and continue later from the Home page, at the same question and with every answer. The clock of a timed exam stops while the exam is closed
+- **Practice for me** on the Home page: 15 questions from topics that are due, questions that you missed, weak topics, and new topics. The page says how many come from each
+- **Flashcards** for 143 grammar terms and all irregular verbs in the app. Cards that you know come back after longer and longer breaks
+- **Verb forms**: type a verb in any form ("went," "gave up") to see its main forms and 12 tenses as statement, negative, and question, with short forms and reading aloud
+- Bangla explanations for the new pages
+
+Changed
+
+- Leaving a test still asks first, but now says that your answers are saved
+- Reset progress also removes unfinished tests and flashcard results
+
+Your progress, notes, and settings are kept, and a backup is made before the update changes the progress file. **Backups from 1.3.0 cannot be opened in 1.2.0 or older**, so update every device.
+
 ## Android app 1.2.0
 
 The first version for phones and tablets with Android 8.0 or newer. It has the same lessons, questions, and Bangla explanations as the Windows app 1.2.0, and its backups work in both. See `documentation/ANDROID.md`.

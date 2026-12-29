@@ -34,6 +34,12 @@ The unit, UI, and installer tests run on GitHub's Windows Server machine; see `T
 
 ## App
 
+- The clock of a timed exam stops when the exam is left or the phone ends the app. On a phone, it goes on while the app only waits in the background. An exam that you pause is therefore not like a real one.
+- An unfinished test keeps its questions as they were, even after an update of the lessons. Only the latest ten are kept.
+- Backups from 1.3.0 do not open in older versions.
+- Verb forms shows American forms first, no passive, and does not know whether a sentence makes sense ("It has rained" and "I have rained" look alike). Verbs that are not in its list are treated as regular and marked.
+- In flashcards, you judge yourself. The ratings do not count in your accuracy or mastery.
+
 - Speaking practice is experimental. It shows what Windows recognized, not how good your pronunciation is, and it needs Windows speech recognition for English.
 - Menus and buttons are in English only; the Bangla panel explains each page.
 - The installer is not digitally signed, so Windows shows a warning.

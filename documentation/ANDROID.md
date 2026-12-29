@@ -11,7 +11,7 @@
 
 The app is not in the Play Store, so Android asks for your permission once.
 
-1. Copy `GrammarMaster-1.2.0-android.apk` to the phone, or download it there.
+1. Copy `GrammarMaster-1.3.0-android.apk` to the phone, or download it there.
 2. Open the file from the notification or the Files app.
 3. If Android says that this app may not install unknown apps, choose **Settings**, allow it for that app only, and go back.
 4. Choose **Install**. Play Protect may warn that it doesn't know the developer. To check the file first, compare its SHA-256 with the `.sha256` file.

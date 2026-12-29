@@ -43,10 +43,14 @@ Use **Take the quiz** to test yourself, **Mark as completed**, or **Add bookmark
 
 ## Practice and exams
 
+- **Practice for me**, on the Home page: 15 questions chosen from your own results. Topics that are due come first, then questions you missed, weak topics, and new topics. The page shows how many come from each. **Quick practice** gives ten mixed questions at your level.
+
 - **Exercise center**: choose a level, area, difficulty, question types, and number of questions, or practice your mistakes. You see the answer and the reason after each question.
 - **Exam center**: mixed exams, timed or untimed. Answers appear at the end. An exam ends by itself when its time is up.
 - **Exam practice**, on the same page: timed papers for sentence completion, error recognition, text completion, rewriting, and a full paper. The questions are original. GrammarMaster is not connected with IELTS, TOEFL, or any other exam.
 - Some questions are created on your computer from templates, so sets differ each time.
+
+**Unfinished tests.** You can leave any test and continue later. Your answers are saved while you work, also when the phone or computer closes the app. The Home page lists the test under **Unfinished tests**: choose it to go on, or choose **Remove**. The clock of a timed exam stops while the exam is closed. The latest ten unfinished tests are kept. An unfinished test does not count in your progress until you finish it.
 
 English often allows several correct answers. If the app rejects a written answer that you are sure is right, choose **Count my answer as correct**.
 
@@ -62,6 +66,16 @@ Listening and speaking use features of Windows. If your computer doesn't have th
 ## Revision center
 
 After each test, GrammarMaster schedules the topic for review. Good results lengthen the gap (1 day, 4 days, then longer, up to a year). Poor results bring the topic back the next day. A question leaves your mistake list once you answer it correctly.
+
+## Flashcards
+
+Choose a set: grammar terms or irregular verbs. Read the front, say the answer to yourself, choose **Show the answer**, and tell the app whether you knew it. A card that you didn't know comes again in the same round and the next day. A card that you knew comes back after 1 day, 4 days, and then longer. A round has the cards that are due and up to 10 new ones, 20 at most. Every rating is saved at once, so you can stop at any time.
+
+## Verb forms
+
+Type one verb in any form, such as "write," "went," or "gave up." The page shows its main forms and 12 tenses, each as a statement, a negative, and a question. Choose the subject, and turn on short forms such as "isn't." The name of a tense opens its lesson.
+
+The forms come from spelling rules and a table of irregular verbs, not from a language model. A verb that is not in the word list is marked, because its forms may be wrong.
 
 ## Sentence analyzer and sentence correction
 

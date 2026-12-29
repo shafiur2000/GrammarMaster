@@ -4,8 +4,9 @@ A free, offline app for learning American English grammar, from A1 to C2, on Win
 
 - **Learn:** 226 lessons, 681 rules, each marked as strict, convention, style, register, regional, or debated
 - **Practice:** 2,388 stored questions and a local generator, exams, placement test, spaced repetition; reading, listening, dictation, speaking (experimental), and writing
+- **Remember:** practice chosen from your own results, flashcards, and unfinished tests that wait for you
 - **In Bangla:** one button on every page opens an explanation in Bangla (not yet checked by a fluent speaker)
-- **Look up:** an 81-section encyclopedia, dictionary, comparisons, and search
+- **Look up:** an 81-section encyclopedia, dictionary, comparisons, verb forms, and search
 - **Teach:** printable lessons and worksheets, a lesson editor, separate learners, and a teacher review of every lesson
 - **On a phone:** the same lessons, practice, exams, reading, writing, and Bangla explanations; teaching, printing, and speaking stay on Windows
 - **Analyze:** an offline sentence analyzer and corrector that show how sure they are
@@ -22,6 +23,7 @@ A free, offline app for learning American English grammar, from A1 to C2, on Win
 | [Developer guide](documentation/DEVELOPER.md) | Structure, build, data design |
 | [Content format](documentation/CONTENT-FORMAT.md) | Write or change lessons |
 | [Language analysis](documentation/NLP.md) | Method and measured accuracy |
+| [Features](documentation/FEATURES.md) | What exists, what is new, what is planned, and what was decided against |
 | [Changelog](CHANGELOG.md) | |
 
 License: MIT for the code and lessons. The language models are derived from UD_English-EWT and licensed under CC BY-SA 4.0. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
