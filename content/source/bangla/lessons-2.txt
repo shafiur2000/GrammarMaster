@@ -1,0 +1,280 @@
+#art-special বিশেষ ক্ষেত্রে article ও article বাদ
+i নির্দিষ্ট phrase, পদবি, শিরোনাম এবং বিশেষণযুক্ত বিমূর্ত noun-এ article-এর বিশেষ নিয়ম আছে।
+1 অনেক prepositional phrase ও জোড়া noun-এ article নেই: by car, at night, on foot, face to face, day after day।
+1m1 "By"-এর পরে যানবাহনের নামে article নেই: by car।
+1m2 "Hand in hand"-এর মতো জোড়ায় article নেই।
+1m3 "By" + যানবাহনে article নেই: by train।
+2 সাধারণত অগণনাযোগ্য বিমূর্ত noun-এর আগে adjective বসে বিশেষ একটি ধরন বোঝালে a/an চলে: a deep knowledge of history।
+3 Be, become, elect, appoint-এর পরে একমাত্র পদের নামে প্রায়ই article থাকে না: She became president।
+4 শিরোনাম ও নির্দেশনায় জায়গা বাঁচাতে article বাদ যায়। পূর্ণ বাক্যে এমন করবেন না।
+4m1 এই সংক্ষিপ্ত রীতি শুধু লেবেল ও ছোট নির্দেশনার জন্য; পূর্ণ বাক্যে "the" দিন।
+#det-order Determiner ও তার ক্রম
+i Determiner noun phrase-এর শুরুতে বসে এবং কোনটি বা কয়টি তা দেখায়: the, my, this, some, every, three।
+1 Article, demonstrative, possessive এবং every, each, some, any, no, which, whose হলো central determiner। একটি noun phrase-এ এর একটিই থাকতে পারে।
+1u1 The, this, my জিনিসটি নির্দিষ্ট করে; a, some, any করে না। প্রশ্নবাচক determiner হলো which, what ও whose।
+1u2 This, that, each, every-র সঙ্গে একবচন noun; these, those, many, several-এর সঙ্গে বহুবচন noun।
+1m1 "The" ও "my" দুটিই central determiner, একসঙ্গে বসে না।
+1m2 দুটি central determiner পাশাপাশি বসতে পারে না।
+2 All, both, half, such, what, twice ইত্যাদি central determiner-এর আগে বসে। সংখ্যা, many, few, other, last পরে বসে।
+2m1 "Such" article-এর আগে বসে: such a good idea।
+3 একবচন countable noun-এর আগে determiner লাগবেই। বহুবচন ও uncountable noun একা বসতে পারে।
+3u1 Determiner বাদ দেওয়া খুব সাধারণ ভুল: *I bought car* নয়, I bought a car।
+3m1 একবচন countable noun একা বসে না: a pen।
+#quantifiers Some, any, much, many, few, little: পরিমাণ
+i Quantifier পরিমাণ বা সংখ্যা জানায়। কোনটি বসবে তা নির্ভর করে noun গণনাযোগ্য কি না, বাক্যের ধরন ও বক্তার মনোভাবের ওপর।
+1 হ্যাঁ-বাচক বাক্য, প্রস্তাব ও অনুরোধে "some"। না-বাচক বাক্য, বেশির ভাগ প্রশ্ন ও "যেকোনো" অর্থে "any"।
+1m1 না-বাচক ক্রিয়ার পরে "any" বসে।
+2 Countable বহুবচনে "many", uncountable-এ "much", দুটিতেই "a lot of"। দৈনন্দিন হ্যাঁ-বাচক বাক্যে "much" কম চলে।
+2u1 Much, many, few, little, several, enough পরিমাণ জানায়। আধুনিক ব্যাকরণ এগুলোকে quantifier বা determiner বলে।
+2m1 "Books" গণনাযোগ্য, তাই "How many"।
+2m2 হ্যাঁ-বাচক বাক্যে "much" আড়ষ্ট শোনায়; "a lot of" বলুন।
+3 Few (countable) ও little (uncountable) মানে "প্রায় নেই", অভাব বোঝায়। "A few" ও "a little" মানে "কিছু আছে"।
+3m1 "Coins" গণনাযোগ্য, তাই "a few"।
+4 "Enough" noun-এর আগে কিন্তু adjective-এর পরে বসে। "Several"-এর সঙ্গে countable বহুবচন বসে।
+4m1 "Enough" adjective-এর পরে বসে: big enough।
+#quantifiers-advanced সর্বব্যাপী, বণ্টনমূলক ও আনুপাতিক quantifier
+i All, every, each, no, most, half বলে দেয় কথাটি একটি দলের কতটুকুর জন্য সত্য। অন্য শব্দের সঙ্গে মিলে অর্থ বদলাতে পারে।
+1 "All" পুরো দল, "every" ব্যতিক্রম ছাড়া প্রত্যেকে, "each" একজন একজন করে। Every ও each-এর ক্রিয়া একবচন।
+1u1 Quantification মানে দলের কতজনের ক্ষেত্রে কথাটি সত্য তা বলা: all, most, some, few, none।
+1u2 না-বাচক quantifier: no, none, neither, few, little। প্রথম তিনটি মানে শূন্য; শেষ দুটি নেতিবাচক ভাব দেয়।
+1m1 "All"-এর সঙ্গে countable বহুবচন: All students।
+1m2 "Every"-র সঙ্গে একবচন noun ও একবচন ক্রিয়া: Every student has।
+2 শুধু noun-এর আগে "most"; determiner বা pronoun-এর আগে "most of"।
+2m1 "Most of"-এর পরে determiner লাগে; না হলে "Most people"।
+3 Quantifier-এর সঙ্গে "not" থাকলে শব্দের ক্রম অর্থ বদলায়। "Not all" মানে সবাই নয়; "none" মানে একজনও নয়।
+3m1 প্রবাদটি পুরোনো রীতির, তবে "Not all that glitters is gold" দ্ব্যর্থহীন।
+#adj-basics বিশেষণ ও তার অবস্থান
+i Adjective noun-কে বর্ণনা করে। Noun-এর আগে বসে (a red car), অথবা be, seem, look-এর মতো linking verb-এর পরে (the car is red)।
+1 Noun-এর আগে বসলে attributive, linking verb-এর পরে বসলে predicative।
+1u1 Descriptive adjective আকার, রং বা মতামতের মতো গুণ বোঝায়: a small, green, lovely garden।
+1x1 Afraid, alive, alone, asleep, awake প্রধানত linking verb-এর পরে বসে। Main, former, mere প্রধানত noun-এর আগে বসে।
+1m1 Adjective noun-এর আগে বসে: a red car।
+1m2 Adjective ও তার adverb noun-এর আগে বসে: a very smart girl।
+2 সংখ্যা বা লিঙ্গের জন্য ইংরেজি adjective কখনো বদলায় না।
+2m1 Adjective-এর বহুবচন নেই: different।
+3 কর্তাকে বর্ণনা করলে be, become, seem, look, sound, taste, smell, feel-এর পরে adjective বসে, adverb নয়।
+3m1 "Tastes" কর্তাকে adjective-এর সঙ্গে যুক্ত করে: tastes delicious।
+#adj-order বিশেষণের ক্রম
+i Noun-এর আগে কয়েকটি adjective থাকলে সাধারণত মতামত দিয়ে শুরু হয়ে উদ্দেশ্য দিয়ে শেষ হয়।
+1 সাধারণ ক্রম: মতামত, আকার, বয়স, আকৃতি, রং, উৎস, উপাদান, উদ্দেশ্য, তারপর noun। এটি জোরালো প্রবণতা, অটল নিয়ম নয়; জোর দিতে বদলানো যায়।
+1m1 রং উপাদানের আগে: black leather jacket।
+1m2 আকার রঙের আগে: big blue eyes।
+1m3 বয়স উপাদানের আগে: old wooden table।
+2 সমান মর্যাদার adjective-এর মাঝে কমা বা "and" দিন। ভিন্ন ধরনের adjective-এর মাঝে কমা দেবেন না।
+#adj-types যৌগিক, নামজাত ও noun-এর পরের বিশেষণ
+i সাধারণ adjective ছাড়াও আছে compound (well-known), proper (Mexican) এবং কিছু adjective, যা noun-এর পরে বসে।
+1 Noun-এর আগে compound adjective-এ হাইফেন দিন; noun-এর পরে সাধারণত হাইফেন লাগে না।
+1m1 Compound adjective-এর ভেতরের noun একবচন: four-day।
+1m2 Compound adjective-এর ভেতরের noun একবচন থাকে: two-page।
+2 নাম থেকে তৈরি adjective-এ বড় হাতের অক্ষর থাকে।
+2m1 জাতীয়তার adjective-এ বড় হাতের অক্ষর: Italian।
+3 Indefinite pronoun-এর পরে, কিছু নির্দিষ্ট পদবিতে, এবং adjective-এর নিজের পরিপূরক থাকলে adjective পরে বসে: something new।
+#adj-gradable মাত্রাযোগ্য ও মাত্রাহীন বিশেষণ
+i Gradable adjective-এর (cold, big) কম-বেশি হয়। Non-gradable adjective চরম অবস্থা (freezing) বা হ্যাঁ-না গুণ (dead, wooden) বোঝায়।
+1 Gradable-এর সঙ্গে very, extremely, fairly, a bit; চরম adjective-এর সঙ্গে absolutely, completely, totally। "Really" ও "pretty" দুটির সঙ্গেই চলে; "pretty" অনানুষ্ঠানিক।
+1m1 চরম adjective-এর সঙ্গে "very"-র বদলে সাধারণত "absolutely"।
+1m2 "Freezing" মানেই খুব ঠান্ডা; "absolutely" দিন বা কিছুই দেবেন না।
+2 কিছু guide "very unique" মানে না, কারণ জিনিস হয় অনন্য, নয়তো নয়। অনেকে "অস্বাভাবিক" অর্থে ব্যবহার করেন। আনুষ্ঠানিক লেখায় এড়ান।
+2m1 সতর্ক লেখকেরা "unique"-এর মাত্রা দেখান না।
+3 "Too" মানে দরকারের চেয়ে বেশি, adjective-এর আগে বসে; "enough" পরে বসে।
+3m1 Adjective-এর আগে "too", "too much" নয়।
+3m2 "Enough" adjective-এর পরে: old enough।
+#adj-complements বিশেষণের পরিপূরক
+i অনেক adjective-এর অর্থ পূর্ণ হয় prepositional phrase, to-infinitive বা that-clause দিয়ে: proud of her, easy to use, sure that it works।
+1 প্রতিটি adjective-এর নিজস্ব preposition আছে: good at, afraid of, interested in, responsible for, similar to, different from।
+1m1 "Interested"-এর সঙ্গে "in"।
+1m2 দক্ষতা বোঝাতে "good at"।
+2 Easy, difficult, ready, happy, likely-র পরে to-infinitive; sure, certain, glad, aware-এর পরে that-clause।
+2m1 কর্তাই "use"-এর কর্ম, তাই শেষে "it" লাগে না।
+#adv-basics ধরনবাচক adverb ও তার গঠন
+i Adverb ক্রিয়া, adjective, অন্য adverb বা পুরো বাক্যকে বর্ণনা করে। অনেক adverb তৈরি হয় adjective-এ -ly যোগ করে।
+1 -ly যোগ করুন: quick → quickly। y বদলে i: easy → easily। -ic থাকলে -ally: basic → basically।
+1m1 কেউ কীভাবে গাড়ি চালায় তা adverb বলে: carefully।
+2 "Good"-এর adverb "well"। Fast, hard, early, late adjective ও adverb দুই ক্ষেত্রেই একই।
+2x1 "Hardly" মানে "প্রায় না", "lately" মানে "সম্প্রতি": "I hardly slept."
+2m1 Adverb হলো "well": She sings well।
+2m2 "Fast" নিজেই adjective ও adverb; "fastly" বলে শব্দ নেই।
+3 Friendly, lovely, lonely, silly আসলে adjective। Adverb অর্থে "in a friendly way" বলুন।
+3m1 "Friendly" adjective; বলুন "in a friendly way"।
+#adv-placement Adverb-এর অবস্থান ও ক্রম
+i Adverb clause-এর শুরু, মাঝ বা শেষে বসতে পারে। কোথায় বসবে তা ধরনের ওপর নির্ভর করে।
+1 Always, usually, often, sometimes, rarely, never মূল ক্রিয়ার আগে, কিন্তু "be" ও প্রথম auxiliary-র পরে বসে।
+1u1 Adverb, phrase বা clause ক্রিয়া, adjective বা বাক্যে সময়, স্থান, ধরন বা মাত্রা যোগ করে।
+1m1 Adverb মূল ক্রিয়ার আগে: always go।
+1m2 Adverb "be"-এর পরে: is always।
+1m3 পৌনঃপুন্যের adverb মূল ক্রিয়ার আগে: always speaks।
+2 ক্রিয়া ও তার কর্মের মাঝে adverb বসাবেন না।
+2x1 কর্ম লম্বা হলে adverb আগে আসতে পারে: "He explained clearly the reasons for the delay."
+2m1 ক্রিয়া ও ছোট কর্ম আলাদা করা যাবে না: speaks French well।
+3 Clause-এর শেষে সাধারণ ক্রম: ধরন, স্থান, সময়।
+#adv-degree-focus মাত্রা ও ফোকাসের adverb
+i Degree adverb (very, quite, almost) পরিমাণ বলে। Focusing adverb (only, even, also, just) বাক্যের একটি অংশকে নির্দেশ করে।
+1 যে শব্দ সীমিত করছে, focusing adverb তার ঠিক আগে বসলে সবচেয়ে স্পষ্ট। কথায় "only" প্রায়ই ক্রিয়ার আগে বসে, আর জোর দিয়ে অর্থ বোঝানো হয়।
+1u1 Only, even, just, also বাক্যের সবচেয়ে গুরুত্বপূর্ণ অংশটি দেখিয়ে দেয়।
+1m1 Adjective + একবচন noun-এর আগে "such a"।
+2 একা adjective বা adverb-এর আগে "so"; noun phrase-এর আগে "such"।
+2m1 Adjective + noun-এর আগে "such a": such a funny movie।
+3 "Also" মাঝে, "too" শেষে বসে; না-বাচক বাক্যে এদের বদলে "either"।
+3m1 না-বাচক বাক্যে "either" দিন।
+#adv-sentence বাক্য-adverb ও সম্ভাবনার adverb
+i Sentence adverb পুরো বক্তব্য নিয়ে মন্তব্য করে: fortunately, obviously, probably, frankly।
+1 Sentence adverb প্রায়ই শুরুতে বসে, পরে কমা হয়।
+1m1 কমা sentence adverb-এর পরে বসে, কর্তার পরে নয়।
+2 "Maybe" ও "perhaps" সাধারণত শুরুতে। "Probably", "certainly", "definitely" মাঝে, না-বাচক auxiliary-র আগে।
+2u1 এগুলো বক্তা কতটা নিশ্চিত তা দেখায়: definitely, certainly, probably, perhaps, maybe।
+2m1 "Probably" না-বাচক auxiliary-র আগে: probably won't।
+2m2 একটিই না-বাচক শব্দ দিন, আর "probably" তার আগে বসান: She probably isn't।
+3 "I hope" অর্থে "hopefully" আগে সমালোচিত হতো, এখন বেশির ভাগ অভিধান ও guide মেনে নেয়। কিছু আনুষ্ঠানিক পাঠক এখনো এড়ান।
+#adv-relative-interrogative প্রশ্নবাচক ও relative adverb
+i When, where, why, how পরিস্থিতি জানতে চায়। When, where, why দিয়ে relative clause-ও শুরু হয়।
+1 সময়ের জন্য when, স্থানের জন্য where, কারণের জন্য why, ধরন বা মাত্রার জন্য how।
+1m1 মূল ক্রিয়ার প্রশ্নে do/does লাগে: Where do you live?
+2 স্থানের পরে where, সময়ের পরে when, "reason"-এর পরে why।
+2m1 "Where"-এর মধ্যেই "in" আছে, আবার লাগে না।
+#prep-basics Preposition ও prepositional phrase
+i Preposition একটি noun phrase-কে বাক্যের বাকি অংশের সঙ্গে যুক্ত করে এবং সময়, স্থান, কারণ বা উপায় দেখায়। বাংলায় বিভক্তি বা অনুসর্গ পরে বসে; ইংরেজিতে preposition আগে বসে।
+1 Preposition-এর পরে noun phrase, object pronoun বা -ing রূপ বসে, কখনো to-infinitive নয়।
+1u1 Preposition-এর পরিপূরক সাধারণত noun phrase; তবে -ing clause ও wh-clause-ও হতে পারে: about what you said।
+1m1 Preposition-এর পরে -ing: for helping।
+1m2 Preposition-এর পরে ক্রিয়ায় -ing হয়: in learning।
+2 Preposition এক শব্দের (in, at, during) বা কয়েক শব্দের (in front of, because of, according to, in spite of) হতে পারে।
+2u1 Compound preposition-এ দুই বা বেশি শব্দ থাকে: because of, in front of, according to।
+2m1 "According"-এর সঙ্গে "to" লাগে।
+3 Prepositional phrase একটি noun-কে বর্ণনা করতে পারে বা adverb-এর কাজ করতে পারে।
+#prep-time সময়ের preposition
+i At, on, in সময়ের প্রধান preposition: সবচেয়ে সুনির্দিষ্ট সময় থেকে সবচেয়ে লম্বা সময় পর্যন্ত।
+1 ঘড়ির সময় ও "night"-এ "at"; দিন ও তারিখে "on"; দিনের ভাগ, মাস, ঋতু, বছর ও শতকে "in"।
+1m1 দিনের সঙ্গে "on": on Monday।
+1m2 ঘড়ির সময়ের সঙ্গে "at": at 8:00।
+2 Last, next, this, every-র আগে at, on বা in বসে না।
+2m1 "Last week"-এর আগে preposition নেই।
+#prep-time-duration For, since, during, by, until: সময়কাল
+i এই preposition-গুলো সময়ের দৈর্ঘ্য, শুরুর সময় ও শেষ সময়সীমা বোঝায়।
+1 "For" সময়ের দৈর্ঘ্য বলে; "since" শুরুর সময় বলে।
+1m1 "Three years" সময়ের দৈর্ঘ্য, তাই "for"।
+2 "During" বলে "কখন", "for" বলে "কতক্ষণ"।
+2m1 সময়ের দৈর্ঘ্যের সঙ্গে "for"।
+3 "By" মানে ওই সময়ের মধ্যে, দেরি নয়; "until" মানে ওই সময় পর্যন্ত টানা।
+3m1 শেষ সময়সীমার জন্য "by"।
+#prep-place স্থান ও অবস্থানের preposition
+i At, on, in স্থানও বোঝায়: একটি বিন্দুতে, কোনো তলের ওপর, ঘেরা জায়গার ভেতরে।
+1 এলাকা বা পাত্রের ভেতরে "in", তলের সঙ্গে লেগে থাকলে "on", বিন্দু বা কাজের জায়গায় "at"।
+1m1 বইটি টেবিলের ওপর লেগে আছে, তাই "on"।
+1m2 শহরের সঙ্গে "in"।
+1m3 বাসস্টপকে একটি বিন্দু ধরা হয়, তাই "at"।
+2 দুই পাশের মাঝে between, দলের মধ্যে among, উঁচু-নিচু বোঝাতে above ও below, পাশে বোঝাতে next to ও beside।
+3 জিনিসগুলো আলাদা আলাদা করে দেখলে দুইয়ের বেশি হলেও "between" শুদ্ধ।
+#prep-movement দিক ও চলাচল
+i To, into, onto, through, across, along, past চলাচল বোঝায়।
+1 "To" গন্তব্য, "into" ভেতরে ঢোকা, "through" এক পাশ থেকে ভেতর দিয়ে অন্য পাশে যাওয়া।
+1u1 Movement-এর preposition পথ বলে (through, across, along); direction-এর preposition লক্ষ্য বা দিক বলে (to, toward, into)।
+1m1 কোনো জায়গার দিকে যাওয়া বোঝাতে "to"।
+2 Home, here, there এখানে adverb, তাই "to" লাগে না।
+2m1 "Home" এখানে adverb: went home।
+3 Arrive-এর সঙ্গে শহর ও দেশে "in", ছোট জায়গায় "at", কখনো "to" নয়।
+3m1 "Arrive"-এর সঙ্গে "at" বা "in"।
+#prep-relations কারণ, উদ্দেশ্য, উপায়, যন্ত্র ও কর্তা
+i কেন, কীভাবে এবং কার দ্বারা কিছু ঘটে, তা-ও preposition দেখায়।
+1 যানবাহন বা পদ্ধতি এবং passive-এর কর্তার জন্য "by"; যন্ত্র বা হাতিয়ারের জন্য "with"।
+1u1 ধরন বোঝানোর preposition: with care, in silence, by hand।
+1m1 হাতিয়ারের সঙ্গে "with": with scissors।
+2 Because of ও due to কারণ দেখায়; for + noun উদ্দেশ্য দেখায়; from উৎস দেখায়।
+2m1 Noun phrase-এর আগে "because of"।
+3 কিছু guide "due to" শুধু "be"-এর পরে মানে। এখন "because of"-এর সমার্থক হিসেবেও প্রমিত।
+4 In spite of ও despite-এর পরে noun বা -ing বসে। "Despite"-এর সঙ্গে "of" নেই।
+4m1 "Despite"-এর সঙ্গে "of" বসে না।
+#prep-dependent নির্দিষ্ট শব্দের সঙ্গে নির্দিষ্ট preposition
+i অনেক verb, adjective ও noun-এর সঙ্গে একটি নির্দিষ্ট preposition লাগে। পুরো জোড়াটি একসঙ্গে শিখুন।
+1 Depend on, listen to, wait for, belong to, consist of, believe in, apologize for, look at।
+1u1 কোন preposition বসবে তা প্রায়ই শব্দটিই ঠিক করে, তাই পুরোটা শিখুন: depend on, reason for, afraid of।
+1m1 "Depend"-এর সঙ্গে "on"।
+1m2 কর্মের আগে "listen"-এর সঙ্গে "to" লাগে।
+2 Discuss, enter, marry, reach, answer, call সরাসরি কর্ম নেয়, preposition লাগে না।
+2m1 "Discuss" সরাসরি কর্ম নেয়; "about" লাগে না।
+2m2 "Marry" সরাসরি কর্ম নেয়; "with" লাগে না।
+3 Noun + preposition: reason for, solution to, increase in, interest in, demand for, effect on।
+#prep-stranding বাক্যের শেষে preposition
+i প্রশ্ন, relative clause, passive ও infinitive-এ preposition শেষে থাকতে পারে: "Who did you talk to?"
+1 Preposition দিয়ে clause শেষ করা স্বাভাবিক ও শুদ্ধ। সামনে আনা আনুষ্ঠানিক। শেষে preposition নিষেধ, এই পুরোনো নিয়মের বাস্তব ভিত্তি নেই।
+1m1 "At" হলো "look"-এর অংশ, তাই থাকতেই হবে: What are you looking at?
+2 সামনে আনা preposition-এর পরে শুধু whom ও which বসে, who বা that নয়।
+2m1 Preposition-এর পরে "that" বসে না: on which।
+3 Preposition একবারই ব্যবহার করুন।
+3m1 Preposition দুবার এসেছে; একটি বাদ দিন।
+3m2 Preposition সামনে বা শেষে, যেকোনো এক জায়গায় দিন।
+#conj-coordinating সমমর্যাদার conjunction
+i And, but, or, so, for, nor, yet সমান মর্যাদার শব্দ, phrase বা clause যুক্ত করে।
+1 "And" যোগ করে, "but" বৈপরীত্য দেখায়, "or" বিকল্প দেয়, "so" ফল দেখায়, "yet" বিস্ময়সহ বৈপরীত্য দেখায়।
+1u1 সমান phrase যুক্ত হয়: in the car or on the bus। "And" যোগ বোঝায়; "but" ও "yet" বিপরীত ভাব।
+1m1 যুক্ত অংশগুলোর রূপ এক হওয়া উচিত: swimming and dancing।
+1m2 "And" একই রূপ যুক্ত করে: sings and dances।
+1m3 কমা conjunction-এর আগে বসে, পরে নয়।
+2 দুটি স্বাধীন clause যুক্ত করলে conjunction-এর আগে কমা দিন। দুটিই ছোট হলে বাদ দেওয়া যায়।
+3 "And" বা "but" দিয়ে বাক্য শুরু করা শুদ্ধ ও ভালো লেখায় প্রচলিত, যদিও কিছু শিক্ষক নিরুৎসাহিত করেন।
+#conj-correlative জোড়া conjunction
+i এগুলো জোড়ায় কাজ করে: both...and, either...or, neither...nor, not only...but also, whether...or।
+1 জোড়ার দুই অংশের পরে একই ধরনের গঠন দিন।
+1u1 Correlative coordination-এ দুটি শব্দের জোড়া লাগে: both...and, either...or, not only...but also।
+1m1 দুই অংশই adjective হওয়া উচিত: both smart and kind।
+1m2 দুই অংশের রূপ এক হতে হবে: not only smart but also kind।
+2 "Neither"-এর সঙ্গে "nor", "either"-এর সঙ্গে "or"। ক্রিয়া সাধারণত কাছের কর্তার সঙ্গে মেলে।
+2m1 "Neither"-এর জোড়া "nor"।
+#conj-subordinating অধীনতাবাচক conjunction
+i Because, when, if, although, while, since, until ইত্যাদি অধীন clause শুরু করে এবং প্রধান clause-এর সঙ্গে যুক্ত করে।
+1 অধীন clause একা দাঁড়ায় না। আগে এলে পরে কমা দিন; শেষে এলে সাধারণত কমা লাগে না।
+1u1 Conjunction নিজের clause-এর শুরুতে বসে। Clause-টি আগে (কমাসহ) বা পরে আসতে পারে।
+1u2 সময়ের conjunction: when, while, before, after, until, since, as soon as।
+1m1 একটি conjunction দিন, দুটি নয়: "although" অথবা "but"।
+1m2 Conjunction-এর পরে কর্তা + ক্রিয়া: when I finished।
+2 "Because"-এর পরে ক্রিয়াসহ clause; "because of"-এর পরে noun phrase। একই পার্থক্য although ও despite, while ও during-এ।
+2m1 "Because"-এর পরে clause বসে, তাই "of" বাদ।
+3 কিছু conjunction কয়েক শব্দের: as soon as, even though, as long as, in order that, so that।
+#conj-adverbs সংযোগকারী adverb
+i However, therefore, moreover বাক্যকে যুক্ত করে, কিন্তু conjunction নয়। তাই আরও শক্ত বিরামচিহ্ন লাগে।
+1 দুই স্বাধীন clause-এর মাঝে এমন adverb থাকলে তার আগে period বা semicolon, পরে কমা দিন।
+1u1 এগুলো পুরো বাক্য বা ধারণা যুক্ত করে, ব্যাকরণগতভাবে clause জোড়া দেয় না। তাই period বা semicolon দরকার।
+1m1 শুধু কমা দিয়ে "however" দুটি clause যুক্ত করতে পারে না।
+1m2 "Therefore" adverb; শুধু কমা দিয়ে clause যুক্ত করতে পারে না।
+1m3 শুরুর "However"-এর পরে কমা দিন।
+2 যোগ: moreover, in addition। বৈপরীত্য: however, on the other hand। ফল: therefore, as a result। স্বীকার করেও বিপরীত কথা: nevertheless, even so। উদাহরণ: for instance।
+#conj-meaning স্বীকার, বৈপরীত্য, কারণ ও ফল
+i প্রতিটি যৌক্তিক সম্পর্কের জন্য ইংরেজিতে কয়েকটি গঠন আছে। এদের ব্যাকরণ ও রীতি আলাদা।
+1 Although, even though, while-এর পরে clause। Despite, in spite of-এর পরে noun বা -ing। কথায় "though" শেষে বসতে পারে।
+1m1 "Despite"-এর পরে পূর্ণ clause বসে না; "Although he is rich" বলুন।
+1m2 "Although"-এর পরে clause; noun থাকলে "despite"।
+2 Because, since, as কারণ দেয়। Since ও as বোঝায় কারণটি আগে থেকেই জানা।
+3 So + adjective + that এবং such + noun phrase + that ফল বোঝায়।
+3m1 ফলের clause-এ "so...that" লাগে।
+3m2 "The reason is because" কথায় চলে, কিন্তু আনুষ্ঠানিক লেখায় "the reason is that" লিখুন।
+#interjections আবেগসূচক শব্দ
+i Oh, wow, ouch, hello, yes প্রতিক্রিয়া, সম্ভাষণ বা উত্তর বোঝায়। এগুলো বাক্যের গঠনের বাইরে থাকে।
+1 Primary interjection শুধু আবেগ বোঝাতেই ব্যবহৃত হয় (oh, ouch, wow)। Secondary interjection অন্য শ্রেণি থেকে এসেছে (well, great, man)।
+1u1 হঠাৎ অনুভূতি: wow (বিস্ময়), ouch (ব্যথা), yuck (ঘৃণা), hooray (আনন্দ)।
+2 মৃদু interjection-এর পরে কমা, জোরালোটির পরে বিস্ময়চিহ্ন।
+2m1 Interjection-কে বাক্য থেকে আলাদা করুন: Ouch! That hurt!
+2m2 বিস্ময়চিহ্ন বা কমা দিয়ে আলাদা করুন।
+#particles Particle (ছোট সহায়ক শব্দ)
+i Particle ছোট শব্দ, যা অন্য শব্দের সঙ্গে কাজ করে: infinitive-এর "to", না-বাচক "not", এবং phrasal verb-এর অংশ (turn off)।
+1 সকর্মক phrasal verb-এর particle কর্মের পরে যেতে পারে; preposition কর্মের আগেই থাকে।
+1u1 Up, out, away ক্রিয়ার সঙ্গে মিলে প্রায়ই অর্থ বদলে দেয়: give up, find out, run away।
+1m1 কর্ম pronoun হলে ক্রিয়া ও particle-এর মাঝে বসে: turned it off।
+1m2 এখানে "at" preposition, তাই কর্মের আগে বসে: looked at the picture।
+2 মূল ক্রিয়ার আগের "to" infinitive বোঝায়। Preposition "to"-এর পরে noun বা -ing বসে।
+2m1 এখানে "to" preposition, তাই -ing: to meeting।
+#verbs-main-aux মূল ও সাহায্যকারী ক্রিয়া
+i মূল ক্রিয়া অর্থ বহন করে; auxiliary ক্রিয়া tense, প্রশ্ন, না-বাচক ও passive গঠনে সাহায্য করে। প্রধান auxiliary: be, have, do।
+1 Auxiliary মূল ক্রিয়ার আগে বসে। "Not" সরাসরি এর পরে বসে এবং প্রশ্নে এটি কর্তার আগে যায়।
+1m1 মূল ক্রিয়াকে না-বাচক করতে do/does লাগে: does not eat।
+1m2 "Not" auxiliary বা be-এর পরে: is not।
+2 অন্য auxiliary না থাকলে do, does বা did দিন। তখন মূল ক্রিয়া মূল রূপে ফেরে।
+2m1 "Did"-এর পরে মূল রূপ: Did you go।
+3 এই তিনটি মূল ক্রিয়াও হতে পারে। মূল ক্রিয়া "have" ও "do"-র সঙ্গে do লাগে; "be"-র সঙ্গে লাগে না।
+#verbs-forms ক্রিয়ার পাঁচ রূপ ও বানান
+i নিয়মিত ক্রিয়ার আছে মূল রূপ, -s রূপ, past রূপ, -ing রূপ (present participle) ও past participle।
+1 Work, works, worked, working, worked। শুধু "be"-এর রূপ বেশি: be, am, is, are, was, were, being, been।
+1u1 Tense ও পুরুষ অনুযায়ী রূপ বদলানো হলো inflection; সব রূপের তালিকা হলো conjugation। He/she/it-এ -s (she works); নিয়মিত past-এ -ed (worked)।
+2 -ing ও -ed-এর আগে নীরব e বাদ (make → making)। এক জোরযুক্ত হ্রস্ব স্বরের পরে শেষ ব্যঞ্জন দ্বিগুণ (stop → stopped)। Consonant + y-এ y বদলে i (study → studied)।
+2m1 নীরব e বাদ দিন, ব্যঞ্জন দ্বিগুণ করবেন না: writing।
+2m2 -ed-এর আগে y বদলে i: studied।
+3 Modal ক্রিয়ার -s, -ing, infinitive বা participle নেই। বদলে "be able to" বা "have to" ব্যবহার করুন।
+3m1 "Can"-এর infinitive নেই: to be able to come।

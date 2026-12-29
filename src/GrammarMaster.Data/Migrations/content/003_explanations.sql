@@ -1,0 +1,1 @@
+CREATE TABLE Explanations (ItemId TEXT NOT NULL, Language TEXT NOT NULL, Text TEXT NOT NULL, PRIMARY KEY (ItemId, Language)) WITHOUT ROWID;

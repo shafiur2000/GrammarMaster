@@ -1,0 +1,260 @@
+#grammar-intro ব্যাকরণ কী
+i ব্যাকরণ হলো সেই নিয়মব্যবস্থা, যা শব্দকে সাজিয়ে অর্থপূর্ণ বাক্য তৈরি করে। শব্দভান্ডার দেয় শব্দ; ব্যাকরণ শেখায় শব্দের রূপ কীভাবে বদলাতে হয় এবং কোন ক্রমে বসাতে হয়।
+1 "Dog" ও "chase" হলো শব্দভান্ডার। শব্দের ক্রম, শব্দের শেষাংশ (যেমন -s, -ed) এবং the, to-র মতো ছোট শব্দ হলো ব্যাকরণ। এগুলো দেখায় কে কার প্রতি কী করছে এবং কখন করছে।
+1u1 ব্যাকরণের পরিধি: শব্দ কীভাবে গঠিত হয় (morphology), শব্দ কীভাবে যুক্ত হয় (syntax), এবং গঠনের সঙ্গে অর্থের সম্পর্ক কী।
+1u2 এখানে ব্যাকরণ বলতে ব্যাপক অর্থ বোঝানো হয়েছে: একটি ভাষার বক্তারা যেসব নিয়ম ও ধরন সবাই মেনে চলেন, তার সবটুকু।
+1m1 শব্দ ঠিক ক্রমে না থাকলে বাক্য হয় না।
+1m2 ইংরেজিতে ক্রিয়া আগে বসে, স্থানের কথা পরে। বাংলার মতো ক্রিয়া শেষে বসে না।
+2 বর্ণনামূলক (descriptive) ব্যাকরণ দেখায় মানুষ বাস্তবে ভাষা কীভাবে ব্যবহার করে। নির্দেশমূলক (prescriptive) ব্যাকরণ কোনো রূপ ব্যবহার করতে বলে, কোনোটি এড়াতে বলে। অনেক বিখ্যাত "নিয়ম" আসলে পছন্দের ব্যাপার, ইংরেজির বাস্তব নিয়ম নয়।
+2u1 আধুনিক ব্যাকরণ মূলত বর্ণনামূলক: আজকের বক্তা ও লেখকেরা ভাষা সত্যিই কীভাবে ব্যবহার করেন, তা প্রমাণসহ দেখে।
+3 একটি বাক্য ব্যাকরণে শুদ্ধ হয়েও অর্থে অদ্ভুত হতে পারে, কিংবা শুদ্ধ হয়েও পরিস্থিতির সঙ্গে বেমানান হতে পারে। শিক্ষা ও প্রকাশনায় যে রূপ চলে, তা প্রমিত ইংরেজি; অন্য রূপগুলোরও নিজস্ব নিয়মিত ব্যাকরণ আছে।
+3u1 Grammaticality মানে নিয়ম বাক্যটিকে অনুমোদন করে কি না। Acceptability মানে বক্তাদের কাছে বাক্যটি স্বাভাবিক ও সহজবোধ্য কি না।
+#register আনুষ্ঠানিক, অনানুষ্ঠানিক, কথ্য ও লিখিত ইংরেজি
+i পরিস্থিতি অনুযায়ী ভাষার যে বদল হয়, তাকে register বলে। মেসেজ, আলাপ ও আইনি চুক্তি সবই ইংরেজি, কিন্তু প্রতিটিতে শব্দ ও গঠনের পছন্দ আলাদা।
+1 সংক্ষিপ্ত রূপ (don't), phrasal verb ও শব্দ বাদ দেওয়া অনানুষ্ঠানিক ইংরেজির লক্ষণ। পূর্ণ রূপ (do not), এক শব্দের ক্রিয়া, passive এবং জটিল noun phrase আনুষ্ঠানিক ইংরেজির লক্ষণ।
+1u1 ভাষার ধরন পরিস্থিতির সঙ্গে না মিললে ভুল হয়: যেমন প্রতিবেদনে slang, কিংবা বন্ধুকে মেসেজে খুব ভারী শব্দ।
+1m1 "Wanna" কথ্য উচ্চারণের রূপ; আবেদনপত্রে "want to" লিখুন।
+1m2 "Get rid of" কথ্য ভাষা; আইনি চিঠিতে নিরপেক্ষ ক্রিয়া (যেমন remove) দরকার।
+1m3 উদ্দেশ্য বোঝাতে to + মূল ক্রিয়া বসে; আগে "for" লাগে না।
+1m4 "Look forward to"-এর "to" একটি preposition, তাই এর পরে ক্রিয়ায় -ing হয়: to hearing।
+2 কথা বলার সময়ই কথা সাজানো হয়, তাই কথায় ছোট clause, সংশোধন ও অসম্পূর্ণ বাক্য থাকে। লেখা আগে ভেবে ও পরে ঠিক করে নেওয়া যায়, তাই লেখায় অধীন clause ও তথ্যভরা noun phrase বেশি।
+#pos-overview পদ বা শব্দশ্রেণির পরিচিতি
+i যেসব শব্দ একই ধরনের কাজ করে, তাদের একটি শ্রেণিকে part of speech বা পদ বলে। ইংরেজিতে সাধারণত নয়টি: noun, pronoun, verb, adjective, adverb, determiner, preposition, conjunction ও interjection।
+1 শব্দটি বাক্যে কী কাজ করছে, তা দিয়েই তার শ্রেণি ঠিক হয়। অনেক ইংরেজি শব্দ একাধিক শ্রেণিতে পড়ে।
+1u1 শ্রেণি চিনতে প্রশ্ন করুন: শব্দটি কি নাম বলে, বর্ণনা করে, যুক্ত করে, নাকি কাজ বা অবস্থা বোঝায়?
+1m1 কেউ কীভাবে গান করে তা বোঝাতে adverb (beautifully) লাগে, adjective নয়।
+1m2 "Drives" ক্রিয়া, তাই তাকে বর্ণনা করতে adverb (carefully) লাগে।
+2 Noun, verb, adjective ও adverb হলো open class; এতে সহজেই নতুন শব্দ যোগ হয়। Determiner, pronoun, preposition ও conjunction হলো closed class; এর শব্দ অল্প ও প্রায় স্থির।
+#numerals সংখ্যা ও ভগ্নাংশ
+i Cardinal সংখ্যা গণনা করে (three), ordinal সংখ্যা ক্রম দেখায় (third), আর ভগ্নাংশ অংশ দেখায় (one third)।
+1 Cardinal বলে "কয়টি", ordinal বলে "ক্রমে কততম"। Ordinal-এর আগে সাধারণত "the" বা মালিকানাবাচক শব্দ থাকে।
+1u1 সঠিক পরিমাণ জানাতে noun-এর আগে সংখ্যা বসে: three books, a dozen eggs, two thirds of the class।
+1x1 First, second ও third অনিয়মিত; বেশির ভাগ অন্য ordinal-এ -th যোগ হয়।
+1m1 ক্রম বা অবস্থান বোঝাতে ordinal লাগে: the second floor।
+2 সঠিক সংখ্যার পরে hundred, thousand, million-এ -s হয় না। অনির্দিষ্ট বড় পরিমাণ বোঝাতে বহুবচন ও "of" ব্যবহার করুন: thousands of people।
+2m1 সঠিক সংখ্যার পরে "thousand"-এ -s বসে না।
+3 Twenty-one থেকে ninety-nine পর্যন্ত হাইফেন দিন। Noun-এর আগে সংখ্যা দিয়ে বিশেষণ বানালেও হাইফেন দিন; ভেতরের noun একবচন থাকে: a ten-minute walk।
+3m1 বিশেষণ হিসেবে বসলে পরিমাপের noun একবচন হয়: ten-minute।
+#nouns-types সাধারণ, নামবাচক, মূর্ত ও বিমূর্ত বিশেষ্য
+i Noun মানুষ, স্থান, বস্তু ও ধারণার নাম। Common noun শ্রেণির নাম (city), proper noun নির্দিষ্ট একটির নাম (Chicago)। Concrete noun স্পর্শযোগ্য বস্তু বা উপাদান (gold), abstract noun ধারণা ও গুণ বোঝায়।
+1 Proper noun নির্দিষ্ট মানুষ, স্থান, প্রতিষ্ঠান, দিন বা মাসের নাম; বড় হাতের অক্ষরে শুরু হয়।
+1x1 ঋতুর নাম (summer, winter) সাধারণত বড় হাতের অক্ষরে লেখা হয় না।
+1m1 মাসের নাম proper noun, তাই বড় হাতের অক্ষর লাগে: April।
+1m2 প্রতিষ্ঠানের নাম proper noun, তাই বড় হাতের অক্ষর লাগে: Google।
+2 Concrete noun এমন জিনিস, যা ইন্দ্রিয় দিয়ে বোঝা যায়; material noun উপাদানের নাম। Abstract noun ধারণা, অনুভূতি ও গুণের নাম, আর এর অনেকগুলোই গণনা করা যায় না।
+2m1 "Advice" গণনা করা যায় না, তাই আগে "an" বসে না। বলুন "some advice"।
+3 ইংরেজি noun-এর ব্যাকরণগত লিঙ্গ নেই। কয়েকটি জোড়া লিঙ্গ বোঝায় (king, queen); পেশার ক্ষেত্রে firefighter, server, chairperson-এর মতো নিরপেক্ষ শব্দই এখন প্রচলিত।
+#nouns-countable গণনাযোগ্য ও অগণনাযোগ্য বিশেষ্য
+i Countable noun-এর একবচন ও বহুবচন আছে (a chair, two chairs)। Uncountable noun উপাদান বা ধারণাকে একসঙ্গে বোঝায় (water, information) এবং সাধারণত বহুবচন হয় না।
+1 একবচন countable noun-এর আগে determiner (a, the, my) লাগে। Uncountable noun-এর সঙ্গে একবচন ক্রিয়া বসে; এর ঠিক আগে a/an বা সংখ্যা বসে না।
+1u1 প্রচলিত uncountable noun: advice, information, furniture, luggage, equipment, homework, news, knowledge, research, traffic।
+1m1 "Homework" অগণনাযোগ্য: many homeworks নয়, a lot of homework।
+1m2 "News" দেখতে বহুবচন, কিন্তু ক্রিয়া একবচন: The news is good।
+1m3 "Furniture"-এর বহুবচন রূপ নেই।
+2 Uncountable noun গুনতে একক শব্দ ব্যবহার করুন: two pieces of advice। এককের noun-টি বহুবচন হয়।
+3 অনেক noun সাধারণ অর্থে অগণনাযোগ্য, কিন্তু ধরন, পরিবেশন বা আলাদা ঘটনা বোঝালে গণনাযোগ্য: coffee, two coffees।
+#nouns-plurals নিয়মিত ও অনিয়মিত বহুবচন
+i বেশির ভাগ noun-এ -s যোগ করে বহুবচন হয়। তবে বানানের বদল, পুরোনো রূপ ও ধার করা শব্দের কারণে আরও কিছু ধরন আছে।
+1 সাধারণত -s যোগ করুন। s, x, z, ch, sh-এর পরে -es। Consonant + y থাকলে y বদলে -ies হয়: family, families।
+1x1 Consonant + o-তে দুই রকম হয়: potatoes, tomatoes, heroes; কিন্তু photos, pianos।
+1m1 Consonant + y বদলে -ies হয়: families।
+2 কিছু noun-এর রূপ বদলে যায়: men, women, children, people, feet, teeth, mice, geese। -f বা -fe-তে শেষ কিছু noun -ves হয়: knives, leaves, lives।
+2x1 Sheep, deer, species, series ও aircraft একবচন ও বহুবচনে একই।
+2m1 "Woman"-এর বহুবচন "women"।
+2m2 "Children" নিজেই বহুবচন; আবার -s লাগে না।
+3 ল্যাটিন ও গ্রিক কিছু শব্দ মূল বহুবচন রাখে: analyses, crises, phenomena, criteria। কিছু শব্দে দুটি রূপই চলে: formulas বা formulae।
+#nouns-collective সমষ্টিবাচক বিশেষ্য
+i Collective noun (team, family, committee, staff) একটি দলকে একক হিসেবে বোঝায়। কয়েকজনকে বোঝালেও রূপে একবচন।
+1 দল একসঙ্গে কাজ করলে আমেরিকান ইংরেজিতে সাধারণত একবচন ক্রিয়া বসে।
+1u1 ব্রিটিশ ইংরেজিতে "The team are playing well" চলে; আমেরিকান ইংরেজিতে "The team is playing well" বেশি চলে।
+1m1 "Yesterday"-র মতো শেষ হয়ে যাওয়া সময় থাকলে simple past লাগে: made।
+2 একাধিক দল বোঝালে collective noun বহুবচন হয় এবং বহুবচন ক্রিয়া নেয়: two teams are।
+3 Police, people ও cattle সব সময় বহুবচন ক্রিয়া নেয়।
+3m1 "Police" সব সময় বহুবচন ক্রিয়া নেয়: The police are outside।
+3m2 "People" বহুবচন: The people are friendly।
+#nouns-compound যৌগিক বিশেষ্য
+i দুই বা তার বেশি শব্দ মিলে একটি নাম হলে তা compound noun: toothbrush, bus stop, mother-in-law।
+1 সাধারণত শেষের noun-টি মূল; প্রথম অংশ তাকে নির্দিষ্ট করে। লেখা হতে পারে এক শব্দে, হাইফেনসহ বা আলাদা শব্দে, তাই অভিধান দেখুন।
+1u1 বানান তিন রকম: আলাদা (post office), হাইফেনযুক্ত (mother-in-law), একসঙ্গে (bedroom)। ব্যবহার বদলায়, তাই অভিধান দেখুন।
+2 অর্থ বহুবচন হলেও প্রথম noun সাধারণত একবচন: shoe store।
+2x1 কিছু ক্ষেত্রে প্রথম noun বহুবচন থাকে: sports car, sales manager, customs officer।
+2m1 Compound-এর প্রথম noun সাধারণত একবচন: shoe store।
+2m2 Compound-এর প্রথম noun সাধারণত একবচন: car tires।
+3 মূল noun-টিকে বহুবচন করুন: bus stops, brothers-in-law, passersby।
+3m1 মূল noun "brother", তাই বহুবচন সেখানেই হবে: brothers-in-law।
+#nouns-possessive সম্বন্ধবাচক বিশেষ্য
+i মালিকানা ও ঘনিষ্ঠ সম্পর্ক বোঝাতে noun-এ apostrophe এবং সাধারণত -s যোগ হয়: the dog's tail, my parents' house।
+1 একবচন noun-এ এবং -s ছাড়া শেষ হওয়া বহুবচনে 's দিন। -s দিয়ে শেষ হওয়া বহুবচনে শুধু apostrophe দিন।
+1m1 "Children" -s দিয়ে শেষ হয় না, তাই 's হবে: children's।
+1m2 মালিক দুজন (মা ও বাবা), তাই apostrophe বহুবচন -s-এর পরে বসবে: parents'।
+2 -s দিয়ে শেষ নামের ক্ষেত্রে রীতি আলাদা: James's book ও James' book দুটিই চলে। একটি বেছে নিয়ে সব জায়গায় সেটিই রাখুন।
+3 একসঙ্গে মালিক হলে শুধু শেষ নামে 's; আলাদা আলাদা মালিক হলে প্রতিটি নামে 's।
+4 শুধু বহুবচন বোঝালে, মালিকানা না থাকলে, apostrophe লাগে না।
+4m1 সাধারণ বহুবচনে কখনো apostrophe বসে না: apples।
+#nouns-genitive 's, of এবং double genitive
+i সম্বন্ধ দুইভাবে বোঝানো যায়: the city's history এবং the history of the city। কিছু জায়গায় দুটিই চলে, তবে প্রতিটির নিজস্ব ক্ষেত্র আছে।
+1 মানুষ, প্রাণী, দল ও সময়ের ক্ষেত্রে 's ভালো। বস্তু, বিমূর্ত ধারণা ও লম্বা phrase-এর ক্ষেত্রে "of" ভালো।
+1u1 "Of" বস্তু ও ধারণার সম্পর্ক দেখায় (the end of the street); "with" দেখায় কারও কী আছে (a man with a beard)।
+1m1 দুটিই শুদ্ধ, তবে প্রাণীর ক্ষেত্রে 's বেশি স্বাভাবিক: the dog's leg।
+1m2 প্রতিটি মালিকের জন্য একটি রূপই ব্যবহার করুন, 's অথবা of।
+2 "কয়েকজনের একজন" বোঝাতে "of" + মালিকানাবাচক রূপ: a friend of mine।
+2m1 Double genitive-এ মালিকানাবাচক pronoun লাগে: a friend of mine।
+2m2 "A" ও "my" একসঙ্গে বসে না। বলুন "a friend of mine"।
+3 Of-phrase কাজটির কর্তা না কর্ম বোঝাচ্ছে, তা অস্পষ্ট হতে পারে। প্রসঙ্গ থেকে বোঝা না গেলে বাক্য বদলে লিখুন।
+#np-structure Noun phrase ও noun-এর বিশেষক
+i Noun phrase মানে একটি noun ও তার সঙ্গের সবকিছু: আগে determiner ও বিশেষক, পরে phrase বা clause।
+1 ক্রম: determiner + adjective + noun বিশেষক + মূল noun + phrase বা clause।
+1m1 Adjective সাধারণত noun-এর আগে বসে: the old bridge।
+1m2 একক adjective noun-এর আগে বসে: a beautiful voice।
+2 একটি noun আরেকটি noun-কে বর্ণনা করতে পারে। তখন সেটি সাধারণত একবচন থাকে এবং তার comparative হয় না।
+2m1 বিশেষণ হিসেবে পরিমাপের noun একবচন ও হাইফেনযুক্ত: a three-hour meeting।
+3 ক্রিয়া মূল noun-এর সঙ্গে মেলে; মাঝের phrase-এর noun উপেক্ষা করুন।
+3m1 মূল noun "price" একবচন, তাই "is"।
+#nominalization ক্রিয়া বা বিশেষণকে noun-এ রূপান্তর
+i Nominalization-এ verb, adjective বা clause noun phrase হয়ে যায়: "They decided quickly" থেকে "their quick decision"।
+1 Verb বা adjective noun রূপ নেয়, subject প্রায়ই মালিকানাবাচক বা of-phrase হয়, আর adverb adjective হয়ে যায়।
+1m1 "Refuse"-এর noun রূপ "refusal"।
+1m2 "Their"-এর পরে noun দরকার: arrival।
+2 বেশি nominalization করলে কে কী করেছে তা আড়াল হয়ে যায়। স্পষ্টতা দরকার হলে ক্রিয়া ব্যবহার করুন।
+2m1 দুটিই শুদ্ধ, তবে ক্রিয়া (investigated) ছোট ও সরাসরি।
+2m2 সরাসরি ক্রিয়া (analyzed) ছোট ও স্পষ্ট।
+#pron-personal Subject ও object pronoun
+i যে noun আগে থেকেই জানা, তার বদলে personal pronoun বসে। I, he, she, we, they কর্তার রূপ; me, him, her, us, them কর্মের রূপ। You ও it বদলায় না।
+1 ক্রিয়ার কর্তা হলে subject pronoun, আর ক্রিয়া বা preposition-এর পরে object pronoun ব্যবহার করুন।
+1m1 ক্রিয়ার কর্তা হিসেবে subject pronoun লাগে: I like।
+1m2 ক্রিয়ার পরে object রূপ বসে: saw him।
+2 অর্থ যোগ না করলেও বাক্যে কর্তা থাকতেই হয়। আবহাওয়া, সময় ও দূরত্বের জন্য "it" ব্যবহার করুন।
+2x1 আদেশে "you" উহ্য থাকে; অনানুষ্ঠানিক নোটে "I" বাদ যেতে পারে।
+2m1 বাক্যে কর্তা "it" লাগবে: It is very cold today। বাংলায় কর্তা ছাড়া চলে, ইংরেজিতে চলে না।
+3 You, one, we ও they সাধারণভাবে মানুষকে বোঝাতে পারে। "One" আনুষ্ঠানিক, "you" দৈনন্দিন।
+#pron-case কঠিন জায়গায় pronoun-এর রূপ
+i "You and I"-এর মতো জোড়ায়, "be"-এর পরে এবং "than"-এর পরে pronoun বাছা কঠিন। আনুষ্ঠানিক ও অনানুষ্ঠানিক রীতি কখনো আলাদা হয়।
+1 "And" দিয়ে যুক্ত হলেও pronoun-এর রূপ বদলায় না। অন্য ব্যক্তিকে বাদ দিয়ে পরীক্ষা করুন।
+1u1 "The boss invited Ana and ___" থেকে Ana বাদ দিলে "The boss invited me", তাই "Ana and me"।
+1u2 সবচেয়ে বেশি ভুল হয় preposition-এর পরে subject রূপ (*for she*) এবং কর্তা হিসেবে object রূপ (*me and him went*) দিলে।
+1m1 "Between" একটি preposition, তাই object রূপ: between you and me।
+1m2 প্রমিত ইংরেজিতে দুটি pronoun-ই কর্তার অংশ, তাই "He and I"।
+1m3 Pronoun-টি "invited"-এর কর্ম, তাই "me"।
+2 দৈনন্দিন ইংরেজিতে "It's me" প্রমিত। "It is I" শুধু খুব আনুষ্ঠানিক রীতিতে টিকে আছে।
+3 "Taller than me" স্বাভাবিক ও গ্রহণযোগ্য; পুরোনো আনুষ্ঠানিক রীতিতে "taller than I am" পছন্দ করা হয়।
+#pron-possessive মালিকানাবাচক determiner ও pronoun
+i My, your, his, her, its, our, their noun-এর আগে বসে। Mine, yours, his, hers, ours, theirs পুরো noun phrase-এর বদলে বসে।
+1 Noun থাকলে my/your ইত্যাদি, noun না থাকলে mine/yours ইত্যাদি ব্যবহার করুন।
+1u1 Possessive adjective (my, your...) noun-এর আগে বসে। Possessive pronoun (mine, yours...) একা বসে।
+1m1 Noun-এর আগে "my" হবে: my book।
+2 Possessive pronoun-এ কখনো apostrophe হয় না। "It's" মানে "it is" বা "it has"।
+2m1 "Its" মালিকানা বোঝায়; "it's" মানে "it is" বা "it has"।
+2m2 Possessive pronoun-এ apostrophe নেই: theirs।
+3 His ও her মালিকের সঙ্গে মেলে, জিনিসের সঙ্গে নয়।
+#pron-reflexive Reflexive ও জোর দেওয়ার pronoun
+i -self বা -selves যুক্ত pronoun দেখায় কর্তা ও কর্ম একই ব্যক্তি, অথবা কথায় জোর দেয়।
+1 কর্ম যখন একই clause-এর কর্তাকেই বোঝায়, তখন reflexive ব্যবহার করুন: She hurt herself।
+1x1 স্থানবাচক preposition-এর পরে সাধারণ object pronoun বসে: "She put the bag next to her."
+1m1 প্রমিত রূপ "himself"।
+1m2 প্রমিত রূপ "themselves"।
+2 -self যুক্ত pronoun noun-এ জোর দিতে পারে; বাদ দিলেও বাক্য পূর্ণ থাকে। "By myself" মানে "একা"।
+3 Feel, relax, concentrate, meet, wash, shave ও dress-এর সঙ্গে ইংরেজিতে সাধারণত reflexive লাগে না।
+3m1 "Feel" + adjective-এর সঙ্গে reflexive বসে না: I feel tired।
+4 শুধু ভদ্র শোনানোর জন্য "myself" ব্যবহার অনেকেই অপছন্দ করেন। সতর্ক লেখায় I বা me লিখুন।
+4m1 এখানে মিল থাকা কর্তা নেই, তাই অনেক পাঠক আপত্তি করেন; "Dana or me" লিখুন।
+#pron-reciprocal Each other ও one another
+i দলের সদস্যরা একে অন্যের প্রতি কিছু করলে each other ও one another ব্যবহৃত হয়।
+1 কাজটি দুই দিক থেকেই হলে এগুলো ব্যবহার করুন। কর্তা বহুবচন হতে হবে।
+1m1 মালিকানার রূপ "each other's"।
+1m2 "Each other" নিজেই কর্ম; সঙ্গে "them" লাগে না।
+2 "They saw themselves" (নিজেদের দেখল) ও "they saw each other" (একে অন্যকে দেখল) এক নয়।
+3 পুরোনো নিয়মে "each other" দুজনের জন্য, "one another" বেশি লোকের জন্য। ভালো লেখকেরা কখনোই এটি নিয়মিত মানেননি।
+#pron-demonstrative This, that, these, those: নির্দেশক
+i This ও these কাছের জিনিস দেখায়; that ও those স্থান বা সময়ে দূরের জিনিস দেখায়।
+1 This ও that একবচন; these ও those বহুবচন। এগুলো একা বসতে পারে, আবার noun-এর আগেও বসতে পারে।
+1u1 Demonstrative adjective noun-এর আগে বসে (this book); demonstrative pronoun একা বসে (This is my book)।
+1m1 বহুবচন noun-এর সঙ্গে "these" লাগে।
+1m2 "Those" বহুবচন, তাই ক্রিয়াও বহুবচন: Those are।
+2 "This" পুরো একটি ধারণাকেও বোঝাতে পারে। অস্পষ্ট হলে সঙ্গে noun দিন: this decision।
+#pron-relative Who, whom, whose, which, that: সংযোগকারী pronoun
+i Relative pronoun দিয়ে relative clause শুরু হয়, যা noun সম্পর্কে তথ্য দেয়: "the woman who lives next door"।
+1 মানুষের জন্য who, বস্তুর জন্য which, নির্দিষ্টকারী clause-এ দুটির জন্যই that, আর মালিকানার জন্য whose।
+1u1 Pronoun শুধু কর্ম হলে বাদ দেওয়া যায়: the song (which) I heard।
+1m1 মানুষের জন্য "who" বা "that" ব্যবহার করুন।
+1m2 Noun-এর পরে relative pronoun হিসেবে "what" বসে না; "that" বা "which" দিন।
+2 "Whom" কর্মের রূপ। আনুষ্ঠানিক ইংরেজিতে preposition-এর পরে এটি লাগে; অন্যত্র দৈনন্দিন ভাষায় "who" স্বাভাবিক।
+3 নির্দিষ্টকারী clause-এ pronoun কর্ম হলে বাদ দেওয়া যায়, কর্তা হলে যায় না।
+3u1 কর্ম হলে বাদ দেওয়া যায়: the film (that) we saw। কর্তা হলে বাদ দেওয়া যায় না।
+3m1 "That" ইতিমধ্যে "bought"-এর কর্ম, তাই আবার "it" লাগে না।
+#pron-interrogative প্রশ্নবাচক pronoun
+i মানুষ বা বস্তু জানতে who, whom, whose, what ও which ব্যবহৃত হয়।
+1 Who মানুষ, what জিনিস, which সীমিত কয়েকটির মধ্যে একটি, আর whose মালিক জানতে চায়।
+1m1 "Who's" মানে "who is"; মালিকানার জন্য "whose"।
+1m2 কে, তা জানতে "who"; কার, তা জানতে "whose"।
+2 বিকল্প অল্প ও জানা হলে "which", খোলা হলে "what"।
+2u1 What, which, whose noun-এর ঠিক আগে বসতে পারে: which bus, whose phone।
+#pron-indefinite Some-, any-, no- ও every- যুক্ত শব্দ
+i নাম না বলে মানুষ বা বস্তু বোঝাতে: someone, anything, nobody, everyone, none।
+1 হ্যাঁ-বাচক বাক্য ও প্রস্তাবে some-; না-বাচক বাক্য, বেশির ভাগ প্রশ্ন ও "যেকোনো" অর্থে any-; হ্যাঁ-বাচক ক্রিয়ার সঙ্গে no-।
+1m1 প্রমিত ইংরেজিতে এখানে একটিই না-বাচক শব্দ চলে: I don't know anybody।
+2 Indefinite pronoun-এর পরে adjective বসে: something sweet।
+2m1 Adjective পরে বসে: something sweet।
+3 -one, -body, -thing যুক্ত শব্দের সঙ্গে একবচন ক্রিয়া বসে।
+3m1 "Everybody"-র সঙ্গে একবচন ক্রিয়া: Everybody is।
+4 "None of" + বহুবচন noun-এর সঙ্গে একবচন ও বহুবচন দুই ক্রিয়াই চলে। শুধু একবচন হতে হবে, এই দাবি বাস্তব ব্যবহারে সমর্থিত নয়।
+#pron-distributive Each, either, neither, both, all: বণ্টনবাচক
+i দলের সদস্যদের বোঝাতে each, every, either, neither, both ও all ব্যবহৃত হয়।
+1 Both, either, neither দুইয়ের জন্য। All, any, none তিন বা তার বেশির জন্য। Each দুই বা তার বেশির জন্য।
+2 Determiner বা pronoun-এর আগে "of" দিন (each of the students)। শুধু noun থাকলে "of" নয় (each student)।
+2m1 "Each of"-এর পরে determiner ও বহুবচন noun লাগে: each of the students।
+3 "Every" কেবল determiner। এর সঙ্গে একবচন noun ও একবচন ক্রিয়া বসে।
+3u1 Each, every, either, neither একবচন noun-এর আগে বসে এবং সদস্যদের একে একে বোঝায়।
+3m1 "Every"-র সঙ্গে একবচন: Every child needs love।
+#pron-agreement Pronoun-এর মিল
+i Pronoun যে noun-কে বোঝায় (antecedent), সংখ্যা ও পুরুষে তার সঙ্গে মিলতে হবে।
+1 একবচনের জন্য একবচন, বহুবচনের জন্য বহুবচন pronoun। কারণ ছাড়া পুরুষ (one, you) বদলাবেন না।
+1m1 "One" থেকে "you"-তে বদলাবেন না।
+1m2 Pronoun মালিক "my aunt"-এর সঙ্গে মিলবে: her keys।
+1m3 একটি company হলো "it", আর মালিকানার "its"-এ apostrophe নেই।
+2 লিঙ্গ অজানা বা অনুল্লেখিত একজনের জন্য "they" শত শত বছর ধরে চলে এবং প্রধান style guide-গুলো তা মানে। যাঁরা নিজের জন্য "they" বেছে নেন, তাঁদের জন্যও এটি ব্যবহৃত হয়।
+3 "And" দিয়ে যুক্ত noun-এর জন্য বহুবচন pronoun। "Or" বা "nor" থাকলে কাছেরটির সঙ্গে মেলান।
+#pron-reference Pronoun কাকে বোঝায়: অস্পষ্টতা
+i Pronoun কোন noun-কে বোঝাচ্ছে, পাঠককে তা বুঝতে হবে। ছাত্রদের ও পেশাগত লেখায় এই অস্পষ্টতা প্রায়ই দেখা যায়।
+1 দুটি noun-এর যেকোনোটি বোঝাতে পারলে noun-টি আবার লিখুন বা বাক্য নতুন করে সাজান।
+1u1 পাঠক যদি না বোঝেন pronoun কোন noun-এর বদলে বসেছে, বা এমন noun-ই না থাকে, তাহলে তা ত্রুটিপূর্ণ।
+1m1 "She" দুই নারীর যেকোনো একজন হতে পারে।
+1m2 বস্তুর জন্য "it", "him" নয়।
+2 আনুষ্ঠানিক লেখায় নির্দিষ্ট কিছু বোঝায় না এমন pronoun এড়ান।
+2m1 "They" কারা, তা স্পষ্ট নয়।
+2m2 "It" কী, তা স্পষ্ট নয়; উৎসকেই কর্তা করুন: The article says।
+3 অধীন clause-এ থাকলে pronoun তার noun-এর আগে আসতে পারে।
+#art-indefinite অনির্দিষ্ট article: a ও an
+i শ্রোতা এখনো চেনেন না, এমন কোনো একটি জিনিসের জন্য a/an। শুধু একবচন countable noun-এর সঙ্গে বসে।
+1 ব্যঞ্জনধ্বনির আগে "a", স্বরধ্বনির আগে "an"। অক্ষর নয়, উচ্চারণ দেখুন।
+1m1 "University" শুরু হয় "ইউ" (y) ব্যঞ্জনধ্বনি দিয়ে: a university।
+1m2 "Hour"-এর h উচ্চারিত হয় না: an hour।
+2 প্রথমবার উল্লেখ করতে এবং কেউ বা কিছু কী, তা বলতে (পেশাসহ) a/an ব্যবহার করুন।
+2m1 "Be"-এর পরে একবচন পেশার নামে article লাগে: an engineer।
+3 A/an মানে "প্রতি" হতে পারে: twice a day।
+#art-definite নির্দিষ্ট article: the
+i শ্রোতা যে জিনিস চিনতে পারেন তার আগে the বসে: আগে বলা হয়েছে, পরিস্থিতি থেকে স্পষ্ট, একটিই আছে, বা পরের কথায় ব্যাখ্যা করা হয়েছে।
+1 দ্বিতীয়বার উল্লেখে, পরিস্থিতিতে স্পষ্ট হলে, বা পরের phrase দিয়ে নির্দিষ্ট হলে "the" দিন।
+1m1 দ্বিতীয়বার বলার সময় বিড়ালটি চেনা, তাই "The cat"।
+2 একমাত্র জিনিস (the sun), superlative ও ordinal-এর আগে "the" দিন।
+2m1 Noun-এর আগে superlative থাকলে "the" লাগে: the best student।
+3 "The" + adjective দিয়ে পুরো একটি গোষ্ঠী বোঝানো যায় (the poor)। ক্রিয়া বহুবচন, কিন্তু -s বসে না।
+3m1 Adjective-এ বহুবচনের -s হয় না: The poor need help।
+#art-zero Article ছাড়া ও সাধারণ অর্থ
+i অনেক noun phrase-এ article থাকে না। সাধারণ অর্থে বহুবচন ও uncountable noun-এর ক্ষেত্রে এটিই স্বাভাবিক।
+1 সাধারণভাবে সব জিনিসের কথা বললে বহুবচন বা uncountable noun-এর আগে article নয়।
+1u1 একবচন countable noun-এর আগে article না দিলে ভুল (*I have car*), কিন্তু সাধারণ কথায় বহুবচন ও uncountable noun-এ article না দেওয়াই নিয়ম।
+1m1 সাধারণ অর্থে "life"-এর আগে article নেই: Life is short।
+2 নির্দিষ্ট কিছুর কথা বললে "the" যোগ করুন।
+2u1 শ্রোতা চিনতে পারলে নির্দিষ্ট (the dogs next door); পুরো শ্রেণি বোঝালে সাধারণ (dogs)।
+2m1 সাধারণ ধারণার আগে article নেই: Love, money।
+3 সাধারণ অর্থে বহুবচন noun সবচেয়ে স্বাভাবিক (Tigers)। A/an একটি প্রতিনিধি বোঝায়; "the" + একবচন প্রজাতি বা আবিষ্কার বোঝায় এবং আনুষ্ঠানিক শোনায়।
+3m1 সাধারণ অর্থের noun-এর সঙ্গে ক্রিয়ার সংখ্যা মিলতে হবে: The tiger is বা Tigers are।
+#art-names নাম ও স্থানের সঙ্গে article
+i বেশির ভাগ নামের আগে article নেই, তবে অনেক ভৌগোলিক নাম ও প্রতিষ্ঠানে আছে। ধরনগুলো শিখে নেওয়া যায়।
+1 বেশির ভাগ দেশ, শহর, রাস্তা, একক পাহাড়, হ্রদ ও মহাদেশের আগে article নয়।
+1u1 নামের ধরনের ওপর নির্ভর করে: মানুষ, শহর ও বেশির ভাগ দেশে নেই; নদী, সাগর ও বহুবচন নামে "the"।
+1m1 শহরের নামের আগে article নয়: Paris।
+2 নদী, মহাসাগর, পর্বতমালা, দ্বীপপুঞ্জ, মরুভূমি এবং যেসব দেশের নামে সাধারণ noun বা বহুবচন আছে, তাদের আগে "the"।
+2m1 নামে সাধারণ noun "states" আছে, তাই "the United States"।
+3 School, college, church, bed, prison, home-এর স্বাভাবিক উদ্দেশ্য বোঝালে article নয়; ভবনটি বোঝালে "the"।
+3m1 "Go to bed" দৈনন্দিন অভ্যাস বোঝায়, তাই article নেই।

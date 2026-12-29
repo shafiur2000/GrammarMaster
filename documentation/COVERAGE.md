@@ -32,7 +32,8 @@ This is a text check. It shows that an entry is addressed, not that its treatmen
 | Reading and text-completion passages | 18 |
 | Passage questions | 104 |
 | Writing tasks | 14 |
-| Translated terms (not reviewed by fluent speakers) | 135 |
+| Translated terms (not reviewed by fluent speakers) | 233 |
+| Bangla explanations (not reviewed by a fluent speaker) | 3383 |
 
 ## By level
 

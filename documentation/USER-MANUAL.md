@@ -19,6 +19,14 @@ The Home page then shows your next lesson, reviews that are due, today's study t
 | Grammar encyclopedia | Grammar library, Category explorer, Search | Looking up any topic in the 81-section index |
 | Linguistics laboratory | Category explorer, Sentence analyzer | Theory, corpus methods, and sentence structure. These lessons are marked *Specialized* and never affect your CEFR level |
 
+## Explanations in Bangla
+
+Choose **বাংলা ব্যাখ্যা · Bengali explanation** at the top of any page, or press Ctrl+B. A panel explains the page in Bangla: how to use it, and what is open on it, such as every rule and mistake of a lesson, a dictionary term, or a message of the sentence checker. The panel is beside the page, or below it in a small window. It stays open on every page until you close it.
+
+In practice, the Bangla explanation of a question appears after you check your answer. In an exam it appears on the results page.
+
+No fluent speaker has checked the Bangla yet. If it does not agree with the English, trust the English.
+
 ## Lessons
 
 Each lesson has an introduction, goals, rules with forms and examples, exceptions, common mistakes, and related topics. A label on every rule tells you how firm it is:
@@ -101,6 +109,7 @@ In the editor, write one item on each line:
 | Key | Action |
 |---|---|
 | Ctrl+F | Search |
+| Ctrl+B | Open or close the explanation in Bangla |
 | Alt+Left | Back |
 | Ctrl+Plus, Ctrl+Minus, Ctrl+0 | Larger, smaller, normal text |
 | Tab, Shift+Tab | Next or previous control |

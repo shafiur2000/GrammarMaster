@@ -32,7 +32,8 @@ public static class Documents
     static void Bullets(FlowDocument d, IEnumerable<string> items) { foreach (var i in items) P(d, "•  " + i, 14, 3); }
     static string Foot(string what) => $"{what}  ·  GrammarMaster  ·  {DateTime.Now:MMMM d, yyyy}";
 
-    public static FlowDocument Lesson(Topic t)
+    /// <summary>A lesson, followed by its Bangla explanations when they are given.</summary>
+    public static FlowDocument Lesson(Topic t, IEnumerable<ViewModels.BanglaItem>? bangla = null)
     {
         var d = New(t.Title, Foot(Cefr.Label(t.Level))); P(d, t.Introduction); H(d, "Objectives"); Bullets(d, t.Objectives);
         foreach (var r in t.Rules)
@@ -42,7 +43,14 @@ public static class Documents
             if (r.Mistakes.Count > 0) { H(d, "Common mistakes", 14); foreach (var m in r.Mistakes) { P(d, (m.Kind switch { MistakeKind.Style => "Often avoided: ", MistakeKind.Misconception => "Common belief: ", _ => "Incorrect: " }) + m.Wrong, 14, 0); P(d, (m.Kind switch { MistakeKind.Style => "Preferred: ", MistakeKind.Misconception => "In fact: ", _ => "Correct: " }) + m.Right.Replace(" / ", "  or  ") + "  –  " + m.Why, 14, 7); } }
             foreach (var x in new[] { r.Register, r.Variation }.OfType<string>()) P(d, x);
         }
-        H(d, "Use it"); P(d, t.Application); return d;
+        H(d, "Use it"); P(d, t.Application);
+        if (bangla?.ToList() is { Count: > 0 } bn)
+        {
+            void B(Paragraph p) { p.FontFamily = new("Nirmala UI, Vrinda, Segoe UI"); p.KeepTogether = true; }
+            H(d, "বাংলা ব্যাখ্যা (Bengali explanation)"); B((Paragraph)d.Blocks.LastBlock); foreach (var i in bn) { if (i.Heading != "") { H(d, i.Heading, 14); B((Paragraph)d.Blocks.LastBlock); } B(P(d, i.Text, i.Heading == "" ? 14 : 0)); }
+            B(P(d, ViewModels.Page.BanglaNote));
+        }
+        return d;
     }
 
     /// <summary>An exercise sheet. Passages are printed once, before their first question.</summary>

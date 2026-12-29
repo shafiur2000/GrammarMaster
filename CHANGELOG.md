@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0
+
+New
+
+- A **বাংলা ব্যাখ্যা · Bengali explanation** button at the top of every page (or Ctrl+B). It opens a panel that explains the open page in Bangla and stays open until you close it
+- Bangla explanations of all 226 lessons: every title, introduction, rule, sub-rule, exception, and common mistake
+- Bangla explanations of all 2,388 stored questions, shown after you check an answer and on the results page, never during an exam; the 104 questions on texts have them too
+- Bangla for all 143 dictionary terms, 18 comparisons, 81 index sections, 14 writing tasks, 18 texts, and every kind of message from the sentence checker
+- Printed lessons include the Bangla part while the panel is open
+
+No fluent speaker has checked the Bangla. The menus, example sentences, and questions stay in English.
+
+Your progress, notes, and settings are kept.
+
 ## 1.1.0
 
 New

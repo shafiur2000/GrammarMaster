@@ -29,8 +29,8 @@ jobs:
         with: { name: GrammarMaster-setup, path: releases/*setup.exe, compression-level: 0 }
       - uses: actions/upload-artifact@v4
         with: { name: GrammarMaster-portable, path: releases/*portable.zip, compression-level: 0 }
-      # The commit of release 1.0.0, for the upgrade test
-      - run: git worktree add ../old c3b2a06 && SKIP_TESTS=1 ../old/scripts/build-release.sh && mkdir earlier && cp ../old/releases/*setup.exe earlier/
+      # The commit of release 1.1.0, for the upgrade test
+      - run: git worktree add ../old ea8b759 && SKIP_TESTS=1 ../old/scripts/build-release.sh && mkdir earlier && cp ../old/releases/*setup.exe earlier/
       - uses: actions/upload-artifact@v4
         with: { name: earlier-setup-for-test, path: earlier/*.exe, compression-level: 0, retention-days: 3 }
   # Installs the packaged file on real Windows, starts the app, and uninstalls it.

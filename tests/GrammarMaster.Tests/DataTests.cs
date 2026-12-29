@@ -108,7 +108,9 @@ public class SearchTests(SearchTests.Fixture f) : IClassFixture<SearchTests.Fixt
 }
 
 /// <summary>Generous limits; they catch accidental slowness rather than measure a particular computer.</summary>
-public class PerformanceTests(Xunit.Abstractions.ITestOutputHelper log)
+/// <summary>Measures time and memory of the whole process, so no other test may run at the same time.</summary>
+[CollectionDefinition("Alone", DisableParallelization = true)] public class Alone;
+[Collection("Alone")] public class PerformanceTests(Xunit.Abstractions.ITestOutputHelper log)
 {
     long Time(string what, Action a) { var sw = Stopwatch.StartNew(); a(); log.WriteLine($"{what}: {sw.ElapsedMilliseconds} ms"); return sw.ElapsedMilliseconds; }
     [Fact] public void Start_search_and_questions_are_fast()

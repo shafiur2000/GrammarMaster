@@ -22,6 +22,8 @@ public sealed class Preferences(DataHome home)
     public bool Onboarded { get => Get("Onboarded", "0") == "1"; set => home.User.SetSetting("Onboarded", value ? "1" : "0"); }
     /// <summary>Language of the extra term explanations: es, bn, zh, or empty for English only.</summary>
     public string HelpLanguage { get => Get("HelpLanguage", ""); set => home.User.SetSetting("HelpLanguage", value); }
+    /// <summary>Whether the panel with Bangla explanations is open.</summary>
+    public bool ShowBangla { get => Get("ShowBangla", "0") == "1"; set => home.User.SetSetting("ShowBangla", value ? "1" : "0"); }
     public string Voice { get => Get("Voice", ""); set => home.User.SetSetting("Voice", value); }
     public int SpeechRate { get => Int(Get("SpeechRate", "-1"), -1, -10, 10); set => home.User.SetSetting("SpeechRate", value.ToString(CultureInfo.InvariantCulture)); }
     public string Reviewer { get => Get("Reviewer", ""); set => home.User.SetSetting("Reviewer", value); }

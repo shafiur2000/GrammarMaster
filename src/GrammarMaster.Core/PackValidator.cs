@@ -119,6 +119,9 @@ public static partial class PackValidator
         var terms = p.Terms.Select(t => t.Id).ToHashSet();
         foreach (var t in p.Translations) { string w = $"{t.TermId}/{t.Language}"; Text(t.Name, w, "Name"); Text(t.Note, w, "Note"); if (!terms.Contains(t.TermId)) Err(w, "Unknown term"); }
         if (p.Translations.DistinctBy(t => (t.TermId, t.Language)).Count() != p.Translations.Count) Err("translations", "A term is translated twice into one language");
+        var keys = p.Explanations.Count == 0 ? [] : ExplanationKeys.All(p).ToHashSet();
+        foreach (var x in p.Explanations) { string w = $"{x.ItemId}/{x.Language}"; Text(x.Text, w, "Explanation"); Text(x.Language, w, "Language"); if (!keys.Contains(x.ItemId) && !x.ItemId.StartsWith("page:") && !x.ItemId.StartsWith("issue:")) Err(w, "Explains an unknown item"); }
+        if (p.Explanations.DistinctBy(x => (x.ItemId, x.Language)).Count() != p.Explanations.Count) Err("explanations", "An item is explained twice in one language");
         return issues;
     }
 

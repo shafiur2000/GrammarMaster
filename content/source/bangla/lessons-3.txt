@@ -1,0 +1,301 @@
+#verbs-irregular অনিয়মিত ক্রিয়া
+i অনিয়মিত ক্রিয়ার past রূপ -ed দিয়ে হয় না। এগুলো কয়েকটি ধরনে পড়ে, তাই দলে ভাগ করে শেখা সহজ।
+1 কিছু ক্রিয়া বদলায় না (cut, cut, cut)। কিছুর past ও participle একই (buy, bought, bought)। কিছুর তিন রূপ (write, wrote, written)।
+1m1 "Buy"-এর past "bought"।
+2 Past রূপ একা বসে; past participle বসে have বা be-এর পরে।
+2m1 "Seen"-এর আগে auxiliary লাগে; একা হলে "saw"।
+2m2 "Has"-এর পরে past participle: written।
+3 Lay (laid, laid) ও raise (raised) কর্ম নেয়। Lie (lay, lain) ও rise (rose, risen) কর্ম নেয় না।
+3m1 "Lie" কর্ম নেয় না: lie down। (কথায় "lay down" চলে, কিন্তু লেখায় প্রমিত নয়।)
+#verbs-linking সংযোগকারী ক্রিয়া
+i Linking verb কর্তাকে তার বর্ণনা বা পরিচয়ের সঙ্গে যুক্ত করে: be, become, seem, appear, look, feel, sound, taste, smell, remain, get।
+1 Linking verb-এর পরে complement বসে, যা কর্তাকে বর্ণনা করে বা তার পরিচয় দেয়; এটি কর্ম নয়।
+1m1 Linking verb-এর পরে adjective: happy।
+1m2 Linking verb adjective নেয়: smell sweet।
+1m3 "Become" কর্তাকে adjective-এর সঙ্গে যুক্ত করে: became angry।
+2 Look, feel, taste, smell, grow কাজও বোঝাতে পারে; তখন adverb বসে।
+3 অনুভূতি ও স্বাস্থ্যের জন্য প্রমিত রূপ "I feel bad"। আমেরিকান কথায় "I feel badly" শোনা যায়, তবে অনেক guide মানে না।
+#verbs-stative অবস্থা ও কাজ বোঝানো ক্রিয়া
+i Dynamic ক্রিয়া কাজ বোঝায়; stative ক্রিয়া জ্ঞান, অনুভূতি, মালিকানা ও উপলব্ধির মতো অবস্থা বোঝায়।
+1 Stative ক্রিয়া সাধারণত simple tense-এ বসে: know, believe, understand, like, want, need, own, belong, seem।
+1m1 "Know" অবস্থা বোঝায়: I know।
+1m2 "Want" সাধারণত simple tense নেয়: I want।
+1m3 "Belong" অবস্থা, তাই simple রূপ: belongs।
+2 Think, have, see, be অর্থভেদে stative বা dynamic হতে পারে: I think (মনে করি), I'm thinking (ভাবছি)।
+3 অনানুষ্ঠানিক ভাষা ও বিজ্ঞাপনে জোর বা সাময়িক অনুভূতি বোঝাতে কিছু stative ক্রিয়া progressive হয়: "I'm loving this show."
+#verbs-transitivity সকর্মক, অকর্মক ও দ্বিকর্মক ক্রিয়া
+i কোন ক্রিয়ার পরে কয়টি ও কী ধরনের অংশ লাগে, তা ক্রিয়াভেদে আলাদা।
+1 Transitive ক্রিয়ার কর্ম লাগে; intransitive ক্রিয়ার লাগে না। অনেক ক্রিয়া দুই রকমই হয়।
+1u1 কর্মসহ: She opened the door। কর্ম ছাড়া: The door opened।
+1m1 "Enjoy"-এর কর্ম লাগে: enjoyed the party।
+2 Give, send, tell-এর মতো ক্রিয়া দুটি কর্ম নেয়: একটি ব্যক্তি, একটি বস্তু।
+2u1 দুটি গঠন: give someone something, অথবা give something to someone।
+2m1 "Explain" "to" ছাড়া দুটি কর্ম নেয় না: explained the rule to me।
+2m2 ব্যক্তি আগে এলে preposition লাগে না: gave me a present।
+3 কিছু ক্রিয়া কর্ম নেয় এবং কর্মকে বর্ণনা করা একটি শব্দ বা phrase-ও নেয়।
+3u1 গঠন: ক্রিয়া + কর্ম + complement: They made him captain। We found it useful।
+#verbs-phrasal Phrasal verb (ক্রিয়া + particle)
+i Phrasal verb মানে ক্রিয়া + particle মিলে একটি অর্থ: turn down, give up, look after। অর্থ সরাসরি (sit down) বা বিশেষ (put off = স্থগিত করা) হতে পারে।
+1 কর্ম noun হলে particle-এর আগে বা পরে বসতে পারে। কর্ম pronoun হলে অবশ্যই মাঝে বসবে।
+1u1 Noun: turn the light off বা turn off the light। Pronoun: শুধু turn it off।
+1m1 Pronoun কর্ম particle-এর আগে: turn it off।
+1m2 Pronoun কর্ম particle-এর আগে: pick you up।
+2 কিছু phrasal verb কর্ম নেয় না: wake up, grow up, break down, show up।
+3 আনুষ্ঠানিক লেখায় প্রায়ই এক শব্দের ক্রিয়া ভালো: put off-এর বদলে postpone, find out-এর বদলে discover, put up with-এর বদলে tolerate।
+#verbs-prepositional Preposition-যুক্ত ও তিন শব্দের ক্রিয়া
+i Prepositional verb মানে ক্রিয়া + preposition, যার কর্ম পরে বসে (look after the baby)। Phrasal-prepositional verb-এ particle ও preposition দুটিই থাকে (put up with noise)।
+1 কর্ম pronoun হলেও preposition-এর পরেই বসে; মাঝে ঢোকে না।
+1m1 "After" preposition, তাই কর্মের আগে বসে: looks after him।
+2 ক্রিয়া + particle + preposition + কর্ম: get along with, look forward to, run out of, put up with, cut down on।
+2m1 এই ক্রিয়ায় "of" লাগে: ran out of milk।
+2m2 পুরো ক্রিয়াটি "look forward to"।
+3 আনুষ্ঠানিক প্রশ্ন বা relative clause-এ শুধু preposition সামনে যেতে পারে, particle পারে না।
+#verbs-causative Make, let, have, get, help: কাজ করানো
+i এই ক্রিয়াগুলো বোঝায় একজন আরেকজনকে দিয়ে কিছু করায়। প্রতিটির গঠন আলাদা।
+1 Make, let, have + কর্ম + মূল ক্রিয়া। Get + কর্ম + to-infinitive। Help-এর সঙ্গে দুটিই চলে।
+1u1 যে কাজ করে তার নাম থাকে: have + ব্যক্তি + ক্রিয়া, make + ব্যক্তি + ক্রিয়া, get + ব্যক্তি + to-ক্রিয়া।
+1m1 "Make"-এর পরে "to" ছাড়া মূল ক্রিয়া: made me wait।
+1m2 "Get"-এর পরে to-infinitive: got him to fix।
+1m3 "Have" + ব্যক্তি + মূল ক্রিয়া: had me work।
+2 Make = বাধ্য করা; let = অনুমতি দেওয়া; have = দায়িত্ব হিসেবে করানো; get = রাজি করিয়ে করানো।
+3 Passive-এ "make"-এর পরে "to" লাগে: was made to wait।
+#have-something-done অন্যকে দিয়ে কাজ করানো
+i অন্য কেউ আপনার কাজ করে দিলে: have বা get + কর্ম + past participle।
+1 কর্মের ওপর কাজটি হয়, তাই ক্রিয়া past participle।
+1m1 চুল অন্য কেউ কেটেছে, তাই "had my hair cut"।
+1m2 কর্মের পরে past participle: car repaired।
+1m3 "Have" + বস্তু + past participle: car washed।
+2 কর্তার সঙ্গে ঘটা খারাপ ঘটনাও একই গঠনে বলা যায়: She had her phone stolen।
+#verbs-perception See, hear, watch, feel, notice: অনুভবের ক্রিয়া
+i এই ক্রিয়াগুলোর পরে কর্ম, তারপর মূল ক্রিয়া বা -ing বসে। দুটির অর্থ আলাদা।
+1 পুরো ঘটনা দেখলে মূল ক্রিয়া; চলমান কাজের অংশ দেখলে -ing।
+1u1 See + কর্ম + -ing কাজের একটি অংশ দেখায়: I saw her waiting at the corner।
+1m1 Active বাক্যে এই ক্রিয়ার পরে "to" নেই: saw him leave।
+1m2 মূল ক্রিয়া বা -ing বসে: heard them argue/arguing।
+1m3 "Watch"-ও একই গঠন মানে: watched the sun rise।
+2 Passive-এ মূল ক্রিয়া to-infinitive হয়: was seen to leave।
+#verb-patterns ক্রিয়ার পরের গঠন
+i ক্রিয়ার পরে কী বসবে তা ক্রিয়াই ঠিক করে: কর্ম, infinitive, -ing, that-clause বা এদের মিশ্রণ।
+1 Want, decide, hope, plan, agree, refuse-এর পরে to-infinitive। Enjoy, finish, avoid, mind, suggest, keep-এর পরে -ing।
+1u1 Phrasal verb-এর পরেও -ing বসে: give up smoking, put off going।
+1m1 "Enjoy"-এর পরে -ing: enjoy swimming।
+1m2 "Want"-এর পরে to-infinitive: want to go।
+2 Ask, tell, want, expect, allow, encourage, persuade + ব্যক্তি + to-infinitive।
+2m1 "Want"-এর পরে that নয়: want you to help me।
+3 Think, know, say, hope, suggest-এর পরে that-clause; wonder ও ask-এর পরে wh- বা if-clause।
+3m1 "Suggest" + ব্যক্তি + infinitive হয় না: suggested that I go।
+#verb-catenative ক্রিয়ার শৃঙ্খল, seem-জাতীয় ও হালকা ক্রিয়া
+i Catenative ক্রিয়া শৃঙ্খল গড়ে (want to try to stop)। Seem-জাতীয় ক্রিয়া পুরো পরিস্থিতি বোঝায়। Light verb-এর (take a walk) অর্থ থাকে noun-এ।
+1 প্রতিটি ক্রিয়া পরের ক্রিয়ার রূপ ঠিক করে।
+1m1 "Seem"-এর পরে to-infinitive: seems to know।
+2 Seem, appear, happen, tend-এর কর্তা অর্থের দিক থেকে পরের ক্রিয়ার, তাই "it" ও "there" দিয়েও শুরু হতে পারে।
+3 Have, take, make, give, do + noun: take a break, make a decision, do the dishes। কোন ক্রিয়া বসবে তা প্রথা ঠিক করে।
+3m1 নির্দিষ্ট জোড়াটি "make a mistake"।
+3m2 "Break"-এর সঙ্গে "take"।
+#tense-present-simple Present simple (সাধারণ বর্তমান)
+i অভ্যাস, সত্য ঘটনা ও স্থায়ী অবস্থা বোঝায়।
+1 মূল ক্রিয়া দিন; he, she, it ও একবচন noun-এ -s বা -es যোগ করুন। না-বাচক ও প্রশ্নে do বা does।
+1x1 Have হয় "has", do হয় "does", go হয় "goes"। "Be"-এর রূপ am, is, are।
+1m1 He, she, it-এর সঙ্গে -s: works।
+1m2 "Does"-এর পরে মূল রূপ: doesn't like।
+1m3 "Does"-এর পরে মূল রূপ: Does she work।
+2 বারবার করা কাজ, সাধারণ সত্য ও দীর্ঘস্থায়ী অবস্থার জন্য।
+3 সময়সূচি বোঝাতে ভবিষ্যতের জন্যও present simple চলে: The train leaves at six।
+#tense-present-continuous Present continuous (চলমান বর্তমান)
+i এখন চলছে এমন কাজ, সাময়িক অবস্থা ও ঠিক করা পরিকল্পনা বোঝায়।
+1 গঠন: am, is বা are + -ing।
+1m1 "Is" বাদ পড়েছে: She is reading।
+1m2 "Am"-এর পরে -ing: am working।
+2 এখন ঘটছে, কিছুদিনের জন্য চলছে, বা ভবিষ্যতের জন্য ঠিক করা হয়েছে, এমন ক্ষেত্রে।
+3 "Always"-এর সঙ্গে বারবার ঘটা কাজে বিরক্তি বোঝাতে পারে: He's always losing his keys।
+#tense-past-simple Past simple (সাধারণ অতীত)
+i অতীতের নির্দিষ্ট সময়ে শেষ হওয়া কাজ ও অবস্থা বোঝায়।
+1 সব পুরুষে একই past রূপ। না-বাচক ও প্রশ্নে did + মূল ক্রিয়া। "Be"-এর রূপ was ও were।
+1m1 "Didn't"-এর পরে মূল রূপ: didn't go।
+1m2 "Yesterday" থাকলে past রূপ: went।
+1m3 "They"-র সঙ্গে "were"।
+2 Yesterday, last week, in 2010, two days ago-র সঙ্গে ব্যবহার করুন।
+#tense-past-continuous Past continuous (চলমান অতীত)
+i অতীতের কোনো মুহূর্তে চলছিল এমন কাজ। প্রায়ই ছোট ঘটনার পটভূমি হয়।
+1 গঠন: was বা were + -ing।
+1m1 "They"-র সঙ্গে "were"।
+1m2 গঠন was/were + -ing: was watching।
+2 লম্বা কাজটি past continuous; যে ঘটনা তাতে বাধা দেয় তা past simple।
+2m1 পটভূমির কাজ continuous, হঠাৎ ঘটনা simple past: was taking...rang।
+#tense-present-perfect Present perfect (পুরাঘটিত বর্তমান)
+i অতীতকে বর্তমানের সঙ্গে যুক্ত করে: অভিজ্ঞতা, সাম্প্রতিক ফল, এবং অতীতে শুরু হয়ে এখনো চলছে এমন অবস্থা।
+1 গঠন: have বা has + past participle।
+1m1 "She"-র সঙ্গে "has"।
+2 Yesterday বা in 2010-এর মতো শেষ হয়ে যাওয়া সময়ের সঙ্গে বসে না।
+2m1 "Yesterday" শেষ হওয়া সময়, তাই past simple: saw।
+3 এখনো সত্য এমন অবস্থায় for ও since-এর সঙ্গে ব্যবহার করুন।
+3m1 অতীত থেকে চলে আসা অবস্থায় present perfect: have known।
+4 "Has gone" মানে এখনো ফেরেননি; "has been" মানে গিয়ে ফিরে এসেছেন।
+#tense-present-perfect-continuous Present perfect continuous (পুরাঘটিত চলমান বর্তমান)
+i অতীতে শুরু হওয়া কাজ কতক্ষণ ধরে চলছে বা সম্প্রতি চলছিল, তাতে জোর দেয়।
+1 গঠন: have বা has + been + -ing।
+1m1 এখন পর্যন্ত চলছে, তাই perfect রূপ: have been waiting।
+2 Continuous কাজে জোর দেয়; simple শেষ হওয়া ফল বা পরিমাণে জোর দেয়।
+2m1 শেষ হওয়া সংখ্যা থাকলে simple: has written six emails।
+3 Know, own-এর মতো stative ক্রিয়া simple রূপেই থাকে।
+3m1 "Know" stative: have known।
+#tense-past-perfect Past perfect (পুরাঘটিত অতীত)
+i অতীতের দুই ঘটনার মধ্যে কোনটি আগে ঘটেছে তা দেখায়।
+1 আগের ঘটনার জন্য had + past participle।
+1m1 চলে যাওয়া আগে ঘটেছে: had already left।
+1m2 হারানো আগে ঘটেছে, তাই past perfect: had lost।
+2 Before ও after থাকলে ক্রম স্পষ্ট, তাই প্রায়ই past simple-ই যথেষ্ট।
+3 তুলনার মতো পরের কোনো অতীত ঘটনা না থাকলে past simple দিন।
+3m1 দ্বিতীয় কোনো অতীত ঘটনা নেই, তাই "went"।
+#tense-past-perfect-continuous Past perfect continuous (পুরাঘটিত চলমান অতীত)
+i অতীতের কোনো সময় পর্যন্ত টানা চলা কাজ বোঝায়।
+1 গঠন: had been + -ing।
+1m1 অতীতের এক সময় পর্যন্ত স্থায়িত্ব বোঝাতে: had been driving।
+1m2 গঠন had been + -ing: had been working।
+2 শেষ হওয়া পরিমাণ ও stative ক্রিয়ার জন্য past perfect simple ব্যবহার করুন।
+#future-forms ভবিষ্যৎ বোঝানো
+i ইংরেজিতে একটিমাত্র ভবিষ্যৎ কাল নেই। Will, be going to, present continuous ও present simple, প্রতিটির ভাব আলাদা।
+1 অনুমান, তাৎক্ষণিক সিদ্ধান্ত, প্রস্তাব ও প্রতিশ্রুতিতে will + মূল ক্রিয়া।
+1m1 "Will"-এর পরে "to" নেই।
+2 আগে থেকে নেওয়া সিদ্ধান্ত ও বর্তমান লক্ষণ দেখে অনুমানে be going to।
+2m1 "Be" ক্রিয়া বাদ পড়েছে: I am going to।
+3 ঠিক করা ব্যবস্থার জন্য present continuous, সময়সূচির জন্য present simple।
+4 When, if, after ইত্যাদির clause-এ will নয়, present রূপ দিন।
+4m1 ভবিষ্যৎ সময়ের clause-এ present simple: when I get home।
+#future-continuous-perfect Future continuous ও future perfect
+i ভবিষ্যতের কোনো সময়ে কাজ চলছে, না তার আগেই শেষ হয়েছে, তা দেখায়।
+1 ভবিষ্যতের কোনো সময়ে চলমান কাজ, বা ভদ্রভাবে পরিকল্পনা জানতে will be + -ing।
+1m1 ভবিষ্যৎ মুহূর্তে চলমান কাজ: will be flying।
+2 ভবিষ্যতের কোনো সময়ের আগে শেষ হবে এমন কাজে will have + past participle; প্রায়ই "by" থাকে।
+2m1 ভবিষ্যৎ সময়ের আগে শেষ হওয়া: will have finished।
+2m2 "Will"-এর পরে মূল রূপ "have"।
+#future-in-past অতীত থেকে দেখা ভবিষ্যৎ
+i অতীতের কোনো সময়ে দাঁড়িয়ে তখনকার ভবিষ্যতের কথা বলা।
+1 would, was/were going to, বা was/were about to ব্যবহার করুন।
+1m1 অতীত থেকে দেখা ভবিষ্যতে "would"।
+2 "Was to" ভাগ্য বা পরিকল্পনায় যা ছিল তা বলে; আনুষ্ঠানিক বর্ণনায় দেখা যায়।
+2m1 "Going to"-র পরে মূল ক্রিয়া: call।
+#tense-narrative বর্ণনার tense ও tense-এর সামঞ্জস্য
+i লেখায় একটি প্রধান সময় বেছে নেওয়া হয়; কারণ ছাড়া তা বদলানো হয় না।
+1 Past simple গল্প এগিয়ে নেয়, past continuous পটভূমি দেয়, past perfect পেছনে তাকায়।
+2 সময় না বদলালে tense বদলাবেন না।
+2m1 দুটি কাজ একই সময়ের: opened...saw।
+2m2 দুটি অতীত কাজ একই tense-এ রাখুন: picked up...called।
+3 কৌতুক ও গল্পে অতীতকে জীবন্ত করতে present tense চলে; বইয়ের কাহিনি বলতেও এটিই রীতি।
+4 প্রধান ক্রিয়া অতীত হলে অধীন ক্রিয়াও সাধারণত অতীত হয়। এখনো সত্য হলে present-ও চলে।
+#aspect-grammatical Simple, progressive ও perfect aspect
+i Tense বলে ঘটনা কখন; aspect বলে বক্তা কীভাবে দেখছেন: পুরো ঘটনা, চলমান, নাকি ফলসহ।
+1 দুই tense-এর সঙ্গে progressive ও perfect aspect মিলে চারটি রূপ হয়। "Continuous" ও "progressive" একই জিনিস।
+1u1 ক্রিয়ার রূপে প্রকাশ পেলে তা grammatical aspect। অর্থ হলো ঘটনাকে দেখার ধরন: সম্পূর্ণ, চলমান বা পরের সময়ের সঙ্গে যুক্ত।
+1m1 চলমান ঘটনায় progressive: is coming।
+2 Perfect দেখায় আগের ঘটনা পরের সময়ের জন্য প্রাসঙ্গিক।
+2m1 অতীত থেকে চলছে, তাই perfect: have been living।
+#aspect-lexical ক্রিয়ার অন্তর্নিহিত সময় ও অভ্যাস
+i ক্রিয়ার নিজের মধ্যেই সময়ের ধরন থাকে: অবস্থা (know), কাজ (run), সম্পূর্ণতা (build a house), মুহূর্তের ঘটনা (notice)।
+1 কাজ ও অবস্থার সঙ্গে "for"। শেষবিন্দু আছে এমন কাজের সঙ্গে "in"।
+2 মুহূর্তের ক্রিয়া progressive হলে পুনরাবৃত্তি বোঝায় (iterative)। Begin, start, get শুরু বোঝায়; end up, become ফল বোঝাতে পারে।
+3 "Used to" অতীতের অভ্যাস ও অবস্থা দুটিই বোঝায়। "Would" শুধু বারবার করা কাজ বোঝায়, অবস্থা নয়।
+3m1 "Would" অতীতের অবস্থা বোঝায় না: used to live।
+4 "Be used to" মানে "অভ্যস্ত"; পরে noun বা -ing বসে।
+4m1 এখানে "to" preposition: used to getting up।
+#modal-basics Modal ক্রিয়া কীভাবে কাজ করে
+i Can, could, may, might, must, shall, should, will, would মূল ক্রিয়ায় সামর্থ্য, অনুমতি, সম্ভাবনার মতো অর্থ যোগ করে।
+1 Modal-এ -s নেই, "not" সরাসরি বসে, প্রশ্নে কর্তার আগে যায়, এবং পরে "to" ছাড়া মূল ক্রিয়া বসে।
+1m1 Modal-এ কখনো -s হয় না: can।
+1m2 Modal-এর পরে "to" নেই: must go।
+1m3 Modal-এর পরে মূল রূপ: should go।
+2 প্রমিত ইংরেজিতে দুটি modal একসঙ্গে বসে না। দ্বিতীয়টির জন্য be able to বা have to দিন।
+2m1 দুটি modal পাশাপাশি বসে না: will be able to help।
+3 তিন ধরনের অর্থ: epistemic (কতটা সম্ভব), deontic (অনুমতি ও কর্তব্য), dynamic (সামর্থ্য বা ইচ্ছা)। একটি modal একাধিক অর্থ দিতে পারে।
+#modal-ability-permission সামর্থ্য ও অনুমতি: can, could, may, be able to
+i Can বর্তমানের সামর্থ্য ও অনুমতি; could অতীতের সামর্থ্য ও ভদ্র অনুরোধ; be able to বাকি জায়গা পূরণ করে।
+1 বর্তমানে can, অতীতের সাধারণ সামর্থ্যে could, অন্য রূপে be able to। একবারের সফলতায় was able to বা managed to।
+1m1 অতীতে একবারের সফলতায় "was able to"। (না-বাচক "couldn't" ঠিক আছে।)
+1m2 Modal-এর পরে "to" ছাড়া ক্রিয়া: can swim।
+2 Can স্বাভাবিক, could বেশি ভদ্র, may আনুষ্ঠানিক। "Can" দিয়ে অনুমতি চাওয়া যায় না, এটি শুধু পুরোনো পছন্দ, নিয়ম নয়।
+2m1 "May"-এর পরে "to" ছাড়া ক্রিয়া: May I come in?
+3 নিয়মের কথা বলতে, বিশেষ করে অতীতে, be allowed to দিন।
+#modal-obligation বাধ্যবাধকতা ও পরামর্শ
+i Must, have to, should, had better বিভিন্ন মাত্রার কর্তব্য, প্রয়োজন ও পরামর্শ বোঝায়।
+1 দুটিই জোরালো বাধ্যবাধকতা। "Must" প্রায়ই বক্তার নিজের কথা বা লিখিত নিয়ম; "have to" কথায় বেশি চলে এবং সব tense-এ হয়।
+1u1 Have to, need to, ought to, be going to-র অর্থ modal-এর মতো, কিন্তু আচরণ আংশিকভাবে সাধারণ ক্রিয়ার মতো।
+1m1 বাধ্যবাধকতায় "must"-এর past নেই: had to।
+2 "Must not" মানে নিষেধ। "Don't have to" মানে দরকার নেই।
+3 Should ও ought to পরামর্শ; "had better" খারাপ ফলের সতর্কতা; "be supposed to" যা আশা করা হয়।
+3m1 "Ought"-এর পরে "to" লাগে।
+3m2 "Had better"-এর পরে "to" ছাড়া মূল ক্রিয়া।
+#modal-probability সম্ভাবনা ও অনুমান
+i May, might, could, must, can't দেখায় আমরা কতটা নিশ্চিত।
+1 May, might, could মানে "হতে পারে"। Might কখনো একটু কম নিশ্চিত, তবে অনেকে একই অর্থে ব্যবহার করেন।
+1m1 "Maybe" adverb; ক্রিয়া হলো "may": may rain।
+1m2 "May"-এর পরে "to" নেই: may be।
+2 নিশ্চিত সিদ্ধান্তে must, নিশ্চিত অস্বীকারে can't। অনুমানে "mustn't" নয়।
+2m1 না-বাচক অনুমানে "can't"।
+3 Should ও ought to "আমার ধারণা এমনই হবে" বোঝাতে পারে।
+#modal-will-would-shall Will, would ও shall
+i Will ইচ্ছা ও অনুমান বোঝায়; would তার অতীত, ভদ্র বা কাল্পনিক রূপ; shall-এর ব্যবহার এখন সীমিত।
+1 ভদ্র অনুরোধ, পছন্দ, কাল্পনিক অবস্থা ও অতীতে বারবার করা কাজে would।
+1m1 "Would like"-এর পরে to-infinitive: to have।
+2 "Would rather"-এর পরে মূল ক্রিয়া, আর বিকল্পের আগে "than"।
+2m1 "Would rather"-এর পরে "to" নেই।
+2m2 "Would like"-এর পরে to-infinitive: like to go।
+3 আমেরিকান ইংরেজিতে "shall" প্রধানত আইনি ভাষায় এবং I/we দিয়ে প্রস্তাবে। I/we-তে shall, অন্যদের will, এই পুরোনো নিয়ম আজ চলে না।
+#modal-need-dare Need ও dare
+i Need ও dare সাধারণ ক্রিয়ার মতো, আবার প্রধানত না-বাচক ও প্রশ্নে modal-এর মতো চলতে পারে।
+1 সাধারণ ক্রিয়া হলে do/does এবং to-infinitive লাগে। আমেরিকান ইংরেজিতে এটিই প্রচলিত।
+1m1 হ্যাঁ-বাচক "need"-এর পরে to-infinitive: need to talk।
+1m2 "Doesn't"-এর পরে মূল রূপ: doesn't need।
+2 Modal হলে -s ও "to" নেই, প্রধানত না-বাচক ও প্রশ্নে। ব্রিটিশ ও আনুষ্ঠানিক ইংরেজিতে বেশি।
+3 "Needn't have done" মানে দরকার ছিল না, তবু করা হয়েছে। "Didn't need to do" শুধু বলে দরকার ছিল না।
+#modal-perfect Modal perfect: should have, must have, could have: অতীত নিয়ে অনুমান
+i Modal + have + past participle অতীতের কথা বলে: আফসোস, সমালোচনা, অনুমান বা না-ঘটা সম্ভাবনা।
+1 সব সময় "have", কখনো "of" বা "has" নয়।
+1m1 "Should've" শুনতে "should of"-এর মতো, কিন্তু শব্দটি "have"।
+1m2 Modal-এর পরে মূল রূপ "have"।
+2 Should have = উচিত ছিল কিন্তু হয়নি; must have = নিশ্চয়ই হয়েছে; could have = হতে পারত; might have = হয়তো হয়েছে।
+#agree-basic কর্তা ও ক্রিয়ার মিল
+i ক্রিয়া কর্তার সঙ্গে মেলে। বর্তমান কালে he/she/it-জাতীয় কর্তার ক্রিয়ায় -s হয়।
+1 He, she, it ও একবচন noun-এ -s; অন্যদের মূল রূপ। "Be" বর্তমান ও অতীত দুই কালেই মেলে।
+1m1 একবচন কর্তার ক্রিয়ায় -s: works।
+1m2 "We"-র সঙ্গে "were"।
+2 "There"-এর পরে ক্রিয়া পরের noun-এর সঙ্গে মেলে।
+2m1 "People" বহুবচন: There are।
+#agree-complex লম্বা ও যৌগিক কর্তার সঙ্গে মিল
+i কর্তা লম্বা, যৌগিক বা ক্রিয়া থেকে দূরে হলে ভুল হয়।
+1 কর্তা ও ক্রিয়ার মাঝের phrase উপেক্ষা করুন, "as well as", "along with", "together with"-সহ।
+1u1 মাঝের phrase মূল noun আড়াল করে দেয়; বেশির ভাগ ভুল এখান থেকেই।
+1m1 কর্তা "list", তাই "is"।
+1m2 কর্তা "one", তাই "lives"।
+2 "And" দিয়ে যুক্ত দুই কর্তার ক্রিয়া বহুবচন, যদি না দুটি মিলে একটি জিনিস বোঝায়।
+2m1 দুজন মানুষ, তাই বহুবচন ক্রিয়া: live।
+3 Either/or ও neither/nor-এ ক্রিয়া কাছের কর্তার সঙ্গে মেলে। বেখাপ্পা এড়াতে অনেকে বহুবচন কর্তা পরে দেন।
+#agree-quantity পরিমাণ, শিরোনাম ও indefinite pronoun-এর সঙ্গে মিল
+i পরিমাণ, ভগ্নাংশ, শিরোনাম এবং each, some-এর মতো শব্দের আলাদা নিয়ম আছে।
+1 দূরত্ব, দাম ও সময়কে একটি পরিমাণ ধরলে ক্রিয়া একবচন।
+1m1 একটি পরিমাণ হিসেবে দেখলে একবচন: Ten dollars is।
+2 Some, all, most, half ও শতাংশের ক্ষেত্রে ক্রিয়া "of"-এর পরের noun-এর সঙ্গে মেলে।
+2m1 "Students" বহুবচন, তাই "live"।
+3 শিরোনাম বা বিষয়ের নাম (mathematics) দেখতে বহুবচন হলেও ক্রিয়া একবচন।
+4 "A number of" বহুবচন ক্রিয়া নেয়; "the number of" একবচন ক্রিয়া নেয়।
+4m1 কর্তা "number", তাই "is growing"।
+#agree-special অর্থগত, relative ও উল্টো ক্রমে মিল
+i মিল কখনো রূপের বদলে অর্থ মেনে চলে; উল্টো ক্রম বা relative clause-এ আসল কর্তা আড়ালে থাকতে পারে।
+1 Relative clause-এর ক্রিয়া মেলে who, which, that যাকে বোঝায় তার সঙ্গে।
+1m1 "Person" একবচন, তাই "loves"।
+1m2 "Who" এখানে বহুবচন "people", তাই "live"।
+2 প্রচলিত রীতিতে "one of those people who are always late", কারণ "who" মানে "people"। একবচন ক্রিয়াও প্রায়ই দেখা যায়।
+3 উল্টো বাক্যে ক্রিয়ার পরে কর্তা খুঁজুন।
+3m1 কর্তা "two pictures" বহুবচন, তাই "hang"।
+4 অর্থ রূপকে ছাপিয়ে যেতে পারে: "The couple are divorcing." এটি ব্রিটিশ ইংরেজিতে অনেক বেশি।
+4u1 দলবাচক noun-এ পার্থক্য স্পষ্ট: আমেরিকানরা "The team is ready", ব্রিটিশরা "The team are ready"-ও লেখেন।
+#gerund-basics Gerund: noun হিসেবে -ing
+i Noun-এর কাজ করা -ing রূপ হলো gerund: "Swimming is fun." এটি কর্তা, কর্ম, complement বা preposition-এর কর্ম হতে পারে।
+1 Noun-এর যেকোনো জায়গায় বসতে পারে; কর্তা হলে ক্রিয়া একবচন।
+1m1 কাজ কর্তা হলে -ing: Swimming।
+2 সব preposition-এর পরে gerund; "to" preposition হলেও।
+2u1 এই ক্রিয়াগুলোর পরে gerund লাগে: enjoy, avoid, finish, mind, suggest, practice, keep।
+2u2 কোন ক্রিয়ার পরে gerund, তা মুখস্থ করার বিষয়: "avoid doing", "suggest doing" পুরোটা শিখুন।
+2m1 Preposition-এর পরে gerund: without paying।
+3 Gerund-এর ক্রিয়ার গুণ থাকে: কর্ম ও adverb নিতে পারে।
+4 Can't help, it's no use, be worth, have trouble ও go (go shopping)-এর পরে gerund।
+4m1 "Have trouble"-এর পরে -ing: trouble sleeping।

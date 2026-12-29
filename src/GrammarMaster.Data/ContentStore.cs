@@ -17,9 +17,9 @@ public sealed record QuestionFilter
 /// <summary>Read access to the curriculum. Topic summaries are cached; full lessons load on demand.</summary>
 public sealed class ContentStore(Database db)
 {
-    readonly Lock _gate = new(); List<TopicSummary>? _topics; List<DomainInfo>? _domains; ILookup<string, string>? _byDomain; HashSet<string>? _vocab;
+    readonly Lock _gate = new(); List<TopicSummary>? _topics; List<DomainInfo>? _domains; ILookup<string, string>? _byDomain; HashSet<string>? _vocab; readonly Dictionary<string, IReadOnlyDictionary<string, string>> _explained = [];
     public Database Database => db;
-    public void Invalidate() { lock (_gate) { _topics = null; _domains = null; _byDomain = null; _vocab = null; } }
+    public void Invalidate() { lock (_gate) { _topics = null; _domains = null; _byDomain = null; _vocab = null; _explained.Clear(); } }
 
     public IReadOnlyList<TopicSummary> Topics
     {
@@ -134,6 +134,11 @@ public sealed class ContentStore(Database db)
     public List<Comparison> Comparisons() { using var c = db.Open(); return c.Query("SELECT Body FROM Comparisons ORDER BY Title", r => JsonSerializer.Deserialize<Comparison>(r.GetString(0), PackJson.Options)!); }
     public List<Passage> Passages(string? kind = null) { using var c = db.Open(); return c.Query("SELECT Body FROM Passages WHERE $k IS NULL OR Kind=$k ORDER BY SortOrder", r => JsonSerializer.Deserialize<Passage>(r.GetString(0), PackJson.Options)!, ("$k", kind)); }
     public List<WritingTask> WritingTasks() { using var c = db.Open(); return c.Query("SELECT Body FROM WritingTasks ORDER BY SortOrder", r => JsonSerializer.Deserialize<WritingTask>(r.GetString(0), PackJson.Options)!); }
+    /// <summary>Explanations in one language by item; see <see cref="ExplanationKeys"/>. Cached, because the help panel looks many of them up at a time.</summary>
+    public IReadOnlyDictionary<string, string> Explanations(string language)
+    {
+        lock (_gate) { if (!_explained.TryGetValue(language, out var d)) { using var c = db.Open(); _explained[language] = d = c.Query("SELECT ItemId,Text FROM Explanations WHERE Language=$l", r => (r.GetString(0), r.GetString(1)), ("$l", language)).ToDictionary(x => x.Item1, x => x.Item2); } return d; }
+    }
     public List<TermTranslation> Translations(string language) { using var c = db.Open(); return c.Query("SELECT TermId,Language,Name,Note FROM TermTranslations WHERE Language=$l", r => new TermTranslation(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3)), ("$l", language)); }
     /// <summary>Correct example sentences, for listening and dictation.</summary>
     public List<string> Sentences(string? level, int count, int maxWords = 14)

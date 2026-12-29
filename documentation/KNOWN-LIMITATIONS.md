@@ -11,7 +11,9 @@ The unit, UI, and installer tests run on GitHub's Windows Server machine; see `T
 - CEFR levels are editorial judgments. The CEFR describes what learners can do; it does not assign grammar points officially.
 - The placement test is a guide and has not been validated with learners.
 - The teacher review in the app is a tool for such a review. It starts empty.
-- The notes in Spanish, Bangla, and Chinese have not been checked by fluent speakers. They cover 45 grammar words, not whole lessons.
+- **The Bangla explanations have not been checked by a fluent speaker or teacher.** They were written with AI assistance. Automated tests check that nothing is missing, not that the wording is right or natural. Where Bangla and English disagree, trust the English.
+- The Bangla is an explanation, not a full translation: example sentences, questions, objectives, tables, and model answers stay in English. Questions that the app generates show what their lesson is about. Lessons that you write or import have no Bangla.
+- The notes in Spanish and Chinese have not been checked by fluent speakers either. They cover 45 grammar words, not whole lessons.
 - Exam practice uses common question types. It has not been compared with real exams, and its scores do not predict a result.
 - Computer voices do not always stress words as a person would.
 
@@ -24,7 +26,7 @@ The unit, UI, and installer tests run on GitHub's Windows Server machine; see `T
 ## App
 
 - Speaking practice is experimental. It shows what Windows recognized, not how good your pronunciation is, and it needs Windows speech recognition for English.
-- The interface is in English only.
+- Menus and buttons are in English only; the Bangla panel explains each page.
 - There is no phone version.
 - The installer is not digitally signed, so Windows shows a warning.
 - With text at 175% in the smallest window, the notebook's text box is hidden. Enlarge the window or reduce the text size.

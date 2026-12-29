@@ -16,7 +16,7 @@ public sealed partial class AnalyzerPage(AppContextServices app, SentenceAnalyze
     public override void Leaving() => _cts?.Cancel();
 }
 
-public sealed record IssueView(string Kind, string Original, string Suggestion, string Message, Row? Lesson) { public string AccessibleName => $"{Kind}: {Original}. {Message}"; }
+public sealed record IssueView(string Kind, string Original, string Suggestion, string Message, Row? Lesson, string Code = "") { public string AccessibleName => $"{Kind}: {Original}. {Message}"; }
 public sealed partial class CorrectionPage(AppContextServices app, Corrector corrector) : Page(app)
 {
     public override string Title => "Sentence correction"; [ObservableProperty] private string _input = ""; [ObservableProperty] private string _corrected = ""; [ObservableProperty] private bool _hasResult; [ObservableProperty] private string _summary = ""; [ObservableProperty] private IReadOnlyList<IssueView> _issues = []; public int MaxLength => Corrector.MaxCharacters;

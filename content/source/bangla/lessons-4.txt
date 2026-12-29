@@ -1,0 +1,285 @@
+#gerund-advanced Perfect, passive ও মালিকানাযুক্ত gerund
+i Gerund আগের সময়, passive অর্থ এবং নিজের কর্তা দেখাতে পারে।
+1 আগের কাজের জন্য having + past participle; passive-এর জন্য being + past participle।
+1m1 "To" ও -ing একসঙ্গে নয়: hates being ignored বা hates to be ignored।
+2 Gerund-এর আগে মালিকানার রূপ (আনুষ্ঠানিক: my leaving) বা object রূপ (দৈনন্দিন: me leaving) বসতে পারে।
+3 Gerund noun-এর কাজ করে; participle adjective, adverb বা ক্রিয়ার অংশ। অনেক আধুনিক ব্যাকরণ দুটিকেই "-ing form" বলে।
+3u1 Gerund noun (Running is fun); present participle adjective বা ক্রিয়ার অংশ (a running child, she is running)।
+3m1 "Deny"-এর পরে gerund: denied taking বা denied having taken।
+#ger-inf-choice Gerund না infinitive
+i কিছু ক্রিয়ার পরে শুধু gerund, কিছুর পরে শুধু infinitive, আর কিছুর পরে দুটিই বসে; অর্থ বদলাতেও পারে, না-ও পারে।
+1 Begin, start, continue, like, love, hate-এর পরে দুটিই চলে, অর্থ প্রায় একই।
+2 Remember, forget, regret, stop, try-এর পরে gerund পেছনের কথা বা কাজটির নাম বলে; infinitive সামনের কথা বা উদ্দেশ্য বলে।
+2u1 রূপ বদলালে অর্থ বদলায়: stop smoking (ধূমপান ছাড়া), stop to smoke (ধূমপান করতে থামা)।
+2m1 ভবিষ্যতের দায়িত্বে infinitive: remember to lock।
+2m2 "Forget to do" মানে কাজটি করা হয়নি: forgot to buy।
+3 ব্যক্তি কর্ম থাকলে infinitive (advise him to rest); না থাকলে gerund (advise resting)।
+#inf-basics To-infinitive: to + ক্রিয়া
+i To-infinitive = "to" + মূল ক্রিয়া। এটি উদ্দেশ্য বোঝায় এবং অনেক verb, adjective ও noun-এর অর্থ পূর্ণ করে।
+1 "কেন" বলতে to-infinitive দিন। "In order to" ও "so as to" বেশি আনুষ্ঠানিক।
+1u1 পূর্ণ infinitive-এ "to" থাকে (to go)। উদ্দেশ্য বোঝালে "কেন"-র উত্তর দেয়: She called to apologize।
+1m1 উদ্দেশ্যে "to" + মূল ক্রিয়া, "for" নয়: to buy milk।
+2 Verb, adjective ও noun-এর পরে বসে: want to go, easy to read, a chance to win।
+2u1 ক্রিয়ার পরে কর্ম হিসেবে (I want to leave), অথবা be বা noun-এর পরে complement হিসেবে (My plan is to leave)।
+2m1 "Want"-এর পরে to-infinitive: want to learn।
+2m2 "Decide"-এর পরে to-infinitive: decided to go।
+3 না-বাচক করতে "to"-র আগে "not" দিন।
+3m1 "Not" বসে "to"-র আগে: not to worry।
+4 Infinitive কর্তা হলে সাধারণত শেষে যায়, আর শুরুতে "it" বসে: It is hard to learn।
+#inf-bare "To" ছাড়া infinitive
+i Bare infinitive মানে "to" ছাড়া মূল ক্রিয়া।
+1 Modal-এর পরে; make, let, have + কর্মের পরে; perception ক্রিয়ার পরে; had better ও would rather-এর পরে।
+1m1 "Let"-এর পরে "to" নেই: let him go।
+1m2 Modal-এর পরে "to" নেই: must go।
+2 "Why not...?" প্রশ্নে এবং "do nothing but"-এর পরে ব্যবহার করুন।
+2m1 "Why" + মূল ক্রিয়া পরামর্শ দেয়: Why wait?
+#inf-advanced Perfect, continuous, passive ও split infinitive
+i আগের সময়, চলমান কাজ ও passive-এর জন্য infinitive-এর আলাদা রূপ আছে।
+1 রূপগুলো: to do, to be doing, to have done, to have been doing, to be done, to have been done।
+1m1 আগের কাজে perfect infinitive: to have met।
+1m2 Continuous infinitive: to be + -ing: to be working।
+2 "To" ও ক্রিয়ার মাঝে adverb বসানো শুদ্ধ, কখনো সবচেয়ে স্পষ্ট। এর বিরুদ্ধে নিয়মটি উনিশ শতকের পছন্দ; আধুনিক guide-গুলো প্রায় ছেড়ে দিয়েছে।
+3 Infinitive-এর নিজের কর্তা থাকলে আগে "for" + noun দিন: for children to sleep।
+3m1 "For" + noun + infinitive দিন, অথবা that-clause।
+#part-basics Present, past ও perfect participle
+i Participle ক্রিয়ার এমন রূপ, যা যৌগিক tense গঠনে ও বিশেষক হিসেবে বসে। Present participle -ing; past participle -ed বা অনিয়মিত।
+1 Noun-এর আগে present participle সক্রিয় বা চলমান অর্থ দেয়; past participle সাধারণত passive বা সম্পন্ন অর্থ দেয়।
+2 -ing রূপ বলে কী অনুভূতি জাগায়; -ed রূপ বলে কে তা অনুভব করে।
+2m1 যে অনুভব করে তার জন্য -ed: I am bored।
+2m2 অনুভূতির কারণের জন্য -ing: exciting।
+2m3 যার অনুভূতি, তার জন্য -ed: interested।
+3 Having + past participle দেখায় একটি কাজ অন্যটির আগে শেষ হয়েছে।
+#part-clauses Participial phrase ও সংক্ষিপ্ত relative clause
+i Participial phrase পূর্ণ clause ছাড়াই noun-কে বর্ণনা করে, বা সময়, কারণ ও ধরন বলে।
+1 Relative pronoun ও "be" বাদ দিন, অথবা active ক্রিয়াকে -ing করুন।
+1u1 Relative clause ছোট হয়ে participle বা phrase হয়: the man (who is) standing there।
+1m1 Passive অর্থে past participle: cars made।
+1m2 সংক্ষিপ্ত active clause-এ -ing: standing।
+2 Phrase-এর উহ্য কর্তা অবশ্যই প্রধান clause-এর কর্তা হতে হবে।
+2m1 Phrase-এ participle লাগে: Feeling tired।
+#part-dangling ঝুলন্ত participle ও absolute গঠন
+i উহ্য কর্তা প্রধান clause-এর কর্তা না হলে participle "ঝুলে" থাকে। Absolute গঠনের নিজস্ব কর্তা থাকে, তাই এই সমস্যা হয় না।
+1 যে কাজটি করছে, তাকেই প্রধান clause-এর কর্তা করুন।
+1x1 Considering, regarding, judging from, generally speaking এখন preposition বা মন্তব্য হিসেবে স্বাধীনভাবে বসতে পারে।
+1m1 গাছ হাঁটছিল না। কে হাঁটছিল, তাকে কর্তা করুন।
+1m2 "আমরা" ঠান্ডা দিন নই; participle-এর নিজের কর্তা দরকার: It being a cold day।
+2 Noun + participle মিলে নিজের কর্তাসহ absolute phrase হয়। এটি মূলত সাহিত্যিক।
+2u1 উদাহরণ: The meeting being over, we left।
+2m1 শুধু কমা দিয়ে দুটি পূর্ণ clause জোড়া যায় না: The sun having set।
+2m2 ফোন পড়ছিল না; আসল কর্তার নাম দিন: While I was reading।
+#sent-elements Subject, predicate, object, complement, adverbial: বাক্যের অংশ
+i প্রতিটি clause গড়ে ওঠে কর্তা, ক্রিয়া, কর্ম, complement ও adverbial দিয়ে। প্রচলিত ব্যাকরণ বাক্যকে subject ও predicate-এ ভাগ করে।
+1 Subject বলে বাক্যটি কার বা কীসের কথা; predicate তার সম্পর্কে কিছু বলে। Predicate-এর verb phrase-কে predicator বলে।
+1m1 বিবৃতিতে কর্তা লাগে।
+1m2 ইংরেজিতে কর্তা লাগবেই, অর্থহীন হলেও: It is raining।
+2 Direct object কাজটির লক্ষ্য। Indirect object যে পায় বা উপকৃত হয়; direct object-এর আগে বসে।
+3 Subject complement linking verb-এর পরে বসে কর্তাকে বর্ণনা করে। Object complement কর্মকে বর্ণনা করে।
+4 Adverbial সময়, স্থান, ধরন বা কারণ যোগ করে। বেশির ভাগই বাদ দেওয়া বা সরানো যায়।
+#sent-patterns মূল বাক্যগঠন ও শব্দক্রম
+i ইংরেজি বিবৃতির অল্প কয়েকটি গঠন আছে; সবই কর্তা + ক্রিয়া দিয়ে শুরু।
+1 গঠনগুলো: S+V, S+V+O, S+V+C, S+V+A, S+V+IO+DO, S+V+O+C।
+1u1 S = কর্তা, V = ক্রিয়া, O = কর্ম, C = complement, A = adverbial, IO = indirect object (যে পায়), DO = direct object (যা দেওয়া হয়)।
+1m1 বিবৃতির ক্রম কর্তা + ক্রিয়া + কর্ম: I bought a hat।
+2 ইংরেজিতে বিভক্তি কম, তাই শব্দের ক্রমই বলে কে কী করছে। কর্তা, ক্রিয়া ও কর্ম এই ক্রমে পাশাপাশি থাকে। বাংলায় কর্ম ক্রিয়ার আগে, ইংরেজিতে পরে।
+2m1 ক্রিয়া ও কর্ম আলাদা করবেন না: like this song very much।
+#sent-types-purpose বিবৃতি, প্রশ্ন, আদেশ, বিস্ময়
+i গঠন অনুযায়ী বাক্য declarative, interrogative, imperative বা exclamative।
+1 Declarative বিবৃতি দেয়; interrogative প্রশ্ন করে এবং সাধারণত auxiliary কর্তার আগে বসে।
+1u1 হ্যাঁ-বাচক: She works here। না-বাচক: She doesn't work here।
+2 Imperative আদেশ, নির্দেশ বা আমন্ত্রণ দেয়। মূল ক্রিয়া বসে, কর্তা থাকে না।
+2m1 না-বাচক আদেশ: "Don't" + মূল ক্রিয়া।
+3 Exclamative what বা how দিয়ে শুরু হয় এবং বিবৃতির শব্দক্রম রাখে।
+3m1 Adjective "how"-এর পরে বসে, উল্টো ক্রম হয় না: How kind she is!
+3m2 "What" + একবচন countable noun-এ "a/an" লাগে: What a beautiful day!
+#sent-types-structure সরল, যৌগিক, জটিল ও মিশ্র বাক্য
+i বাক্যে কয়টি ও কী ধরনের clause আছে, তা দিয়ে গঠন ঠিক হয়।
+1 Simple = একটি স্বাধীন clause। Compound = দুই বা বেশি স্বাধীন clause। Complex = একটি স্বাধীন ও অন্তত একটি অধীন clause। Compound-complex = দুটিই।
+1u1 স্বাধীন + স্বাধীন = compound; স্বাধীন + অধীন = complex; দুই ধরন একসঙ্গে = compound-complex।
+1m1 অধীন clause একা বাক্য হয় না; কমা দিয়ে যুক্ত করুন।
+1m2 দুটি স্বাধীন clause-এর মাঝে conjunction, semicolon বা period লাগে।
+2 দুটি কর্তা বা দুটি ক্রিয়া থাকলেই বাক্য compound হয় না।
+#sent-minor ক্রিয়াহীন, সংক্ষিপ্ত ও খণ্ড বাক্য
+i প্রতিটি পূর্ণ বার্তা পূর্ণ বাক্য নয়। কথা, সাইনবোর্ড ও সৃজনশীল লেখায় সংক্ষিপ্ত রূপ স্বাভাবিক।
+1 কিছু প্রচলিত বা ক্রিয়াহীন কথা একা দাঁড়াতে পারে: "No smoking." "Like father, like son." "Happy birthday!"
+2 আলাপে প্রসঙ্গ থেকে বোঝা যায় এমন শব্দ বাদ যায়।
+3 আনুষ্ঠানিক লেখায় অধীন clause বা phrase-কে আলাদা বাক্য হিসেবে লেখা ভুল।
+3m1 প্রথম অংশটি অধীন clause; পরেরটির সঙ্গে যুক্ত করুন।
+3m2 Participle phrase একা বাক্য হয় না।
+3m3 Relative clause-এর পরে "my friend"-এর মূল ক্রিয়া নেই।
+#sent-inversion-fronting শব্দ সামনে আনা, সরানো ও extraposition
+i জোর ও প্রবাহের জন্য বাক্যের অংশ স্বাভাবিক জায়গা থেকে সরানো যায়।
+1 আগের কথার সঙ্গে যোগ রাখতে বা জোর দিতে কর্ম, complement বা adverbial শুরুতে আসতে পারে।
+2 কর্তা যদি clause হয়, সেটি সাধারণত শেষে যায় এবং জায়গায় "it" বসে।
+2u1 Noun clause শেষে যায়, "it" কর্তার জায়গা নেয়: It is clear that she knows।
+2m1 কর্তার জায়গায় "it" লাগবে: It is clear।
+2m2 এখানে that + কর্তা + পূর্ণ ক্রিয়া লাগে: It is a pity that you are leaving।
+3 অনানুষ্ঠানিক কথায় noun phrase clause-এর বাইরে গিয়ে pronoun দিয়ে আবার আসতে পারে।
+3m1 এটি কথ্য রীতি; আনুষ্ঠানিক লেখায় "My brother never calls" লিখুন।
+4 বিশেষক ও clause যোগ করে বাক্য বড় করুন; clause-কে phrase বানিয়ে ছোট করুন।
+#phrases-overview Phrase, head ও গঠন-অংশ
+i Phrase এক বা একাধিক শব্দ, যা head-কে ঘিরে এক একক হিসেবে কাজ করে। এর নিজস্ব কর্তা-ক্রিয়া জোড়া নেই।
+1 Head অনুযায়ী নাম: noun phrase (the old car), verb phrase (has been working), adjective phrase (very proud of you), adverb phrase (quite slowly), prepositional phrase (in the garden)।
+2 Modifier বাদ দেওয়া যায়; complement head-এর অর্থ পূর্ণ করে।
+2m1 "Fond"-এর পরে "of" লাগে: fond of music।
+2m2 "Afraid"-এর পরে "of" লাগে: afraid of spiders।
+3 প্রচলিত আমেরিকান ব্যাকরণে very, quite, rather-এর মতো শব্দকে qualifier বা intensifier বলে; এগুলো adjective বা adverb-এর জোর বাড়ায় বা কমায়।
+4 সত্যিকারের phrase এক শব্দ দিয়ে বদলানো যায়, একসঙ্গে সরানো যায়, বা ছোট উত্তর হিসেবে বলা যায়।
+#phrases-verbal Infinitive, gerund, participial ও absolute phrase
+i Verbal phrase অসমাপিকা ক্রিয়া দিয়ে গড়া এবং noun, adjective বা adverb-এর কাজ করে। আধুনিক ব্যাকরণ এগুলোকে non-finite clause-ও বলে।
+1 Gerund phrase noun-এর কাজ করে। Infinitive phrase noun, adjective বা adverb। Participial phrase adjective বা adverb।
+1m1 "To" ও gerund একসঙ্গে নয়: Driving বা To drive।
+1m2 ক্রিয়া কর্তা হলে -ing বা "to" লাগে: Learning a language।
+2 Absolute phrase = noun + participle বা অন্য বিশেষক; পুরো clause নিয়ে মন্তব্য করে।
+#phrases-appositive Appositive: পাশে বসা ব্যাখ্যা
+i Appositive এমন noun phrase, যা আরেকটির পাশে বসে তার অন্য নাম দেয় বা ব্যাখ্যা করে।
+1 শুধু বাড়তি তথ্য দিলে কমা দিন। কোনটি তা চিনিয়ে দিলে কমা নয়।
+1m1 বাড়তি তথ্যের দুই পাশেই কমা লাগে।
+1m2 বাড়তি appositive-এর দুই পাশে কমা: My boss, Ms. Lee, is।
+#clauses-overview স্বাধীন, অধীন, সমাপিকা ও অসমাপিকা clause
+i Clause-এ ক্রিয়া থাকে, সাধারণত কর্তাও। স্বাধীন (main) clause একা দাঁড়াতে পারে; অধীন (subordinate) clause পারে না।
+1 Because, if, that-এর মতো শব্দ clause-কে অধীন করে। যে বড় clause-এর ভেতরে সেটি থাকে, তাকে matrix clause বলে।
+1m1 "That" নিজের clause-এর শুরুতে বসে: I know that you are right।
+1m2 "Because" clause-কে অধীন করে, তাই একা দাঁড়ায় না।
+2 Finite clause-এর ক্রিয়ায় tense বা modal থাকে। Non-finite clause-এ infinitive, -ing বা past participle থাকে।
+3 কিছু clause-এ সহজে বোঝা যায় এমন ক্রিয়া বাদ থাকে: when ready।
+#clauses-noun Noun clause: that, whether, if ও wh-
+i Noun clause noun phrase-এর কাজ করে: কর্তা, কর্ম, complement বা preposition-এর কর্ম।
+1 Clause কর্ম হলে "that" বাদ দেওয়া যায়, কর্তা হলে যায় না।
+1u1 Be ও adjective-এর পরেও বসে: The problem is that we are late। I am sure that he knows।
+1m1 কর্তা হওয়া clause-এ "that" লাগে: That she lied।
+1m2 Noun clause-এর নিজের কর্তা লাগে: I think it is।
+2 বাক্যের ভেতরের প্রশ্নে বিবৃতির শব্দক্রম থাকে।
+2u1 উদাহরণ: I wonder where she is। (where is she নয়)
+2m1 ভেতরের প্রশ্নে ক্রম উল্টায় না: where he lives।
+3 কর্ম হিসেবে দুটিই চলে। কর্তা হিসেবে, preposition-এর পরে ও "to"-র আগে শুধু "whether"।
+3u1 I don't know if he is coming: এখানে "if" মানে "whether" (কি না), শর্ত নয়।
+3m1 Preposition-এর পরে ও "to"-র আগে "whether"।
+#clauses-relative Relative clause: noun-এর বর্ণনা
+i Relative (adjective) clause noun-কে বর্ণনা করে। Relative pronoun নিজের clause-এ কর্তা, কর্ম বা মালিক হতে পারে।
+1 Relative clause-এ দ্বিতীয় কর্তা বা কর্ম যোগ করবেন না।
+1u1 গঠন: পুনরাবৃত্ত noun-এর বদলে who, which বা that দিন এবং clause-এর শুরুতে আনুন।
+1m1 "Who" ইতিমধ্যে কর্তা, "he" বাদ দিন।
+1m2 Relative pronoun ইতিমধ্যে কর্ম, "it" বাদ দিন।
+2 যে noun-কে বর্ণনা করে তার পাশে clause বসান। ক্রিয়া সেই noun-এর সঙ্গে মেলে।
+2m1 ক্রিয়া "man"-এর সঙ্গে মেলে: speaks।
+#clauses-restrictive নির্দিষ্টকারী ও বাড়তি তথ্যের clause
+i Restrictive clause বলে কোনটি; non-restrictive clause বাড়তি তথ্য দেয় এবং কমা দিয়ে আলাদা থাকে।
+1 কমা না থাকলে clause noun-কে সীমিত করে; কমা থাকলে শুধু তথ্য যোগ করে।
+2 কমার পরে who, whom, whose বা which দিন, "that" নয়; pronoun বাদও দেবেন না।
+2m1 বাড়তি তথ্যের clause "that" দিয়ে শুরু হয় না: which।
+2m2 কমার পরে "which", "that" নয়।
+3 অনেক আমেরিকান guide restrictive clause-এ "that" পরামর্শ দেয়। "Which"-ও শুদ্ধ এবং ব্রিটিশ ইংরেজিতে প্রচলিত।
+4 "Which" আগের পুরো clause-কেও বোঝাতে পারে।
+4m1 আগের পুরো কথা বোঝাতে "which"; "what" পারে না।
+#clauses-relative-advanced Free relative, পরিমাণসহ relative ও সংক্ষিপ্ত রূপ
+i উচ্চতর relative গঠন: antecedent ছাড়া clause (what, whoever), "of which"-সহ clause ও সংক্ষিপ্ত clause।
+1 What, whoever, whatever, whichever একসঙ্গে noun ও relative pronoun।
+1m1 "What" মানেই "যে জিনিসটি", আগে "that" লাগে না।
+2 নিজের clause-এ pronoun-এর কাজ দেখে বাছুন।
+2m1 "Whoever" হলো "needs"-এর কর্তা।
+3 বাড়তি তথ্যের clause-এ some of whom, most of which ইত্যাদি ব্যবহার করুন।
+3m1 "All of them" দিলে comma splice হয়; "all of whom" দিন।
+#clauses-adverbial সময়, স্থান, কারণ, উদ্দেশ্য ও ফলের clause
+i Adverbial clause adverb-এর মতো বলে কখন, কোথায়, কেন, কীভাবে বা কোন শর্তে।
+1 When, while, before, after, until, as soon as, wherever। ভবিষ্যতের জন্য present রূপ দিন।
+1m1 ভবিষ্যৎ সময়ের clause-এ "will" নেই: until you finish।
+1m2 ভবিষ্যৎ সময়ের clause-এ present: When I get home।
+2 "So that" + modal উদ্দেশ্য; "so...that" ফল।
+2m1 এখানে "so that"-এর পরে could + মূল রূপ: could understand।
+3 Because, since, as কারণ দেখায়।
+#clauses-adverbial-advanced স্বীকার, ধরন, অনুপাত ও সংক্ষিপ্ত adverbial clause
+i এসব clause সূক্ষ্ম সম্পর্ক বোঝায় এবং প্রায়ই ছোট করা যায়।
+1 Although, even though, while, whereas, এবং however + adjective। আনুষ্ঠানিক রীতিতে adjective + as-ও চলে: Tired as he was।
+1m1 একটি সংযোগশব্দ দিন, দুটি নয়: "but" বাদ।
+2 As, as if, as though ধরন বোঝায়। Conjunction হিসেবে "like" কথায় প্রচলিত, আনুষ্ঠানিক লেখায় প্রায়ই এড়ানো হয়।
+2m1 আনুষ্ঠানিক লেখায় "as if"।
+3 The + comparative..., the + comparative...: The more you read, the more you learn।
+4 দুই clause-এর কর্তা এক হলে কর্তা ও "be" বাদ দিন, বা -ing ব্যবহার করুন।
+4m1 সংক্ষিপ্ত active clause-এ -ing: While waiting।
+#coordination সমমর্যাদায় ও অধীনতায় যুক্ত করা
+i Coordination সমান অংশ যুক্ত করে; subordination একটিকে অন্যটির ওপর নির্ভরশীল করে। কোনটি বেশি গুরুত্বপূর্ণ, এই পছন্দ তা দেখায়।
+1 সমান গুরুত্বের কথা "and"-জাতীয় শব্দে যুক্ত করুন; পটভূমির তথ্য অধীন clause-এ দিন।
+1m1 উদ্দেশ্য অধীন অংশ, "and" দিয়ে যুক্ত হয় না: opened the window to let in।
+2 Syndetic-এ conjunction থাকে; asyndetic-এ প্রভাবের জন্য বাদ যায়, তালিকায় বেশি দেখা যায়।
+3 "Old men and women" মানে শুধু পুরুষেরা বৃদ্ধ, এমনও হতে পারে। স্পষ্ট করতে শব্দ আবার লিখুন বা ক্রম বদলান।
+3m1 প্রথম বাক্যটির দুটি অর্থ হতে পারে।
+4 Clause যুক্ত করা "nor"-এর পরে প্রশ্নের শব্দক্রম দিন।
+4m1 "Nor"-এর পরে ক্রম উল্টায়: nor did he write।
+4m2 "Nor"-এর পরে auxiliary কর্তার আগে: nor can he dance।
+#cond-real Zero ও first conditional
+i বাস্তব শর্তবাক্য এমন শর্ত বলে, যা সব সময় সত্য বা সত্যিই ঘটতে পারে।
+1 Zero: সাধারণ সত্য ও অবধারিত ফলে দুই অংশেই present simple।
+2 First: if-clause-এ present; প্রধান clause-এ will, modal বা আদেশ।
+2x1 ইচ্ছা বা রাজি হওয়া বোঝালে if-clause-এ "will" চলে: "If you will wait here, I'll get the manager."
+2m1 If-clause-এ ভবিষ্যতের "will" নেই: If it rains।
+2m2 ভবিষ্যতের বাস্তব ফলে "will": I will tell her।
+3 If-clause আগে এলে কমা দিন।
+#cond-unreal Second ও third conditional
+i অবাস্তব শর্তবাক্য কাল্পনিক, অসম্ভাব্য বা অতীতের বিপরীত অবস্থা বোঝায়।
+1 Second: if-clause-এ past simple, প্রধান clause-এ would, could বা might; বর্তমান বা ভবিষ্যতের কল্পনা।
+1m1 প্রমিত ইংরেজিতে if-clause-এ "would" নেই: If I had।
+1m2 বর্তমানের কাল্পনিক শর্তে simple past: If I knew।
+2 Third: if-clause-এ past perfect, প্রধান clause-এ would have + past participle; অতীতে যা ঘটেনি।
+2m1 If-clause-এ past perfect: If she had studied।
+3 সব পুরুষে "were" প্রচলিত এবং আনুষ্ঠানিক রীতিতে পছন্দের। "If I was" অনানুষ্ঠানিক কথায় সাধারণ।
+#cond-mixed মিশ্র, উল্টো ও উহ্য শর্ত
+i শর্তবাক্যে সময় মেশানো যায়, "if" বাদ দেওয়া যায়, এমনকি if-clause না-ও থাকতে পারে।
+1 অতীতের শর্ত + বর্তমানের ফল, বা বর্তমানের শর্ত + অতীতের ফল।
+1m1 ফলটি এখনকার, তাই would + মূল রূপ: would be rich now।
+2 আনুষ্ঠানিক ইংরেজিতে "if" বাদ দিয়ে had, were বা should কর্তার আগে আনুন।
+2m1 শুরুর "had"-এর পরে past participle: Had I known।
+3 But for, without, otherwise ও "with" দিয়েও শর্ত বোঝানো যায়।
+#cond-alternatives Unless, provided that, as long as, even if: if-এর বিকল্প
+i "If"-এর বদলে বা অর্থ সূক্ষ্ম করতে কয়েকটি শব্দ আছে।
+1 "Unless" মানে "যদি না"। এর clause সাধারণত হ্যাঁ-বাচক।
+1u1 বিকল্পগুলো: unless, provided that, as long as, in case, otherwise।
+1m1 "Unless"-এই না-বাচক অর্থ আছে: unless you come।
+1m2 "Unless" মানেই "if not": Unless you hurry।
+2 Provided (that), providing (that), as long as, on condition that মানে "কেবল যদি"।
+3 "Even if" বলে শর্তটি সত্য হলেও ফল বদলাবে না।
+3m1 "Even if"-এর পরে কর্তা এবং ভবিষ্যতের জন্য present: Even if it rains।
+#cond-wish Wish ও if only
+i আফসোস বা অবস্থা অন্যরকম হওয়ার ইচ্ছা বোঝায়।
+1 এখন যা সত্য নয়, তার জন্য past রূপ।
+1m1 বর্তমানের ইচ্ছায় past রূপ: I wish I had।
+2 অতীতের আফসোসে past perfect।
+3 অন্যের আচরণে বিরক্তি বা বদলের আশা বোঝাতে would।
+3m1 নিজের অবস্থার ক্ষেত্রে "would" নয়: I wish I were rich।
+4 সম্ভব হলে "hope", অবাস্তব হলে "wish"।
+#passive-basic Passive voice (কর্মবাচ্য)
+i Passive-এ কাজ যার ওপর পড়ে সে-ই কর্তা হয়: "The window was broken." গঠন: be + past participle।
+1 Tense থাকে "be"-তে; মূল ক্রিয়া সব সময় past participle।
+1u1 Present: am/is/are + participle (It is made here)। Past: was/were + participle (It was made here)।
+1m1 Passive-এ past participle লাগে: built।
+1m2 Passive-এ "be" লাগে: English is spoken।
+2 দরকারি তথ্য হলেই "by" দিয়ে কর্তার নাম দিন।
+2u1 কর্তা অজানা, স্পষ্ট বা গুরুত্বহীন হলে বাদ দেওয়াই স্বাভাবিক: My car was stolen।
+3 কর্মহীন ক্রিয়ার (happen, arrive, die) passive হয় না।
+3m1 "Happen" অকর্মক: The accident happened।
+#passive-tenses সব tense ও modal-এ passive
+i বেশির ভাগ tense ও modal-এ passive হয়। শুধু "be"-এর রূপ বদলায়।
+1 রূপগুলো: is being done, was being done, has been done, had been done, will be done, will have been done।
+1u1 Present continuous: am/is/are being + participle। Present perfect: has/have been + participle।
+1m1 Continuous passive-এ "being" + past participle: is being repaired।
+1m2 Present perfect passive-এ "been" লাগে: have been sent।
+2 Modal + be + past participle; অতীতে modal + have been + past participle।
+2m1 Modal passive-এ "be" লাগে: must be signed।
+3 Infinitive ও gerund: to be done, to have been done, being done।
+#passive-advanced Get-passive, দুই কর্ম ও reporting passive
+i উচ্চতর passive: অনানুষ্ঠানিক "get", দুই কর্মের ক্রিয়া, এবং "বলা হয়" ধরনের গঠন।
+1 অনানুষ্ঠানিক ইংরেজিতে get + past participle, বিশেষত কর্তার ওপর প্রভাব পড়লে।
+2 যেকোনো কর্ম কর্তা হতে পারে, তবে ব্যক্তিকে কর্তা করা বেশি প্রচলিত।
+2m1 বাকি কর্মের আগে preposition নেই: was given an award।
+3 It + passive + that-clause, অথবা কর্তা + passive + infinitive।
+3m1 "It is said that he is rich" বা "He is said to be rich"।
+4 Participle-এর পরে preposition রেখে দিন।
+4m1 "Deal with"-এর preposition থাকে: was dealt with।
+#active-voice Active voice ও voice বাছাই
+i Active voice-এ কর্তাই কাজ করে। সরাসরি ও ছোট বলে ইংরেজিতে এটিই স্বাভাবিক।
+1 কে করেছে তা গুরুত্বপূর্ণ হলে active দিন।
+1u1 যে কাজ করে তাকে কর্তা করুন: Ana wrote the song। দুই voice-এর মূল অর্থ এক, জোর আলাদা।
+1m1 Active রূপ ছোট ও স্পষ্ট; passive ভুল নয়।
+1m2 মিস্ত্রি কাজটি করেছেন, তাই active: repaired।
+2 বৈজ্ঞানিক লেখায়, কৌশলে কথা বলতে, এবং আলোচ্য বিষয়কে কর্তা রাখতে passive কাজে লাগে।
+3 "Be" থাকলেই passive নয়: "She was sleeping" active। Passive-এ be + past participle এবং কাজ যার ওপর পড়ে সে-ই কর্তা।
+3m1 "Arrive" অকর্মক, passive নেই: arrived late।

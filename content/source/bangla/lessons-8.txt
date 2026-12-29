@@ -1,0 +1,122 @@
+#biz-requests ভদ্র অনুরোধ ও জিজ্ঞাসা
+i ব্যবসায় সরাসরি আদেশ অভদ্র শোনায়। ইংরেজি modal, পরোক্ষ প্রশ্ন ও কারণ দিয়ে অনুরোধ নরম করে।
+1 "Could you" ও "Would you" ভদ্র ও নিরপেক্ষ। "Can you" বন্ধুসুলভ। সাধারণ নিয়মিত কাজে "please" + আদেশ চলে।
+1m1 Modal-এর পরে "to" নেই: Could you send।
+1m2 খালি আদেশ হুকুমের মতো শোনায়।
+2 "Could you tell me" বা "I would like to know"-এর পরে বিবৃতির শব্দক্রম।
+2m1 পরোক্ষ প্রশ্নে কর্তা ক্রিয়ার আগে: what the price is।
+2m2 ভেতরের প্রশ্নে বিবৃতির ক্রম: when you will ship।
+3 নির্দিষ্ট কিছুর জন্য ধন্যবাদ দিন। আনুষ্ঠানিক অনুরোধে "I would appreciate it if"।
+3m1 "Response" noun; "respond" ক্রিয়া।
+3m2 If-clause-এর আগে "appreciate"-এর কর্ম "it" লাগে।
+#biz-first-contact নতুন গ্রাহকের কাছে কোম্পানির পরিচয়
+i অচেনা কাউকে প্রথম বার্তা ছোট ও পাঠককেন্দ্রিক হবে: আপনি কে, কেন তাঁকেই লিখছেন, কী দিতে পারেন, আর ছোট কোন পদক্ষেপ চান।
+1 Relative clause বা appositive দিয়ে এক বাক্যে কোম্পানি, স্থান ও ব্যবসা বলুন।
+1m1 "Company"-র আগে article লাগে এবং ক্রিয়া একবচন: We are a company that produces।
+1m2 "Specialize" ক্রিয়া, "is" লাগে না: Our company specializes in।
+2 বার্তাটি এই পাঠকের জন্যই তা দেখান: তাঁর পণ্য, বাজার বা প্রয়োজনের কথা বলুন, আর শুধু যাচাই করা তথ্য দিন।
+2m1 নিজের প্রশংসার চেয়ে যাচাইযোগ্য তথ্য বেশি জোরালো।
+3 শেষে সহজে উত্তর দেওয়া যায় এমন একটি ছোট প্রশ্ন করুন।
+3m1 "Would like" + ব্যক্তি + to-infinitive: Would you like me to send।
+3m2 আগ্রহ মানুষটির, তাই -ed: interested।
+#biz-products পণ্য ও সুবিধার বর্ণনা
+i পণ্যের বর্ণনা তিন প্রশ্নের উত্তর দেয়: এটি কী, কী করে, গ্রাহকের কী লাভ। কেবল প্রমাণ করা যায় এমন দাবি করুন।
+1 Simple present, passive এবং "be made of", "be used for", "come in" ব্যবহার করুন।
+1m1 Passive-এ past participle: is used।
+1m2 "Consist of" active ক্রিয়া: consists of।
+2 "So", "which means" বা "allows you to" দিয়ে বৈশিষ্ট্যকে সুবিধার সঙ্গে জুড়ুন।
+2m1 "Allow"-এর পরে to-infinitive-এর আগে ব্যক্তি লাগে: allows you to save।
+3 একই ধরনের জিনিস তুলনা করুন; ফল ভিন্ন হতে পারে এমন হলে দাবি নরম করুন।
+3m1 চরম দাবি সহজে প্রশ্নবিদ্ধ হয়; সীমিত দাবি বিশ্বাসযোগ্য।
+3m2 একটিই comparative রূপ: cheaper।
+#biz-quotation দরপত্র, দাম ও শর্ত
+i দরপত্র নির্ভুল হতে হবে। "Per", "by", "within", "until"-এর মতো ছোট শব্দই ঠিক করে আপনি কী প্রতিশ্রুতি দিলেন।
+1 মুদ্রা, পরিমাণ ও একক লিখুন: $2.40 per kilogram। "Per"-এর পরে article ছাড়া একবচন noun।
+1m1 "Per"-এর পরে একবচন একক: per kilogram।
+1m2 "Discount" এখানে গণনাযোগ্য: a 5% discount।
+2 "By" মানে ওই সময়ের মধ্যে; "until" মানে ওই সময় পর্যন্ত; "within" সময়ের দৈর্ঘ্য।
+2u1 সময়সীমা (by June 30) কাজের শেষ দিন; মেয়াদ (until June 30) দাম কতদিন খোলা থাকবে।
+2m1 কোনো সময় পর্যন্ত চলা অবস্থায় "until"।
+2m2 মালিকানার apostrophe লাগে: ten days' time।
+3 মূল্য পরিশোধ, ডেলিভারি ও সর্বনিম্ন অর্ডার ছোট ও সম্পূর্ণ তথ্যে লিখুন।
+3u1 আন্তর্জাতিক বাণিজ্যে FOB, CIF-এর মতো তিন অক্ষরের শর্ত থাকে। স্থান ও নিয়মের সংস্করণ লিখুন, যাতে দুই পক্ষ একই অর্থ বোঝে।
+3u2 মাসের নাম কথায় লিখুন (4 May বা May 4), কারণ 4/5 যুক্তরাষ্ট্রে ৫ এপ্রিল, অন্য অনেক দেশে ৪ মে।
+3m1 নির্দিষ্ট phrase "subject to change", noun দিয়ে।
+#biz-followup চাপ না দিয়ে আবার যোগাযোগ
+i অনেক প্রথম বার্তার উত্তর আসে না। ভালো follow-up ছোট, ভদ্র, এবং নতুন কিছু বা সহজ উত্তরের পথ দেয়।
+1 তারিখ দেওয়া বার্তার জন্য simple past, বিষয়ের জন্য "following up on"।
+1m1 "Last week"-এর মতো শেষ হওয়া সময়ে simple past: sent।
+1m2 প্রচলিত preposition "on", একটিই যথেষ্ট।
+2 "I was wondering", "I wanted to check" বর্তমানের কথা বলে, তবে কম সরাসরি শোনায়।
+2m1 "Why" দিয়ে প্রশ্ন দোষারোপের মতো শোনায়।
+2m2 পরোক্ষ হ্যাঁ/না প্রশ্ন "if" বা "whether" দিয়ে শুরু: if you need।
+3 বেছে নেওয়ার সুযোগ, কারণসহ সময়সীমা, বা ভদ্রভাবে "না" বলার পথ দিন।
+3m1 ভবিষ্যতের if-clause-এ present: If you need।
+3m2 সঠিক phrase "no longer"।
+#biz-negotiation শর্ত দিয়ে দরকষাকষি
+i দরকষাকষি মানে বিনিময়, আর conditional তার ব্যাকরণ: কিছু পেলে তবেই কিছু দেবেন।
+1 First conditional সত্যিকারের প্রস্তাব; second conditional প্রতিশ্রুতি ছাড়া ভাবনা যাচাই করে।
+1m1 If-clause-এ present: If you order।
+1m2 Second conditional-এর if-clause-এ past: If you increased।
+2 "Provided that", "as long as", "on condition that" কঠোর শর্ত; "unless" মানে "যদি না"।
+2m1 "Unless"-এই না-বাচক অর্থ আছে: unless we receive।
+3 সহানুভূতি দেখান, নরমভাবে "না" বলুন, কারণ দিন, অন্য প্রস্তাব দিন।
+3m1 "I'm afraid" ও "could not" প্রত্যাখ্যান নরম করে।
+3m2 "I am afraid"-এর পরে সরাসরি clause, "but" নয়।
+#biz-orders নমুনা, পরীক্ষা, অর্ডার ও চালান
+i অর্ডারের বার্তা বলে কী হয়েছে, কী হচ্ছে ও এরপর কী হবে। Tense ও passive-ই মূল অর্থ বহন করে।
+1 শেষ ধাপে present perfect passive, চলমান ধাপে present continuous passive, ভবিষ্যতে "will be"।
+1m1 "Yesterday"-র সঙ্গে simple past: was shipped।
+1m2 Passive-এ participle "sent"।
+2 পরিমাণ, পণ্য, দাম ও তারিখ আবার লিখুন এবং ভুল থাকলে জানাতে বলুন।
+2m1 উদ্দেশ্যে "to" + মূল ক্রিয়া: to confirm।
+2m2 "Ask for"-এর preposition লাগবে: that you asked for।
+3 পরীক্ষা simple past-এ, সিদ্ধান্ত present-এ। কী পরীক্ষা হলো, কীভাবে, এবং এরপর কী, তা বলুন।
+3m1 কর্তা ও ক্রিয়ার সংখ্যা মিলতে হবে: results were।
+3m2 "Last week"-এর সঙ্গে simple past: tested।
+#biz-problems অভিযোগ, ক্ষমা ও সমাধান
+i কিছু ভুল হলে গ্রাহক দেখতে চান আপনি বুঝেছেন, সৎ আছেন এবং ব্যবস্থা নেবেন।
+1 Passive বা নিরপেক্ষ কর্তা দিন এবং তথ্য দিন: কী, কখন, কতটা।
+1m1 নিরপেক্ষ কর্তা পাঠককে আক্রমণ না করে সমস্যা বলে।
+1m2 বহুবচন কর্তার সঙ্গে "were"।
+2 কোনো বিষয় বা কাজের জন্য ক্ষমা: apologize for; ব্যক্তির কাছে: apologize to।
+2m1 কারণের আগে "for" লাগে: apologize for the delay।
+2m2 "For" + -ing অথবা "to" + মূল ক্রিয়া, দুটি একসঙ্গে নয়।
+3 এখনই নেওয়া সিদ্ধান্তে "will", সঙ্গে তারিখ দিন।
+3m1 "Will"-এর পরে মূল রূপ: will look।
+3m2 সময়সীমায় "by"।
+#biz-meetings কল, মিটিং ও স্পষ্ট করে নেওয়া
+i কলে সব ইশারা দেখা যায় না, তাই কী করছেন তা স্পষ্ট বলুন: শুরু, যাচাই, দ্বিমত, শেষ।
+1 আলোচনা চালাতে "Let's" + ক্রিয়া এবং "I'd like to" + ক্রিয়া।
+1m1 "Let's"-এর পরে "to" নেই: Let's start।
+1m2 "Would like"-এর পরে to-infinitive: like to discuss।
+2 কী শুনতে পাননি বলুন, এবং যা শুনেছেন তা আবার বলুন।
+2m1 শুধু "What?" অভদ্র শোনাতে পারে।
+2m2 মূল ক্রিয়ার প্রশ্নে do লাগে: What does this word mean?
+2m3 "Explain" + বিষয় + "to" + ব্যক্তি: explain the process to me।
+3 সরাসরি একমত হোন। দ্বিমতে নরম শব্দ ও কারণ দিন। শেষে কে কী করবেন আবার বলুন।
+3m1 "Agree" ক্রিয়া, "am" লাগে না।
+3m2 "Agree"-এর না-বাচকে "do": I do not agree।
+#biz-reports ফল ও প্রবণতার প্রতিবেদন
+i প্রতিবেদন সংখ্যাকে বাক্যে রূপ দেয়। সঠিক preposition ও সতর্ক ক্রিয়া পাঠককে ভুল সিদ্ধান্ত থেকে বাঁচায়।
+1 পরিবর্তনের ক্রিয়ার সঙ্গে adverb (sales rose sharply); noun-এর সঙ্গে adjective ও "in" (a sharp rise in sales)।
+1m1 ক্রিয়াকে adverb বর্ণনা করে: sharply।
+1m2 "Increase"-এর পরে "in": an increase in demand।
+2 "By" কতটা বদলেছে; "to" শেষ মান; "from" শুরুর মান।
+2m1 পরিবর্তনের পরিমাণে "by" বা কোনো preposition নয়।
+3 তথ্য সরাসরি বলুন, কারণ নরম করে বলুন: may, seems to, is likely to, probably because।
+3m1 "After" সময়ের ক্রম বলে; "because" কারণ দাবি করে, যার প্রমাণ লাগে।
+3m2 "Is due to"-র সঙ্গে adverb লাগে: probably।
+#biz-diplomacy কূটনৈতিক ও কৌশলী ভাষা
+i একই কথা কম জোরে বলা। Modal, না-বাচক ইতিবাচক শব্দ, "seem" ও "quite" দিয়ে দুই পক্ষের সম্মান থাকে।
+1 "Would", "could", "might", "seem" কথাকে তথ্য নয়, মত হিসেবে দেখায়।
+1m1 "Seems" এবং "your"-এর বদলে "the" দোষারোপ সরিয়ে দেয়।
+1m2 "Seem"-এর পরে to-infinitive: seems to be।
+2 "Not very convenient" শোনায় "inconvenient"-এর চেয়ে নরম; "not entirely sure" "doubtful"-এর চেয়ে।
+2m1 না-বাচক শব্দের চেয়ে "not + ইতিবাচক শব্দ" নরম।
+2m2 Adjective "sure"-কে adverb বর্ণনা করে: entirely।
+3 পাঠককে প্রস্তুত করুন, খবরটি একবার স্পষ্ট বলুন, কারণ বা বিকল্প দিন।
+3u1 নরম করতে গিয়ে বার্তা লুকাবেন না; উত্তর যে "না", তা বোঝা যেতে হবে।
+3u2 প্রায়ই তিন ধাপ: ধন্যবাদ, কারণসহ স্পষ্ট "না", এবং বিকল্প।
+3m1 এই আনুষ্ঠানিক phrase-এ to-infinitive: regret to inform।
+3m2 "Able"-এর পরে to-infinitive: able to extend।

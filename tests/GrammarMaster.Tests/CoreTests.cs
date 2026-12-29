@@ -50,11 +50,11 @@ public class ContentTests
         Assert.All(Shared.Pack.Passages.SelectMany(p => p.Questions), q => { Assert.Contains(q.TopicId, ids); Assert.True(Grader.Grade(q, Answers.Right(q)).Correct, q.Id); });
     }
     [Fact] public void Writing_models_respect_their_word_limits() => Assert.All(Shared.Pack.WritingTasks, w => { int n = w.Model.Split([' ', '\n'], StringSplitOptions.RemoveEmptyEntries).Length; Assert.True(n >= w.MinWords && n <= w.MaxWords, $"{w.Id}: {n} words, limits {w.MinWords}-{w.MaxWords}"); });
-    [Fact] public void Translations_cover_the_same_terms_in_each_language() { var by = Shared.Pack.Translations.GroupBy(t => t.Language).ToDictionary(g => g.Key, g => g.Select(t => t.TermId).Order().ToList()); Assert.Equal(["bn", "es", "zh"], by.Keys.Order()); Assert.Equal(by["es"], by["bn"]); Assert.Equal(by["es"], by["zh"]); Assert.True(by["es"].Count >= 40); }
-    [Theory] [InlineData("passage")] [InlineData("task")] [InlineData("translation")]
+    [Fact] public void Translations_cover_the_same_terms_in_each_language() { var by = Shared.Pack.Translations.GroupBy(t => t.Language).ToDictionary(g => g.Key, g => g.Select(t => t.TermId).Order().ToList()); Assert.Equal(["bn", "es", "zh"], by.Keys.Order()); Assert.Equal(by["es"], by["zh"]); Assert.Equal(Shared.Pack.Terms.Select(t => t.Id).Order(), by["bn"]); Assert.True(by["es"].Count >= 40); }
+    [Theory] [InlineData("passage")] [InlineData("task")] [InlineData("translation")] [InlineData("explanation")] [InlineData("explained twice")]
     public void Validator_catches_broken_practice_material(string kind)
     {
-        var p = Shared.FreshPack(); switch (kind) { case "passage": p.Passages[0] = p.Passages[0] with { Text = "" }; break; case "task": p.WritingTasks[0] = p.WritingTasks[0] with { Topics = ["no-such-lesson"] }; break; case "translation": p.Translations[0] = p.Translations[0] with { TermId = "no-such-term" }; break; }
+        var p = Shared.FreshPack(); switch (kind) { case "passage": p.Passages[0] = p.Passages[0] with { Text = "" }; break; case "task": p.WritingTasks[0] = p.WritingTasks[0] with { Topics = ["no-such-lesson"] }; break; case "translation": p.Translations[0] = p.Translations[0] with { TermId = "no-such-term" }; break; case "explanation": p.Explanations[0] = p.Explanations[0] with { ItemId = "no-such-item" }; break; case "explained twice": p.Explanations.Add(p.Explanations[0]); break; }
         Assert.Contains(PackValidator.Validate(p), i => i.IsError);
     }
     [Fact] public void Json_round_trip_is_lossless() => Assert.Equal(File.ReadAllText(Shared.Json).Trim(), System.Text.Json.JsonSerializer.Serialize(Shared.Pack, PackJson.Options).Trim());

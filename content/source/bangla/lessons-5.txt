@@ -1,0 +1,287 @@
+#reported-statements প্রত্যক্ষ ও পরোক্ষ উক্তি: বিবৃতি
+i Direct speech উদ্ধৃতিচিহ্নে হুবহু কথা বলে; reported (indirect) speech বক্তার নিজের দিক থেকে কথাটির বিষয় জানায়।
+1 Reporting ক্রিয়া অতীত হলে tense সাধারণত এক ধাপ পেছায়: present → past, past → past perfect, will → would, can → could।
+1m1 "Say"-এর পরে সরাসরি ব্যক্তি বসে না; "tell"-এর পরে বসে: told me।
+1m2 "Tell"-এর পরে শ্রোতা লাগে; "say"-এর লাগে না।
+1m3 "Can" পেছনে গিয়ে "could" হয়।
+2 বক্তার অবস্থান অনুযায়ী শব্দ বদলান: I → he/she, today → that day, tomorrow → the next day, here → there।
+3 Reporting ক্রিয়া present হলে বা কথাটি এখনো সত্য হলে tense বদলাতে হয় না।
+3u1 ব্যতিক্রম: এখনো সত্য তথ্য, সঙ্গে সঙ্গে জানানো কথা, এবং might, should, ought to বদলায় না।
+#reported-questions পরোক্ষ প্রশ্ন, আদেশ ও অনুরোধ
+i পরোক্ষ প্রশ্নের গঠন বিবৃতির মতো; পরোক্ষ আদেশে infinitive বসে।
+1 বিবৃতির শব্দক্রম দিন, "do" নয়। হ্যাঁ/না প্রশ্নে if বা whether।
+1m1 পরোক্ষ প্রশ্নে বিবৃতির ক্রম: where I lived।
+1m2 হ্যাঁ/না প্রশ্নে "that" নয়, "if" বা "whether"।
+1m3 বিবৃতির ক্রম থাকে এবং tense পেছায়: what time it was।
+2 Tell বা ask + ব্যক্তি + (not) + to-infinitive।
+2m1 "Tell"-এর পরে সরাসরি ব্যক্তি: told me।
+#reporting-verbs Reporting ক্রিয়া ও তাদের গঠন
+i Suggest, promise, deny, warn শুধু কথা নয়, কথার উদ্দেশ্যও জানায়।
+1 Promise, refuse + to-infinitive; admit, deny, suggest + -ing; warn, advise, remind + ব্যক্তি + to-infinitive; apologize for, accuse of + -ing।
+1u1 Active গঠনে বক্তার নাম থাকে: She claimed that he lied। Admit, deny, suggest-এর পরে gerund।
+1m1 "Suggest"-এর পরে -ing বা that-clause: suggested going।
+1m2 "Deny"-এর পরে -ing: denied taking।
+1m3 "Promise"-এর পরে to-infinitive: promised to help।
+2 "Say" নিরপেক্ষ। "Claim" সন্দেহ বোঝায়; "point out" বা "acknowledge" কথাটি সত্য বলে ধরে নেয়।
+#q-yesno হ্যাঁ/না ও বিকল্প প্রশ্ন
+i হ্যাঁ/না প্রশ্নে auxiliary বা "be" কর্তার আগে বসে। Alternative প্রশ্নে বেছে নিতে বলা হয়।
+1 Auxiliary বা "be" কর্তার আগে আনুন। না থাকলে do, does বা did যোগ করুন।
+1m1 প্রশ্নে ও ছোট উত্তরে "do": Do you like coffee? Yes, I do।
+1m2 "She"-র সঙ্গে "does"।
+1m3 "Like" মূল ক্রিয়া, তাই প্রশ্নে "do": Do you like pizza?
+2 বিকল্পগুলো "or" দিয়ে যুক্ত করুন।
+#q-wh Wh- প্রশ্ন
+i Who, what, when, where, why, which, whose বা how দিয়ে শুরু হয় এবং তথ্য জানতে চায়।
+1 ক্রম: প্রশ্নশব্দ + auxiliary + কর্তা + মূল ক্রিয়া।
+1m1 প্রশ্নে "do" লাগে: Where do you live?
+1m2 Auxiliary কর্তার আগে: What is she doing?
+2 "How"-এর সঙ্গে much, many, old, far, often, long বসে।
+2m1 বয়সের জন্য ইংরেজিতে "be": How old are you?
+#q-subject-object কর্তা ও কর্ম নিয়ে প্রশ্ন
+i প্রশ্নশব্দ নিজেই কর্তা হলে ক্রম উল্টায় না, "do"-ও লাগে না।
+1 Who, what বা which কর্তা হলে সাধারণ বিবৃতির ক্রম।
+1x1 "Did"-এ বিশেষ জোর দিলেই কেবল "Who did call?" চলে।
+1m1 কর্তা নিয়ে প্রশ্নে "did" নেই: Who called you?
+1m2 "What" কর্তা: What happened?
+1m3 কর্তা নিয়ে প্রশ্নে "do" নেই: Who lives here?
+#q-tag Tag question: তাই না?
+i বিবৃতির শেষে ছোট প্রশ্ন: "You're coming, aren't you?" (তাই না?)
+1 Auxiliary আবার দিন, সঙ্গে pronoun। হ্যাঁ-বাচক বাক্যে না-বাচক tag, না-বাচক বাক্যে হ্যাঁ-বাচক tag।
+1m1 ক্রিয়ার সঙ্গে মেলে এমন auxiliary দিন: don't you?
+1m2 Tag-এ "be" আবার আসে: isn't she?
+2 "I am"-এর tag "aren't I?"; "let's"-এর "shall we?"; never, nobody থাকলে বাক্য না-বাচক ধরা হয়।
+2m1 "I am"-এর স্বাভাবিক না-বাচক tag "aren't I"।
+3 সুর উঠলে সত্যিই প্রশ্ন; সুর নামলে সম্মতি আশা করা হয়।
+#q-indirect পরোক্ষ, অন্তর্ভুক্ত ও না-বাচক প্রশ্ন
+i পরোক্ষ প্রশ্ন বেশি ভদ্র: "Could you tell me where the station is?" না-বাচক প্রশ্ন বিস্ময় বা সম্মতির আহ্বান বোঝায়।
+1 ভদ্র সূচনার পরে বিবৃতির শব্দক্রম দিন।
+1m1 ভেতরের প্রশ্নে বিবৃতির ক্রম: where the bank is।
+1m2 ভেতরের প্রশ্নে "does" নেই: what this means।
+2 কর্তার আগে সংক্ষিপ্ত না-বাচক রূপ দিন। উত্তর দিন ঘটনা অনুযায়ী: "yes" মানে কথাটি সত্য।
+3 Echo প্রশ্ন শোনা কথা যাচাই করতে আবার বলে; rhetorical প্রশ্ন বক্তব্য দেয়, উত্তর চায় না।
+#neg-basics Not ও no
+i "Not" ক্রিয়াকে না-বাচক করে; "no" determiner, মানে "not any"।
+1 প্রথম auxiliary বা "be"-এর পরে "not"। না থাকলে do, does বা did যোগ করুন।
+1m1 মূল ক্রিয়ার সঙ্গে "do not" লাগে: I don't like।
+1m2 Modal-এর পরে সরাসরি "not": can't swim।
+1m3 "Not" বসে be-এর পরে; "no" বসে noun-এর আগে: is not at home।
+2 "No" + noun মানে "not any"। ক্রিয়া হ্যাঁ-বাচক থাকে।
+2m1 প্রমিত ইংরেজিতে একটিই না-বাচক শব্দ: I don't have any money।
+#neg-words না-বাচক শব্দ ও double negative
+i Never, nobody, nothing, nowhere, neither, nor এবং hardly-র মতো প্রায়-না-বাচক শব্দ একাই clause-কে না-বাচক করে।
+1 প্রমিত ইংরেজিতে না-বাচক শব্দ থাকলে ক্রিয়া হ্যাঁ-বাচক।
+1u1 না-বাচক pronoun: nobody, no one, nothing, none। না-বাচক adverb: never, nowhere, এবং hardly, seldom।
+1m1 প্রমিত ইংরেজিতে দুটি না-বাচক একসঙ্গে নয়: didn't say anything।
+1m2 একটিই না-বাচক শব্দ দিন: have never been।
+2 Hardly, scarcely, barely, rarely, seldom-এর অর্থই না-বাচক।
+2m1 "Hardly" নিজেই না-বাচক: can hardly hear।
+3 না-বাচক কথায় সম্মতি: Neither/Nor + auxiliary + কর্তা।
+3m1 "So" শুধু হ্যাঁ-বাচক কথায় সম্মতি দেয়; এখানে "Neither do I"।
+#neg-scope না-বাচকের পরিধি
+i Scope মানে না-বাচক শব্দটি বাক্যের কতটুকুর ওপর কাজ করে। "Not" সরালে অর্থ বদলাতে পারে।
+1 "None" ও "nobody" সব অস্বীকার করে; "not all" ও "not every" শুধু "সব"-কে অস্বীকার করে।
+2 "I didn't come because of you"-এর দুটি অর্থ হতে পারে। কমা দিলে বা ঘুরিয়ে লিখলে স্পষ্ট হয়।
+3 Think, believe, suppose-এর ক্ষেত্রে না-বাচক সাধারণত প্রধান ক্রিয়ায় যায়।
+3m1 দুটিই শুদ্ধ, তবে "I don't think he's right" অনেক বেশি প্রচলিত।
+3m2 "Be"-এর না-বাচকে "do" লাগে না; "hope"-এর পরে না-বাচক ভেতরের clause-এ থাকে: I hope you're not angry।
+4 Doubt, deny, fail, without, too...to-র অর্থ না-বাচক, তাই any-জাতীয় শব্দ চলে।
+#inversion-negative না-বাচক শব্দের পরে উল্টো ক্রম
+i না-বাচক বা সীমাবাচক শব্দ দিয়ে বাক্য শুরু হলে প্রশ্নের মতো auxiliary কর্তার আগে আসে।
+1 Never, rarely, seldom, little, not until, no sooner, hardly, only then, under no circumstances শুরুতে এলে ক্রম উল্টায়।
+1m1 Auxiliary কর্তার আগে: Never have I seen।
+1m2 শুরুর "never"-এর পরে auxiliary আগে: Never has she been।
+2 "No sooner"-এর সঙ্গে "than", "hardly"-র সঙ্গে "when"। শুধু প্রথম clause উল্টায়।
+2m1 শুরুর "Not only"-র পরে উল্টো ক্রম: Not only did she win।
+3 প্রধান clause উল্টান, সময়ের clause নয়।
+3m1 উল্টো ক্রম প্রধান clause-এ: Not until I got home did I notice।
+#inversion-other শর্ত, স্থান ও উদ্ধৃতিতে উল্টো ক্রম
+i আনুষ্ঠানিক শর্তবাক্যে, স্থানবাচক শব্দের পরে এবং উদ্ধৃতির reporting clause-এও ক্রম উল্টায়।
+1 একটিতে শুধু auxiliary কর্তার আগে যায়; অন্যটিতে পুরো ক্রিয়া noun কর্তার আগে বসে।
+2 স্থানের phrase শুরুতে ও ক্রিয়া অকর্মক হলে noun কর্তা ক্রিয়ার পরে আসতে পারে। Pronoun কর্তা উল্টায় না।
+2m1 Pronoun কর্তা উল্টায় না: Here it comes।
+2m2 আসল কর্তা "two houses", তাই "stand"।
+3 গল্পে reporting ক্রিয়া noun কর্তার আগে বসতে পারে: said Tom।
+4 So/neither + auxiliary + কর্তা সম্মতি বোঝায়।
+4m1 "ও/তেমনি" অর্থে "so"-র পরে উল্টো ক্রম: so am I।
+#cleft-it It-cleft: জোর দেওয়ার বাক্য
+i Cleft বাক্য এক কথাকে দুই clause-এ ভেঙে একটি অংশে জোর দেয়: "It was Ana who called."
+1 গঠন: It + be + জোর দেওয়া অংশ + that/who + বাকি অংশ।
+1u1 Contrastive focus অন্য সম্ভাবনা বাদ দেয়: It was Ben, not Sam, who called।
+1m1 জোর দেওয়া অংশ কর্তা হলে "who" বা "that" লাগে।
+1m2 স্থান একবারই বলুন, এবং পরে "that": It was in Paris that we met।
+2 "Be" সব সময় একবচন; দ্বিতীয় clause-এর ক্রিয়া জোর দেওয়া অংশের সঙ্গে মেলে।
+2m1 Cleft শুরু হয় একবচন "It is" দিয়ে।
+#cleft-wh Wh-cleft ও কাছাকাছি গঠন
+i Wh-cleft what-clause দিয়ে শুরু হয়: "What I need is sleep." All, the thing, the reason দিয়েও এমন হয়।
+1 What-clause + be + জোর দেওয়া অংশ। সেটি কাজ হলে মূল ক্রিয়া বা to-infinitive।
+1m1 What-clause-ই কর্তা, "it" লাগে না।
+1m2 What-clause-ই কর্তা, তাই "it" বাদ।
+2 জোর দেওয়া অংশ আগে আসতে পারে; "all" মানে হতে পারে "একমাত্র জিনিস"।
+3 "It's not that..." ও "it's just that..." ব্যাখ্যা দেয় বা কারণ দর্শায়।
+#subjunctive Subjunctive mood: দাবি ও কল্পনার রূপ
+i দাবি, ইচ্ছা ও অবাস্তব অবস্থার জন্য ক্রিয়ার বিশেষ রূপ। আধুনিক ইংরেজিতে সামান্যই টিকে আছে।
+1 Demand, insist, recommend, suggest, propose এবং essential-এর মতো adjective-এর পরে সব পুরুষে মূল ক্রিয়া।
+1u1 প্রয়োজন বোঝানো কথার পরে: it is vital, essential, important, necessary that he be there।
+1x1 "Insist" ও "suggest" তথ্য জানালে সাধারণ tense: "She insisted that he was wrong."
+1m1 শুধু মূল রূপ "be": that she be told।
+1m2 "Recommend that"-এর পরে আনুষ্ঠানিক আমেরিকান ইংরেজিতে মূল রূপ: go।
+2 আনুষ্ঠানিক ইংরেজিতে অবাস্তব অবস্থায় সব পুরুষে "were"।
+2u1 উদাহরণ: if I were you; as if it were true।
+2m1 প্রচলিত রূপ "if I were you"।
+3 কিছু বাঁধা কথায় টিকে আছে: God bless you, long live।
+#emphasis জোর দেওয়া: emphatic do ও অন্যান্য
+i ইংরেজিতে জোর দেওয়া হয় উচ্চারণে, emphatic do, focusing adverb, পুনরাবৃত্তি ও বিশেষ শব্দক্রমে।
+1 হ্যাঁ-বাচক present ও past simple-এ মূল ক্রিয়ার আগে do, does বা did দিন: I do like it।
+1m1 Emphatic "did"-এর পরে মূল রূপ: did call।
+1m2 Emphatic "does"-এর পরে মূল রূপ: does know।
+2 বিরোধিতা বা নিশ্চিত করতে "be", modal বা auxiliary জোরে উচ্চারণ করুন।
+2u1 উচ্চারণের জোর (I AM ready) ও ব্যাকরণগত জোর (do) একসঙ্গে কাজ করে।
+3 পুনরাবৃত্তি, very + noun, own, whatsoever, at all জোর বাড়ায়।
+3m1 "Very" সরাসরি noun-এর আগে বসে, মানে "ঠিক এইটিই": the very man।
+#ellipsis শব্দ বাদ দেওয়া (ellipsis)
+i শ্রোতা প্রসঙ্গ থেকে বুঝবেন এমন শব্দ বাদ দেওয়া।
+1 Auxiliary আবার দিন, verb phrase-এর বাকি অংশ বাদ দিন।
+1u1 কথায় পরিস্থিতি থেকে স্পষ্ট শব্দ বাদ যায়: (Are you) Ready? (I'll) See you later।
+1m1 একই auxiliary আবার দিন: but I can't।
+1m2 Verb phrase-এর বদলে auxiliary লাগে: and she does too।
+2 To-infinitive-এর শুধু "to" রাখা যায়।
+2m1 ক্রিয়া বাদ দিলেও "to" রাখুন: if you want to।
+3 একই কর্তা, ক্রিয়া বা কর্ম দ্বিতীয়বার বাদ যেতে পারে। মাঝের ক্রিয়া বাদ দিলে তাকে gapping বলে।
+4 Sluicing: ভেতরের প্রশ্নের শুধু wh-শব্দ থাকে (I don't know why)। Stripping: শুধু একটি phrase ও adverb থাকে (not me)।
+#substitution বদলি শব্দ: do, so, not, one
+i Substitution-এ শব্দ বা clause-এর বদলে one, do so বা so-র মতো ছোট রূপ বসে।
+1 One ও ones শুধু countable noun-এর বদলে বসে।
+1u1 Determiner-এর পরে মূল noun বাদ দেওয়া যায়: These are mine, and those are yours।
+1m1 "Milk" অগণনাযোগ্য, তাই "one" বসে না।
+1m2 "One" মানে যেকোনো একটি pen; "it" মানে নির্দিষ্ট pen।
+2 "Do so" verb phrase-এর বদলে বসে এবং কিছুটা আনুষ্ঠানিক।
+3 Think, hope, suppose, be afraid-এর পরে clause-এর বদলে so বা not।
+3m1 Clause-এর বদলে "so": I think so।
+#modification Noun-এর আগে ও পরে বিশেষক
+i উচ্চতর লেখায় noun-এর আগে ও পরে অনেক বিশেষক বসে। ক্রম ও দূরত্বই স্পষ্টতা ঠিক করে।
+1 পরপর অনেক noun পড়া কঠিন। কিছু তথ্য noun-এর পরে নিন।
+1u1 যেমন: a high-speed data transfer cable। লম্বা হলে preposition দিয়ে ভেঙে লিখুন।
+1m1 Noun-এর সারি ভেঙে লিখলে সম্পর্ক স্পষ্ট হয়।
+1m2 পরপর বেশি noun পড়তে কষ্ট হয়।
+2 যা চিনিয়ে দেয় তাতে কমা নেই; যা বাড়তি তথ্য দেয় তাতে কমা।
+2m1 Clause-টি বলছে কোন ছাত্ররা, তাই কমা নেই।
+3 সাধারণত ছোট phrase আগে, লম্বা clause পরে।
+3m1 একক adjective noun-এর আগে: The tall man।
+3m2 একক adjective আগে, phrase পরে: a red dress from Paris।
+#modifiers-misplaced ভুল জায়গার ও দ্ব্যর্থক বিশেষক
+i বিশেষক যাকে বর্ণনা করে তার কাছেই থাকবে। Misplaced modifier ভুল শব্দে লাগে; squinting modifier দুই শব্দে লাগতে পারে।
+1 Phrase-টি তার নিজের শব্দের পাশে আনুন।
+1u1 প্রধান তিন ভুল: misplaced, dangling ও squinting modifier।
+1m1 শিশুরা কাগজের প্লেটে ছিল না; স্যান্ডউইচ ছিল।
+1m2 "Nearly" বসবে "the whole pizza"-র আগে: ate nearly the whole pizza।
+1m3 আংটি হাঁটছিল না; phrase-টি "he"-র পাশে আনুন।
+1m4 চকলেট মাখা ছিল কেক, শিশুরা নয়।
+2 দুই ক্রিয়ার মাঝের বিশেষক দুটির সঙ্গেই পড়া যায়। এক পাশে সরান।
+2m1 "Often" অনুশীলন না উন্নতি, কোনটি বোঝায় তা অস্পষ্ট।
+2m2 "On Friday" কি "said"-এর, না "play"-এর? জায়গা বদলান।
+#comp-basic তুলনা: comparative ও superlative
+i Comparative দুটির তুলনা করে (bigger); superlative দলের মধ্যে সেরাটি বাছে (the biggest)।
+1 ছোট adjective-এ -er, -est। দুই বা বেশি syllable-এ সাধারণত more, most। -y থাকলে -ier, -iest।
+1x1 কিছু দুই-syllable শব্দে দুটিই চলে: quieter / more quiet, simpler / more simple।
+1m1 "More" ও "-er" একসঙ্গে নয়: taller।
+1m2 এক-syllable adjective-এ -est: biggest।
+2 অনিয়মিত: good-better-best, bad-worse-worst, far-farther/further-farthest/furthest, little-less-least, much/many-more-most।
+2m1 "Good"-এর comparative "better"।
+3 Comparative-এর পরে "than", "that" বা "then" নয়।
+3m1 তুলনায় "than", "then" নয়।
+#comp-equality As...as, less ও তুলনার মাত্রা
+i As...as সমতা দেখায়; not as...as ও less অসমতা। Much, far, slightly পার্থক্যের মাত্রা বলে।
+1 As ও as-এর মাঝে adjective বা adverb-এর সাধারণ রূপ।
+1u1 সমতা: as tall as; অসমতা: not as tall as।
+1m1 "As" ও "as"-এর মাঝে সাধারণ রূপ: as tall as।
+2 Comparative-এর আগে much, far, a lot, a bit, slightly; কখনো "very" নয়।
+2u1 উদাহরণ: much better, slightly bigger; "very better" ভুল।
+2m1 Comparative-এর আগে "very" নয়: much better।
+2m2 সমতায় "as", "than" নয়: not so tall as।
+3 কতগুণ বোঝাতে twice as...as, three times as...as।
+4 প্রচলিত guide-এ countable-এ "fewer", uncountable-এ "less"। কথায় বহুবচনেও "less" পুরোনো ও সাধারণ, তবে আনুষ্ঠানিক লেখায় পার্থক্য রাখা হয়।
+4m1 আনুষ্ঠানিক রীতিতে countable noun-এর সঙ্গে "fewer"।
+#comp-advanced দ্বৈত তুলনা ও তুলনার clause
+i উচ্চতর তুলনা: the more...the more, পুনরাবৃত্ত comparative ও পূর্ণ তুলনামূলক clause।
+1 দুটি "the + comparative" দেখায় জিনিস দুটি একসঙ্গে বদলায়।
+1m1 দুই অংশেই "the": The more you read, the more you learn।
+1m2 দুই অংশই the + comparative দিয়ে শুরু: the better you get।
+2 ক্রমাগত বৃদ্ধি বোঝাতে comparative "and" দিয়ে আবার বলুন।
+2m1 ছোট adjective-এ -er রূপ আবার: colder and colder।
+3 Than বা as-এর পরে একই কথা বাদ যায় বা auxiliary বসে।
+4 তুলনার দুই পাশে একই ধরনের জিনিস রাখুন।
+4m1 আবহাওয়ার তুলনা আবহাওয়ার সঙ্গে, শহরের সঙ্গে নয়: than in Boston।
+4m2 বেতনের তুলনা বেতনের সঙ্গে: than my brother's।
+#morph-basics Morpheme, root ও affix
+i Morpheme অর্থের ক্ষুদ্রতম একক। "Unhappiness"-এ তিনটি: un-, happy, -ness।
+1 Free morpheme একা দাঁড়ায় (happy); bound morpheme পারে না (un-, -ness)। Root মূল অংশ; যার সঙ্গে শেষাংশ যোগ হয় তা stem।
+1u1 শব্দকে morpheme-এ ভাগ করা: un-help-ful, teach-er-s।
+1u2 পরিভাষা: root, stem, affix, prefix, suffix, free morpheme, bound morpheme।
+1m1 শেষাংশ সব সময় -ness, দুটি s: kindness।
+2 ইংরেজির আটটি নিয়মিত inflection: বহুবচন -s, মালিকানা 's, he/she/it-এর -s, past -ed, participle -en/-ed, -ing, -er, -est। Derivation নতুন শব্দ বানায়, প্রায়ই নতুন শ্রেণিতে।
+2u1 Inflection একই শব্দের রূপ (walk, walks, walked); derivation নতুন শব্দ (walk, walker)।
+3 একটি morpheme-এর কয়েক রূপ হতে পারে: cats, dogs, horses-এ বহুবচনের উচ্চারণ আলাদা। Productive affix (-ness, un-) সহজে নতুন শব্দ বানায়।
+3u1 -ness খুব productive; -th (warmth) নয়।
+3m1 Morpheme-এর অর্থ থাকতে হবে; সব "un" prefix নয় (যেমন under)।
+#word-prefixes Prefix (উপসর্গ)
+i Prefix শব্দের শুরুতে বসে এবং সাধারণত অর্থ বদলায়, শ্রেণি নয়।
+1 না-বাচক: un- (unfair), in-/im-/il-/ir- (invisible, impossible, illegal, irregular), dis- (disagree), non- (nonstop)। কোনটি বসবে তা প্রথা ঠিক করে, তাই প্রতিটি শিখুন।
+1m1 "Possible"-এর সঙ্গে im-: impossible।
+1m2 "Correct"-এর সঙ্গে in-: incorrect।
+2 অন্যান্য: re- (আবার), pre- (আগে), mis- (ভুলভাবে), over- (বেশি), under- (কম), co- (একসঙ্গে)।
+3 Prefix মূল শব্দের বানান বদলায় না: misspell, unnecessary।
+3m1 দুটি s-ই থাকবে: misspelled।
+#word-suffixes Suffix (প্রত্যয়), শব্দপরিবার ও derivation
+i Suffix শব্দের শেষে বসে এবং সাধারণত শ্রেণি বদলায়: teach (ক্রিয়া) → teacher (noun)।
+1 Noun: -tion, -ment, -ness, -ity, -er। Adjective: -ful, -less, -able, -ous, -al, -ive। Verb: -ize, -en, -ify। Adverb: -ly।
+1m1 Noun-এর আগে adjective লাগে: beautiful।
+1m2 Noun রূপ "success"।
+2 কিছু suffix শ্রেণি বদলায় না: friend → friendship, green → greenish।
+3 স্বরের আগে নীরব e বাদ (usable), y বদলে i (happiness), কিছু ধ্বনিও বদলায় (permit → permission)।
+#word-formation-other শব্দ গঠনের অন্য উপায়
+i ইংরেজি শব্দ জুড়ে, ছোট করে, মিশিয়ে, ধার করে বা শুধু শ্রেণি বদলে নতুন শব্দ বানায়।
+1 Compounding শব্দ জোড়ে (rain + coat)। Conversion কোনো শেষাংশ ছাড়াই শ্রেণি বদলায়: to email, a must, to bottle।
+1u1 রূপ না বদলে শ্রেণি বদল: email (noun) → to email (verb)।
+1m1 এটি এক শব্দে লেখা হয়: raincoat। সন্দেহ হলে অভিধান দেখুন।
+2 Clipping: exam, gym। Blending: brunch, smog। Acronym শব্দের মতো উচ্চারিত (NASA); initialism অক্ষর ধরে (FBI)। Back-formation: editor → edit।
+2m1 "Toothbrush" একসঙ্গে লেখা হয়।
+3 ধার করা: café, tsunami। Coinage: একেবারে নতুন শব্দ। Reduplication: zigzag, chitchat। নতুন শব্দকে neologism বলে।
+4 অনেক জোড়ায় noun হলে প্রথম syllable-এ, ক্রিয়া হলে দ্বিতীয়টিতে জোর: a REcord, to reCORD।
+#spelling-inflection শেষাংশ যোগের বানান
+i -s, -ed, -ing, -er, -est-এর বেশির ভাগ বানান অল্প কয়েকটি নিয়মে চলে।
+1 Consonant-এর পরে y বদলে i, তবে -ing-এর আগে নয়।
+1u1 He/she/it-এ -s; s, sh, ch, x, z, o-র পরে -es (washes, goes); consonant + y হলে -ies।
+1m1 Consonant + y বদলে -ies: tries।
+2 স্বর দিয়ে শুরু শেষাংশের আগে নীরব e বাদ দিন।
+2u1 Past-এ -ed বা -d, participle-এ -ing। -ing-এর আগে নীরব e বাদ: making।
+2u2 অনিয়মিত বানান মুখস্থ করুন: paid, laid, said; dying, lying, tying।
+2x1 Seeing, agreeing ও dyeing (রং করা)-তে e থাকে।
+2m1 -ing-এর আগে নীরব e বাদ: using।
+3 একটি জোরযুক্ত স্বরের পরে শেষ একক ব্যঞ্জন দ্বিগুণ: bigger, stopping, beginning।
+3x1 w, x, y দ্বিগুণ হয় না; জোরহীন syllable-এর পরেও নয়: visiting, opened।
+3m1 জোরযুক্ত হ্রস্ব স্বরের পরে p দ্বিগুণ: stopping।
+#word-conversion শব্দের শ্রেণি বদল
+i Suffix দিয়ে (derivation) বা ছাড়াই (conversion) শব্দ এক শ্রেণি থেকে অন্যটিতে যায়।
+1 Suffix দিয়ে: decide → decision, weak → weaken, easy → easily, danger → dangerous।
+1m1 ক্রিয়া হয় -en দিয়ে: shorten।
+2 Suffix ছাড়া: ক্রিয়া থেকে noun: a run, a look। Noun থেকে ক্রিয়া: to water, to chair। Adjective থেকে noun: the poor, a regular।
+3 কিছু জোড়ায় ব্যঞ্জন বদলায়: advice/advise, belief/believe, proof/prove; use/use-এ শুধু উচ্চারণ।
+3m1 "Advice" noun, "advise" ক্রিয়া।
+3m2 Noun "advice" অগণনাযোগ্য: some advice।
+#semantics-basics অর্থ, নির্দেশ ও দ্ব্যর্থতা
+i Semantics অর্থের বিদ্যা। শব্দের আক্ষরিক অর্থ (denotation) ও ভাবার্থ (connotation) থাকে; বাক্যের একাধিক অর্থ হতে পারে।
+1 "Thrifty" (মিতব্যয়ী) ও "stingy" (কৃপণ) কাছাকাছি আচরণ বোঝায়, কিন্তু মনোভাব বিপরীত।
+1u1 পরিভাষা: denotation, connotation, sense, reference, synonym, antonym, hyponym, ambiguity।
+2 Sense হলো অর্থ; reference হলো যে জিনিসকে বোঝায়। "The morning star" ও "the evening star"-এর অর্থ আলাদা, গ্রহ একই।
+2m1 দুটিই শুক্র গ্রহ বোঝায়, কিন্তু অর্থ এক নয়।
+2m2 অর্থ একই থাকে, কিন্তু কাকে বোঝায় তা বদলাতে পারে।
+3 Lexical ambiguity আসে দুই অর্থের শব্দ থেকে; structural ambiguity আসে বাক্যের দুই রকম গঠন থেকে।
+4 "Dog"-এর মতো শব্দ আভিধানিক অর্থ বহন করে। শেষাংশ, function word ও শব্দক্রম ব্যাকরণগত অর্থ দেয়: বহুবচন, অতীত, নির্দিষ্টতা, কর্তা।
+4m1 এগুলো ছাড়া অনেক বাক্যই অস্পষ্ট হয়ে যেত।
+#semantic-roles অর্থগত ভূমিকা
+i ব্যাকরণগত অবস্থান যা-ই হোক, ঘটনায় কে কী ভূমিকায় আছে তা semantic role বলে।
+1 Agent: যে করে। Patient: যার ওপর প্রভাব পড়ে। Theme: যা সরে বা বর্ণিত হয়। Experiencer: যে অনুভব করে। Recipient: যে পায়। Instrument: হাতিয়ার। Beneficiary: যার উপকার হয়।
+2 কর্তা সব সময় agent নয়। Passive-এ সাধারণত patient বা theme।
+2m1 "The window broke"-এ জানালা কিছুই করে না।
+2m2 Agent অর্থ থেকে হারায় না, শুধু নাম বলা হয় না।
+2m3 Agent থাকে কাজের ক্ষেত্রে; অবস্থার বাক্যে থাকে না।

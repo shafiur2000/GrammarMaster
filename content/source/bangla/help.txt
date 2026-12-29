@@ -1,0 +1,262 @@
+status:Strict প্রমিত ইংরেজির নিয়ম: এটি না মানলে বাক্য ভুল হয়।
+status:Convention প্রচলিত রীতি: বেশির ভাগ সম্পাদিত লেখায় মানা হয়।
+status:Style রীতির ব্যাপার, শুদ্ধ-অশুদ্ধের নয়।
+status:Register পরিস্থিতি কতটা আনুষ্ঠানিক, তার ওপর নির্ভর করে।
+status:Regional ইংরেজির এক এক অঞ্চলে এক এক রকম।
+status:Debated ব্যাকরণবিদ ও style guide-গুলো এ বিষয়ে একমত নন।
+section:S01 ইংরেজি ব্যাকরণের পরিচয়: ব্যাকরণ কী, কথ্য ও লিখিত, আনুষ্ঠানিক ও অনানুষ্ঠানিক ইংরেজি।
+section:S02 পদ বা শব্দশ্রেণি: noun, verb, adjective ইত্যাদি কী কাজ করে।
+section:S03 বিশেষ্য: ধরন, গণনাযোগ্যতা, বহুবচন ও মালিকানা।
+section:S04 সর্বনাম: রূপ, ব্যবহার ও কাকে বোঝায়।
+section:S05 Article: a, an, the, এবং কখন কোনোটিই নয়।
+section:S06 Determiner: noun-এর আগের শব্দ ও তাদের ক্রম।
+section:S07 বিশেষণ: অবস্থান, ক্রম, ধরন ও তুলনা।
+section:S08 ক্রিয়াবিশেষণ: গঠন, অবস্থান ও অর্থ।
+section:S09 Preposition: সময়, স্থান, দিক ও নির্দিষ্ট জোড়া।
+section:S10 সংযোজক: শব্দ ও clause যুক্ত করার উপায়।
+section:S11 আবেগসূচক শব্দ ও particle।
+section:S12 ক্রিয়া ও তার শ্রেণি: মূল, সাহায্যকারী, সকর্মক, অকর্মক।
+section:S13 ক্রিয়ার রূপ: নিয়মিত ও অনিয়মিত।
+section:S14 ইংরেজির কাল (tense): বর্তমান, অতীত ও ভবিষ্যৎ।
+section:S15 Aspect: কাজ চলমান, সম্পন্ন, না অভ্যাস।
+section:S16 Modal ক্রিয়া: সামর্থ্য, অনুমতি, কর্তব্য ও সম্ভাবনা।
+section:S17 কর্তা ও ক্রিয়ার মিল: একবচন ও বহুবচন।
+section:S18 Gerund: noun হিসেবে -ing রূপ।
+section:S19 Infinitive: to + ক্রিয়া এবং to ছাড়া রূপ।
+section:S20 Participle: -ing ও -ed রূপ দিয়ে বর্ণনা।
+section:S21 Phrasal verb ও কয়েক শব্দের ক্রিয়া।
+section:S22 ক্রিয়ার পরে কী বসে: গঠন ও পরিপূরক।
+section:S23 বাক্যের অংশ: কর্তা, ক্রিয়া, কর্ম ও complement।
+section:S24 বাক্যের ধরন: বিবৃতি, প্রশ্ন, আদেশ; সরল, যৌগিক, জটিল।
+section:S25 বাক্যের গঠন ও শব্দক্রম।
+section:S26 Phrase: শব্দগুচ্ছ ও তার মূল শব্দ।
+section:S27 Clause: স্বাধীন ও অধীন।
+section:S28 Noun clause: noun-এর কাজ করা clause।
+section:S29 Relative clause: noun-কে বর্ণনা করা clause।
+section:S30 Adverbial clause: সময়, কারণ, উদ্দেশ্য ও ফল।
+section:S31 সমমর্যাদায় ও অধীনভাবে clause যুক্ত করা।
+section:S32 শর্তবাক্য: if ও তার বিকল্প।
+section:S33 Passive voice (কর্মবাচ্য)।
+section:S34 Active voice (কর্তৃবাচ্য)।
+section:S35 প্রত্যক্ষ ও পরোক্ষ উক্তি।
+section:S36 প্রশ্ন তৈরি।
+section:S37 না-বাচক বাক্য।
+section:S38 উল্টো শব্দক্রম (inversion)।
+section:S39 Cleft বাক্য: একটি অংশে জোর দেওয়া।
+section:S40 Subjunctive: দাবি, ইচ্ছা ও কল্পনা।
+section:S41 জোর ও মূল খবর।
+section:S42 শব্দ বাদ দেওয়া ও বদলি শব্দ।
+section:S43 উচ্চতর বর্ণনা: noun-এর আগে ও পরে বিশেষক।
+section:S44 উচ্চতর তুলনা।
+section:S45 অন্যকে দিয়ে কাজ করানো, এবং দেখা-শোনার ক্রিয়া।
+section:S46 রূপতত্ত্ব: শব্দের ক্ষুদ্রতম অর্থপূর্ণ অংশ।
+section:S47 নতুন শব্দ গঠনের উপায়।
+section:S48 বানান ও শেষাংশ যোগের নিয়ম।
+section:S49 শব্দের শ্রেণি বদল।
+section:S50 ব্যাকরণগত অর্থ (semantics)।
+section:S51 অর্থের দিক থেকে tense, সময় ও modality।
+section:S52 নির্দিষ্টতা ও নির্দেশ।
+section:S53 পরিমাণ বোঝানো।
+section:S54 জানা ও নতুন তথ্য সাজানো।
+section:S55 Pragmatics: প্রসঙ্গে কথার অর্থ ও ভদ্রতা।
+section:S56 Discourse: বাক্য জুড়ে পূর্ণ লেখা।
+section:S57 কথ্য ইংরেজির ব্যাকরণ।
+section:S58 লিখিত ইংরেজির ব্যাকরণ।
+section:S59 বিরামচিহ্ন।
+section:S60 বড় হাতের অক্ষর ও লেখার রীতি।
+section:S61 বাক্য গঠনের ভুল।
+section:S62 আমেরিকান ইংরেজির ব্যাকরণ।
+section:S63 ব্রিটিশ ইংরেজির ব্যাকরণ।
+section:S64 ইংরেজির অন্যান্য রূপ।
+section:S65 ইংরেজি ব্যাকরণের ইতিহাস।
+section:S66 অপ্রমিত ও অনানুষ্ঠানিক ব্যাকরণ।
+section:S67 প্রচলিত বাক্য বিশ্লেষণ।
+section:S68 Structural ব্যাকরণ।
+section:S69 Generative ব্যাকরণ।
+section:S70 Functional ব্যাকরণ।
+section:S71 Cognitive ব্যাকরণ।
+section:S72 Corpus ব্যাকরণ: বাস্তব ভাষার ভান্ডার থেকে।
+section:S73 কম্পিউটার দিয়ে ব্যাকরণ বিশ্লেষণ।
+section:S74 ভাষা শেখা ও ব্যাকরণ।
+section:S75 বাক্যতত্ত্বের উচ্চতর বিষয়।
+section:S76 অনিয়মিত রূপের তালিকা।
+section:S77 যেসব গঠন সহজে গুলিয়ে যায়।
+section:S78 সাধারণ ব্যাকরণের ভুল।
+section:S79 নিয়ম, ব্যতিক্রম ও ভুল ধারণা।
+section:S80 পরিভাষা ও চিহ্ন।
+section:S81 ব্যবসায়িক ইংরেজি: ইমেইল, দরপত্র, দরকষাকষি ও প্রতিবেদন।
+compare:cmp-simple-vs-perfect Past simple শেষ হয়ে যাওয়া সময়ের; present perfect অতীতকে বর্তমানের সঙ্গে যুক্ত করে।
+compare:cmp-simple-vs-perfect/1 অতীতের নির্দিষ্ট সময়ে শেষ হওয়া ঘটনা।
+compare:cmp-simple-vs-perfect/2 অতীতের ঘটনা, যার ফল এখনো আছে, বা যে অবস্থা এখনো চলছে।
+compare:cmp-present-simple-vs-continuous Simple অভ্যাস ও সত্য ঘটনা বলে; continuous এখন চলছে বা সাময়িক এমন কিছু বলে।
+compare:cmp-present-simple-vs-continuous/1 অভ্যাস, সত্য ঘটনা, স্থায়ী অবস্থা।
+compare:cmp-present-simple-vs-continuous/2 এখনকার কাজ, সাময়িক অবস্থা।
+compare:cmp-few-vs-a-few "A" থাকলে পরিমাণ অল্প কিন্তু আছে; "a" না থাকলে অভাব বোঝায়।
+compare:cmp-few-vs-a-few/1 কিছু আছে; উল্লেখ করার মতো।
+compare:cmp-few-vs-a-few/2 খুব কম; যথেষ্ট নয়।
+compare:cmp-for-vs-since "For" কতদিন ধরে তা মাপে; "since" কবে শুরু তা বলে।
+compare:cmp-for-vs-since/1 সময়ের দৈর্ঘ্য।
+compare:cmp-for-vs-since/2 শুরুর সময়।
+compare:cmp-will-vs-going-to "Going to" আগের পরিকল্পনা বা চোখের সামনের লক্ষণ; "will" এখনকার সিদ্ধান্ত বা সাধারণ অনুমান।
+compare:cmp-will-vs-going-to/1 তাৎক্ষণিক সিদ্ধান্ত, প্রতিশ্রুতি, অনুমান।
+compare:cmp-will-vs-going-to/2 পরিকল্পনা ও লক্ষণ দেখে অনুমান।
+compare:cmp-mustnt-vs-dont-have-to "Must not" নিষেধ করে; "don't have to" বলে দরকার নেই।
+compare:cmp-mustnt-vs-dont-have-to/1 নিষেধ।
+compare:cmp-mustnt-vs-dont-have-to/2 বাধ্যবাধকতা নেই।
+compare:cmp-used-to "Used to" অতীতের কথা; "be used to" মানে অভ্যস্ত; "would" শুধু অতীতে বারবার করা কাজ।
+compare:cmp-used-to/1 অতীতের অভ্যাস বা অবস্থা।
+compare:cmp-used-to/2 অভ্যস্ত থাকা।
+compare:cmp-used-to/3 অতীতে বারবার করা কাজ।
+compare:cmp-stop-doing-vs-to-do -ing রূপ বলে কী বন্ধ হলো; infinitive বলে কেন থামা হলো।
+compare:cmp-stop-doing-vs-to-do/1 কোনো কাজ বন্ধ করা।
+compare:cmp-stop-doing-vs-to-do/2 কোনো উদ্দেশ্যে থামা।
+compare:cmp-that-vs-which "That" শুধু নির্দিষ্টকারী clause-এ; কমাসহ বাড়তি তথ্যের clause-এ "which" লাগে।
+compare:cmp-that-vs-which/1 কোনটি, তা চিনিয়ে দেয়।
+compare:cmp-that-vs-which/2 তথ্য যোগ করে (বিশেষত ব্রিটিশ ইংরেজিতে চিনিয়েও দিতে পারে)।
+compare:cmp-who-vs-whom "Who" কর্তার রূপ; "whom" কর্মের রূপ, এখন মূলত আনুষ্ঠানিক।
+compare:cmp-who-vs-whom/1 কর্তা; দৈনন্দিন ভাষায় কর্ম হিসেবেও চলে।
+compare:cmp-who-vs-whom/2 আনুষ্ঠানিক ইংরেজিতে কর্ম, এবং preposition-এর পরে।
+compare:cmp-lie-vs-lay "Lay"-এর কর্ম লাগে; "lie"-এর লাগে না। গোলমালের কারণ: "lie"-এর past হলো "lay"।
+compare:cmp-lie-vs-lay/1 শুয়ে থাকা বা শোয়া।
+compare:cmp-lie-vs-lay/2 কিছু নামিয়ে রাখা।
+compare:cmp-as-vs-like "As" সত্যিকারের ভূমিকা বলে বা clause শুরু করে; "like" মিল দেখায়।
+compare:cmp-as-vs-like/1 হিসেবে; যেভাবে।
+compare:cmp-as-vs-like/2 -এর মতো।
+compare:cmp-although-vs-despite "Although" conjunction, পরে clause; "despite" preposition, পরে noun বা -ing।
+compare:cmp-although-vs-despite/1 পূর্ণ clause দিয়ে বৈপরীত্য।
+compare:cmp-although-vs-despite/2 noun phrase দিয়ে বৈপরীত্য।
+compare:cmp-second-vs-third-conditional Second অবাস্তব বর্তমান বা ভবিষ্যৎ; third অবাস্তব অতীত।
+compare:cmp-second-vs-third-conditional/1 এখন বা পরে কাল্পনিক।
+compare:cmp-second-vs-third-conditional/2 অতীতে কাল্পনিক; আর বদলানো যাবে না।
+compare:cmp-active-vs-passive Active শুরু হয় যে কাজ করে তাকে দিয়ে; passive শুরু হয় যার ওপর কাজ পড়ে তাকে দিয়ে।
+compare:cmp-active-vs-passive/1 যে করে সে আগে।
+compare:cmp-active-vs-passive/2 যার ওপর কাজ পড়ে সে আগে।
+compare:cmp-wish-vs-hope "Hope" যা সত্য হতে পারে; "wish" যা সত্য নয়।
+compare:cmp-wish-vs-hope/1 বাস্তব সম্ভাবনা।
+compare:cmp-wish-vs-hope/2 বাস্তবের বিপরীত।
+compare:cmp-ing-vs-ed -ing রূপ অনুভূতি জাগায়; -ed রূপ যার অনুভূতি হয়।
+compare:cmp-ing-vs-ed/1 অনুভূতির কারণ।
+compare:cmp-ing-vs-ed/2 যে অনুভব করে।
+compare:cmp-gerund-vs-participle দেখতে একই রূপ; বাক্যে কাজ আলাদা।
+compare:cmp-gerund-vs-participle/1 noun-এর কাজ করে।
+compare:cmp-gerund-vs-participle/2 adjective, adverb বা চলমান ক্রিয়ার অংশ।
+writing:write-a1-me নিজের সম্পর্কে ছোট লেখা: নাম, কোথায় থাকেন, প্রতিদিন কী করেন, আর পছন্দের একটি জিনিস।
+writing:write-a1-me/1 প্রতিটি বাক্য বড় হাতের অক্ষরে শুরু করেছি।
+writing:write-a1-me/2 প্রতিটি বাক্যের শেষে period দিয়েছি।
+writing:write-a1-me/3 শুধু "I" নয়, "I am" বা "I'm" লিখেছি।
+writing:write-a1-me/4 he, she, it-এর ক্রিয়ায় -s দিয়েছি।
+writing:write-a1-room নিজের ঘর বা পছন্দের ঘরের বর্ণনা: ভেতরে কী আছে, কোনটি কোথায়।
+writing:write-a1-room/1 একটির জন্য "there is", একাধিকের জন্য "there are" দিয়েছি।
+writing:write-a1-room/2 in, on, next to বা under ব্যবহার করেছি।
+writing:write-a1-room/3 adjective noun-এর আগে বসিয়েছি।
+writing:write-a2-weekend বন্ধুকে একটি ভালো সপ্তাহান্তের কথা: কোথায় গিয়েছিলেন, কী করেছিলেন, কেন ভালো লেগেছিল।
+writing:write-a2-weekend/1 শেষ হওয়া কাজে simple past দিয়েছি।
+writing:write-a2-weekend/2 went, saw, ate-এর মতো অনিয়মিত ক্রিয়া মিলিয়ে দেখেছি।
+writing:write-a2-weekend/3 and, but, so বা because দিয়ে কথা জুড়েছি।
+writing:write-a2-weekend/4 কেমন লেগেছিল তা বলেছি।
+writing:write-a2-invite বন্ধুকে জন্মদিনের খাবারে আমন্ত্রণ: দিন, সময়, স্থান, আর একটি জিনিস আনার অনুরোধ।
+writing:write-a2-invite/1 দিনের সঙ্গে on, সময়ের সঙ্গে at দিয়েছি।
+writing:write-a2-invite/2 আমন্ত্রণটি প্রশ্ন আকারে লিখেছি।
+writing:write-a2-invite/3 একটি জিনিস ভদ্রভাবে চেয়েছি।
+writing:write-a2-invite/4 বন্ধুর মতো শুরু ও শেষ করেছি।
+writing:write-b1-advice কম সময়ে ইংরেজি শিখতে চাওয়া বন্ধুকে তিনটি পরামর্শ, প্রতিটির কারণসহ।
+writing:write-b1-advice/1 তিনটি পরামর্শ দিয়েছি।
+writing:write-b1-advice/2 should, could বা "if I were you" ব্যবহার করেছি।
+writing:write-b1-advice/3 প্রতিবার কারণ বলেছি।
+writing:write-b1-advice/4 "should to" লিখিনি।
+writing:write-b1-request ছোট হোটেলের পক্ষে তোয়ালে সরবরাহকারীকে ইমেইল: ২০০টি সাদা তোয়ালের দাম, ডেলিভারির সময় ও নমুনা।
+writing:write-b1-request/1 স্পষ্ট subject line দিয়েছি।
+writing:write-b1-request/2 আমি কে এবং কেন লিখছি তা বলেছি।
+writing:write-b1-request/3 অন্তত একটি পরোক্ষ প্রশ্ন বিবৃতির শব্দক্রমে লিখেছি।
+writing:write-b1-request/4 পরের পদক্ষেপ দিয়ে শেষ করেছি।
+writing:write-b1-followup দশ দিন আগে পাঠানো দরপত্রের উত্তর আসেনি: ছোট ও বন্ধুসুলভ follow-up, নতুন কিছু বা "না" বলার সহজ পথসহ।
+writing:write-b1-followup/1 কবে দরপত্র পাঠিয়েছি তা simple past-এ বলেছি।
+writing:write-b1-followup/2 পাঠককে দোষ দিইনি।
+writing:write-b1-followup/3 নতুন কিছু বা সহজ পথ দিয়েছি।
+writing:write-b1-followup/4 ইমেইলে একটিই স্পষ্ট প্রশ্ন আছে।
+writing:write-b2-negotiate গ্রাহক ৩০০টিতে ১৫% ছাড় চান; আপনি পারেন ৫%, বা ৬০০টিতে ৮%। ১৫% নাকচ করুন, কিন্তু আগ্রহ ধরে রাখুন।
+writing:write-b2-negotiate/1 ধন্যবাদ দিয়েছি ও বুঝতে পারার কথা বলেছি।
+writing:write-b2-negotiate/2 স্পষ্ট কিন্তু নরমভাবে না বলেছি।
+writing:write-b2-negotiate/3 অন্তত দুটি শর্তবাক্য লিখেছি।
+writing:write-b2-negotiate/4 প্রতিটি ছাড়ের সঙ্গে শর্ত জুড়েছি।
+writing:write-b2-negotiate/5 প্রশ্ন বা পরের পদক্ষেপ দিয়ে শেষ করেছি।
+writing:write-b2-complaint ৪০০টির মধ্যে ৪০টি ভাঙা কাপ: ক্ষমা চান, সংক্ষেপে কারণ বলুন, তারিখসহ সমাধান দিন।
+writing:write-b2-complaint/1 "for" দিয়ে সমস্যার জন্য ক্ষমা চেয়েছি।
+writing:write-b2-complaint/2 কাউকে দোষ না দিয়ে ব্যাখ্যা করেছি।
+writing:write-b2-complaint/3 কী হবে ও কবের মধ্যে তা বলেছি।
+writing:write-b2-complaint/4 কে করেছে তা গুরুত্বপূর্ণ না হলে তবেই passive দিয়েছি।
+writing:write-b2-opinion স্কুলে ইউনিফর্ম থাকা উচিত কি না: দুই পক্ষের মত আলোচনা করে নিজের মত দিন।
+writing:write-b2-opinion/1 দুই পক্ষের মত দিয়েছি।
+writing:write-b2-opinion/2 নিজের মত স্পষ্ট।
+writing:write-b2-opinion/3 প্রতিটি অনুচ্ছেদে একটি মূল কথা।
+writing:write-b2-opinion/4 however, moreover বা therefore সঠিক চিহ্নসহ দিয়েছি।
+writing:write-b2-opinion/5 article ও কর্তা-ক্রিয়ার মিল দেখেছি।
+writing:write-c1-report চার প্রান্তিকের বিক্রি (৪,০০০; ৪,৬০০; ৪,৫০০; ৬,০০০) নিয়ে ছোট প্রতিবেদন: প্রবণতা, সম্ভাব্য কারণ ও একটি সুপারিশ।
+writing:write-c1-report/1 সংখ্যার সঙ্গে by, to, from ঠিকভাবে দিয়েছি।
+writing:write-c1-report/2 তথ্য ও ব্যাখ্যা আলাদা রেখেছি।
+writing:write-c1-report/3 কারণগুলো নরম করে বলেছি।
+writing:write-c1-report/4 একটি স্পষ্ট সুপারিশ দিয়ে শেষ করেছি।
+writing:write-c1-refusal পুরোনো অংশীদার নিজের দেশে একচেটিয়া অধিকার চান। এখনকার মতো না বলুন: স্পষ্ট, সম্মানজনক, ভবিষ্যতের পথ খোলা রেখে।
+writing:write-c1-refusal/1 উত্তর যে "না", পাঠক তা বুঝবেন।
+writing:write-c1-refusal/2 অংশীদারের কাজের প্রতি সম্মান দেখিয়েছি।
+writing:write-c1-refusal/3 কারণ দিয়েছি।
+writing:write-c1-refusal/4 অন্য প্রস্তাব দিয়েছি।
+writing:write-c1-refusal/5 এত নরম শব্দ দিইনি যে বার্তা অস্পষ্ট হয়।
+writing:write-c1-summary Reading practice-এর "The empty office" পড়ে নিজের ভাষায় যুক্তির সারাংশ লিখুন, তারপর একমত কি না বলুন।
+writing:write-c1-summary/1 argues, suggests-এর মতো ক্রিয়া দিয়ে লেখকের কথা জানিয়েছি।
+writing:write-c1-summary/2 নিজের শব্দ ব্যবহার করেছি।
+writing:write-c1-summary/3 মতামত সারাংশ থেকে আলাদা রেখেছি।
+writing:write-c1-summary/4 pronoun ও সংযোগশব্দ কাকে বোঝায় তা স্পষ্ট।
+writing:write-c2-column অপ্রচলিত কিছুর পক্ষে ছোট কলাম (কাগজের চিঠি, একঘেয়েমি, ধীর ট্রেন, লম্বা বই)। অন্তত একটি periodic বাক্য, একটি concession ও একটি সমান্তরাল জোড়া দিন।
+writing:write-c2-column/1 একটি বাক্য মূল কথা শেষ পর্যন্ত ধরে রাখে।
+writing:write-c2-column/2 একটি জায়গায় অন্য পক্ষের কথা কিছুটা মেনে নিয়েছি।
+writing:write-c2-column/3 একটি জোড়ার দুই অংশ সমান্তরাল।
+writing:write-c2-column/4 একই কৌশল একইভাবে দুবার দিইনি।
+writing:write-c2-column/5 শেষ লাইন শুরুর কথায় ফিরে যায়।
+passage:read-a1-morning Sam-এর সকাল নিয়ে সহজ লেখা। সময় ও প্রতিদিনের কাজের শব্দ খেয়াল করুন।
+passage:read-a1-shop জুতার দোকানে কথাবার্তা। দাম, মাপ ও রঙের শব্দ খেয়াল করুন।
+passage:read-a2-trip হ্রদের ধারে সপ্তাহান্তের ভ্রমণ। past simple-এর ক্রিয়াগুলো খেয়াল করুন।
+passage:read-a2-notice লাইব্রেরির বিজ্ঞপ্তি। নিয়ম, দিন ও সময় মন দিয়ে পড়ুন।
+passage:read-b1-job কাজ ও পরিকল্পনা বদলের গল্প। কে কী ভেবেছিল ও কেন বদলাল, খেয়াল করুন।
+passage:read-b1-email নমুনা নিয়ে একটি ব্যবসায়িক ইমেইল। লেখক কী চান ও কবের মধ্যে, খুঁজুন।
+passage:read-b2-cities শান্ত রাস্তা নিয়ে লেখা। যুক্তি ও উদাহরণ আলাদা করে পড়ুন।
+passage:read-b2-memory আমরা নাম কেন ভুলি, তা নিয়ে লেখা। কারণ ও ফল খুঁজুন।
+passage:read-c1-remote খালি অফিস ও দূর থেকে কাজ নিয়ে মতামত। লেখকের মূল যুক্তি খুঁজুন।
+passage:read-c1-maps মানচিত্র কী বাদ দেয়, তা নিয়ে লেখা। উদাহরণ দিয়ে কোন সাধারণ কথা বলা হচ্ছে, ভাবুন।
+passage:read-c2-plain লম্বা বাক্যের পক্ষে রচনা। সুর ও শব্দের সূক্ষ্ম ইঙ্গিত খেয়াল করুন।
+passage:read-c2-silence একটি প্রত্যাখ্যানে কী বলা হয়েছে আর কী বলা হয়নি। না-বলা অর্থ খুঁজুন।
+passage:cloze-a1-family পরিবার নিয়ে লেখার শূন্যস্থান পূরণ। কর্তার সঙ্গে ক্রিয়া মেলান।
+passage:cloze-a2-message বন্ধুর বার্তার শূন্যস্থান পূরণ। সময়ের শব্দ দেখে tense বাছুন।
+passage:cloze-b1-cooking রান্না শেখা নিয়ে লেখার শূন্যস্থান পূরণ। প্রতিটি ক্রিয়ার পরের গঠন দেখুন।
+passage:cloze-b2-coffee কফির যাত্রা নিয়ে লেখার শূন্যস্থান পূরণ। passive ও সংযোগশব্দ খেয়াল করুন।
+passage:cloze-c1-expert বিশেষজ্ঞের ওপর আস্থা নিয়ে লেখার শূন্যস্থান পূরণ। যুক্তির মোড় ঘোরানো শব্দ দেখুন।
+passage:cloze-b2-business গ্রাহকের উত্তরের শূন্যস্থান পূরণ। ভদ্র ও আনুষ্ঠানিক রূপ বাছুন।
+page:Welcome স্বাগতম। প্রথমে নিজের স্তর ও প্রতিদিনের লক্ষ্য বাছুন। স্তর না জানলে Placement test দিন; পরীক্ষাটি আপনার জন্য স্তর প্রস্তাব করবে।
+page:Home এটি আপনার শুরুর পাতা। এখান থেকে শেষ পাঠ চালিয়ে যান, আজকের লক্ষ্য দেখুন, আর পুনরাবৃত্তি বাকি থাকলে শুরু করুন।
+page:Levels CEFR স্তর: A1 (একেবারে শুরু) থেকে C2 (সর্বোচ্চ)। একটি স্তর বাছলে তার সব পাঠ দেখা যায়।
+page:Library সব পাঠের তালিকা। ওপরে শব্দ লিখে বা স্তর বেছে পাঠ খুঁজুন, তারপর নামে ক্লিক করুন।
+page:Explorer ব্যাকরণের ৮১টি বিভাগ। বাঁ দিকে একটি বিভাগ বাছুন; তার বিষয়গুলো ও সংশ্লিষ্ট পাঠ দেখা যাবে।
+page:Lesson প্রতিটি পাঠে আছে ভূমিকা, নিয়ম, উদাহরণ, সাধারণ ভুল ও অনুশীলন। নিচে এই পাঠের প্রতিটি নিয়মের বাংলা ব্যাখ্যা আছে।
+page:Dictionary ব্যাকরণের পরিভাষার অভিধান। একটি শব্দ বাছলে নিচে তার বাংলা নাম ও অর্থ দেখা যাবে।
+page:Compare সহজে গুলিয়ে যায় এমন গঠনের পাশাপাশি তুলনা। একটি জোড়া বাছলে মূল পার্থক্য বাংলায় দেখা যাবে।
+page:Search ইংরেজি শব্দ লিখে পাঠ, নিয়ম, উদাহরণ ও পরিভাষা খুঁজুন। ফলাফলে ক্লিক করলে পাঠ খুলবে।
+page:Exercise নিজের মতো অনুশীলন বানান: স্তর, বিষয়, প্রশ্নের ধরন ও সংখ্যা বাছুন, তারপর শুরু করুন। প্রতিটি উত্তরের পরে ব্যাখ্যা পাবেন।
+page:Exam সময় বাঁধা পরীক্ষা। পরীক্ষা চলার সময় উত্তর বা ব্যাখ্যা দেখানো হয় না; শেষে সব ভুলের ব্যাখ্যা পাবেন।
+page:Test প্রশ্নটি পড়ুন, উত্তর দিন এবং পরীক্ষা করুন। "Check answer" চাপার পরে এখানে নিয়মটি বাংলায় দেখা যাবে।
+page:TestExam পরীক্ষা চলছে, তাই এখন কোনো ব্যাখ্যা দেখানো হচ্ছে না। শেষ করলে ফলাফলের পাতায় বাংলা ব্যাখ্যা পাবেন।
+page:Results আপনার ফল। কোন কোন উত্তর ভুল হয়েছে দেখুন; নিচে সেই নিয়মগুলো বাংলায় আছে।
+page:Reading ছোট লেখা পড়ে প্রশ্নের উত্তর দিন, বা লেখার শূন্যস্থান পূরণ করুন। একটি লেখা বাছুন।
+page:Listening বাক্যটি শুনে যা শুনলেন তা লিখুন। দরকার হলে আবার বা ধীরে শুনুন।
+page:Speaking বাক্যটি জোরে পড়ুন। মাইক্রোফোন ও Windows-এর ইংরেজি speech থাকলে প্রোগ্রাম আপনার কথা লিখে তুলনা করে।
+page:Writing একটি লেখার কাজ বাছুন, নিজে লিখুন, তারপর যাচাই করুন। তালিকার প্রতিটি পয়েন্ট মিলিয়ে দেখুন; নমুনা লেখা শেষে দেখুন।
+page:Revision যেসব নিয়মে ভুল হয়েছে সেগুলো ঠিক সময়ে আবার আসে। প্রতিদিন বাকি পুনরাবৃত্তি শেষ করুন।
+page:Analyzer একটি ইংরেজি বাক্য লিখুন। প্রোগ্রাম প্রতিটি শব্দের পদ, phrase, clause ও tense দেখাবে। ফল স্বয়ংক্রিয়, তাই মাঝে মাঝে ভুল হতে পারে।
+page:Correction ইংরেজি বাক্য লিখে ভুল খুঁজুন। প্রতিটি ভুলের কারণ নিচে বাংলায় দেখা যাবে। কিছু ভুল ধরা না-ও পড়তে পারে।
+page:Bookmarks আপনার চিহ্নিত পাঠগুলো এখানে। পাঠের পাতায় Bookmark চাপলে এখানে যোগ হয়।
+page:Notebook নিজের নোট লিখুন, খুঁজুন ও সম্পাদনা করুন। নোট শুধু এই কম্পিউটারেই থাকে।
+page:Progress আপনার অগ্রগতি: কত প্রশ্নের উত্তর দিয়েছেন, কত শতাংশ ঠিক, কোন বিষয়ে দুর্বল।
+page:Worksheet ছাপানোর মতো অনুশীলনপত্র বানান: স্তর, বিষয় ও প্রশ্নসংখ্যা বাছুন; উত্তরপত্র আলাদা ছাপা যায়।
+page:OwnLessons নিজের পাঠ লিখুন ও অন্যদের সঙ্গে ফাইল হিসেবে ভাগ করুন। নিয়ম, উদাহরণ ও প্রশ্ন যোগ করা যায়।
+page:Review শিক্ষক এখানে প্রতিটি পাঠ পড়ে মতামত ও সংশোধন লিখতে পারেন। বাংলা ব্যাখ্যাও শিক্ষকের যাচাই দরকার।
+page:Settings রং, লেখার আকার, স্তর, কণ্ঠ, মনে করিয়ে দেওয়া, শিক্ষার্থীর নাম, ব্যাকআপ ইত্যাদি এখানে বদলান।
+page:About প্রোগ্রামের সংস্করণ, লাইসেন্স ও উৎসের তথ্য। GrammarMaster বিনামূল্যে এবং ইন্টারনেট ছাড়াই চলে।

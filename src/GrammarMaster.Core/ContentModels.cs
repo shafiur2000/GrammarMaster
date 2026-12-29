@@ -86,6 +86,8 @@ public sealed record Passage(string Id, string Kind, string Title, string Level,
 public sealed record WritingTask(string Id, string Title, string Level, string Category, string Prompt, int MinWords, int MaxWords, List<string> Checklist, List<string> Phrases, List<string> Topics, string Model);
 /// <summary>A grammar term in the learner's language. Language is a two-letter code.</summary>
 public sealed record TermTranslation(string TermId, string Language, string Name, string Note);
+/// <summary>An explanation of one item in the learner's language. ItemId is a lesson id, a rule id, or a prefixed key such as "section:S01"; see <see cref="ExplanationKeys"/>.</summary>
+public sealed record Explanation(string ItemId, string Language, string Text);
 
 public sealed record ContentPack
 {
@@ -103,6 +105,20 @@ public sealed record ContentPack
     public List<Passage> Passages { get; init; } = [];
     public List<WritingTask> WritingTasks { get; init; } = [];
     public List<TermTranslation> Translations { get; init; } = [];
+    public List<Explanation> Explanations { get; init; } = [];
+}
+
+/// <summary>Keys under which explanations are stored.</summary>
+public static class ExplanationKeys
+{
+    public static string Introduction(string topicId) => topicId + "-intro";
+    /// <summary>Everything in a lesson that can be explained: its title, introduction, rules, sub-rules, exceptions, and mistakes.</summary>
+    public static IEnumerable<string> Lesson(Topic t) => [t.Id, Introduction(t.Id), .. t.Rules.SelectMany(r => (IEnumerable<string>)[r.Id, .. r.SubRules.Select(x => x.Id), .. r.Exceptions.Select(x => x.Id), .. r.Mistakes.Select(x => x.Id)])];
+    /// <summary>Questions made from a rule's mistakes and examples ("…-R1-M2-TF") are explained by that rule and mistake. All others need an explanation of their own.</summary>
+    public static bool IsFromRule(Question q) => q.RuleId is { } r && q.Id.StartsWith(r + "-", StringComparison.Ordinal);
+    static IEnumerable<string> Questions(ContentPack p) => p.Topics.SelectMany(t => t.Questions).Concat(p.Passages.SelectMany(x => x.Questions)).Where(q => !IsFromRule(q)).Select(q => q.Id);
+    /// <summary>All keys that the content of a pack needs. The program adds its own "page:" and "issue:" keys.</summary>
+    public static IEnumerable<string> All(ContentPack p) => [.. p.Topics.SelectMany(Lesson), .. p.Domains.Select(d => "section:" + d.Id), .. Enum.GetNames<RuleStatus>().Select(s => "status:" + s), .. p.Comparisons.SelectMany(c => c.Sides.Select((_, i) => $"compare:{c.Id}/{i + 1}").Prepend("compare:" + c.Id)), .. p.WritingTasks.SelectMany(w => w.Checklist.Select((_, i) => $"writing:{w.Id}/{i + 1}").Prepend("writing:" + w.Id)), .. p.Passages.Select(x => "passage:" + x.Id), .. Questions(p)];
 }
 
 public static class Cefr

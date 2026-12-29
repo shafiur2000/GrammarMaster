@@ -1,0 +1,275 @@
+issue:number-adj যৌগিক বিশেষণের ভেতরের noun একবচন থাকে এবং হাইফেন লাগে।
+issue:number-plural-form সংখ্যার পরে hundred, thousand, million-এ -s হয় না।
+issue:hyphen-number twenty-one থেকে ninety-nine পর্যন্ত যৌগিক সংখ্যায় হাইফেন লাগে।
+issue:year-old noun-এর আগে যৌগিক বিশেষকে হাইফেন দিন এবং "year" একবচন রাখুন।
+issue:per-unit "Per"-এর পরে একবচন একক বসে।
+issue:days-time মালিকানার apostrophe লাগে: ten days' time।
+issue:ly-hyphen -ly যুক্ত adverb-এর পরে হাইফেন বসে না।
+issue:in-laws বহুবচনের -s মূল noun-এ বসে: brothers-in-law।
+issue:mine-noun noun-এর আগে -s ছাড়া রূপ দিন: my, your, our, their।
+issue:each-other "Each other" নিজেই কর্ম; মালিকানার রূপ "each other's"।
+issue:adj-something something, anything, nothing, someone-এর পরে adjective বসে।
+issue:each-of "Each" + একবচন noun, অথবা "each of the" + বহুবচন noun।
+issue:every-verb "Every" ও "each"-এর সঙ্গে noun ও ক্রিয়া একবচন।
+issue:the-best noun-এর আগে superlative থাকলে "the" লাগে।
+issue:the-adjective "The" + adjective দিয়ে গোষ্ঠী বোঝায়; -s বসে না।
+issue:by-transport "By" + যানবাহনের নামে article নেই।
+issue:missing-article একবচন countable noun-এর আগে a, the, my-এর মতো determiner লাগে; পেশার নামের আগেও a/an।
+issue:some-any বেশির ভাগ না-বাচক বাক্যে "any" বসে।
+issue:adj-after-noun adjective noun-এর আগে বসে।
+issue:adj-order ক্রম: আকার ও বয়স রঙের আগে, উপাদান সবার শেষে noun-এর পাশে।
+issue:too-much-adj adjective-এর আগে "too", "too much" নয়।
+issue:easy-to কর্তাই infinitive-এর কর্ম, তাই "it" লাগে না।
+issue:demonstrative-them প্রমিত ইংরেজিতে noun-এর আগে "those" বসে, "them" নয়।
+issue:adv-order পৌনঃপুন্যের adverb মূল ক্রিয়ার আগে, কিন্তু "be"-এর পরে বসে। ক্রিয়া ও কর্ম আলাদা করবেন না।
+issue:either না-বাচক ক্রিয়ার পরে "either" বসে, "too" নয়।
+issue:probably "Probably" না-বাচক auxiliary-র আগে বসান।
+issue:adverb-change ক্রিয়াকে adverb বর্ণনা করে, adjective নয়।
+issue:adverb-adj adjective-কে বর্ণনা করে adverb।
+issue:linking-adj linking verb-এর পরে adjective বসে, adverb নয়।
+issue:ever সাধারণ হ্যাঁ-বাচক বিবৃতিতে "ever" বসে না।
+issue:during-for সময়ের দৈর্ঘ্যের সঙ্গে "for" দিন।
+issue:until-by শেষ সময়সীমার জন্য "by" দিন।
+issue:valid-until কোনো সময় পর্যন্ত চলা অবস্থার জন্য "until" দিন।
+issue:go-to কোনো জায়গায় যাওয়া বোঝাতে "to" লাগে।
+issue:live-in শহর ও দেশের আগে "in" বসে।
+issue:at-stop বাসস্টপ একটি বিন্দু, তাই "at"।
+issue:live-in-where "Where"-এর মধ্যেই preposition আছে, আবার দেবেন না।
+issue:double-prep preposition একবারই দিন: সামনে অথবা শেষে।
+issue:prep-that preposition-এর পরে "which", "that" নয়।
+issue:prep-ing preposition-এর পরে ক্রিয়ায় -ing হয়।
+issue:for-purpose উদ্দেশ্য বোঝাতে "to" + ক্রিয়া।
+issue:because-of "Because of"-এর পরে noun phrase; "because"-এর পরে clause।
+issue:despite-clause "Despite"-এর পরে noun; পূর্ণ clause থাকলে "although"।
+issue:although-noun "Although"-এর পরে clause লাগে; noun থাকলে "despite"।
+issue:so-that গঠন: "so" + adjective + "that"।
+issue:apologize-for কারণের আগে "apologize"-এর সঙ্গে "for" লাগে।
+issue:grew-by পরিবর্তনের পরিমাণের আগে "by" বসে।
+issue:afraid-of "Afraid"-এর সঙ্গে "of" বসে।
+issue:dealt-with ক্রিয়াটি "deal with"; passive-এও preposition থাকে।
+issue:forward-to ক্রিয়াটি "look forward to"।
+issue:about-whether preposition-এর পরে "whether", "if" নয়।
+issue:one-hand সঠিক phrase: "on the one hand … on the other hand"।
+issue:conclusion সঠিক phrase: "in conclusion"।
+issue:ran-out-of ক্রিয়াটি "run out of"।
+issue:enjoy-at "Enjoy" সরাসরি কর্ম নেয়।
+issue:modal-to modal ক্রিয়ার পরে "to" বসে না।
+issue:modal-form modal ক্রিয়ায় -s হয় না; বাধ্যবাধকতায় "must"-এর অতীত "had to"।
+issue:modal-past modal-এর পরে ক্রিয়ার মূল রূপ বসে।
+issue:to-past "To"-র পরে ক্রিয়ার মূল রূপ বসে।
+issue:would-like "Would like"-এর পরে to + ক্রিয়া।
+issue:want-to এই ক্রিয়ার পরে to + মূল ক্রিয়া বসে।
+issue:seem-to "Seem"-এর পরে to + ক্রিয়া।
+issue:to-being "to be" অথবা "being", যেকোনো একটি দিন।
+issue:regret-to এখানে "to"-র পরে মূল রূপ বসে।
+issue:able-to "Able"-এর পরে to + ক্রিয়া।
+issue:had-me-to এই ক্রিয়ার গঠন: কর্ম + "to" ছাড়া মূল ক্রিয়া।
+issue:got-him "Get" + ব্যক্তি + to + ক্রিয়া।
+issue:see-to see, hear, watch-এর পরে "to" নয়; মূল রূপ বা -ing দিন।
+issue:have-done "Have" + বস্তু + past participle।
+issue:explain-to বলুন "explain something to someone"।
+issue:give-to-me "To" ছাড়া হলে ব্যক্তি আগে: give me a present।
+issue:particle-you কর্ম pronoun হলে ক্রিয়া ও particle-এর মাঝে বসে।
+issue:look-after preposition ক্রিয়ার ঠিক পাশেই থাকে।
+issue:take-break এখানে প্রচলিত ক্রিয়া "take"।
+issue:allow-to "Allow"-এর পরে to-infinitive-এর আগে ব্যক্তি লাগে।
+issue:appreciate-if if-clause-এর আগে "appreciate"-এর কর্ম "it" লাগে।
+issue:respond-noun "Response" noun; "respond" ক্রিয়া।
+issue:interested যার আগ্রহ, তার জন্য "interested"।
+issue:used-for passive-এ past participle "used" লাগে।
+issue:be-verb এটি active ক্রিয়া, "be" লাগে না।
+issue:was-watch চলমান রূপ হলো be + -ing।
+issue:been-work চলমান রূপের শেষে -ing থাকে।
+issue:been-knowing অবস্থা বোঝানো ক্রিয়া সাধারণত continuous হয় না।
+issue:perfect-yesterday "Yesterday"-র মতো শেষ হওয়া সময়ে simple past।
+issue:since-perfect অতীতে শুরু হয়ে এখনো চলছে, এমন অবস্থায় present perfect; কাজ হলে present perfect continuous।
+issue:time-clause-will ভবিষ্যতের সময় বা শর্তের clause-এ "will" নয়, present tense দিন।
+issue:time-past "It's time" + কর্তার পরে past রূপ বসে।
+issue:mandative এই ক্রিয়ার পরে আনুষ্ঠানিক আমেরিকান ইংরেজিতে মূল রূপ বসে।
+issue:arrived এই ক্রিয়ার কর্ম নেই, তাই passive হয় না।
+issue:there-are "There"-এর পরে ক্রিয়া পরের noun-এর সঙ্গে মেলে।
+issue:one-of কর্তা "one", তাই ক্রিয়া একবচন।
+issue:and-plural "And" দিয়ে যুক্ত দুই কর্তার ক্রিয়া বহুবচন।
+issue:number-of "The number of"-এর সঙ্গে একবচন ক্রিয়া; বহুবচন noun-এর সঙ্গে "number of" দিন, "amount of" নয়।
+issue:most-of-the ক্রিয়া "of the"-এর পরের বহুবচন noun-এর সঙ্গে মেলে।
+issue:who-verb "Who" বা "that"-এর পরের ক্রিয়া আগের noun-এর সঙ্গে মেলে।
+issue:number-verb বহুবচন কর্তার ক্রিয়াও বহুবচন।
+issue:inverted-verb উল্টো ক্রমের বাক্যে ক্রিয়া পরের কর্তার সঙ্গে মেলে।
+issue:does-base do, does, did-এর পরে মূল রূপ বসে।
+issue:are-you-like মূল ক্রিয়ার প্রশ্নে "do" লাগে।
+issue:how-old বয়সের জন্য ইংরেজিতে "be" ব্যবহৃত হয়।
+issue:who-does কর্তা নিয়ে প্রশ্নে "do" নেই।
+issue:tag tag-এ কর্তা ও মানানসই auxiliary আবার আসে; "I am"-এর জন্য "aren't I"।
+issue:what-means মূল ক্রিয়ার প্রশ্নে "do" লাগে: What does it mean?
+issue:embedded-order অন্য বাক্যের ভেতরে প্রশ্ন এলে বিবৃতির শব্দক্রম থাকে, "do" লাগে না।
+issue:wonder-if পরোক্ষ হ্যাঁ/না প্রশ্ন "if" বা "whether" দিয়ে শুরু হয়।
+issue:short-answer ছোট উত্তরে auxiliary ব্যবহার করুন: Yes, I do।
+issue:no-verb ক্রিয়াকে না-বাচক করতে "don't"/"doesn't"; "not" বসে auxiliary বা "be"-এর পরে।
+issue:not-longer সঠিক phrase "no longer"।
+issue:nor-inversion "Nor"-এর পরে auxiliary কর্তার আগে বসে।
+issue:rarely এই শব্দ দিয়ে বাক্য শুরু হলে auxiliary কর্তার আগে বসে।
+issue:told-that "Tell"-এর পরে শ্রোতা লাগে; "say"-এর লাগে না।
+issue:here-comes শুরুর "here" ও "there"-এর পরে pronoun কর্তা ক্রিয়ার আগে বসে।
+issue:so-am "আমিও" ধরনের উত্তরে ক্রিয়া কর্তার আগে বসে: so am I।
+issue:it-was-who এই জোর দেওয়ার বাক্যের দ্বিতীয় অংশে "who" বা "that" লাগে।
+issue:what-it what-clause নিজেই কর্তা, "it" লাগে না।
+issue:think-it ভেতরের clause-এর নিজের কর্তা লাগে।
+issue:which-comment আগের পুরো কথা বোঝাতে "which"; "what" নয়।
+issue:which-nonrestrictive কমার পরে "which", "that" নয়।
+issue:although-but "Although" অথবা "but", একটিই দিন।
+issue:which-it relative pronoun-ই কর্ম, আবার "it" লাগে না।
+issue:than-as সমতায় "as...as"; comparative-এর পরে "than"।
+issue:the-more দুই অংশই "the" দিয়ে শুরু হয়: the more..., the more...।
+issue:parallel তালিকা বা তুলনার সব অংশের রূপ এক রাখুন।
+issue:with-clause "With" + noun-এর পরে participle বা phrase, পূর্ণ ক্রিয়া নয়।
+issue:afraid-but "I am afraid"-এর পরে সরাসরি clause, "but" নয়।
+issue:why-to এখানে "why"-এর পরে "to" ছাড়া মূল ক্রিয়া।
+issue:swim-is ক্রিয়া কর্তা হলে -ing হয়।
+issue:how-exclaim "How" দিয়ে বিস্ময়ের বাক্যে শব্দক্রম উল্টায় না।
+issue:what-a "What" + একবচন countable noun-এ "a" বা "an" লাগে।
+issue:does-to "Don't"-এর পরে "to" ছাড়া মূল রূপ।
+issue:interjection আবেগসূচক শব্দকে বাক্য থেকে চিহ্ন দিয়ে আলাদা করুন।
+issue:however-comma শুরুর এই adverb-এর পরে কমা দিন।
+issue:said-that-comma that-clause-এর আগে কমা নেই।
+issue:subject-comma কর্তা ও ক্রিয়ার মাঝে কমা দেবেন না।
+issue:semicolon অধীন clause-এর পরে, এবং "and" বা "but"-এর আগে semicolon নয়, কমা।
+issue:indirect-question-mark পরোক্ষ প্রশ্নের শেষে period, প্রশ্নচিহ্ন নয়।
+issue:quote-comma উদ্ধৃতির আগে কমা বসে।
+issue:family-plural পারিবারিক নামের বহুবচনে apostrophe নেই।
+issue:there-theyre "They're" মানে "they are"।
+issue:to-too "Too" মানে "-ও" বা "বেশি"।
+issue:spelling বানানটি ঠিক নেই; প্রস্তাবিত প্রমিত বানানটি দেখুন।
+issue:space-before এই চিহ্নের আগে ফাঁকা জায়গা রাখবেন না।
+issue:space-after কমার পরে একটি ফাঁকা জায়গা দিন।
+issue:double-space একটি ফাঁকা জায়গাই যথেষ্ট।
+issue:apostrophe apostrophe বাদ পড়েছে, বা দুই শব্দ একসঙ্গে লেখা হয়েছে। প্রস্তাবিত রূপটি দেখুন।
+issue:form এটি প্রমিত রূপ নয়; প্রস্তাবিত রূপটি দিন।
+issue:capital-i "I" (আমি) সব সময় বড় হাতের অক্ষরে।
+issue:capital দিন, মাস, ভাষা ও জাতীয়তার নাম বড় হাতের অক্ষরে শুরু হয়।
+issue:repeat একই শব্দ দুবার এসেছে।
+issue:could-of modal-এর পরে "of" নয়, "have" লিখুন; ’ve শুনতে "of"-এর মতো।
+issue:its "Its" মালিকানা; "it’s" মানে "it is" বা "it has"।
+issue:your "Your" মালিকানা; "you’re" মানে "you are"।
+issue:their "Their" মালিকানা; "there" স্থান বা "আছে"; "they’re" মানে "they are"।
+issue:there "There" স্থান বোঝায়; মালিকানায় "their"।
+issue:too "Too" মানে "দরকারের চেয়ে বেশি"; ক্রিয়ার আগে "to"।
+issue:lose "Lose" ক্রিয়া (হারানো); "loose" মানে ঢিলা।
+issue:than তুলনায় "than"; "then" সময় বোঝায়।
+issue:affect "Affect" সাধারণত ক্রিয়া; "to effect" মানে "ঘটানো"।
+issue:a-an স্বরধ্বনির আগে "an", ব্যঞ্জনধ্বনির আগে "a"। বানান নয়, উচ্চারণ দেখুন।
+issue:bad-plural এই noun-এর বহুবচন বা মালিকানার রূপ ঠিক নেই। অগণনাযোগ্য noun-এ -s হয় না।
+issue:a-uncountable এই noun অগণনাযোগ্য, a/an বসে না; "some" বা "a piece of" দিন।
+issue:a-plural a বা an-এর পরে একবচন noun বসে।
+issue:much এই noun অগণনাযোগ্য, "much" দিন।
+issue:many বহুবচন noun-এর সঙ্গে "many" দিন।
+issue:fewer বহুবচন noun-এর সঙ্গে অনেক guide "fewer" পছন্দ করে; কথায় "less"-ও চলে।
+issue:less অগণনাযোগ্য noun-এর সঙ্গে "less" দিন।
+issue:these বহুবচন noun-এর আগে "these" বা "those"।
+issue:this একবচন noun-এর আগে "this" বা "that"।
+issue:every এই শব্দের পরে একবচন noun বসে।
+issue:number-plural একের বেশি সংখ্যার পরে বহুবচন noun।
+issue:many-plural এই শব্দের পরে বহুবচন noun।
+issue:who মানুষের জন্য "who" দিন।
+issue:case ক্রিয়ার আগে কর্তার রূপ (I, he, she); ক্রিয়া ও preposition-এর পরে কর্মের রূপ (me, him, her)।
+issue:agreement ক্রিয়া কর্তার সঙ্গে মিলতে হবে: he, she, it ও একবচন কর্তার সঙ্গে -s, has, does, is।
+issue:there-be "আছে" বোঝাতে ইংরেজিতে "there is" বা "there are"।
+issue:there-agreement ক্রিয়া পরের noun-এর সঙ্গে মেলে: একটি হলে is, একাধিক হলে are।
+issue:theres পরের noun বহুবচন, তাই "there are"।
+issue:participle এই auxiliary-র পরে past participle বসে।
+issue:bare-participle past participle একা বসে না; আগে have বা has দিন, অথবা past রূপ দিন।
+issue:do-base do, does, did-এর পরে ক্রিয়ার মূল রূপ বসে।
+issue:double-modal দুটি modal পাশাপাশি বসে না; দ্বিতীয়টির বদলে "be able to" দিন।
+issue:to-can "Can"-এর infinitive নেই; "to be able to" দিন।
+issue:ought "Ought"-এর পরে "to" লাগে।
+issue:had-better "Had better"-এর পরে "to" ছাড়া মূল রূপ।
+issue:rather "Would rather"-এর পরে "to" ছাড়া মূল রূপ।
+issue:want-that বলুন "want someone to do something"; "want that" নয়।
+issue:used-to অতীতের অভ্যাস: "used to" + মূল ক্রিয়া। অভ্যস্ত হওয়া: "be used to" + -ing।
+issue:be-base চলমান কাজে "be"-এর পরে -ing; অভ্যাস হলে "be" বাদ দিন।
+issue:not-to না-বাচক infinitive: "not to" + ক্রিয়া।
+issue:for-to উদ্দেশ্য শুধু "to" দিয়ে বোঝান; preposition-এর পরে ক্রিয়ায় -ing।
+issue:trouble-ing "Have trouble"-এর পরে -ing।
+issue:no-prep এই ক্রিয়া সরাসরি কর্ম নেয়, preposition লাগে না।
+issue:according "According"-এর সঙ্গে "to" লাগে।
+issue:fond "Fond"-এর সঙ্গে "of" লাগে।
+issue:at-time ঘড়ির সময়ের সঙ্গে "at"।
+issue:no-prep-time "Last" বা "next" + সময়ের আগে preposition নেই।
+issue:neither-nor "Neither"-এর জোড়া "nor"।
+issue:all-plural "All"-এর পরে বহুবচন noun।
+issue:most-of সরাসরি noun-এর আগে "most", অথবা "most of the"।
+issue:a-few বহুবচন noun-এর সঙ্গে "a few"।
+issue:such-a adjective + একবচন noun-এর আগে "such a"।
+issue:det-double noun-এর আগে একটিই central determiner (the, my, this ইত্যাদি)।
+issue:too-much adjective-এর আগে "too", "too much" নয়।
+issue:very-er comparative-এ জোর দিতে "much" বা "far", "very" নয়।
+issue:as-as "As" ও "as"-এর মাঝে adjective-এর সাধারণ রূপ বসে।
+issue:what-that noun-এর পরে "what" নয়, "that" দিন।
+issue:whose "Whose" মালিকানা; "who’s" মানে "who is"।
+issue:of-mine "A friend of"-এর পরে mine, yours, his ইত্যাদি বসে।
+issue:do-support মূল ক্রিয়ার না-বাচকে do, does বা did লাগে।
+issue:dummy-it ইংরেজি বাক্যে কর্তা লাগবেই; এখানে "it" যোগ করুন।
+issue:subject-question প্রশ্নশব্দ কর্তা হলে "did" লাগে না।
+issue:ask-if পরোক্ষ হ্যাঁ/না প্রশ্নে "if" বা "whether" দিন।
+issue:wish-past বর্তমানের অবাস্তব ইচ্ছায় "wish"-এর পরে past রূপ (were)।
+issue:if-would অবাস্তব শর্তে "if"-এর পরে "would" নয়, past simple।
+issue:unless "Unless" মানেই "if not", আবার না-বাচক দেবেন না।
+issue:inversion না-বাচক শব্দ দিয়ে শুরু হলে auxiliary কর্তার আগে বসে।
+issue:particle কর্ম pronoun হলে ক্রিয়া ও particle-এর মাঝে বসে: turn it off।
+issue:no-passive এই ক্রিয়ার কর্ম নেই, তাই passive হয় না।
+issue:modal-passive passive-এ modal-এর পরে "be" লাগে।
+issue:passive-participle passive-এ "be"-এর পরে past participle বসে।
+issue:ed-ing মানুষের অনুভূতি বোঝাতে -ed রূপ।
+issue:advice "Advice" noun (পরামর্শ); "advise" ক্রিয়া।
+issue:effect "Effect" সাধারণত noun।
+issue:lend কাউকে ধার দিলে lend; কারও কাছ থেকে নিলে borrow।
+issue:go-to-bed "Go to bed"-এ article নেই।
+issue:the-name এই নামের আগে "the" লাগে।
+issue:time-order সময়ের কথা clause-এর শুরুতে বা শেষে দিন।
+issue:modal-base modal-এর পরে ক্রিয়ার মূল রূপ।
+issue:am-agree "Agree" ক্রিয়া; "am" নয়, না-বাচকে "do not agree"।
+issue:stative এই ক্রিয়া অবস্থা বোঝায়, সাধারণত -ing রূপে বসে না।
+issue:to-base "To"-র পরে মূল রূপ বসে।
+issue:missing-be এখানে "be" (am, is, are) বাদ পড়েছে। বাংলায় লাগে না, ইংরেজিতে লাগে।
+issue:verb-ing এই ক্রিয়ার পরে -ing বসে, infinitive নয়।
+issue:verb-to এই ক্রিয়ার পরে to + ক্রিয়া বসে, -ing নয়।
+issue:forward-ing "Look forward to"-এর "to" preposition, তাই -ing।
+issue:bare-inf এই ক্রিয়া + কর্মের পরে "to" ছাড়া মূল রূপ।
+issue:suggest "Suggest"-এর পরে that-clause বা -ing, ব্যক্তি + to নয়।
+issue:explain বলুন "explain something to someone"।
+issue:say-tell "Tell"-এর পরে ব্যক্তি বসে; "say"-এর পরে বসে না।
+issue:make-do "Make a mistake/decision/effort", কিন্তু "do homework/housework"।
+issue:age বয়সের জন্য "be": I am ten years old।
+issue:go-home এখানে "to" লাগে না: go home, go there।
+issue:very-verb "Very" ক্রিয়াকে বর্ণনা করে না; "really" দিন, বা কর্মের পরে "very much"।
+issue:enough "Enough" adjective-এর পরে বসে।
+issue:such adjective + noun-এর আগে "such"।
+issue:for কতক্ষণ বা কতদিন ধরে তা বোঝাতে "for"।
+issue:since কবে শুরু হয়েছে তার সঙ্গে "since"।
+issue:past-time শেষ হওয়া সময়ের সঙ্গে past simple।
+issue:perfect-past শেষ হওয়া সময় থাকলে present perfect নয়, past simple।
+issue:if-will "If"-এর পরে ভবিষ্যতের জন্য "will" নয়, present simple।
+issue:if-would-have অতীতের অবাস্তব শর্তে "if"-এর পরে "had" + past participle।
+issue:time-will ভবিষ্যৎ সময়ের clause-এ "will" নয়, present simple।
+issue:adverb কাজের বর্ণনায় adverb দিন।
+issue:well "Good" adjective; কাজের বর্ণনায় "well"।
+issue:preposition এই শব্দের সঙ্গে নির্দিষ্ট অন্য একটি preposition বসে; প্রস্তাবটি দেখুন।
+issue:listen-to কর্মের আগে "listen"-এর সঙ্গে "to" লাগে।
+issue:despite-of "Despite" অথবা "in spite of"; "despite of" নয়।
+issue:on-day দিনের সঙ্গে "on"।
+issue:in-month মাস ও বছরের সঙ্গে "in"।
+issue:in-morning বলুন in the morning, in the afternoon, in the evening।
+issue:same-as "The same as" দিন।
+issue:prefer-to বলুন "prefer A to B"।
+issue:double-comparative শব্দটি ইতিমধ্যে তুলনার রূপ; "more" বা "most" বাদ দিন।
+issue:er ছোট adjective-এ -er বসে, "more" নয়।
+issue:est ছোট adjective-এ -est বসে, "most" নয়।
+issue:double-negative প্রমিত ইংরেজিতে এক clause-এ একটিই না-বাচক শব্দ। "Hardly" নিজেই না-বাচক।
+issue:because-so "Because" অথবা "so", একটিই দিন।
+issue:comma-splice শুধু কমা দিয়ে দুই পূর্ণ বাক্য জোড়া যায় না; semicolon, period বা কমা + conjunction দিন।
+issue:fragment মনে হচ্ছে এটি একা থাকা অধীন clause; প্রধান clause-এর সঙ্গে যুক্ত করুন।
+issue:question-order প্রশ্নে auxiliary কর্তার আগে বসে।
+issue:question-do মূল ক্রিয়ার প্রশ্নে do, does বা did লাগে।
+issue:capital-start বাক্য বড় হাতের অক্ষরে শুরু করুন।
+issue:question-mark সরাসরি প্রশ্নের শেষে প্রশ্নচিহ্ন দিন।
+issue:end-mark বাক্যের শেষে period, প্রশ্নচিহ্ন বা বিস্ময়চিহ্ন দিন।
+issue:style এটি ভুল নয়, রীতির পরামর্শ: আরও ছোট, স্পষ্ট বা আনুষ্ঠানিক রূপ আছে।

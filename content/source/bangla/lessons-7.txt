@@ -1,0 +1,235 @@
+#ling-generative Generative ব্যাকরণ: পরিচিতি
+i ১৯৫০-এর দশকে নোয়াম চমস্কির শুরু করা এই তত্ত্ব এমন স্পষ্ট নিয়ম খোঁজে, যা ভাষার সম্ভব সব বাক্য (এবং কেবল সেগুলোই) নির্ধারণ করে, আর শিশুরা কীভাবে তা শেখে তা ব্যাখ্যা করে।
+1 শুরুর মডেলে ছিল S → NP VP, NP → Det N-এর মতো নিয়ম। Transformation পরে সম্পর্কিত গঠনকে (যেমন active ও passive) যুক্ত করত।
+2 ১৯৬০-এর মডেলে deep structure অর্থের সঙ্গে, surface structure ধ্বনির সঙ্গে যুক্ত ছিল। পরে এ দুটি স্তর বাদ যায়, তাই এগুলো ঐতিহাসিক পরিভাষা।
+2u1 Transformational ব্যাকরণ অংশ সরানো বা বদলানোর নিয়ম দিয়ে active-passive-এর মতো জোড়া বাক্যকে যুক্ত করত।
+2m1 Deep structure অর্থের সঙ্গে যুক্ত ছিল, কিন্তু নিজে অর্থ নয়।
+3 X-bar theory সব phrase-কে একই কাঠামো দেয়। Principles and Parameters অল্প কিছু "সেটিং" দিয়ে ভাষার পার্থক্য ব্যাখ্যা করে। Minimalist Program সব কিছুকে Merge নামের একটি মূল ক্রিয়ায় নামিয়ে আনে; feature থেকে movement ঘটে।
+3m1 Functional, cognitive ও usage-based ধারার ভাষাবিদেরা এর কিছু অংশ মানেন না।
+4 ১৯৮০-র মডেলে head তার complement-কে govern করত ও case দিত, যা "for him to leave" ব্যাখ্যা করত। পরে তার জায়গায় feature checking আসে। এগুলো তত্ত্বের ভেতরের ধারণা, সব ভাষাবিদের মেনে নেওয়া তথ্য নয়।
+4m1 এই ধারা বর্ণনামূলক, নির্দেশমূলক নয়।
+#ling-functional Functional ব্যাকরণ
+i Functional ধারা ব্যাকরণকে ব্যাখ্যা করে বক্তারা তা দিয়ে কী করেন, সেই দিক থেকে। সবচেয়ে পরিচিত M. A. K. Halliday-এর Systemic Functional Grammar।
+1 Ideational: অভিজ্ঞতা প্রকাশ। Interpersonal: অন্যের সঙ্গে আদানপ্রদান। Textual: বার্তা সাজানো। প্রতিটি clause তিনটিই একসঙ্গে করে।
+2 এখানে transitivity মানে প্রক্রিয়ার ধরন: material (করা), mental (অনুভব করা), relational (হওয়া) ইত্যাদি। Mood মানে বিবৃতি, প্রশ্ন বা আদেশের বাছাই।
+2u1 Transitivity প্রক্রিয়া ভাগ করে; mood declarative, interrogative ও imperative-এর বাছাই দেখায়।
+2u2 Theme হলো clause-এর শুরুর বিন্দু; Rheme তার পরের সবটুকু।
+2m1 এখানে শব্দটির অর্থ প্রচলিত ব্যাকরণের চেয়ে ব্যাপক।
+3 অর্থকে অস্বাভাবিক রূপে প্রকাশ করা, বেশির ভাগ সময় কাজকে noun দিয়ে।
+3m1 এটি বিজ্ঞান ও ব্যবসার লেখায় সাধারণ; কাব্যিক ভাষা নয়।
+#ling-cognitive Cognitive ও construction ব্যাকরণ
+i Cognitive ধারা ব্যাকরণকে অর্থপূর্ণ ও ব্যবহার থেকে শেখা বলে দেখে। রূপ ও অর্থের যেকোনো জোড়াই construction, শব্দ থেকে বাক্যগঠন পর্যন্ত।
+1 একই দৃশ্য নানাভাবে দেখা যায়: কোনটি সামনে (figure) আর কোনটি পটভূমি (ground), সেই বাছাই দিয়ে।
+1m1 "The lamp is above the table" ও "The table is below the lamp"-এ figure আলাদা, তাই অর্থ হুবহু এক নয়।
+2 এখানে অর্থ মানে conceptualization: দৃশ্যের তথ্য শুধু নয়, বক্তা মনে মনে দৃশ্যটি কীভাবে সাজান।
+2u1 শ্রেণির আদর্শ ও কম আদর্শ সদস্য থাকে। Robin একটি আদর্শ পাখি, "table" একটি আদর্শ noun।
+2u2 Cognitive semantics অর্থকে দেখে অভিজ্ঞতা থেকে আসা মানসিক ছবি, রূপক ও শ্রেণি হিসেবে।
+3 গঠন নিজেও অর্থ যোগ করতে পারে। "Sneeze the napkin off the table"-এ গঠনই চলাচলের অর্থ দেয়।
+4 কত ঘন ঘন শোনা যায়, তা ব্যাকরণের জ্ঞান গড়ে। কতটা শেখা আর কতটা জন্মগত, তা এখনো বিতর্কিত।
+4m1 Cognitive ভাষাবিদেরা রূপককে সাধারণ চিন্তার অংশ বলে মনে করেন।
+#ling-corpus Corpus ব্যাকরণ
+i Corpus হলো নিয়ম মেনে সংগ্রহ করা বাস্তব লেখা ও কথার বড় কম্পিউটার-ভান্ডার। Corpus ব্যাকরণ দেখায় বক্তারা আসলে কী করেন ও কত ঘন ঘন।
+1 Concordance শব্দকে প্রসঙ্গসহ দেখায়। N-gram পরপর n-টি শব্দ। Collocation এমন শব্দ, যা কাকতালীয়ের চেয়ে বেশি একসঙ্গে আসে।
+1u1 Corpus-based ব্যাকরণ বড় ভান্ডারে বর্ণনা যাচাই করে; corpus-driven গবেষণা তথ্য থেকেই শ্রেণি তৈরি করে।
+1u2 Frequency সাধারণত প্রতি দশ লাখ শব্দে কতবার, তা গোনে। "It is + adjective + that"-এর মতো গঠন concordance-এ চোখে পড়ে।
+1m1 ব্যাকরণ ঠিক, কিন্তু প্রচলিত collocation "strong tea"।
+1m2 প্রচলিত collocation "heavy rain", সঙ্গে "have": We had heavy rain।
+2 চিহ্নিত corpus-এ পদ বা বাক্যগঠন লেখা থাকে। কথ্য ও লিখিত corpus তুলনা করলে register-এর পার্থক্য দেখা যায়।
+3 Corpus-এ না থাকলেই রূপটি অসম্ভব নয়, আর বেশি থাকলেই প্রমিত নয়।
+3m1 শুদ্ধতার বিচার শুধু গণনা দিয়ে হয় না।
+#ling-computational কম্পিউটার দিয়ে ব্যাকরণ বিশ্লেষণ
+i কম্পিউটার বাক্যে tag ও গঠন বসিয়ে ব্যাকরণ বিশ্লেষণ করে। GrammarMaster-এর Sentence Analyzer-ও এভাবেই কাজ করে।
+1 Tagger প্রতিটি শব্দের পদ বলে। Dependency parser প্রতিটি শব্দকে তার head-এর সঙ্গে যুক্ত করে; constituency parser শব্দকে phrase-এ ভাগ করে।
+1u1 Natural language processing (NLP) মানে কম্পিউটারে মানুষের ভাষা নিয়ে কাজ: tagging, parsing, অনুবাদ ইত্যাদি।
+1u2 Subject, object-এর মতো সম্পর্ক হলো dependency parse-এর সংযোগের নাম। বিশ্লেষণে tag, সংযোগ ও clause-এর ধরন একসঙ্গে থাকে।
+2 কিছু ব্যবস্থা হাতে লেখা নিয়মে, কিছু চিহ্নিত লেখা থেকে শিখে চলে। অনেকে দুটিই মেশায়।
+2u1 Rule engine হাতে লেখা নিয়ম খাটায়; statistical ব্যবস্থা উদাহরণ থেকে শেখে।
+3 Grammar checker ভুল ধরতে না-ও পারে, আবার শুদ্ধ বাক্যকে ভুল বলতে পারে। ফলকে পরামর্শ হিসেবে নিন।
+3m1 কিছু না পেলেও ভুল থাকতে পারে; ফলকে পরামর্শ হিসেবে নিন।
+3m2 অর্থ বুঝতে প্রসঙ্গ ও জগতের জ্ঞানও লাগে।
+#ling-acquisition ব্যাকরণ কীভাবে শেখা হয়
+i শিশুরা কয়েক বছরেই মাতৃভাষার বেশির ভাগ ব্যাকরণ আয়ত্ত করে। দ্বিতীয় ভাষার শিক্ষার্থীরা interlanguage নামের ক্রমবিকাশমান ধাপের মধ্য দিয়ে যান।
+1 শিশুরা নিয়ম বেশি জায়গায় খাটায় (goed), যা দেখায় তারা শুধু নকল নয়, নিয়ম শিখছে।
+1u1 মাতৃভাষা শেখা হয় শৈশবে, আনুষ্ঠানিক পাঠ ছাড়াই। দ্বিতীয় ভাষা শেখা হয় প্রথমটির পরে, যেকোনো বয়সে।
+2 মাতৃভাষা যা-ই হোক, শিক্ষার্থীরা কিছু গঠন প্রায় একই ক্রমে শেখেন। শিক্ষা এই ক্রম কতটা বদলাতে পারে, তা বিতর্কিত।
+3 কিছু ভুল আসে মাতৃভাষা থেকে (transfer), কিছু নতুন ভাষার নিয়ম বেশি খাটানো থেকে। Contrastive analysis দুই ভাষার তুলনা করে কঠিন জায়গা অনুমান করে।
+3m1 "She goed" নানা মাতৃভাষার শিক্ষার্থী এবং ইংরেজিভাষী শিশুরাও বলে।
+4 Competence হলো বক্তা যা জানেন; performance হলো বাস্তবে যা বলেন, ভুল ও বিরতিসহ। দুটি কতটা আলাদা করা যায়, তা বিতর্কিত।
+4m1 স্বাভাবিক কথায় বড়রা শিশুর ব্যাকরণ খুব কমই সংশোধন করেন।
+#ling-syntax-dependencies Binding, control ও raising
+i কিছু সম্পর্ক ওপর থেকে দেখা যায় না: pronoun কাকে বোঝাতে পারে, আর infinitive-এর কাজ কে করে।
+1 প্রচলিত তত্ত্বে reflexive-এর antecedent একই clause-এ থাকতে হয়, সাধারণ pronoun-এর থাকা চলে না।
+1m1 Reflexive-এর clause-এ মানানসই antecedent নেই।
+1m2 "Herself"-এর জন্য একই clause-এ নারী antecedent লাগে; সাধারণ pronoun "her" দিন।
+2 "She tried to leave"-এ কর্তার ভূমিকা দুই ক্রিয়ার সঙ্গেই (control)। "She seemed to leave"-এ শুধু পরের ক্রিয়ার সঙ্গে (raising)।
+3 "I believe him to be honest"-এ "him" infinitive-এর উহ্য কর্তা, কিন্তু রূপ object-এর।
+4 "I consider him a friend"-এ ক্রিয়া ছাড়া কর্তা ও predicate আছে; অনেকে একে small clause বলেন।
+4u1 এক clause-এর ভেতরে আরেক clause বা small clause থাকতে পারে: I consider him to have wanted her to win।
+#ling-extraction Wh-movement ও island
+i প্রশ্নশব্দের আসল জায়গা অনেক দূরে হতে পারে: "What do you think that she said that he bought?" কিছু গঠন (island) এতে বাধা দেয়।
+1 Wh-শব্দ একটি ফাঁকা জায়গার (gap) সঙ্গে যুক্ত, যা কয়েক clause দূরেও হতে পারে।
+2 Relative clause, অনেক adjunct clause ও "and"-যুক্ত phrase থেকে শব্দ বের করা সাধারণত গ্রহণযোগ্য নয়। কারণ ব্যাকরণ, বোঝার চাপ, না দুটিই, তা বিতর্কিত।
+2u1 প্রশ্নশব্দ relative clause বা "and"-যুক্ত phrase-এর মতো island থেকে বেরোতে পারে না।
+2m1 Relative clause একটি island; ভেতর থেকে শব্দ বের করা যায় না।
+2m2 "And"-যুক্ত phrase থেকে প্রশ্নশব্দ বের করা যায় না।
+3 "It" ও "there" কিছু না বুঝিয়েও কর্তার জায়গা নিতে পারে।
+#ref-irregular অনিয়মিত রূপের তালিকা
+i প্রধান অনিয়মিত রূপগুলো একসঙ্গে। Practice Center-এ অনিয়মিত ক্রিয়ার সীমাহীন অনুশীলন করা যায়।
+1 অপরিবর্তিত: cut, put, hit, let, set, shut। i-a-u: sing-sang-sung, drink-drank-drunk, begin-began-begun। -ought/-aught: buy-bought, think-thought, teach-taught। -en: take-took-taken, break-broke-broken।
+1m1 Participle "drunk"।
+1m2 "Write"-এর past participle "written"।
+2 স্বর বদল: foot-feet, goose-geese, mouse-mice। -en: child-children, ox-oxen। অপরিবর্তিত: sheep, deer, series।
+2u1 সাধারণ নিয়ম মানে না এমন যেকোনো রূপ: children, went, better।
+3 good-better-best, bad-worse-worst, far-farther-farthest।
+3u1 Comparative: better, worse, farther/further, less, more। Superlative: best, worst, farthest/furthest, least, most।
+4 দুই রূপই মান্য: dreamed/dreamt, proved/proven, dived/dove; আর hanged (ফাঁসি) ও hung (ঝোলানো)-এর অর্থ আলাদা।
+4u1 দুটিই প্রমিত: learned/learnt, proved/proven, cactuses/cacti।
+#conf-pairs-1 Its/it's, who/whom, few/a few ও অন্যান্য জোড়া
+i কিছু জোড়া দেখতে বা শুনতে এক, কিন্তু কাজ আলাদা। সবচেয়ে ঝামেলার জোড়াগুলো এখানে।
+1 its/it's, your/you're, their/there/they're, then/than, to/too/two, whose/who's।
+1m1 "They're" মানে "they are"।
+1m2 তুলনায় "than"।
+1m3 "Too" মানে "-ও"।
+2 "Affect" সাধারণত ক্রিয়া; "effect" সাধারণত noun।
+2m1 Noun হলো "effect"।
+3 "Lose" ক্রিয়া (হারানো); "loose" adjective (ঢিলা)।
+3m1 ক্রিয়ার বানান "lose"।
+#conf-pairs-2 Say/tell, bring/take, used to, like/as ও অন্যান্য
+i এসব জোড়ার পার্থক্য শুধু বানানে নয়, ব্যাকরণ ও অর্থেও।
+1 "Tell"-এর পরে ব্যক্তি বসে; "say"-এর পরে বসে না।
+1m1 ব্যক্তি থাকলে "tell": told me the truth।
+2 এখানে আনলে bring, ওখানে নিলে take। কারও কাছ থেকে ধার নিলে borrow, কাউকে ধার দিলে lend।
+2m1 মালিক lend করেন, অন্যজন borrow করেন: Can you lend me।
+3 "As" মানে "হিসেবে" (ভূমিকা); "like" মানে "মতো" (মিল)।
+4 কাজকর্মে "do", তৈরি করলে "make"।
+4m1 "Homework"-এর সঙ্গে "do"।
+#errors-common শিক্ষার্থীদের সবচেয়ে সাধারণ ভুল
+i Article, preposition, tense, শব্দক্রম ও শব্দরূপের বারবার হওয়া ভুলগুলো।
+1 একবচন countable noun-এর আগে determiner আছে কি না, আর uncountable noun-এ -s নেই কি না, দেখুন।
+1u1 "A/an" বাদ দেওয়া (*She is teacher*) বা সাধারণ noun-এ "the" (*The life is short*)।
+1m1 একবচন countable noun-এ determiner লাগে: a new laptop।
+2 Auxiliary দেখুন: do + মূল রূপ, have + participle, be + -ing, modal + মূল রূপ।
+2u1 Tense-এর ভুল: *I have seen him yesterday*। রূপের ভুল: *He can goes*। মিলের ভুল: *They was*।
+2m1 "She"-র সঙ্গে "doesn't"।
+2m2 "Agree" ক্রিয়া, "am" লাগে না।
+2m3 চলমান কাজে be + -ing: is working।
+3 ক্রিয়ার সঙ্গে তার preposition-ও শিখুন।
+3u1 Preposition-এর ভুল প্রায়ই অনুবাদ থেকে আসে (*married with*)। ব্রিটিশ "at the weekend" ও আমেরিকান "on the weekend" মেশাবেন না।
+3m1 "Married"-এর সঙ্গে "to"।
+4 ক্রিয়া ও কর্ম পাশাপাশি রাখুন; সময় শুরুতে বা শেষে।
+4u1 Adverb ভুল জায়গায় বসানো, বা বিবৃতিতে প্রশ্নের ক্রম রাখা সাধারণ ভুল।
+4m1 সময়ের কথা শুরুতে বা শেষে: I saw him yesterday।
+#errors-myths ব্যাকরণের ভুল ধারণা ও বিতর্কিত নিয়ম
+i স্কুলে শেখানো কিছু "নিয়ম" কখনো ইংরেজির নিয়ম ছিল না। কিছু সত্যি, তবে শুধু বিশেষ পরিস্থিতিতে।
+1 Split infinitive, শেষে preposition, "and" বা "but" দিয়ে শুরু, আর "because" অর্থে "since", কোনোটিই ভুল নয়।
+1u1 বেশির ভাগ ভুল ধারণার উৎস: কোনো এক লেখক নিয়ম বানিয়েছিলেন, যা ভালো লেখকেরা কখনো মানেননি।
+1m1 ভালো লেখকেরা সব সময়ই এটি করেছেন।
+1m2 খবরে প্রায়ই এক বাক্যের অনুচ্ছেদ থাকে।
+1m3 প্রধান style guide-গুলো একবচন "they" মানে।
+2 অনেক সত্যি নিয়মের অল্প ব্যতিক্রম থাকে। আগে নিয়ম, পরে ব্যতিক্রম শিখুন।
+2u1 সাধারণ নিয়ম বেশির ভাগ ক্ষেত্রে (-ed যোগ); বিশেষ নিয়ম একটি দলে (stopped); ব্যতিক্রম একক শব্দ (went)।
+3 কিছু পছন্দ স্বাধীন (that থাকা বা না থাকা), কিছু register বা অঞ্চলের ওপর নির্ভর করে।
+4 শিক্ষক, নিয়োগদাতা বা প্রকাশক কোনো নিয়ম চাইলে তাঁদের জন্য তা মানুন।
+4m1 এটি ভুল ধারণা নয়, সত্যিকারের নিয়ম: between you and me।
+4m2 "Me" হলো "to"-এর কর্ম।
+#ref-terminology ব্যাকরণের পরিভাষা ও চিহ্ন
+i ব্যাকরণ বইয়ে ছোট নাম ও চিহ্ন থাকে। সবচেয়ে বেশি দেখা যায় এমনগুলো এখানে। Grammar Dictionary-তে প্রতিটির সংজ্ঞা আছে।
+1 S কর্তা, V ক্রিয়া, O কর্ম, C complement, A adverbial, NP noun phrase, VP verb phrase, PP prepositional phrase, sb somebody (কেউ), sth something (কিছু)।
+1u1 Noun নাম বলে, verb কাজ বা অবস্থা, adjective noun-এর বর্ণনা, adverb ধরন, সময়, স্থান বা মাত্রা।
+2 * অশুদ্ধ রূপ, ? সন্দেহজনক রূপ, [ ] phrase-এর সীমা, Ø article বা কোনো অংশ না থাকা।
+2u1 → মানে "হয়ে যায়"; * অশুদ্ধ, ? সন্দেহজনক, Ø বাদ থাকা অংশ।
+2m1 "*She go home" মানে বক্তারা বাক্যটি মানেন না।
+3 একই জিনিসের আলাদা নাম থাকতে পারে: progressive ও continuous, adverbial ও adjunct, defining ও restrictive।
+3u1 বাক্যের পরিভাষা: subject, predicate, object, complement, adverbial, phrase, clause।
+#c2-modal-negation Modal ও না-বাচক: সূক্ষ্ম পরিধি
+i Modal ও না-বাচক একসঙ্গে হলে একটি অন্যটির পরিধির ভেতরে পড়ে। কিছু জোড়ার অর্থ স্থির, কিছু দ্ব্যর্থক।
+1 "Must not" কাজটি নিষেধ করে। "Need not" ও "don't have to" বাধ্যবাধকতা নাকচ করে (দরকার নেই)। "Can't" সম্ভাবনা নাকচ করে।
+1m1 "Must"-এর পরে সরাসরি "not", "do" নয়: must not smoke।
+2 "He may not attend" মানে তাঁর অনুমতি নেই, অথবা হয়তো আসবেন না। প্রসঙ্গে স্পষ্ট না হলে ঘুরিয়ে লিখুন।
+2m1 প্রথম রূপটির মানে "হয়তো ভোট দেবেন না"-ও হতে পারে।
+3 "Cannot not" ও "cannot but" অনিবার্য কিছু বোঝায়।
+3m1 না-বাচকেও modal-এর পরে "to" নেই: must not share।
+#c2-concession সাহিত্যিক ও আনুষ্ঠানিক "যদিও"
+i Although ও despite ছাড়াও আনুষ্ঠানিক ইংরেজিতে শব্দক্রম দিয়ে সংক্ষেপে বৈপরীত্য দেখানো যায়।
+1 As বা though-এর আগে adjective, adverb, noun বা ক্রিয়া আসতে পারে: Strange as it may seem।
+1m1 শুধু adjective সরে; কর্তা ও ক্রিয়ার ক্রম ঠিক থাকে।
+1m2 গঠন: adverb + as + কর্তা + ক্রিয়া: Hard as I tried।
+2 "For all" + noun phrase মানে "সত্ত্বেও"। "Albeit" phrase-এর সঙ্গে বসে, পূর্ণ স্বাধীন clause-এর সঙ্গে নয়।
+2m1 "For all"-এর পরে একটি noun phrase: For all his money।
+3 "Be it... or" এমন বিকল্প দেখায়, যাতে ফল বদলায় না।
+#c2-subjunctive-fine Lest, would that ও অন্যান্য পুরোনো রূপ
+i কিছু বিরল কথায় এখনো subjunctive লাগে বা পছন্দ করা হয়; আনুষ্ঠানিক, আইনি ও সাহিত্যিক ইংরেজিতে।
+1 "Lest" মানে "পাছে" বা "যাতে না"। পরে মূল ক্রিয়া বা "should"।
+1m1 "Lest"-এর মধ্যেই না-বাচক অর্থ আছে: lest he wake।
+1m2 "Lest"-এর পরে মূল রূপ বা "should": lest she forget।
+2 "Would that" অবাস্তব ইচ্ছা শুরু করে।
+3 Come what may, if need be, far be it from me, suffice it to say, God forbid পুরোনো রূপ ধরে রেখেছে।
+4 Subjunctive দাবি বোঝায় (insisted that he leave); সাধারণ tense বক্তব্য বোঝায় (insisted that he left)।
+#c2-ellipsis Ellipsis-এর সীমা
+i বাদ দেওয়া অংশ উদ্ধারযোগ্য হতে হবে; রূপের অমিল কখনো চলে, কখনো বেখাপ্পা, কখনো অসম্ভব।
+1 Auxiliary থাকলে tense আলাদা হলেও চলে। কিন্তু বাদ দেওয়া ক্রিয়ার আলাদা রূপ দরকার হলে সতর্ক লেখকেরা তা আবার লেখেন।
+1m1 "Have"-এর সঙ্গে "lied" লাগে, "lie" নয়: never have lied and never will lie।
+1m2 দুই auxiliary-র জন্য ক্রিয়ার দুই রূপ লাগে।
+2 তুলনায় auxiliary ক্রিয়ার বদলে বসতে পারে, নতুন কর্ম থেকে যায়।
+3 "She likes him more than me"-এর দুই অর্থ। Auxiliary দিলে স্পষ্ট হয়: than I do।
+3m1 ছোট রূপটির মানে "আমাকে যত বিশ্বাস করে তার চেয়ে বেশি"-ও হতে পারে।
+3m2 Auxiliary-ই ক্রিয়ার বদলে; ক্রিয়া আবার নয়।
+#c2-comment-clauses মন্তব্যমূলক clause
+i "As you know", "I believe", "to put it mildly" প্রধান clause-এর পাশে থেকে তা নিয়ে মন্তব্য করে।
+1 Finite (I suppose, as it happens), infinitive (to be frank), -ing (generally speaking), -ed (stated bluntly)।
+2 কমা দিয়ে, বা বেশি জোর দিতে dash দিয়ে আলাদা করুন।
+2m1 দুই পাশেই কমা লাগে: , as you know,
+2m2 মাঝে বসালে দুই পাশে কমা: is, I believe, the
+3 What is more, what is worse ইত্যাদি বাড়তি কথা আনে।
+#c2-with-absolutes With দিয়ে গঠন ও there being
+i "With" নিজের কর্তাসহ সংক্ষিপ্ত clause শুরু করতে পারে: "With the bridge closed, we took the ferry."
+1 বিশেষকটি participle, adjective, adverb বা prepositional phrase হতে পারে।
+1m1 "With"-এর পরে পূর্ণ clause নয়: With prices rising।
+1m2 "With" + noun-এর পরে participle বা phrase: With my car broken।
+2 আনুষ্ঠানিক ইংরেজিতে "there is" ও "it is" থেকে হয় there being, it being।
+3 "What with" অনানুষ্ঠানিকভাবে কয়েকটি কারণ একসঙ্গে বলে।
+#c2-polarity Polarity item ও existential quantifier
+i Any, ever, at all, yet না-বাচক, প্রশ্ন বা শর্তের পরিবেশে বসে। এদের negative polarity item বলে।
+1 Any, ever, either, at all, in the least, "lift a finger" বসে না-বাচকের পরে, প্রশ্ন ও শর্তে, comparative ও superlative-এর পরে, এবং doubt, without-এর মতো শব্দের পরে।
+1m1 "Ever"-এর জন্য প্রশ্ন, না-বাচক বা একই ধরনের পরিবেশ লাগে।
+1m2 না-বাচকের পরে "any"।
+2 Some, a few, several বলে অন্তত একটি আছে। "Some" না-বাচকের পরিধির বাইরে থাকে; "any" ভেতরে।
+3 Modal বা সাধারণ অর্থের হ্যাঁ-বাচক বাক্যে "any" মানে "যেকোনোটি"।
+#c2-comparison-fine No more than ও শব্দ বাছাইয়ের তুলনা
+i কিছু তুলনা কিছুই মাপে না; বর্ণনা ঠিক করে বা দুটি জিনিস একসঙ্গে অস্বীকার করে।
+1 "A is no more X than B is" মানে দুটির কোনোটিই X নয়। "No more than ten" মানে "মাত্র দশ"; "not more than ten" মানে "সর্বোচ্চ দশ"।
+1m1 "No more"-এর সঙ্গে "than"।
+2 "More X than Y" কোন শব্দটি বেশি মানানসই তা বলে। ছোট adjective হলেও "more"।
+2m1 একজনের দুটি বর্ণনার তুলনায় "more", -er নয়: more shy than unfriendly।
+3 So, as, too, how-এর পরে আনুষ্ঠানিক গঠনে adjective বসে a/an-এর আগে: so great a success।
+3m1 "So"-এর পরে adjective আগে, article পরে: so large a crowd।
+#c2-complement-choice Factive ক্রিয়া ও complement বাছাই
+i Know, regret, realize ধরে নেয় পরের কথাটি সত্য। Think, claim, believe তা ধরে না।
+1 প্রধান ক্রিয়া না-বাচক হলেও factive ক্রিয়ার complement সত্য ধরা হয়।
+2 Think, say-র মতো ক্রিয়ার পরে "that" প্রায়ই বাদ যায়। Noun-এর পরে, লম্বা বাক্যে ও ভুল পড়ার ঝুঁকি থাকলে রাখুন।
+2m1 "That" থাকলে "believed the reporter" বলে ভুল পড়া হয় না।
+2m2 That-clause-এর একটিই কর্তা: that the shop closed।
+3 "I remember that I locked it" তথ্য; "I remember locking it" অভিজ্ঞতার স্মৃতি।
+3m1 Modal থাকলে that-clause লাগে: She knows that he can swim।
+3m2 অনুরোধে "appreciate"-এর পরে that-clause বসে না: appreciate a quick reply।
+#c2-rhetoric মূল কথা শেষে ও অলংকার
+i দক্ষ লেখক ঠিক করেন মূল কথা কখন আসবে। Loose বাক্যে আগে, periodic বাক্যে একেবারে শেষে।
+1 দেরি করলে উত্তেজনা, আগে বললে স্পষ্টতা। কোনোটিই সব সময় ভালো নয়।
+2 সমান্তরাল দুই অংশ antithesis, উল্টো ক্রমের দুই অংশ chiasmus। Clause-এর শুরুতে পুনরাবৃত্তি anaphora (এটি anaphoric reference নয়)।
+3 কম ব্যবহার করলেই অলংকার কাজ করে।
+3m1 অনেক কৌশল একসঙ্গে দিলে প্রভাব কমে।
+3m2 শুরুর "rarely"-র পরে উল্টো ক্রম: Rarely do we see।
+3m3 না-বাচক কর্ম শুরুতে এলে উল্টো ক্রম: Not a word did he say।
+#biz-email-structure স্পষ্ট ব্যবসায়িক ইমেইল লেখা
+i পাঠক কয়েক সেকেন্ডেই যেন বোঝেন কে লিখছেন, কেন, এবং এরপর কী করতে হবে। ব্যাকরণ সহজ; অংশগুলোর ক্রমই আসল।
+1 Subject line একটি ছোট noun phrase: বিষয়, আর দরকারে কাজ বা তারিখ।
+1u1 অর্থ স্পষ্ট থাকলে শিরোনামের মতো article বাদ দিন।
+2 প্রথম বা আনুষ্ঠানিক যোগাযোগে "Dear" + পদবি + পারিবারিক নাম; পরিচিতকে "Hello"/"Hi" + নাম; নাম না জানলে নিরপেক্ষ সম্ভাষণ।
+2u1 আমেরিকান রীতিতে আনুষ্ঠানিক সম্ভাষণের পরে colon-ও হয়: Dear Ms. Alvarez:
+2m1 শুধু পদবি + পারিবারিক নাম দিন, আর উদ্দেশ্য বলতে "I am writing"।
+3 প্রথম এক-দুই বাক্যেই "I am writing to" + ক্রিয়া দিয়ে কারণ বলুন।
+3m1 উদ্দেশ্যে "to" + মূল ক্রিয়া: to inform।
+3m2 বার্তাটি এখনই লেখা হচ্ছে, তাই present continuous: I am writing।
+4 শেষে পরের পদক্ষেপ, একটি ভদ্র বাক্য ও সম্ভাষণের সঙ্গে মানানসই বিদায়।
+4u1 আমেরিকান ইংরেজিতে "Sincerely" আনুষ্ঠানিক; "Best regards" ও "Kind regards" নিরপেক্ষ।
+4m1 "Look forward to"-এর "to" preposition: to receiving।

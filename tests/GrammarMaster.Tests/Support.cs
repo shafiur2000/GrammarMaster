@@ -13,7 +13,7 @@ public static class Shared
     public static ContentPack Pack => _pack.Value; public static ContentPack FreshPack() => JsonSerializer.Deserialize<ContentPack>(File.ReadAllText(Json), PackJson.Options)!;
     public static readonly NlpPipeline Nlp = new(); public static readonly Corrector Corrector = new(Nlp);
     /// <summary>A small valid pack that adds one topic.</summary>
-    public static ContentPack Addon(string id = "addon-topic") { var p = FreshPack(); var t = p.Topics.First(x => x.Questions.Count > 2); string json = JsonSerializer.Serialize(t, PackJson.Options).Replace($"\"{t.Id}", $"\"{id}"); var copy = JsonSerializer.Deserialize<Topic>(json, PackJson.Options)!; return JsonSerializer.Deserialize<ContentPack>(JsonSerializer.Serialize(p with { PackId = "addon", Title = "Add-on", Topics = [copy], Terms = [], Comparisons = [], Domains = [], Sources = [], Index = [], Passages = [], WritingTasks = [], Translations = [] }, PackJson.Options), PackJson.Options)!; }
+    public static ContentPack Addon(string id = "addon-topic") { var p = FreshPack(); var t = p.Topics.First(x => x.Questions.Count > 2); string json = JsonSerializer.Serialize(t, PackJson.Options).Replace($"\"{t.Id}", $"\"{id}"); var copy = JsonSerializer.Deserialize<Topic>(json, PackJson.Options)!; return JsonSerializer.Deserialize<ContentPack>(JsonSerializer.Serialize(p with { PackId = "addon", Title = "Add-on", Topics = [copy], Terms = [], Comparisons = [], Domains = [], Sources = [], Index = [], Passages = [], WritingTasks = [], Translations = [], Explanations = [] }, PackJson.Options), PackJson.Options)!; }
 }
 
 /// <summary>A data folder that is removed after the test.</summary>

@@ -1,0 +1,561 @@
+#grammar-intro
+1 বর্ণনামূলক কথা শুধু ব্যবহার জানায়, কোনো পরামর্শ দেয় না।
+2 সময় দেখাতে ক্রিয়ার রূপ বদলেছে; অন্য জোড়ায় শুধু শব্দ বদলেছে।
+3 এটি মানুষকে কী করা উচিত তা বলে; লেখকেরা আসলে কী করেন তা বলে না।
+4 গঠন adjective + noun + verb + adverb, তাই ব্যাকরণ ঠিক; শুধু অর্থটি অদ্ভুত।
+#register
+1 Passive ও এক শব্দের ক্রিয়া আনুষ্ঠানিক লেখার বৈশিষ্ট্য।
+2 "Kids" অনানুষ্ঠানিক, "offspring" বৈজ্ঞানিক শব্দ; "children" নিরপেক্ষ।
+3 সংক্ষিপ্ত রূপসহ বন্ধুসুলভ সম্ভাষণ কাছের বন্ধুর জন্য মানায়।
+4 "Apologize" আনুষ্ঠানিক ক্রিয়া।
+5 সংক্ষিপ্ত রূপ কথা ও অনানুষ্ঠানিক লেখার জন্য।
+6 এটি নৈর্ব্যক্তিক, পূর্ণ ও নিরপেক্ষ বাক্য।
+#pos-overview
+1 "Quickly" বলে সে কীভাবে দরজা বন্ধ করল, তাই adverb।
+2 এখানে "answer" একটি কাজ, যা শ্রোতাকে করতে বলা হচ্ছে।
+3 এটি "runner" noun-কে বর্ণনা করে।
+4 এটি "they" কর্তার কাজ।
+5 ভাষায় নতুন conjunction প্রায় আসে না; noun, verb ও adverb-এ নতুন শব্দ সহজে যোগ হয়।
+#numerals
+1 তারিখে ক্রমবাচক সংখ্যা (third) বসে।
+2 নির্দিষ্ট সংখ্যার পরে "thousand" একবচন থাকে, "of" বসে না।
+#nouns-types
+1 স্বাধীনতা একটি ধারণা, ধরা-ছোঁয়ার বস্তু নয়।
+2 এটি একটি পদার্থের নাম।
+#nouns-countable
+1 "Information" অগণনাযোগ্য: "an" বসে না, বহুবচনও হয় না।
+2 "Advice" গুনতে "pieces"-এর মতো একক লাগে।
+#nouns-plurals
+1 "Child"-এর অনিয়মিত বহুবচন "children"।
+2 "Knife"-এ -fe বদলে -ves হয়।
+#nouns-collective
+1 আমেরিকান ইংরেজিতে সরকারকে একটি একক ধরা হয়, তাই ক্রিয়া একবচন।
+2 "Cattle" সব সময় বহুবচন।
+3 আমেরিকান ইংরেজিতে একটি দল সাধারণত একবচন।
+4 এখানে সমষ্টিবাচক noun-টিই বহুবচন, তাই ক্রিয়াও বহুবচন।
+#nouns-compound
+1 মূল শব্দ "passer", তাই বহুবচনের -s সেখানেই বসে।
+2 "Bathroom" একসঙ্গে লেখা হয়; অন্যগুলো আলাদা লেখা হয়।
+#nouns-possessive
+1 এক ভাই: 's যোগ করুন।
+2 "Students" -s দিয়ে শেষ, তাই শুধু apostrophe যোগ হয়।
+#nouns-genitive
+1 দ্বৈত মালিকানায় (a friend of hers) possessive pronoun বসে, apostrophe ছাড়া।
+2 দ্বৈত মালিকানায় possessive pronoun (mine) বসে।
+#np-structure
+1 পুরো শব্দগুচ্ছ একজন manager-কে বোঝায়, তাই সেটিই মূল শব্দ।
+#nominalization
+1 "Arrive" হয় "arrival", আর adverb হয়ে যায় adjective।
+2 "Expand"-এর noun রূপ "expansion"।
+3 "Decide" থেকে noun "decision"।
+4 "Grow" থেকে noun "growth"।
+5 "Honest" থেকে noun "honesty"।
+#pron-personal
+1 "Keys" বহুবচন এবং "find"-এর কর্ম, তাই "them"।
+2 Pronoun-টি কর্তার অংশ, তাই "I"।
+#pron-case
+1 "Between" preposition, তাই কর্মের রূপ লাগে।
+2 আনুষ্ঠানিক লেখায় পুরো অংশটি "than she (works)", তাই "she"।
+3 "It is I" খুব আনুষ্ঠানিক; কথায় "It's me" প্রমিত।
+#pron-possessive
+1 পরে noun নেই, তাই pronoun রূপ, apostrophe ছাড়া।
+2 "It"-এর মালিকানার রূপ "its"।
+#pron-reflexive
+1 কর্তা ও কর্ম একই জিনিস, তাই "itself"।
+#pron-reciprocal
+1 ভালোবাসা দুই দিকেই ছিল, তাই "each other"।
+2 "Each other" মানে দুজন একে অন্যের প্রতি একই কাজ করে।
+3 "Themselves" মানে নিজেকে নিজে; একে অন্যকে বোঝাতে "each other"।
+#pron-demonstrative
+1 অনেক পাখি, দূরে: "those"।
+2 উপস্থিত কাউকে পরিচয় করাতে "this"।
+3 কাছের একাধিক জিনিসের জন্য "these"।
+4 এইমাত্র বলা কথাকে "that" দিয়ে বোঝানো যায়।
+#pron-relative
+1 "Whose" মালিকানা বোঝায়।
+2 শুধু এখানেই pronoun-টি কর্ম (she made it), তাই বাদ দেওয়া যায়।
+3 Pronoun-টি নিজের clause-এর কর্তা, তাই বাদ দেওয়া যায় না।
+#pron-interrogative
+1 সীমিত কয়েকটির মধ্যে বাছাই, এবং পরে "of" আছে, তাই "which"।
+2 উত্তর দেখে বোঝা যায় প্রশ্নটি মালিকানা নিয়ে, তাই "whose"।
+3 "When" সময় জানতে চায়।
+4 "Which" সীমিত কয়েকটির মধ্যে বাছাই জানতে চায়।
+#pron-indefinite
+1 বাক্যটি হ্যাঁ-বাচক এবং printer-এ একটি সমস্যা আছে, তাই "something"।
+#pron-distributive
+1 দুটির ক্ষেত্রে না-বাচক শব্দ "neither"।
+2 দুটির জন্য "neither", আর ক্রিয়া একবচন।
+3 "Each of" + বহুবচন noun-এর সঙ্গে আনুষ্ঠানিক ইংরেজিতে ক্রিয়া একবচন।
+#pron-agreement
+1 "Hospital" একবচন এবং মানুষ নয়, তাই "its"।
+2 "Anyone"-এর ক্রিয়া একবচন, আর কর্মের রূপ "them"।
+3 অজানা একজনের জন্য একবচন অর্থে "their" প্রমিত।
+4 Pronoun কাছের শব্দ "brothers"-এর সঙ্গে মেলে।
+5 "And" দিয়ে যুক্ত দুই মালিকের জন্য বহুবচন pronoun।
+#pron-reference
+1 "He" Tom বা Bill যে কেউ হতে পারে, তাই অস্পষ্ট।
+2 Noun-টি আবার বললে সন্দেহ থাকে না।
+3 "The latter" দুটির মধ্যে দ্বিতীয়টি।
+4 Noun phrase ঠিক বলে দেয় কী বক্তাকে বিরক্ত করেছে।
+5 এটি অগ্রনির্দেশ: pronoun তার noun-এর আগে এসেছে।
+6 সরাসরি উক্তিতে বোঝা যায় কে জিতেছে।
+#art-indefinite
+1 "Apple" স্বরধ্বনি দিয়ে শুরু, তাই "an"।
+2 "Honest"-এর h উচ্চারিত হয় না, তাই "an"।
+#art-definite
+1 নাটকটির কথা আগেই বলা হয়েছে, তাই "the"।
+2 আমাদের সবার জানা একটিই চাঁদ, তাই "the"।
+#art-zero
+1 সাধারণ অর্থে অগণনাযোগ্য noun-এর আগে article নেই।
+2 সাধারণভাবে সব মাকড়সা বোঝাতে article লাগে না।
+#art-names
+1 নদীর নামের আগে "the" বসে।
+2 মহাসাগর, সাগর ও নদীর নামের আগে "the" বসে।
+#art-special
+1 "On foot" article ছাড়া একটি নির্দিষ্ট phrase।
+2 বিশেষ এক ধরন বোঝাতে বর্ণনাযুক্ত ভাববাচক noun-এর আগে "a/an" বসতে পারে।
+3 "Elect"-এর পরে একজনের জন্য নির্দিষ্ট পদের নামে সাধারণত article নেই।
+#det-order
+1 "Both" আগে বসে, তারপর "my"।
+#quantifiers
+1 "Gas" অগণনাযোগ্য এবং অর্থ "যথেষ্ট নয়", তাই "little"।
+2 "People" গণনাযোগ্য বহুবচন, তাই "many"।
+#quantifiers-advanced
+1 "Not all" বলে যে কেউ কেউ পাস করে থাকতে পারে।
+2 নির্দিষ্ট noun-এর আগে "most of the" বসে।
+#adj-basics
+1 "Asleep" linking verb-এর পরে বসে, noun-এর আগে নয়।
+#adj-order
+1 ক্রম: মতামত, তারপর বয়স, তারপর উৎস।
+2 ক্রম: মতামত, তারপর আকার, তারপর উৎস।
+3 সমান মর্যাদার adjective-এর মাঝে কমা দিন, noun-এর আগে নয়।
+#adj-types
+1 যৌগিক adjective-এ পরিমাপের noun একবচন থাকে।
+#adj-gradable
+1 "Too" এমন বাড়াবাড়ি বোঝায় যা কোনো কিছুতে বাধা দেয়।
+2 "Impossible" চরম অর্থের adjective, তাই "absolutely" বসে।
+3 "Too" + adjective + to-infinitive মানে যতটা সম্ভব বা ভালো, তার চেয়ে বেশি।
+#adj-complements
+1 "Proud"-এর সঙ্গে "of" বসে।
+#adv-basics
+1 "Hard" মানে "অনেক পরিশ্রমে"; "hardly" মানে "প্রায় না"।
+#adv-placement
+1 Adverb বসে auxiliary ও মূল ক্রিয়ার মাঝে।
+#adv-degree-focus
+1 "Only" ঠিক পরের শব্দগুলোকে সীমিত করে।
+2 না-বাচক ক্রিয়ার পরে "either" বসে।
+#adv-sentence
+1 Adverb-টি পুরো ঘটনাকে সৌভাগ্যের বলে মন্তব্য করে।
+2 হ্যাঁ-বাচক বাক্যে adverb প্রথম auxiliary-র পরে বসে।
+3 এটি বক্তার মনোভাব জানায়। ব্যবহারটি এখন প্রমিত, যদিও কিছু সম্পাদক এড়ান।
+#adv-relative-interrogative
+1 "Where" এখানে "in which"-এর বদলে বসেছে।
+2 "How" উপায় বা পদ্ধতি জানতে চায়।
+3 "When" সময়বাচক noun-কে বোঝায়।
+#prep-basics
+1 "During"-এর পরে noun phrase "the flight" আছে, তাই এটি preposition।
+#prep-time
+1 ঘড়ির সময়ের সঙ্গে "at"।
+2 মাসের সঙ্গে "in"।
+#prep-time-duration
+1 ২০১০ হলো শুরুর সময়, তাই "since"।
+2 "During" noun-এর আগে বসে এবং কখন ঘটেছে তা বলে।
+#prep-place
+1 মাকড়সাটি পৃষ্ঠ স্পর্শ করে আছে, তাই "on"।
+2 "On" পৃষ্ঠের সঙ্গে স্পর্শ বোঝায়।
+3 দুটি আলাদা জায়গার মাঝে বোঝাতে "between"।
+#prep-movement
+1 "Across" মানে এক পাশ থেকে অন্য পাশে।
+#prep-relations
+1 পেন্সিল একটি উপকরণ, তাই "with"।
+#prep-dependent
+1 "Belong"-এর সঙ্গে "to" বসে।
+2 "Effect" noun-এর সঙ্গে "on" বসে।
+#prep-stranding
+1 Preposition শুরুতে এনে "whom" ব্যবহার আনুষ্ঠানিক।
+2 স্বাভাবিক কথায় preposition শেষে থাকে।
+#conj-coordinating
+1 "So" ফল জানায়।
+2 দ্বিতীয় অংশটি অপ্রত্যাশিত, তাই "but"।
+#conj-correlative
+1 "Both...and" দুটি জিনিস যুক্ত করে।
+#conj-subordinating
+1 দুই clause-এ বৈপরীত্য, আর পরে পূর্ণ clause আছে, তাই "although"।
+2 "In case" মানে "যদি ঘটে যায়, সেই ভেবে"।
+#conj-adverbs
+1 দ্বিতীয় ঘটনাটি প্রথমটির ফল।
+2 "However"-এর আগে semicolon বা period, পরে কমা দিন।
+3 "Moreover" একই দিকের আরেকটি যুক্তি যোগ করে।
+4 "Otherwise" মানে "তা না করলে"।
+#conj-meaning
+1 "Despite"-এর পরে noun বা -ing রূপ বসে।
+2 তিনটিই কারণ বোঝাতে পারে।
+#interjections
+1 "Ouch" প্রতিক্রিয়া জানায়, clause-এর অংশ নয়।
+2 "Yuck" ঘেন্না বোঝায়।
+3 "Oops" ছোট ভুল স্বীকার করে।
+4 আবেগসূচক শব্দ আলাদা করা হয়, আর ডাকের পরে বিস্ময়চিহ্ন বসে।
+5 এটি কথা শুরু করে, কোনো ক্রিয়াকে বর্ণনা করে না।
+#particles
+1 "For" "the bus"-এর আগে বসে, পরে সরতে পারে না।
+#verbs-main-aux
+1 "Has" ও "been" সাহায্যকারী; মূল ক্রিয়া "working"।
+#verbs-forms
+1 জোর দেওয়া হ্রস্ব স্বরের পরে n দ্বিগুণ হয়।
+2 y বদলে i করে -ed যোগ করুন।
+#verbs-irregular
+1 "Drive"-এর past participle "driven"।
+2 "Raise" নিয়মিত ক্রিয়া এবং কর্ম নেয়।
+#verbs-linking
+1 "Smells" কর্তাকে adjective-এর সঙ্গে যুক্ত করে।
+2 এখানে সে চোখ দিয়ে সত্যিই একটি কাজ করেছে।
+#verbs-stative
+1 মালিকানা বা অবস্থা বোঝালে "have" সাধারণত simple রূপে থাকে।
+2 এখানে "have" মানে খাওয়া, তাই continuous চলে।
+#verbs-transitivity
+1 "Arrived"-এর কোনো কর্ম নেই।
+#verbs-phrasal
+1 Pronoun ক্রিয়া ও particle-এর মাঝে বসে।
+2 Particle pronoun-এর পরে বসে।
+3 "Take off" কর্মহীন phrasal verb; অর্থ "মাটি ছেড়ে ওড়া"।
+#verbs-prepositional
+1 "Put up with" মানে সহ্য করা।
+#verbs-causative
+1 "Let"-এর পরে "to" ছাড়া মূল ক্রিয়া।
+#have-something-done
+1 গঠন: have + কর্ম + past participle।
+2 এই গঠন কারও সঙ্গে ঘটা খারাপ কিছুও বোঝাতে পারে।
+#verbs-perception
+1 মূল ক্রিয়া ঘটনাটিকে সম্পূর্ণ হিসেবে দেখায়।
+2 Passive-এ "to" যোগ হয়, অথবা participle বসে।
+#verb-patterns
+1 "Avoid"-এর পরে -ing।
+#verb-catenative
+1 ইংরেজিতে বলা হয় "make a decision"।
+2 "Happen"-এর পরে to-infinitive বসে।
+#tense-present-simple
+1 -ch দিয়ে শেষ ক্রিয়ায় -es যোগ হয়।
+2 "She" থাকলে প্রশ্নে "does" + মূল ক্রিয়া।
+#tense-present-continuous
+1 কাজটি এখন চলছে।
+2 ঘটনাটি এখন ঘটছে।
+3 সাময়িক অবস্থায় present continuous।
+4 আগে ঠিক করা ভবিষ্যতের কাজে present continuous।
+#tense-past-simple
+1 "Break"-এর past "broke"।
+2 did not + মূল ক্রিয়া বসে।
+#tense-past-continuous
+1 পেছনে চলতে থাকা লম্বা কাজটি past continuous-এ থাকে।
+#tense-present-perfect
+1 অবস্থাটি মে মাসে শুরু হয়ে এখনো চলছে।
+2 "Last year" শেষ হওয়া সময়, তাই past simple।
+#tense-present-perfect-continuous
+1 সদ্য চলা কাজ এখনকার ফল ব্যাখ্যা করে।
+2 অতীতে শুরু হয়ে এখনো চলা কাজে has been + -ing।
+#tense-past-perfect
+1 আমরা পৌঁছানোর আগেই শুরু হয়েছিল।
+2 দুটি অতীত ঘটনার আগেরটি past perfect-এ।
+3 "After" নিজেই ক্রম স্পষ্ট করে, তাই past simple-ও চলে।
+4 "After" থাকলে দুটি রূপই ঠিক।
+#tense-past-perfect-continuous
+1 কাজটি সেই মুহূর্ত পর্যন্ত চলছিল।
+2 কাজটি অতীতের একটি মুহূর্ত পর্যন্ত চলেছিল।
+3 Past perfect simple শেষ হওয়া ফল দেখায়।
+4 "Know" অবস্থা বোঝায়, তাই continuous হয় না।
+5 আগের কাজটির ফল চোখে দেখা যাচ্ছিল।
+#future-forms
+1 তাৎক্ষণিক সিদ্ধান্তে "will"।
+#future-continuous-perfect
+1 ভবিষ্যতের একটি সময়ের আগেই কাজটি শেষ হবে।
+2 সেই সময়ে কাজটি চলতে থাকবে।
+3 Future perfect ভবিষ্যতের একটি সময় পর্যন্ত মোট সময় মাপে।
+#future-in-past
+1 "Was going to" প্রায়ই এমন পরিকল্পনা বোঝায় যা পূরণ হয়নি।
+2 "Be about to" মানে ঠিক এখনই ঘটবে; এখানে অতীতের কথা।
+3 "Will"-এর past হলো "would"।
+4 "Was/were to" অতীতের পরিকল্পনা জানায়।
+#tense-narrative
+1 দুটি ক্রিয়াই past simple।
+2 পেছনের চলমান কাজে past continuous।
+3 গল্পের সারাংশে বর্তমান কাল ব্যবহার করা হয়।
+4 হারানোর ঘটনা বলার আগের, তাই past perfect।
+#aspect-grammatical
+1 Perfect progressive দুটি অর্থ একসঙ্গে আনে: আগে শুরু এবং এখনো চলছে।
+2 Progressive ঘটনাকে ভেতর থেকে দেখায়; শেষ হয়েছে কি না বলে না।
+3 Perfect অতীত ঘটনাকে বর্তমান ফলের সঙ্গে যুক্ত করে।
+4 Present perfect ঘটনাটিকে এখনকার সঙ্গে যুক্ত করে।
+#aspect-lexical
+1 "Own" অবস্থা বোঝায়, তাই "would" নয়, "used to" লাগে।
+2 সম্পূর্ণ হওয়া ঘটনার সঙ্গে "in" বসে।
+3 "Used to" অতীতের অভ্যাস।
+4 "Be used to"-এর পরে noun বা -ing।
+#modal-basics
+1 Modal-এর পরে মূল ক্রিয়া।
+#modal-ability-permission
+1 অতীতের সাধারণ সামর্থ্যে "could"।
+2 অতীতে একবার সফল হওয়া বোঝাতে "was/were able to"।
+#modal-obligation
+1 ভোরে ওঠার দরকার নেই, তাই "don't have to"।
+2 বাধ্যবাধকতার "must"-এর past "had to"।
+#modal-probability
+1 প্রমাণ দেখে প্রায় নিশ্চিত সিদ্ধান্ত, তাই "must"।
+2 "Can't" না-বাচক সিদ্ধান্ত বোঝায়।
+3 "Should" প্রত্যাশা বোঝায়।
+#modal-will-would-shall
+1 "Would you mind" অনুরোধ নরম করে।
+2 "Would rather" পছন্দ বোঝায়।
+#modal-need-dare
+1 মূল ক্রিয়া "need" না-বাচকে do নেয়।
+2 "Doesn't dare"-এর পরে দুটি রূপই চলে।
+3 "Needn't have" + participle: অতীতে করা অপ্রয়োজনীয় কাজ।
+4 Modal-এর সঙ্গে সরাসরি "not", তারপর "to" ছাড়া মূল ক্রিয়া।
+#modal-perfect
+1 প্রমাণ দেখে অতীত সম্পর্কে সিদ্ধান্ত।
+2 "Should have" + past participle অতীতে না করা কাজের সমালোচনা করে।
+3 "Must have" অতীত সম্পর্কে জোরালো অনুমান।
+#agree-basic
+1 বহুবচন কর্তার সঙ্গে ক্রিয়ার মূল রূপ।
+#agree-complex
+1 কাছের কর্তা "teacher" একবচন।
+2 কর্তা "each" একবচন।
+#agree-quantity
+1 "Water" অগণনাযোগ্য, তাই ক্রিয়া একবচন।
+2 পড়ার বিষয়ের নাম একবচন।
+#agree-special
+1 কর্তা "three trophies" ক্রিয়ার পরে আছে, তাই "are"।
+#gerund-basics
+1 Preposition-এর পরে gerund বসে।
+#gerund-advanced
+1 Preposition-এর পরে gerund; perfect রূপ আগের সময় দেখায়।
+2 Passive gerund: being + past participle।
+3 "Swimming pool" মানে সাঁতারের জন্য পুকুর; অন্যগুলো noun কী করছে তা বলে।
+#ger-inf-choice
+1 Infinitive উদ্দেশ্য বোঝায়।
+2 অনুতাপটি অতীতের কাজ নিয়ে, তাই -ing।
+3 "Stop doing" মানে কাজটি বন্ধ করা।
+4 ব্যক্তি কর্ম না থাকলে "allow"-এর পরে -ing।
+#inf-basics
+1 Phrase-টি হলো "in order to"।
+#inf-bare
+1 "Hear"-এর পরে পুরো ঘটনা বোঝাতে মূল ক্রিয়া।
+2 "Make" + ব্যক্তির পরে "to" ছাড়া মূল ক্রিয়া।
+#inf-advanced
+1 চলে যাওয়া বিশ্বাসের আগের ঘটনা, তাই "to have left"।
+#part-basics
+1 খবরটি অনুভূতির কারণ, তাই "surprising"।
+2 Perfect participle আগের কাজটি বোঝায়।
+#part-clauses
+1 "Who live" ছোট হয়ে "living" হয়।
+2 Participle phrase কারণ বলে, আর দুই অংশের কর্তা "she"।
+#part-dangling
+1 টুপি দৌড়াচ্ছিল না, তাই বিশেষকটি ঝুলন্ত।
+2 চাবি হারিয়েছে "I", আর সে-ই প্রধান clause-এর কর্তা।
+3 স্বতন্ত্র phrase-টির অর্থ "কাজ শেষ হলে"।
+4 হরিণ গাড়ি চালাচ্ছিল না, তাই বিশেষকটি ঝুলন্ত।
+#sent-elements
+1 "Oliver" কর্ম "the baby"-র আরেক নাম।
+2 সে-ই কার্ডটি পায়, তাই পরোক্ষ কর্ম।
+3 এটি linking verb-এর পরে কর্তাকে বর্ণনা করে।
+4 এটি কখন তা বলে।
+#sent-patterns
+1 "Good" কর্তাকে বর্ণনা করে।
+2 "Us" পরোক্ষ কর্ম, "a story" প্রত্যক্ষ কর্ম।
+3 "Her" ও "president" একই ব্যক্তি।
+4 "In the drawer" কোথায় তা বলে, আর এটি ছাড়া বাক্য অসম্পূর্ণ।
+#sent-types-purpose
+1 নির্দেশ দিতে মূল ক্রিয়া ব্যবহার হয়েছে।
+#sent-types-structure
+1 একটি স্বাধীন ও একটি অধীন clause আছে।
+2 দুটি স্বাধীন clause "but" দিয়ে যুক্ত।
+3 দুটি স্বাধীন ও একটি অধীন clause আছে।
+#sent-minor
+1 "Although" clause-টিকে অধীন করে, তাই একা দাঁড়ায় না।
+2 কিছু নির্দিষ্ট phrase ক্রিয়া ছাড়াই চলে।
+3 পরিস্থিতি থেকে প্রস্তাবটি বোঝা যায়।
+#sent-inversion-fronting
+1 কর্তার জায়গায় clause-এর বদলে "it" বসেছে।
+2 শেষে নেওয়া clause-এর জায়গা ধরে রাখে "it"।
+3 জোর দিতে কর্মকে সামনে আনা হয়েছে।
+4 শেষে "they" কারা তা আবার বলে স্পষ্ট করা হয়েছে।
+5 কর্তা ও "be" বাদ দেওয়া যায়।
+#phrases-overview
+1 এর মূল শব্দ preposition "in"।
+2 "Clever"-কে ঘিরে তৈরি adjective phrase।
+3 এর মূল শব্দ adverb "slowly"।
+4 যে শব্দগুলোকে একটি pronoun দিয়ে বদলানো যায়, সেগুলো একটি একক।
+#phrases-verbal
+1 এটি "helps"-এর কর্তা।
+2 এটি বলে কেমন train: যেটি তাকে ধরতে হবে।
+3 এর নিজের কর্তা আছে: "her hands"।
+#phrases-appositive
+1 প্রথম কথাটি noun phrase হয়ে অন্য নাম দেয়।
+2 কমা না থাকলে নামটি বলে কোন বোন।
+3 বাড়তি তথ্য দুই কমার মাঝে বসে।
+4 Appositive-টি "Lima"-র আরেক পরিচয় দেয়।
+5 "Rosa" হলো "my friend"-এর আরেক নাম।
+#clauses-overview
+1 এটি একা পূর্ণ বাক্য হতে পারে।
+2 "When" অধীন clause শুরু করে।
+3 "To go home"-এ tense নেই।
+4 এর অর্থ "although she was tired"।
+#clauses-noun
+1 ভেতরের প্রশ্নে বিবৃতির শব্দক্রম থাকে।
+#clauses-relative
+1 "She"-এর বদলে "who" বসে, noun-এর ঠিক পরে।
+2 Relative pronoun-টি কর্তা এবং মানুষকে বোঝায়।
+#clauses-restrictive
+1 বাড়তি তথ্যে দুই পাশে কমা লাগে।
+2 কমা বলে দেয় clause-টি শুধু তথ্য যোগ করছে, তাই ভাই একজনই।
+#clauses-relative-advanced
+1 নৌকার জন্য "which", আর clause-টি relative হতে হবে।
+#clauses-adverbial
+1 "So that" উদ্দেশ্যের clause শুরু করে।
+2 "So" + adjective + "that" ফল দেখায়।
+#clauses-adverbial-advanced
+1 কর্তা ও "was" বাদ দিন।
+2 "While" ও "whereas" দুটি তথ্যের তুলনা করে।
+3 "As" দেখায় দুটি পরিবর্তন একসঙ্গে ঘটছে।
+4 "As if" ও "as though" কাল্পনিক অবস্থার সঙ্গে তুলনা করে।
+#coordination
+1 মূল কথা প্রধান clause-এ থাকে।
+2 প্রভাব আনতে তিনটি সমান clause শুধু কমা দিয়ে যুক্ত।
+3 "Women" আগে থাকলে "old" শুধু "men"-কেই বর্ণনা করে।
+4 "Nor"-এর পরে auxiliary কর্তার আগে বসে।
+#cond-real
+1 If-clause-এ present simple।
+2 সাধারণ সত্যে দুই clause-ই বর্তমান কালে।
+3 If-clause আগে এলে তার পরে কমা।
+#cond-unreal
+1 অবাস্তব বর্তমানে past simple।
+2 অবাস্তব অতীতে would have + past participle।
+#cond-mixed
+1 "Had" কর্তার আগে চলে আসে।
+2 অতীতের শর্ত, বর্তমান ফল: would + মূল ক্রিয়া।
+3 "Without" এখানে একটি if-clause-এর কাজ করছে।
+4 "Were I you" হলো "if I were you"-এর আনুষ্ঠানিক উল্টো রূপ।
+#cond-alternatives
+1 "Unless" মানে "যদি না"।
+2 "As long as" শর্ত জানায়।
+#cond-wish
+1 বর্তমানের ইচ্ছায় "can"-এর past রূপ।
+2 অতীত নিয়ে অনুতাপে past perfect।
+3 "Wish + would" অন্যের আচরণ বদলানোর ইচ্ছা।
+4 "Hope" বাস্তব সম্ভাবনার জন্য।
+#passive-basic
+1 "Office" কর্তা হয়ে যায়।
+2 কে করেছে বলা নেই, অতীতের ঘটনা: was + participle।
+#passive-tenses
+1 এখন চলছে এমন passive কাজ।
+2 গঠন: has been + past participle।
+#passive-advanced
+1 গঠন: কর্তা + passive + to-infinitive।
+2 Get-passive-এ past participle বসে; "hurt"-এর মূল রূপও একই।
+#active-voice
+1 যে কাজটি করে সে কর্তা হয়।
+2 Active ক্রিয়ার past রূপ "broke"।
+3 যে কাজটি করে সে কর্তা হয়।
+4 কথা রাস্তা নিয়ে; কে করেছে তা গুরুত্বপূর্ণ নয়।
+5 are + participle আছে, আর কে করে তা বোঝা যায়।
+6 Present passive "is written" হয়ে যায় "writes"।
+#reported-statements
+1 Present হয় past; "my" হয় "her"।
+2 "Tomorrow" হয় "the next day"।
+3 সাধারণ সত্য বর্তমান কালেই থাকতে পারে।
+#reported-questions
+1 "If" ও বিবৃতির শব্দক্রম ব্যবহার করুন।
+#reporting-verbs
+1 "Suggest"-এর পরে -ing বা that-clause।
+#q-yesno
+1 বহুবচন কর্তায় "do"।
+#q-wh
+1 উত্তরটি উপায় জানায়, তাই "how"।
+#q-subject-object
+1 "Who" নিজেই "broke"-এর কর্তা, তাই "did" লাগে না।
+2 "Who" কর্তার জায়গায় বসেছে।
+#q-tag
+1 হ্যাঁ-বাচক বিবৃতিতে একই modal-এর না-বাচক tag।
+2 না-বাচক বিবৃতিতে হ্যাঁ-বাচক tag।
+#q-indirect
+1 বিবৃতির শব্দক্রম ব্যবহার করুন।
+2 ভেতরের প্রশ্নে "does" থাকে না, ক্রিয়ায় -s বসে।
+3 বক্তা বলতে চান "কারও কিছু যায় আসে না"; উত্তর চান না।
+4 না-বাচক প্রশ্ন প্রায়ই "হ্যাঁ" উত্তর আশা করে।
+#neg-basics
+1 "No" + noun মানে "একটিও না"।
+#neg-words
+1 "Hardly ever" নিজেই না-বাচক।
+#neg-scope
+1 অন্যগুলোতে কারও কারও একমত হওয়ার সুযোগ থাকে।
+2 "All"-এর আগে "not" শুধু "সব" হওয়াকে অস্বীকার করে।
+3 না-বাচক কর্তা পুরোপুরি না বোঝায়।
+4 "Not" চলে যাওয়াকে নয়, কারণটিকেও অস্বীকার করতে পারে।
+5 ইংরেজিতে সাধারণত "not" "think"-এর সঙ্গে বসে।
+6 "Deny" মানে বলা যে কিছু সত্য নয়।
+7 "Fail to" অর্থে না-বাচক: "করেনি"।
+#inversion-negative
+1 শুরুতে "rarely" থাকলে do আসে এবং ক্রম উল্টায়।
+#inversion-other
+1 স্থান শুরুতে এলে ক্রিয়া noun কর্তার আগে বসতে পারে।
+2 "Here"-এর পরে ক্রিয়া noun কর্তার আগে বসে এবং তার সঙ্গে মেলে।
+3 উত্তরে "be"-এর রূপ আবার আসে।
+#cleft-it
+1 গঠন: it + be + জোর দেওয়া অংশ + who/that।
+2 It-cleft-এর দ্বিতীয় অংশ "that" দিয়ে যুক্ত।
+3 It-cleft ব্যক্তিটির ওপর জোর দেয়।
+#cleft-wh
+1 গঠন: what-clause + be + জোর দেওয়া অংশ।
+2 Wh-cleft "what" দিয়ে শুরু।
+3 All-cleft মানে "একমাত্র জিনিস"।
+#subjunctive
+1 দাবি বোঝানো "insists that"-এর পরে মূল রূপ।
+#emphasis
+1 জোর দিতে do + মূল ক্রিয়া।
+2 জোরালো "did" শ্রোতার কথার বিরোধিতা করে।
+3 জোর দেওয়া auxiliary শ্রোতার কথার বিরোধিতা করে।
+#ellipsis
+1 Infinitive ছোট হয়ে শুধু "to" থাকে।
+2 একই ক্রিয়া দ্বিতীয়বার বাদ পড়ে; একে gapping বলে।
+#substitution
+1 "Ones" বহুবচন noun-এর বদলে বসে।
+2 "I hope not" না-বাচক clause-এর বদলে বসে।
+3 "Do so" বসেছে "sign"-এর বদলে।
+4 "So" বসেছে "she is coming"-এর বদলে।
+#modification
+1 noun-এর পরে বর্ণনা দিলে সম্পর্কগুলো স্পষ্ট হয়।
+2 বাকি সবকিছু "cars"-কে বর্ণনা করে।
+3 ছোট phrase লম্বা clause-এর আগে, তাই পুরস্কারটি Peru-র মনে হয় না।
+#modifiers-misplaced
+1 Phrase-টি "dog"-এর পাশে আছে, তাই অর্থ গুলিয়ে যায়।
+2 "Only" যে শব্দকে সীমিত করে, ঠিক তার আগে বসে।
+3 মাঝখানের বিশেষক দুই দিকের যেকোনোটির সঙ্গে যেতে পারে।
+4 "Only" যে ব্যক্তিকে সীমিত করে, তার আগে বসে।
+#comp-basic
+1 একটি দলের মধ্যে একজন বা একটি হলে superlative।
+#comp-equality
+1 গঠন: as + adjective + as।
+2 কত গুণ বোঝাতে "times as...as"।
+#comp-advanced
+1 দুই অংশেই "the" + comparative।
+#morph-basics
+1 "-ness" adjective থেকে noun বানায়; অন্যগুলো রূপ বদল মাত্র।
+2 তিন অংশ: un- + happy + -ness।
+3 "Book" একা শব্দ হিসেবে দাঁড়াতে পারে।
+4 Past -ed একই ক্রিয়ার আরেক রূপ বানায়।
+5 একই বহুবচন morpheme-এর তিন উচ্চারণ।
+6 "Re-" মানে "আবার"।
+#word-prefixes
+1 l- দিয়ে শুরু শব্দে il- বসে।
+2 "Over-" মানে "অতিরিক্ত"।
+#word-suffixes
+1 "-ness" adjective থেকে noun বানায়।
+2 "is very"-এর পরে adjective লাগে।
+3 "Confident" থেকে noun "confidence"।
+#word-formation-other
+1 Breakfast ও lunch মিলিয়ে তৈরি শব্দ।
+2 কোনো অংশ যোগ না করেই নামকে ক্রিয়া করা হয়েছে।
+3 শব্দটি ছেঁটে ছোট করা হয়েছে।
+#spelling-inflection
+1 -ed-এর আগে n দ্বিগুণ হয়।
+#word-conversion
+1 "-en" ক্রিয়া বানায়।
+2 en- উপসর্গ "large"-কে ক্রিয়া করে।
