@@ -9,12 +9,13 @@ adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | gr
 
 # The release build, as people install it, with the network switched off.
 adb shell cmd connectivity airplane-mode enable || true; adb install "$2" || { echo "FAIL: the release app does not install"; exit 1; }; adb logcat -c; start
-if [ "$(adb shell getprop ro.build.version.sdk | tr -d '\r')" -lt 30 ]; then # this emulator has a WebView from 2019, which cannot show the app
+if [ "$(adb shell dumpsys webviewupdate | sed -n 's/.*Current WebView package.*, \([0-9]*\)\..*/\1/p')" -lt 94 ]; then # the WebView that came with older emulators cannot show the app
   check "it explains that the WebView is too old" dump release 'needs a newer Android System WebView'; adb exec-out screencap -p > "$out/release.png"; exit $bad
 fi
 check "it starts and shows the first page" dump release 'Start learning'; adb exec-out screencap -p > "$out/release.png"
 check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3)"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
-adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
+adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; for n in 1 2 3 4 5; do adb shell pm clear $app > /dev/null; start; check "fresh start $n" dump "fresh$n" 'Start learning'; done
+adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
 
 # The test build, operated like a learner would.
 adb install "$1" || { echo "FAIL: the test build does not install"; exit 1; }; adb logcat -c; node test.js emulator "$out" || bad=1

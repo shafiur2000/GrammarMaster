@@ -34,7 +34,9 @@ async function open(options = {}) {
 }
 let device;
 async function attach() {
-  device ??= (await _android.devices())[0]; const view = await device.webView({ pkg: app }, { timeout: 90000 }); p = await view.page(); p.setDefaultTimeout(20000);
+  // A connection knows only the web views of its time, so every start of the app gets a new one.
+  await device?.close().catch(() => {}); device = (await _android.devices())[0]; let view, pid;
+  ok('the interface can be reached', await until(async () => { pid = +adb('shell', 'pidof', app).trim(); view = device.webViews().find(v => v.pid() === pid); return !!view; }, 60000)); p = await view.page(); p.setDefaultTimeout(20000);
 }
 /** Taps something outside the app, such as a button of Android's file picker. */
 async function tap(pattern) {
@@ -74,6 +76,7 @@ const groups = {
     await open({ welcome: true, restart: emulator }); await see('the welcome page appears', 'Where would you like to start?'); await fits('Welcome'); await bangla('Welcome'); await shot('welcome'); await press('Start learning'); ok('Home follows', await title() === 'Home');
     await press('Quick practice'); await answer(true); await press('Check answer'); await see('an answer is checked', /Correct|Not quite|Partly/, '.feedback');
   },
+  async twice() { for (let i = 0; i < 5; i++) { const t = await get('/twice'); ok('starting twice at the same time works', t === 'ok', t); } },
   async pages() { await open(); await every('light', true, true); },
   async dark() { await open({ width: 412, height: 900 }); await menu('Settings'); await pick('Theme', 'Dark'); ok('dark colors apply', await until(() => p.evaluate(() => document.documentElement.dataset.theme === 'dark'))); await every('dark', true, false); await menu('Settings'); await pick('Theme', 'Light'); },
   async large() { await open({ width: 320, height: 568 }); await menu('Settings'); await pick('Text size (%)', '175'); ok('text grows', await until(() => p.evaluate(() => getComputedStyle(document.documentElement).fontSize === '28px'))); await every('large', true, false); await p.locator('#bangla').click(); await wait(400); await fits('large text with the Bangla panel'); await shot('large-bangla'); ok('text remains readable next to the Bangla panel', (await p.locator('#page').boundingBox()).height > 60); await p.locator('#bangla').click(); await menu('Settings'); await pick('Text size (%)', '100'); },

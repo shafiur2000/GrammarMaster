@@ -22,9 +22,12 @@ public sealed class MobileApp(string root, Func<Task<string>> content, Func<ISer
     public Func<bool>? CloseDetail { get; set; }
     public bool PanelLarge { get; set; }
 
-    public async Task StartAsync()
+    readonly Lock _gate = new(); Task? _start;
+    /// <summary>Android can create the screen twice while the app starts, so every caller waits for the same start. After a failure, the next call tries again.</summary>
+    public Task StartAsync() { lock (_gate) { if (_start is null || _start.IsCompleted && Shell is null) { Problem = null; _start = OnceAsync(); } return _start; } }
+    async Task OnceAsync()
     {
-        if (Shell is not null) return;
+        await Task.Yield();
         try
         {
             var us = CultureInfo.GetCultureInfo("en-US"); CultureInfo.DefaultThreadCurrentCulture = CultureInfo.CurrentCulture = us; CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.CurrentUICulture = us;

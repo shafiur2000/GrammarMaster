@@ -35,6 +35,8 @@ public sealed class MainPage : ContentPage
     {
         _host = host; SafeAreaEdges = SafeAreaEdges.All; Phone.Paint(this, Phone.LastDark ?? Application.Current?.RequestedTheme == AppTheme.Dark);
         var web = new BlazorWebView { HostPage = "wwwroot/index.html" }; web.RootComponents.Add(new RootComponent { Selector = "#app", ComponentType = typeof(GrammarMaster.Mobile.App) }); Content = web;
+        // The window takes the colors of its theme again while it opens, so they are set once more afterwards.
+        Loaded += (_, _) => Dispatcher.Dispatch(() => Phone.Paint(this, Phone.LastDark ?? Application.Current?.RequestedTheme == AppTheme.Dark));
     }
     protected override bool OnBackButtonPressed()
     {

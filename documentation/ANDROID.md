@@ -3,7 +3,7 @@
 ## What you need
 
 - Android 8.0 or newer, on a phone or tablet
-- An up-to-date "Android System WebView", which phones with the Play Store update by themselves
+- "Android System WebView" version 94 (2021) or newer. Phones with the Play Store update it by themselves; if yours is too old, the app says so
 - About 150 MB of free space
 - No internet connection and no account. The app doesn't ask Android for internet access, so Android blocks it from connecting
 

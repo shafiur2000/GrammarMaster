@@ -11,6 +11,8 @@ b.Services.AddScoped(p => new MobileApp(Path.Combine(data, System.Web.HttpUtilit
 b.Services.AddScoped<Buttons>();
 var app = b.Build(); app.UseAntiforgery(); app.MapStaticAssets(); app.MapRazorComponents<Root>().AddInteractiveServerRenderMode();
 app.MapGet("/said", () => string.Join('\n', speech.Said)); app.MapGet("/kept", () => device.Kept); app.MapGet("/copied", () => device.Copied); app.MapGet("/dark/{on}", (bool on) => { device.SetDark(on); return "ok"; }); app.MapGet("/voice/{on}", (bool on) => { speech.HasVoice = on; return "ok"; });
+// Android can create the screen twice while the app starts for the first time.
+app.MapGet("/twice", async () => { using var phone = new MobileApp(Path.Combine(data, "twice" + Guid.NewGuid()), () => Task.FromResult(Path.Combine(repo, "database", "content.db")), _ => speech); await Task.WhenAll(Enumerable.Range(0, 4).Select(_ => Task.Run(phone.StartAsync))); return phone.Problem ?? (phone.Shell is null ? "not started" : "ok"); });
 app.Run();
 
 namespace GrammarMaster.MobileTests
