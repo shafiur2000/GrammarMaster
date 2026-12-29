@@ -28,8 +28,8 @@ public sealed partial class ShellViewModel : ObservableObject
 #if WINDOWS
         Add<SpeakingPage>("Speaking", "Speaking", "IconMic");
 #endif
-        Add<WritingPage>("Writing", "Writing", "IconWrite"); Add<RevisionPage>("Revision", "Revision center", "IconRevision");
-        Add<AnalyzerPage>("Analyzer", "Sentence analyzer", "IconTree", "Tools"); Add<CorrectionPage>("Correction", "Sentence correction", "IconCheck");
+        Add<WritingPage>("Writing", "Writing", "IconWrite"); Add<RevisionPage>("Revision", "Revision center", "IconRevision"); Add<FlashcardsPage>("Flashcards", "Flashcards", "IconCards");
+        Add<AnalyzerPage>("Analyzer", "Sentence analyzer", "IconTree", "Tools"); Add<CorrectionPage>("Correction", "Sentence correction", "IconCheck"); Add<VerbFormsPage>("VerbForms", "Verb forms", "IconTable");
         Add<BookmarksPage>("Bookmarks", "Bookmarks", "IconBookmark", "My work"); Add<NotebookPage>("Notebook", "Notebook", "IconNote"); Add<ProgressPage>("Progress", "Progress", "IconChart");
 #if WINDOWS
         Add<WorksheetPage>("Worksheet", "Worksheets", "IconPrint", "Teach"); Add<OwnLessonsPage>("OwnLessons", "Lesson editor", "IconEdit"); Add<ReviewPage>("Review", "Teacher review", "IconStamp");

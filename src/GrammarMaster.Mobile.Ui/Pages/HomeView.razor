@@ -2,8 +2,14 @@
 <Head P="P" />
 <Card Title="Today">
     <p>@P.GoalText</p><Bar Value="P.GoalValue" Label="@P.GoalText" /><p>@P.DueText</p>
-    <div class="buttons">@if (P.HasDue) { <button type="button" class="btn primary" @onclick="() => Do(P.ReviewCommand)">Start review</button> }<button type="button" class="btn @(P.HasDue ? "" : "primary")" @onclick="() => Do(P.QuickQuizCommand)">Quick practice</button></div>
+    @if (P.PlanText != "") { <p id="plan">@P.PlanText</p> }
+    <div class="buttons">@if (P.PlanText != "") { <button type="button" class="btn primary" @onclick="() => Do(P.PracticeCommand)">Practice for me</button> }@if (P.HasDue) { <button type="button" class="btn" @onclick="() => Do(P.ReviewCommand)">Start review</button> }<button type="button" class="btn" @onclick="() => Do(P.QuickQuizCommand)">Quick practice</button></div>
 </Card>
+@if (P.Unfinished.Count > 0)
+{
+    <Card Title="Unfinished tests"><p class="muted small">Choose a test to continue it. The clock of an exam stops while the exam is closed.</p>
+    <div class="rows">@foreach (var u in P.Unfinished) { <div class="between"><div class="grow"><RowItem Row="u.Row" /></div><button type="button" class="link" aria-label="@u.RemoveName" @onclick="() => Do(u.Remove)">Remove</button></div> }</div></Card>
+}
 @if (P.Continue is { } c) { <Card Title="Continue where you left off"><RowItem Row="c" /></Card> }
 @if (P.Next.Count > 0) { <Card Title="Recommended lessons"><p class="muted">@P.Level</p><Rows Items="P.Next" /></Card> }
 <Card Title="Your progress"><Stats Items="P.Stats" /></Card>

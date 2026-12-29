@@ -12,6 +12,8 @@ public sealed record LessonReview(string TopicId, string Status, string Comment,
 public sealed record WritingDraft(string TaskId, string Body, List<int> Checked, bool Finished, DateTime UpdatedUtc);
 public sealed record LearningStats(int CompletedLessons, int Streak, int StudySeconds, int Attempts, int Correct, int Sessions, IReadOnlyDictionary<DateOnly, int> SecondsByDay, IReadOnlyDictionary<string, (int Total, int Correct)> ByLevel);
 
+public sealed record UnfinishedTest(long Id, string Title, string Kind, int Answered, int QuestionCount, int? SecondsLeft, DateTime SavedUtc);
+
 /// <summary>Everything that belongs to the learner. Lives in its own file so content updates cannot affect it.</summary>
 public sealed class UserStore(Database db, TimeProvider clock)
 {
@@ -40,8 +42,37 @@ public sealed class UserStore(Database db, TimeProvider clock)
         return pro.Keys.Union(att.Select(g => g.Key)).ToDictionary(k => k, k => { var l = att[k].ToList(); pro.TryGetValue(k, out var p); return new TopicProgress(k, p.Done, Mastery.Compute(l), l.Count, p.Last); });
     }
 
-    /// <summary>Stores a finished test, its answers, and the resulting review dates in one transaction.</summary>
-    public long SaveSession(TestSession t, string kind, TimeSpan duration)
+    public const int KeepUnfinished = 10;
+    /// <summary>Stores a test that is still open, under its id or as a new entry. Only the latest ten are kept.</summary>
+    public long SaveUnfinished(long id, SavedTest t)
+    {
+        using var c = db.Open(); using var tx = c.BeginTransaction(); int? left = t.LimitSeconds is { } l ? (int)Math.Max(0, l - t.ElapsedSeconds) : null;
+        (string, object?)[] p = [("$i", id), ("$t", t.Title), ("$k", t.Kind), ("$a", t.Answers.Count(a => a.Checked || a.Response is not null)), ("$q", t.Questions.Count), ("$l", left), ("$n", S(Now)), ("$b", JsonSerializer.Serialize(t, PackJson.Options))];
+        if (id <= 0 || c.Exec("UPDATE UnfinishedTests SET Title=$t,Kind=$k,Answered=$a,QuestionCount=$q,SecondsLeft=$l,SavedUtc=$n,Body=$b WHERE Id=$i", p) == 0) { c.Exec("INSERT INTO UnfinishedTests(Title,Kind,Answered,QuestionCount,SecondsLeft,SavedUtc,Body) VALUES($t,$k,$a,$q,$l,$n,$b)", p); id = c.Scalar<long>("SELECT last_insert_rowid()"); }
+        c.Exec("DELETE FROM UnfinishedTests WHERE Id NOT IN (SELECT Id FROM UnfinishedTests ORDER BY SavedUtc DESC,Id DESC LIMIT $n)", ("$n", KeepUnfinished)); tx.Commit(); return id;
+    }
+    public List<UnfinishedTest> Unfinished() { using var c = db.Open(); return c.Query("SELECT Id,Title,Kind,Answered,QuestionCount,SecondsLeft,SavedUtc FROM UnfinishedTests ORDER BY SavedUtc DESC,Id DESC", r => new UnfinishedTest(r.GetInt64(0), r.GetString(1), r.GetString(2), r.GetInt32(3), r.GetInt32(4), r.IsDBNull(5) ? null : r.GetInt32(5), r.Utc(6))); }
+    /// <summary>The stored test, or null when it is gone or cannot be read.</summary>
+    public SavedTest? Unfinished(long id)
+    {
+        using var c = db.Open(); if (c.Scalar<string?>("SELECT Body FROM UnfinishedTests WHERE Id=$i", ("$i", id)) is not { } json) return null;
+        try { return JsonSerializer.Deserialize<SavedTest>(json, PackJson.Options) is { IsUsable: true } t ? t : null; } catch (JsonException) { return null; }
+    }
+    public void DeleteUnfinished(long id) { using var c = db.Open(); c.Exec("DELETE FROM UnfinishedTests WHERE Id=$i", ("$i", id)); }
+
+    public Dictionary<string, ReviewState> Cards() { using var c = db.Open(); return ReadCards(c, "").ToDictionary(x => x.TopicId); }
+    static List<ReviewState> ReadCards(Microsoft.Data.Sqlite.SqliteConnection c, string tail, params (string, object?)[] p) => c.Query("SELECT CardId,Ease,IntervalDays,Repetitions,Lapses,DueUtc FROM Flashcards " + tail, r => new ReviewState(r.GetString(0), r.GetDouble(1), r.GetInt32(2), r.GetInt32(3), r.GetInt32(4), r.Utc(5)), p);
+    /// <summary>Records how well a card was known and returns when it comes back. A card that is repeated before its day keeps its date, unless it was forgotten.</summary>
+    public ReviewState RateCard(string cardId, CardRating rating)
+    {
+        using var c = db.Open(); using var tx = c.BeginTransaction(); var old = ReadCards(c, "WHERE CardId=$c", ("$c", cardId)).FirstOrDefault(); var now = Now; if (old is not null && old.DueUtc > now && rating != CardRating.Forgot) return old;
+        var s = ReviewScheduler.Next(old, cardId, CardDeck.Accuracy(rating), now);
+        c.Exec("INSERT INTO Flashcards VALUES($t,$e,$i,$r,$l,$d) ON CONFLICT(CardId) DO UPDATE SET Ease=excluded.Ease,IntervalDays=excluded.IntervalDays,Repetitions=excluded.Repetitions,Lapses=excluded.Lapses,DueUtc=excluded.DueUtc", ("$t", s.TopicId), ("$e", s.Ease), ("$i", s.IntervalDays), ("$r", s.Repetitions), ("$l", s.Lapses), ("$d", S(s.DueUtc)));
+        tx.Commit(); return s;
+    }
+
+    /// <summary>Stores a finished test, its answers, and the resulting review dates in one transaction, and removes its unfinished copy.</summary>
+    public long SaveSession(TestSession t, string kind, TimeSpan duration, long unfinished = 0)
     {
         using var c = db.Open(); using var tx = c.BeginTransaction(); var now = Now;
         c.Exec("INSERT INTO TestSessions(Title,Kind,FinishedUtc,QuestionCount,Score,MaxScore,DurationSeconds) VALUES($t,$k,$f,$q,$s,$m,$d)", ("$t", t.Title), ("$k", kind), ("$f", S(now)), ("$q", t.Questions.Count), ("$s", t.Score), ("$m", t.MaxScore), ("$d", (int)Math.Max(0, duration.TotalSeconds)));
@@ -59,6 +90,7 @@ public sealed class UserStore(Database db, TimeProvider clock)
             var s = ReviewScheduler.Next(old, g.Key, acc, now);
             c.Exec("INSERT INTO RevisionSchedules VALUES($t,$e,$i,$r,$l,$d) ON CONFLICT(TopicId) DO UPDATE SET Ease=excluded.Ease,IntervalDays=excluded.IntervalDays,Repetitions=excluded.Repetitions,Lapses=excluded.Lapses,DueUtc=excluded.DueUtc", ("$t", s.TopicId), ("$e", s.Ease), ("$i", s.IntervalDays), ("$r", s.Repetitions), ("$l", s.Lapses), ("$d", S(s.DueUtc)));
         }
+        if (unfinished > 0) c.Exec("DELETE FROM UnfinishedTests WHERE Id=$i", ("$i", unfinished));
         tx.Commit(); return id;
     }
     /// <summary>Records that the learner judged their own typed answer to be acceptable.</summary>
@@ -118,7 +150,7 @@ public sealed class UserStore(Database db, TimeProvider clock)
     public void ResetProgress()
     {
         using var c = db.Open(); using var tx = c.BeginTransaction();
-        foreach (var t in (string[])["UserAttempts", "TestSessions", "UserProgress", "RevisionSchedules", "StudyTime"]) c.Exec($"DELETE FROM {t}");
+        foreach (var t in (string[])["UserAttempts", "TestSessions", "UserProgress", "RevisionSchedules", "StudyTime", "UnfinishedTests", "Flashcards"]) c.Exec($"DELETE FROM {t}");
         tx.Commit();
     }
 }

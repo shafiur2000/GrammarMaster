@@ -33,7 +33,7 @@ This is a text check. It shows that an entry is addressed, not that its treatmen
 | Passage questions | 104 |
 | Writing tasks | 14 |
 | Translated terms (not reviewed by fluent speakers) | 233 |
-| Bangla explanations (not reviewed by a fluent speaker) | 3383 |
+| Bangla explanations (not reviewed by a fluent speaker) | 3385 |
 
 ## By level
 

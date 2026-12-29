@@ -1,0 +1,13 @@
+@inherits PageView<VerbFormsPage>
+<Head P="P" />
+<label class="field"><span>Verb, in any form</span><input type="text" maxlength="@P.MaxLength" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="For example: write, went, give up" @bind="P.Input" @bind:event="oninput" @onkeydown="Key" /></label>
+<div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.LookCommand)">Show forms</button></div>
+@if (P.HasResult)
+{
+    <Card Title="@P.Heading"><p class="muted">@P.Kind</p><Stats Items="P.Parts" />@if (P.Note != "") { <p class="muted small">@P.Note</p> }<div class="buttons"><button type="button" class="btn" @onclick="() => Do(P.ListenPartsCommand)">Listen to the main forms</button></div><Rows Items="P.Others" />@if (P.Lesson is { } l) { <RowItem Row="l" /> }</Card>
+    <Card Title="Tenses"><Pick Label="Subject" Items="P.Subjects" @bind-Value="P.Subject" /><Tick Label="Short forms, such as “isn’t”" @bind-Value="P.ShortForms" />
+    @foreach (var t in P.Tenses) { <div class="example tense"><div class="grow">@if (t.Lesson is { } go) { <button type="button" class="link" @onclick="() => Do(go.Command)">@t.Name</button> } else { <b>@t.Name</b> }<span>@t.Positive</span><span>@t.Negative</span><span>@t.Question</span></div><button type="button" class="round" aria-label="@t.SpeakName" @onclick="() => Do(P.ListenCommand, t)"><Icon Name="Sound" /></button></div> }</Card>
+}
+@code {
+    void Key(KeyboardEventArgs e) { if (e.Key == "Enter") Do(P.LookCommand); }
+}

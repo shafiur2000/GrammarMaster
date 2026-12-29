@@ -7,7 +7,7 @@ namespace GrammarMaster.Content;
 /// <summary>Compiles the plain-text lesson sources into validated JSON packs. See documentation/CONTENT-FORMAT.md.</summary>
 public static partial class Compiler
 {
-    const string Version = "1.2.0";
+    const string Version = "1.3.0";
     [GeneratedRegex(@"\s/\s|(?<=[.?!])/(?=[A-Z])")] private static partial Regex AltSplit();
 
     public static ContentPack Compile(string dir, NlpPipeline nlp)

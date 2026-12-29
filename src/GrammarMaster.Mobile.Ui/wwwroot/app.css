@@ -66,6 +66,7 @@ dt { margin-top:.6rem; font-size:.85rem; color:var(--muted); } dd { margin:0; wh
 .chosen { border-color:var(--accent); background:var(--accent-soft); } .chosen .dot { border-color:var(--accent); background:radial-gradient(var(--accent) 45%,transparent 50%); } .correct { border-color:var(--good); background:var(--good-soft); } .option.wrong { border-color:var(--bad); background:var(--bad-soft); }
 .tiles { display:flex; flex-wrap:wrap; gap:.5rem; min-height:3rem; } .built { padding:.5rem; border:1.5px dashed var(--control); border-radius:.6rem; min-height:4.2rem; }
 .feedback.right { background:var(--good-soft); border-color:var(--good); } .feedback.wrong { background:var(--bad-soft); border-color:var(--bad); }
+.flashcard { min-height:11rem; } .flashcard .back { margin-top:1rem; } .tense .grow > span { display:block; overflow-wrap:break-word; }
 .passage { white-space:pre-line; max-height:42vh; overflow-y:auto; line-height:1.65; }
 .jump { display:flex; gap:.4rem; overflow-x:auto; padding:.6rem 2px; } .jump button { min-width:2.9rem; min-height:2.9rem; border:1.5px solid var(--control); border-radius:.5rem; background:var(--surface); } .jump .done { background:var(--accent-soft); } .jump .now { background:var(--accent); color:var(--on-accent); }
 .words { display:flex; flex-wrap:wrap; gap:.3rem .5rem; } .word small { display:block; color:var(--muted); } .word.right { color:var(--good); } .word.wrong, .word.missing, .word.extra { color:var(--bad); font-weight:700; } .word.extra > span { text-decoration:line-through; }

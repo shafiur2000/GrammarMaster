@@ -81,46 +81,78 @@ public sealed partial class QuestionItem : ObservableObject
     public bool IsAnswered => IsMatching ? Pairs.All(p => p.Selected is not null) : IsOrdering ? Bank.Count == 0 : Response is not null;
     [RelayCommand] void Place(WordTile w) { if (IsLocked) return; Bank.Remove(w); Built.Add(w); }
     [RelayCommand] void Unplace(WordTile w) { if (IsLocked) return; Built.Remove(w); Bank.Add(w); }
+    /// <summary>The tiles of a word-order question in the order in which they were chosen.</summary>
+    public List<int>? Order => IsOrdering && Built.Count > 0 ? [.. Built.Select(b => b.Index)] : null;
+    /// <summary>Puts a stored answer back.</summary>
+    public void Restore(SavedAnswer a)
+    {
+        if (IsOrdering) { foreach (int i in a.Order ?? []) if (Bank.FirstOrDefault(b => b.Index == i) is { } w) Place(w); return; }
+        if (a.Response is not { } r) return;
+        if (IsChoice) foreach (var o in Options) o.IsSelected = o.Text == r;
+        else if (IsMatching) foreach (var (p, x) in Pairs.Zip(r.Split(Grader.MatchSeparator))) p.Selected = p.Options.Contains(x) ? x : null;
+        else Text = r;
+    }
     public void Reveal() { IsLocked = true; foreach (var o in Options) o.Mark = o.Text == Question.Answers[0] ? "correct" : o.IsSelected ? "wrong" : ""; }
 }
 
 /// <summary>Runs a practice set (feedback after every answer) or an exam (feedback at the end).</summary>
 public sealed partial class TestPage(AppContextServices app) : Page(app)
 {
-    TestSession _test = null!; DateTime _started; IDisposable? _timer; bool _finished; public string Kind { get; private set; } = "Practice";
+    TestSession _test = null!; DateTime _started; TimeSpan _before; IDisposable? _timer; bool _finished; long _saved; SavedTest? _resume; TimeSpan Used => _before + (_started == default ? TimeSpan.Zero : DateTime.UtcNow - _started); public string Kind { get; private set; } = "Practice";
     public override string Title => _test.Title; public override string Section => _test.IsExam ? "Exam" : Kind == "Reading" ? "Reading" : "Exercise"; public override bool KeepInHistory => false;
     public List<QuestionItem> Items { get; private set; } = []; [ObservableProperty] private QuestionItem? _current; [ObservableProperty] private string _position = ""; [ObservableProperty] private double _progress; [ObservableProperty] private string? _timeLeft; [ObservableProperty] private bool _hasFeedback; [ObservableProperty] private bool _wasCorrect; [ObservableProperty] private string _feedbackTitle = ""; [ObservableProperty] private string _expected = ""; [ObservableProperty] private bool _canOverride; [ObservableProperty] private string _primaryText = "";
     public bool IsExam => _test.IsExam; [ObservableProperty] private Passage? _passage; [ObservableProperty] private bool _hideText; [RelayCommand] void ReadAloud() { if (Passage is { } p) Say(PassageSpeech(p)); } [RelayCommand] void StopReading() => App.Speech.Stop();
     static string PassageSpeech(Passage p) => System.Text.RegularExpressions.Regex.Replace(p.Text, @"\(\d+\) ____", "blank"); IReadOnlyList<Passage> _passages = []; int Index => Current is null ? 0 : Current.Number - 1; public TestSession Session => _test;
     public void Start(TestSession t, string kind) { _test = t; Kind = kind; Items = [.. t.Questions.Select((q, i) => new QuestionItem(q, i + 1))]; }
+    /// <summary>Continues a test that was left. The clock goes on from where it stopped.</summary>
+    public void Resume(long id, SavedTest t) { _saved = id; _resume = t; _before = TimeSpan.FromSeconds(Math.Max(0, t.ElapsedSeconds)); Start(new TestSession(t.Title, t.Questions, t.LimitSeconds is { } l ? TimeSpan.FromSeconds(l) : null, t.Exam), t.Kind); }
     protected override Task OnLoad()
     {
-        if (_started != default) return Task.CompletedTask; _started = DateTime.UtcNow; if (_test.Questions.Any(q => Content.Summary(q.TopicId) is null || q.Id.StartsWith("read-") || q.Id.StartsWith("cloze-"))) _passages = Content.Passages(); Show(0);
+        if (_started != default) return Task.CompletedTask; _started = DateTime.UtcNow; if (_test.Questions.Any(q => Content.Summary(q.TopicId) is null || q.Id.StartsWith("read-") || q.Id.StartsWith("cloze-"))) _passages = Content.Passages(); Show(PutBack());
         if (_test.Limit is not null) { _timer = Platform.Every(TimeSpan.FromMilliseconds(500), Tick); Tick(); }
         return Task.CompletedTask;
     }
-    void Tick() { var left = _test.Limit!.Value - (DateTime.UtcNow - _started); if (left <= TimeSpan.Zero) { _ = Finish(); return; } TimeLeft = left.TotalHours >= 1 ? $"{(int)left.TotalHours}:{left:mm\\:ss}" : $"{left:m\\:ss}"; }
+    int PutBack()
+    {
+        if (_resume is not { } r) return 0; _resume = null;
+        for (int i = 0; i < Items.Count; i++)
+        {
+            var a = r.Answers[i]; Items[i].Restore(a); if (!a.Checked) continue; _test.Submit(i, Items[i].Response); Items[i].Reveal();
+            if (a.Overridden) { _test.Overridden[i] = true; _test.Grades[i] = _test.Grades[i]! with { Correct = true, Credit = 1 }; }
+        }
+        return Math.Clamp(r.Index, 0, Items.Count - 1);
+    }
+    /// <summary>Keeps the answers so far, so that leaving the test or closing the app loses nothing.</summary>
+    void Save()
+    {
+        if (_finished || _started == default || !Items.Where((q, i) => q.Response is not null || _test.Grades[i] is not null).Any()) return;
+        _saved = User.SaveUnfinished(_saved, new(_test.Title, Kind, IsExam, _test.Limit?.TotalSeconds, Used.TotalSeconds, Index, [.. _test.Questions], [.. Items.Select((q, i) => new SavedAnswer(q.Response, _test.Grades[i] is not null, _test.Overridden[i], q.Order))]));
+    }
+    bool TrySave() { try { Save(); return true; } catch (Exception e) { Fail(e); return false; } }
+    public override void Pausing() => TrySave();
+    void Tick() { var left = _test.Limit!.Value - Used; if (left <= TimeSpan.Zero) { _ = Finish(); return; } TimeLeft = left.TotalHours >= 1 ? $"{(int)left.TotalHours}:{left:mm\\:ss}" : $"{left:m\\:ss}"; }
     void Show(int i)
     {
         if (Current is not null) Current.IsCurrent = false; Current = Items[i]; Current.IsCurrent = true; var ps = _passages.FirstOrDefault(p => Current.Question.Id.StartsWith(p.Id + "-Q")); if (ps?.Id != Passage?.Id) Passage = ps; Position = $"Question {i + 1} of {Items.Count}"; Progress = 100.0 * i / Items.Count; HasFeedback = false; CanOverride = false;
-        PrimaryText = IsExam ? i == Items.Count - 1 ? "Finish" : "Next" : "Check answer"; PreviousCommand.NotifyCanExecuteChanged();
+        PrimaryText = IsExam ? i == Items.Count - 1 ? "Finish" : "Next" : "Check answer"; if (!IsExam && _test.Grades[i] is { } g) Feedback(i, g); PreviousCommand.NotifyCanExecuteChanged();
     }
-    bool CanPrevious() => IsExam && Index > 0; [RelayCommand(CanExecute = nameof(CanPrevious))] void Previous() => Show(Index - 1);
-    [RelayCommand] void Jump(QuestionItem q) { if (IsExam) Show(q.Number - 1); }
+    bool CanPrevious() => IsExam && Index > 0; [RelayCommand(CanExecute = nameof(CanPrevious))] void Previous() { Show(Index - 1); TrySave(); }
+    [RelayCommand] void Jump(QuestionItem q) { if (IsExam) { Show(q.Number - 1); TrySave(); } }
     [RelayCommand]
     async Task Primary()
     {
-        Message = null; if (IsExam) { if (Index < Items.Count - 1) Show(Index + 1); else await AskFinish(); return; }
-        if (HasFeedback) { if (Index < Items.Count - 1) Show(Index + 1); else await Finish(); return; }
+        Message = null; if (IsExam) { if (Index < Items.Count - 1) { Show(Index + 1); TrySave(); } else await AskFinish(); return; }
+        if (HasFeedback) { if (Index < Items.Count - 1) { Show(Index + 1); TrySave(); } else await Finish(); return; }
         if (Current!.Response is null) { Message = "Answer the question first, or choose Skip."; return; } Check();
     }
     [RelayCommand] void Skip() { if (!IsExam && !HasFeedback) { Message = null; Check(); } }
-    void Check()
+    void Check() { int i = Index; var g = _test.Submit(i, Current!.Response); Current.Reveal(); Feedback(i, g); TrySave(); }
+    void Feedback(int i, GradeResult g)
     {
-        int i = Index; var g = _test.Submit(i, Current!.Response); Current.Reveal(); WasCorrect = g.Correct; FeedbackTitle = g.Correct ? "Correct" : Current.Response is null ? "Skipped" : g.Credit > 0 ? "Partly correct" : "Not quite"; Expected = g.Correct || Current.IsChoice ? "" : "Correct answer: " + g.ExpectedAnswer; CanOverride = !g.Correct && Current.IsText && Current.Response is not null; HasFeedback = true; PrimaryText = i == Items.Count - 1 ? "See results" : "Continue";
+        WasCorrect = g.Correct; FeedbackTitle = _test.Overridden[i] ? "Counted as correct" : g.Correct ? "Correct" : Current!.Response is null ? "Skipped" : g.Credit > 0 ? "Partly correct" : "Not quite"; Expected = g.Correct || Current!.IsChoice ? "" : "Correct answer: " + g.ExpectedAnswer; CanOverride = !g.Correct && Current!.IsText && Current.Response is not null; HasFeedback = true; PrimaryText = i == Items.Count - 1 ? "See results" : "Continue";
     }
     /// <summary>Free-text keys cannot list every valid wording, so the learner may overrule the check. Results show that this was done.</summary>
-    [RelayCommand] void Override() { int i = Index; _test.Overridden[i] = true; _test.Grades[i] = _test.Grades[i]! with { Correct = true, Credit = 1 }; WasCorrect = true; FeedbackTitle = "Counted as correct"; CanOverride = false; }
+    [RelayCommand] void Override() { int i = Index; _test.Overridden[i] = true; _test.Grades[i] = _test.Grades[i]! with { Correct = true, Credit = 1 }; WasCorrect = true; FeedbackTitle = "Counted as correct"; CanOverride = false; TrySave(); }
     [RelayCommand] async Task AskFinish() { int open = Items.Count(q => !q.IsAnswered); if (open > 0 && !await App.Dialogs.Confirm($"{open} question{(open == 1 ? " is" : "s are")} not answered. Finish the exam anyway?", "Finish exam")) return; await Finish(); }
     async Task Finish()
     {
@@ -128,13 +160,13 @@ public sealed partial class TestPage(AppContextServices app) : Page(app)
         try
         {
             for (int i = 0; i < Items.Count; i++) if (_test.Grades[i] is null) _test.Submit(i, Items[i].Response);
-            var time = DateTime.UtcNow - _started; if (_test.Limit is { } l && time > l) time = l; long id = await Bg(() => User.SaveSession(_test, Kind, time)); PlacementResult? pl = null;
+            var time = Used; if (_test.Limit is { } l && time > l) time = l; long id = await Bg(() => User.SaveSession(_test, Kind, time, _saved)); PlacementResult? pl = null;
             if (Kind == "Placement") { pl = Placement.Evaluate(_test.Questions.Select((q, i) => (q, _test.Grades[i]!.Correct))); App.Prefs.Level = pl.Level; App.Prefs.Onboarded = true; }
             await Nav.Go<ResultsPage>(p => { p.SessionId = id; p.Placement = pl; }, replace: true);
         }
         catch (Exception e) { _finished = false; Fail(e); }
     }
-    public override async Task<bool> CanLeave() => _finished || Items.All(i => !i.IsAnswered) || await App.Dialogs.Confirm("Leave this test? Your answers will not be saved.", "Leave test"); public override void Leaving() { _timer?.Dispose(); if (Passage is not null) App.Speech.Stop(); }
+    public override async Task<bool> CanLeave() => _finished || Items.Where((q, i) => q.Response is not null || _test.Grades[i] is not null).Count() == 0 || await App.Dialogs.Confirm(TrySave() ? "Leave this test? Your answers are saved. You can continue on the Home page." : "Leave this test? Your answers could not be saved.", "Leave test"); public override void Leaving() { _timer?.Dispose(); if (Passage is not null) App.Speech.Stop(); }
 }
 
 public sealed partial class ResultItem(AttemptRecord a, int number, Row? lesson) : ObservableObject
@@ -170,11 +202,11 @@ public sealed partial class RevisionPage(AppContextServices app) : Page(app)
         DueText = due.Count switch { 0 => "Nothing is due now. Finish a lesson or a quiz, and its next review will appear here.", 1 => "1 topic is ready for review.", _ => $"{due.Count} topics are ready for review." };
         Row R(ReviewState r) => TopicRow(Content.Summary(r.TopicId)!, pr.GetValueOrDefault(r.TopicId), r.DueUtc <= now ? $"Due {Day(r.DueUtc)}" : $"Next review {Day(r.DueUtc)}");
         Fill(Due, due.Take(30).Select(R)); Fill(Coming, all.Where(r => r.DueUtc > now && Content.Summary(r.TopicId) is not null).Take(10).Select(R));
-        Fill(Weak, pr.Values.Where(p => p.Attempts >= 3 && p.Mastery < 0.6 && Content.Summary(p.TopicId) is not null).OrderBy(p => p.Mastery).Take(8).Select(p => TopicRow(Content.Summary(p.TopicId)!, p))); Fill(ReviewNotes, notes);
+        Fill(Weak, pr.Values.Where(p => p.Attempts >= PracticePlan.WeakAttempts && p.Mastery < PracticePlan.WeakBelow && Content.Summary(p.TopicId) is not null).OrderBy(p => p.Mastery).Take(8).Select(p => TopicRow(Content.Summary(p.TopicId)!, p))); Fill(ReviewNotes, notes);
         Fill(Mistakes, mis.Select(m => new Row(m.Question.Prompt.Replace('\n', ' '), $"Answer: {m.Question.Answers[0]}", Cefr.Label(m.Level), "", new AsyncRelayCommand(() => OpenLesson(m.TopicId)))));
     }
     static string Day(DateTime utc) { int d = DateOnly.FromDateTime(utc.ToLocalTime()).DayNumber - DateOnly.FromDateTime(DateTime.Now).DayNumber; return d switch { 0 => "today", 1 => "tomorrow", -1 => "yesterday", < 0 => $"{-d} days ago", _ => $"in {d} days" }; }
     [RelayCommand] async Task Review() { if (_due.Count == 0) { Message = "Nothing is due now."; return; } var pick = _due.Take(5).ToList(); await StartTest("Scheduled review", await Bg(() => pick.SelectMany(t => App.Tests.Topic(t, 4)).ToList()), "Review"); }
     [RelayCommand] async Task PracticeMistakes() => await StartTest("My mistakes", await Bg(() => User.Mistakes(20).Select(m => m.Question).ToList()), "Mistakes");
-    [RelayCommand] async Task PracticeWeak() { var ids = (await Bg(User.Progress)).Values.Where(p => p.Attempts >= 3 && p.Mastery < 0.6).OrderBy(p => p.Mastery).Take(5).Select(p => p.TopicId).ToList(); await StartTest("Weak topics", ids.Count == 0 ? [] : await Bg(() => App.Tests.Build(new QuestionFilter { Topics = ids }, 15)), "Review"); }
+    [RelayCommand] async Task PracticeWeak() { var ids = (await Bg(User.Progress)).Values.Where(p => p.Attempts >= PracticePlan.WeakAttempts && p.Mastery < PracticePlan.WeakBelow).OrderBy(p => p.Mastery).Take(5).Select(p => p.TopicId).ToList(); await StartTest("Weak topics", ids.Count == 0 ? [] : await Bg(() => App.Tests.Build(new QuestionFilter { Topics = ids }, 15)), "Review"); }
 }

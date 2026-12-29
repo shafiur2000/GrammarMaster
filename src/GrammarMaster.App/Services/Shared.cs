@@ -87,5 +87,18 @@ public sealed class TestBuilder(DataHome home)
     }
     public int Available(QuestionFilter f) => home.Content.CountQuestions(f);
     public List<Question> Topic(string id, int count = 10) => Build(new QuestionFilter { Topics = [id] }, count);
+    /// <summary>What the learner should practice now, from their own results.</summary>
+    public List<PracticePart> Plan(string level)
+    {
+        var topics = home.Content.Topics; var known = topics.ToDictionary(t => t.Id); var pr = home.User.Progress(); int rank = Cefr.Rank(level);
+        var weak = pr.Values.Where(p => p.Attempts >= PracticePlan.WeakAttempts && p.Mastery < PracticePlan.WeakBelow && known.ContainsKey(p.TopicId)).OrderBy(p => p.Mastery).Select(p => p.TopicId).ToList();
+        // New material: lessons that were opened but not practiced yet, then the learner's level and the levels above it.
+        var fresh = topics.Where(t => t.Level != Cefr.Specialized && (pr.GetValueOrDefault(t.Id)?.Attempts ?? 0) == 0 && (pr.GetValueOrDefault(t.Id)?.LastUtc is not null || Cefr.Rank(t.Level) >= rank)).OrderByDescending(t => pr.GetValueOrDefault(t.Id)?.LastUtc ?? DateTime.MinValue).ThenBy(t => Cefr.Rank(t.Level)).ThenBy(t => t.Order).Select(t => t.Id).ToList();
+        return PracticePlan.Make([.. home.User.Reviews(true).Select(r => r.TopicId).Where(known.ContainsKey)], home.User.Mistakes(PracticePlan.Size).Count, weak, fresh);
+    }
+    public List<Question> FromPlan(IReadOnlyList<PracticePart> plan)
+    {
+        var q = plan.Where(p => p.Reason == PracticeReason.Mistake).SelectMany(p => home.User.Mistakes(p.Count).Select(m => m.Question)).ToList(); foreach (var p in plan.Where(p => p.TopicId is not null)) q.AddRange(Topic(p.TopicId!, p.Count + 2).Where(x => q.All(y => y.Id != x.Id)).Take(p.Count)); return Shuffle(q);
+    }
     public List<Question> Placement(int perLevel = 4) => [.. Cefr.Levels.SelectMany(l => home.Content.RandomQuestions(new QuestionFilter { Levels = [l], Formats = ChoiceFormats }, 40).DistinctBy(q => q.TopicId).Take(perLevel))];
 }

@@ -1,6 +1,7 @@
 using System.Text.RegularExpressions;
 using GrammarMaster.Core;
 using GrammarMaster.Data;
+using GrammarMaster.Engine;
 namespace GrammarMaster.App.ViewModels;
 
 /// <summary>One entry of the Bangla panel. The heading names the English item that the text explains.</summary>
@@ -110,3 +111,9 @@ public sealed partial class AnalyzerPage
     }
 }
 public sealed partial class BookmarksPage { protected override IEnumerable<BanglaItem> BanglaContent() => BanglaTitles(Items.Select(r => r.Title)); }
+public sealed partial class VerbFormsPage { protected override IEnumerable<BanglaItem> BanglaContent() => !HasResult ? [] : Conjugator.Tenses.DistinctBy(t => t.TopicId).Select(t => new BanglaItem(t.TopicId == "future-continuous-perfect" ? "Future continuous, future perfect" : t.Name, $"{Bn(t.TopicId)}\n{Bn(ExplanationKeys.Introduction(t.TopicId))}")); }
+public sealed partial class FlashcardsPage
+{
+    /// <summary>The Bangla meaning would give the answer away, so it appears when the card has been turned over.</summary>
+    protected override IEnumerable<BanglaItem> BanglaContent() => !IsShown || Current is not { } c ? [] : _bangla.TryGetValue(c.Id, out var b) ? [new(c.Front, b.Name + "\n" + b.Note)] : c.TopicId is { } t ? [new(Bn(t) ?? "", Bn(ExplanationKeys.Introduction(t)) ?? "")] : [];
+}

@@ -42,6 +42,8 @@ else
                 case NotebookPage p: <NotebookView @key="p" P="p" /> break;
                 case ProgressPage p: <ProgressView @key="p" P="p" /> break;
                 case SettingsPage p: <SettingsView @key="p" P="p" /> break;
+                case FlashcardsPage p: <FlashcardsView @key="p" P="p" /> break;
+                case VerbFormsPage p: <VerbFormsView @key="p" P="p" /> break;
                 case AboutPage p: <AboutView @key="p" P="p" /> break;
             }
             </ChildContent><ErrorContent Context="e">@Failed(e)<p class="message">Something went wrong on this page. Your saved progress is safe. Choose Back, and try again.</p></ErrorContent></ErrorBoundary>
@@ -91,13 +93,13 @@ else
     }
     void ShellChanged(object? o, PropertyChangedEventArgs e) { if (e.PropertyName == nameof(ShellViewModel.BanglaItems)) _panelTop = true; Follow(); Redraw(); }
     void Follow() { if (_page == _shell?.Nav.Current) return; if (_page is not null) _page.PropertyChanged -= PageChanged; _page = _shell?.Nav.Current; if (_page is not null) _page.PropertyChanged += PageChanged; }
-    void PageChanged(object? o, PropertyChangedEventArgs e) { if (e.PropertyName is nameof(Page.IsBusy) or nameof(Page.Message) or nameof(TestPage.Position)) Redraw(); }
+    void PageChanged(object? o, PropertyChangedEventArgs e) { if (e.PropertyName is nameof(Page.IsBusy) or nameof(Page.Message) or nameof(TestPage.Position) or nameof(FlashcardsPage.Current)) Redraw(); }
     void Redraw() { if (_queued) return; _queued = true; _ = InvokeAsync(async () => { await Task.Yield(); _queued = false; StateHasChanged(); }); }
     void Unhook() { if (_shell is { } s) { s.PropertyChanged -= ShellChanged; s.Nav.PropertyChanged -= ShellChanged; } if (_theme is not null) _theme.Changed -= Redraw; if (_dialogs is not null) _dialogs.Changed -= Redraw; if (_page is not null) _page.PropertyChanged -= PageChanged; _page = null; }
     void Touched() => Host.Get<StudyClock>().Touched();
     void Open(string key) { var s = Host.Shell!; s.IsMenuOpen = false; if (key == "Search") s.SearchCommand.Execute(null); else s.Entries.First(e => e.Key == key).Command.Execute(null); }
     /// <summary>The script keeps a scroll position for every key.</summary>
-    static string Key(Page p) => $"{System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(p)}{(p is TestPage t ? t.Position : "")}";
+    static string Key(Page p) => $"{System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(p)}{(p is TestPage t ? t.Position : p is FlashcardsPage { IsRunning: true } f ? f.Position + f.Current?.Id : "")}";
     string? Failed(Exception e) { Host.Error(e); return null; }
     protected override async Task OnAfterRenderAsync(bool first)
     {

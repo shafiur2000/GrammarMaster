@@ -15,14 +15,18 @@ public sealed partial class WelcomePage(AppContextServices app) : Page(app)
     [RelayCommand] async Task Placement() { Save(); await StartTest("Placement test", await Bg(() => App.Tests.Placement()), "Placement"); }
 }
 
+/// <summary>A test that was left, with the commands to continue and to remove it.</summary>
+public sealed record UnfinishedRow(Row Row, IAsyncRelayCommand Remove) { public string RemoveName => "Remove " + Row.Title; }
 public sealed partial class HomePage(AppContextServices app) : Page(app)
 {
     public override string Title => "Home";
-    [ObservableProperty] private string _level = ""; [ObservableProperty] private string _goalText = ""; [ObservableProperty] private double _goalValue; [ObservableProperty] private Row? _continue; [ObservableProperty] private string _dueText = ""; [ObservableProperty] private bool _hasDue;
-    public ObservableCollection<Stat> Stats { get; } = []; public ObservableCollection<Row> Next { get; } = []; public ObservableCollection<Row> Paths { get; } = [];
+    [ObservableProperty] private string _level = ""; [ObservableProperty] private string _goalText = ""; [ObservableProperty] private double _goalValue; [ObservableProperty] private Row? _continue; [ObservableProperty] private string _dueText = ""; [ObservableProperty] private bool _hasDue; [ObservableProperty] private string _planText = ""; List<PracticePart> _plan = [];
+    public ObservableCollection<UnfinishedRow> Unfinished { get; } = []; public ObservableCollection<Stat> Stats { get; } = []; public ObservableCollection<Row> Next { get; } = []; public ObservableCollection<Row> Paths { get; } = [];
     protected override async Task OnLoad()
     {
-        var (st, pr, due, last, topics) = await Bg(() => (User.Stats(), User.Progress(), User.Reviews(true).Count, User.LastLesson(), Content.Topics));
+        var (st, pr, due, last, topics, open, plan) = await Bg(() => (User.Stats(), User.Progress(), User.Reviews(true).Count, User.LastLesson(), Content.Topics, User.Unfinished(), App.Tests.Plan(App.Prefs.Level)));
+        _plan = plan; PlanText = PracticePlan.Describe(plan);
+        Fill(Unfinished, open.Select(u => new UnfinishedRow(new(u.Title, $"{u.Answered} of {u.QuestionCount} answered{(u.SecondsLeft is { } s ? $"  ·  {s / 60}:{s % 60:00} left" : "")}  ·  {u.SavedUtc.ToLocalTime():MMM d, h:mm tt}", "", "", new AsyncRelayCommand(() => Resume(u.Id))), new AsyncRelayCommand(() => Remove(u)))));
         string lv = App.Prefs.Level; Level = $"{lv}: {Cefr.Describe(lv)}"; int today = st.SecondsByDay.GetValueOrDefault(DateOnly.FromDateTime(DateTime.Now)) / 60, goal = App.Prefs.DailyGoal; GoalValue = Math.Min(100, 100.0 * today / goal); GoalText = $"{today} of {goal} minutes studied today";
         HasDue = due > 0; DueText = due == 0 ? "Nothing is due for review today." : due == 1 ? "1 topic is due for review." : $"{due} topics are due for review.";
         Fill(Stats, [new(st.CompletedLessons.ToString(), "Lessons completed"), new(st.Streak.ToString(), "Day streak"), new(st.Attempts == 0 ? "–" : $"{(double)st.Correct / st.Attempts:P0}", "Answers correct"), new(st.Attempts.ToString(), "Questions answered")]);
@@ -31,6 +35,13 @@ public sealed partial class HomePage(AppContextServices app) : Page(app)
         Fill(Next, topics.Where(t => t.Level != Cefr.Specialized && Cefr.Rank(t.Level) >= Cefr.Rank(lv) && t.Id != last && !(pr.GetValueOrDefault(t.Id)?.Completed ?? false)).Take(5).Select(t => TopicRow(t, pr.GetValueOrDefault(t.Id))));
         Fill(Paths, [new("Grammar learning", "A1 to C2 lessons, exercises, and exams", "", "", new AsyncRelayCommand(() => Nav.Go<LevelsPage>())), new("Grammar encyclopedia", "All 81 sections of the master index", "", "", new AsyncRelayCommand(() => Nav.Go<ExplorerPage>())), new("Linguistics laboratory", "Morphology, syntax, corpus, and computational topics", "", "", new AsyncRelayCommand(() => Nav.Go<ExplorerPage>(p => p.Laboratory = true)))]);
     }
+    async Task Resume(long id)
+    {
+        Message = null; if (await Bg(() => User.Unfinished(id)) is { } t) { await Nav.Go<TestPage>(p => p.Resume(id, t)); return; }
+        await Bg(() => { User.DeleteUnfinished(id); return true; }); await LoadAsync(); Message = "This test could not be read, so it was removed from the list.";
+    }
+    async Task Remove(UnfinishedTest u) { Message = null; if (!await App.Dialogs.Confirm($"Remove “{u.Title}”? Its answers will be deleted.", "Remove test")) return; await Bg(() => { User.DeleteUnfinished(u.Id); return true; }); await LoadAsync(); }
+    [RelayCommand] async Task Practice() { Message = null; await StartTest("Practice for you", await Bg(() => App.Tests.FromPlan(_plan)), "Practice"); }
     [RelayCommand] Task Review() => Nav.Go<RevisionPage>();
     [RelayCommand] async Task QuickQuiz() => await StartTest($"Quick practice, {App.Prefs.Level}", await Bg(() => App.Tests.Build(new QuestionFilter { Levels = [App.Prefs.Level] }, 10)), "Practice");
 }

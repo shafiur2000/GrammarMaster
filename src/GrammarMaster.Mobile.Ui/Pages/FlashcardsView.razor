@@ -1,0 +1,17 @@
+@inherits PageView<FlashcardsPage>
+<Head P="P" />
+@if (!P.IsRunning)
+{
+    <Card Title="Choose a set of cards"><p class="muted">Read the front, say the answer to yourself, and then turn the card over. Cards that you know come back after longer and longer breaks.</p>
+    <Pick Label="Cards" Items="P.Decks" @bind-Value="P.Deck" /><p class="muted" role="status">@P.Status</p>@if (P.RoundResult != "") { <p role="status"><b>@P.RoundResult</b></p> }
+    @if (P.CanStart) { <div class="buttons"><button type="button" class="btn primary" @onclick="() => Do(P.StartCommand)">@P.StartText</button></div> }</Card>
+}
+else if (P.Current is { } c)
+{
+    <p class="muted">@P.Position</p><Bar Value="P.Progress" Label="@P.Position" />
+    <Card Class="flashcard"><p class="big"><b>@c.Front</b></p>
+    @if (P.IsShown) { <p class="intro back" role="status">@c.Back</p><p class="muted">@c.Note</p>@if (P.Translation != "") { <p>@P.Translation</p> }@if (P.Lesson is { } l) { <RowItem Row="l" /> } }</Card>
+    @if (!P.IsShown) { <div class="buttons"><button type="button" class="btn primary wide" @onclick="() => Do(P.ShowCommand)">Show the answer</button></div> }
+    else { <p>Did you know it?</p><div class="buttons"><button type="button" class="btn" @onclick="() => Do(P.ForgotCommand)">No</button><button type="button" class="btn" @onclick="() => Do(P.HardCommand)">Yes, but it was hard</button><button type="button" class="btn primary" @onclick="() => Do(P.EasyCommand)">Yes, easily</button></div> }
+    <div class="buttons"><button type="button" class="btn" @onclick="() => Do(P.ListenCommand)">Listen</button><button type="button" class="btn" @onclick="() => Do(P.StopCommand)">Stop this round</button></div>
+}
