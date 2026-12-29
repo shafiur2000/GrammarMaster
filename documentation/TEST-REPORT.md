@@ -45,14 +45,16 @@ The Wine script uses silent mode; the Windows script clicks through the pages.
 
 | Tests | Where | Result |
 |---|---|---|
-| Phone interface (`tests/GrammarMaster.MobileTests/test.js`) | Chrome, at the sizes of a small phone, a phone, a phone held sideways, and a tablet; dark theme; 175% text | 572 checks: 570 passed and 2 failed in the last complete run, because the test read the page too early; after that correction, the group passed six times |
-| The app on emulators | Android 14, with Google's services | Run in progress when this was written. Earlier builds of 1.3.0 failed 2 checks: a tense in Verb forms did not open its lesson |
-| | Android 15, without Google's services | 394 passed, 0 failed (the build before the double tap fix) |
-| | Android 16, without Google's services | 393 passed, 0 failed (the build before the double tap fix) |
+| Phone interface (`tests/GrammarMaster.MobileTests/test.js`) | Chrome, at the sizes of a small phone, a phone, a phone held sideways, and a tablet; dark theme; 175% text | 570 passed, 0 failed |
+| The app on emulators | Android 14, with Google's services | 400 passed, 0 failed |
+| | Android 15, without Google's services | 400 passed, 0 failed |
+| | Android 16, without Google's services | 400 passed, 0 failed |
 | ARM build, the kind that people install | Emulators with Android 14, 15, and 16 and Google's services, which translate ARM code (15 and 16: an earlier build of the same version) | Starts and shows the first page |
 | Emulators with Android 10 and 12, whose WebView was never updated | | The app cannot run there and says how to update the WebView |
 
 The tests on emulators install the release build with the network switched off, start it several times as new, and then operate a test build of the same code: lessons, all 14 question types, exams, reading, listening, writing, notes, the Back button, dark theme, and a backup saved and restored through Android's own file windows. The final package has no permission to use the internet.
+
+One earlier run of 1.3.0 on Android 14, before the double tap fix, broke off: a button could not be pressed, and then the emulator went offline. The cause is not known. The next run, with the final code, passed.
 
 Progress made by the phone interface was opened in the Windows app under Wine: the completed lesson and the last lesson were there.
 
