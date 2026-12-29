@@ -33,7 +33,7 @@ public abstract partial class SentencePage(AppContextServices app) : Page(app)
         Voices = await Bg(() => App.Speech.Voices); Voice = Voices.Contains(App.Prefs.Voice) ? App.Prefs.Voice : Voices.FirstOrDefault(); VoiceProblem = Voices.Count == 0 ? Speech.NoVoice : null;
     }
     partial void OnSpeedChanged(Choice? value) { if (value is not null) App.Prefs.SpeechRate = int.Parse(value.Value); } partial void OnVoiceChanged(string? value) { if (value is not null) App.Prefs.Voice = value; }
-    [RelayCommand] async Task Start() { var l = Level!.Value; _sentences = await Bg(() => Content.Sentences(l, Round)); _at = 0; _scores.Clear(); RoundResult = ""; if (_sentences.Count == 0) { Message = "No sentences were found for this level."; return; } IsRunning = true; Show(); }
+    [RelayCommand] async Task Start() { var l = Level!.Value; _sentences = await Bg(() => Content.Sentences(l, Round * 4).Where(s => !s.Any(char.IsDigit)).Take(Round).ToList()) /* "10" and "ten" sound the same */; _at = 0; _scores.Clear(); RoundResult = ""; if (_sentences.Count == 0) { Message = "No sentences were found for this level."; return; } IsRunning = true; Show(); }
     void Show() { Sentence = _sentences[_at]; Position = $"Sentence {_at + 1} of {_sentences.Count}"; IsChecked = false; Words = []; Verdict = ""; Perfect = false; NextText = _at == _sentences.Count - 1 ? "Finish" : "Next sentence"; Fresh(); if (ReadFirst) Listen(); }
     protected virtual void Fresh() { }
     [RelayCommand] void Listen() => Say(Sentence); [RelayCommand] void ListenSlowly() => Say(Sentence, 4);

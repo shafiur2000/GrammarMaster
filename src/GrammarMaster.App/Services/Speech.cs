@@ -58,11 +58,12 @@ public sealed class Speech(ILoggerFactory logs) : ISpeech, IDisposable
         return await Hear(e, ct);
     }
     /// <summary>Also used by the tests, which give the engine a recorded sentence in place of a microphone.</summary>
+    /// <returns>The words as they were spoken. Result.Text would turn "nine in the morning" into "9:00 AM."</returns>
     public static async Task<string> Hear(SpeechRecognitionEngine e, CancellationToken ct)
     {
         e.InitialSilenceTimeout = TimeSpan.FromSeconds(6); e.EndSilenceTimeout = TimeSpan.FromSeconds(1.2); e.EndSilenceTimeoutAmbiguous = TimeSpan.FromSeconds(1.5); e.BabbleTimeout = TimeSpan.FromSeconds(20);
         var done = new TaskCompletionSource<string>(TaskCreationOptions.RunContinuationsAsynchronously);
-        e.RecognizeCompleted += (_, a) => { if (a.Error is not null) done.TrySetException(a.Error); else if (a.Cancelled) done.TrySetCanceled(); else done.TrySetResult(a.Result?.Text ?? ""); };
+        e.RecognizeCompleted += (_, a) => { if (a.Error is not null) done.TrySetException(a.Error); else if (a.Cancelled) done.TrySetCanceled(); else done.TrySetResult(a.Result is { } r ? string.Join(' ', r.Words.Select(w => w.LexicalForm)) : ""); };
         using var stop = ct.Register(e.RecognizeAsyncCancel); e.RecognizeAsync(RecognizeMode.Single); return await done.Task;
     }
     public void Dispose() { Stop(); try { _voice?.Dispose(); } catch (Exception) { } }

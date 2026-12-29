@@ -10,8 +10,8 @@ import sqlite3,sys
 c=sqlite3.connect(sys.argv[1]); r=c.executescript(sys.argv[2]) if ';' in sys.argv[2] else c.execute(sys.argv[2]).fetchall(); c.commit(); print(r[0][0] if isinstance(r,list) and r else '')
 P
 }
-start() { wine "$app/GrammarMaster.exe" >/dev/null 2>&1 & for i in $(seq 60); do id=$(xdotool search --name '^GrammarMaster' 2>/dev/null | tail -1); [ -n "$id" ] && break; sleep .5; done; sleep 4; }
-stop() { wine taskkill /IM GrammarMaster.exe >/dev/null 2>&1; for i in $(seq 20); do xdotool search --name '^GrammarMaster' >/dev/null 2>&1 || break; sleep .5; done; wineserver -w; }
+start() { wine "$app/GrammarMaster.exe" >/dev/null 2>&1 & for i in $(seq 60); do id=$(xdotool search --name '^GrammarMaster$' 2>/dev/null | tail -1); [ -n "$id" ] && break; sleep .5; done; sleep 4; }
+stop() { wine taskkill /IM GrammarMaster.exe >/dev/null 2>&1; for i in $(seq 20); do xdotool search --name '^GrammarMaster$' >/dev/null 2>&1 || break; sleep .5; done; wineserver -w; }
 
 wine "$setup" /S; ok "Silent install succeeds" "[ $? = 0 ]"
 ok "Program, uninstaller, and shortcuts are there" '[ -f "$app/GrammarMaster.exe" ] && [ -f "$app/Uninstall.exe" ] && [ -f "$sm/GrammarMaster.lnk" ]'
@@ -20,7 +20,7 @@ start; ok "Installed app opens a window" '[ -n "$id" ]'; import -window root "$w
 ok "First start creates progress and lessons" '[ -f "$data/user.db" ] && [ "$(sql "$data/content.db" "SELECT count(*) FROM GrammarTopics")" -ge 214 ]'
 ok "The log has no errors" '! grep -hE "\"level\":\"(Error|Critical)\"" "$data"/logs/* '
 wine "$setup" /S; ok "Setup refuses to run while the app is open" "[ $? != 0 ]"; ok "The open app is still installed" '[ -f "$app/GrammarMaster.exe" ]'
-stop; ok "App closes" '! xdotool search --name "^GrammarMaster" >/dev/null 2>&1'
+stop; ok "App closes" '! xdotool search --name "^GrammarMaster$" >/dev/null 2>&1'
 before=$(md5sum < "$data/user.db"); wine "$app/Uninstall.exe" /S _?="$(winepath -w "$app")"; ok "Uninstall succeeds" "[ $? = 0 ]"; rm -f "$app/Uninstall.exe"
 ok "Program files are gone, progress stays" '[ -z "$(ls "$app")" ] && [ "$(md5sum < "$data/user.db")" = "$before" ]'
 
