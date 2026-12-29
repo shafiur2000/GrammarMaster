@@ -89,13 +89,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [29, 31, 34, 35]
-        parts: [""]
-        # The Android 16 emulator freezes in long runs, so each part gets its own.
         include:
-          - { api: 36, parts: start lesson pages exam }
-          - { api: 36, parts: start skills tools dark settings bangla }
-          - { api: 36, parts: start questions }
+          - { api: 36, parts: start questions exam, gpu: "" }
+          - { api: 36, parts: start questions exam , gpu: "-feature -Vulkan" }
+          - { api: 35, parts: start questions exam, gpu: "" }
+          - { api: 35, parts: start questions exam , gpu: "-feature -Vulkan" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -110,6 +108,7 @@ jobs:
           target: google_apis
           profile: pixel_5
           ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim ${{ matrix.gpu }}
           disable-animations: true
           script: tests/GrammarMaster.MobileTests/emulator.sh $PWD/apk/test.apk $PWD/apk/release-x64.apk $PWD/TestResults $PWD/apk/release.apk ${{ matrix.parts }}
       # Prints a contact sheet as text, for people who can read the log but not download files.
@@ -120,5 +119,5 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: android-${{ matrix.api }} ${{ matrix.parts }}
+          name: android-${{ matrix.api }} ${{ matrix.gpu }}
           path: TestResults

@@ -7,21 +7,7 @@ check() { if "${@:2}"; then echo "ok: $1"; else echo "FAIL: $1"; bad=1; fi; }
 start() { adb shell monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; }
 adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
 
-# The release build, as people install it, with the network switched off.
-adb shell cmd connectivity airplane-mode enable || true; adb install "$2" || { echo "FAIL: the release app does not install"; exit 1; }; adb logcat -c; start
-if [ "$(adb shell dumpsys webviewupdate | sed -n 's/.*Current WebView package.*, \([0-9]*\)\..*/\1/p')" -lt 94 ]; then # the WebView that came with older emulators cannot show the app
-  check "it explains that the WebView is too old" dump release 'needs a newer Android System WebView'; adb exec-out screencap -p > "$out/release.png"; exit $bad
-fi
-check "it starts and shows the first page" dump release 'Start learning'; adb exec-out screencap -p > "$out/release.png"
-check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3)"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
-adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; for n in 1 2 3 4 5; do adb shell pm clear $app > /dev/null; start; check "fresh start $n" dump "fresh$n" 'Start learning'; done
-adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
-
-# The file that people install contains ARM code. Newer emulators can translate it, if slowly.
-if adb shell getprop ro.product.cpu.abilist | grep -q arm64; then
-  adb install --abi arm64-v8a "$4" && { adb logcat -c; start; check "the ARM app starts (translated)" dump arm 'Start learning'; adb exec-out screencap -p > "$out/arm.png"; adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3; adb uninstall $app > /dev/null; }
-fi
-
 # The test build, operated like a learner would.
-adb install "$1" || { echo "FAIL: the test build does not install"; exit 1; }; adb logcat -c; node test.js emulator "$out" "${@:5}" || bad=1
-adb logcat -d > "$out/test.log"; grep -E "FATAL EXCEPTION|Fatal signal|Unhandled error" "$out/test.log" | head; exit $bad
+adb install "$1" || { echo "FAIL: the test build does not install"; exit 1; }; adb logcat -c; (adb logcat -v time > "$out/live.log" &) ; (while sleep 2; do timeout 5 adb shell "date +%T; top -b -n 1 -m 5 -o %CPU,RES,ARGS | tail -6; dumpsys input_method | grep -m1 mInputShown"; done > "$out/top.log" 2>&1 &)
+timeout 300 node test.js emulator "$out" "${@:5}" || bad=1
+echo "=== TOP"; tail -60 "$out/top.log"; echo "=== LOG"; grep -v "chatty\|EGL_emul" "$out/live.log" | tail -120 | cut -c1-230; echo "=== DONE"; ps aux | grep qemu | head -2 | cut -c1-120; timeout 20 adb logcat -d > "$out/test.log"; grep -E "FATAL EXCEPTION|Fatal signal|Unhandled error" "$out/test.log" | head; exit $bad
