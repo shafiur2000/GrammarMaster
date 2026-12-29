@@ -16,6 +16,13 @@ r Double modal negation | strict | "Cannot not" and "cannot but" express somethi
 + You can't not invite them. // informal: you have to
 x You must not to share passwords. => You must not share passwords. | No "to" after a modal, even in the negative.
 m "Visitors need not register" means that ___. | *registration is optional | registration is forbidden | visitors have failed to register | registration is impossible | "Need not" cancels the obligation, not the action.
+@ 1
+m "You must not leave" means ___. | *It is necessary that you stay. | It is not necessary that you leave. | You possibly left. | You may leave if you like. | "Not" belongs to the action, not to the necessity.
+x You don't must smoke here. => You must not smoke here. / You mustn't smoke here. | "Must" takes "not" directly, without "do."
+@ 2
+m "She may not be at home" means ___. | *It is possible that she is out. | She is forbidden to be at home. | She is certainly out. | She must be at home. | With a guess, "not" belongs to the verb after "may."
+@ 3
+m "You can't not invite her" means ___. | *you have to invite her | you must not invite her | you may invite nobody | she cannot come | The two negatives cancel each other: not inviting her is impossible.
 # c2-concession | 30 | Adverbial clauses | Literary and formal concession | C2 | 5 | clauses-adverbial-advanced,inversion-other
 i Beyond although and despite, formal English has compact concessive structures that fold a contrast into word order.
 o Use as/though inversion, for all, much as, and be it
@@ -35,6 +42,13 @@ r Be it and whether | register | "Be it... or" presents alternatives that make n
 + All creatures, be they large or small, need water.
 t Rewrite with "as": Although she was tired, she kept writing. | Tired as she was, she kept writing. | The adjective moves before "as."
 m Choose the correct sentence. | *Much as I admire him, I cannot support him. | Much I admire him as, I cannot support him. | As much admire I him, I cannot support him. | Much as admire I him, I cannot support him. | "Much as" is followed by normal word order.
+@ 1
+x Hard as I tried it, I couldn't open the door. => Hard as I tried, I couldn't open the door. / Hard though I tried, I couldn't open the door. | The pattern is adverb + as + subject + verb.
+@ 2
+x For all his money he has, he is unhappy. => For all his money, he is unhappy. / For all the money he has, he is unhappy. | "For all" takes one noun phrase.
+b It was a useful, ___ expensive, trip. (formal: "although") | albeit / though / if | "Albeit" introduces a short concession.
+@ 3
+m "Be it rain or snow, the mail arrives" means ___. | *whether it rains or snows | because it rains | until it snows | if it never rains | The subjunctive "be it" lists alternatives that make no difference.
 # c2-subjunctive-fine | 40 | Subjunctive | Lest, would that, and other survivals | C2 | 5 | subjunctive
 i A few rare expressions still require or prefer a subjunctive form. They belong to formal, legal, and literary English.
 o Use lest, would that, come what may, and if need be
@@ -54,6 +68,15 @@ r Meaning contrast with insist and suggest | strict | The subjunctive expresses 
 + She insisted that he leave. // a demand
 + She insisted that he had left. // a claim
 m "The lawyer insisted that her client was innocent" expresses ___. | *a claim about a fact | a demand | a wish | a condition | The past tense "was" shows a statement of fact, not a demand.
+@ 1
+x She wrote it down lest she will forget. => She wrote it down lest she forget. / She wrote it down lest she should forget. | "Lest" takes the base form or "should."
+@ 3
+b "Be that ___ it may, we must decide." | as | The fixed clause is "be that as it may."
+@ 4
+m "They suggested that he be moved" ___. | *proposes an action | reports a fact | describes the past | asks a question | The subjunctive marks a proposal.
+@ 2
+b "Would ___ I had listened!" | that | "Would that" expresses a literary wish.
+m "If only I knew" expresses ___. | *a wish about the present | a real condition | a past fact | a command | The past form marks something unreal now.
 # c2-ellipsis | 42 | Leaving out and replacing | Limits of ellipsis | C2 | 5 | ellipsis,comp-advanced
 i Advanced ellipsis obeys fine conditions: what is missing must be recoverable, and mismatches can be acceptable, awkward, or impossible.
 o Judge ellipsis across voice, tense, and comparison
@@ -73,6 +96,13 @@ r Ambiguity after than | strict | "She likes him more than me" has two readings.
 s She trusts him more than me. => She trusts him more than I do. | The short version could also mean "more than she trusts me."
 x He works harder than she does works. => He works harder than she does. | The auxiliary replaces the verb; do not repeat it.
 m Which sentence is unambiguous? | *He knows Paris better than she does. | He loves Paris more than Lena. | He helps Tom more than Sue. | He calls Ana more than Ben. | The auxiliary shows that "she" is a subject.
+@ 1
+x I always have and always will supported you. => I always have supported and always will support you. / I have always supported you and always will. | The two auxiliaries need different forms of the verb.
+b He said he would help, and he ___ (do so already). (one auxiliary, present perfect) | has | "Has" stands for "has helped."
+@ 2
+m In "More people came than we expected," what is understood after "expected"? | *that would come | more people | we came | nothing at all | Part of the comparative clause is deleted.
+@ 3
+m "I like her more than you" can mean "more than you do" or ___. | *more than I like you | more than she likes you | as much as you | less than I like you | "You" can be the subject or the object of the missing verb.
 # c2-comment-clauses | 30 | Adverbial clauses | Comment clauses and parentheticals | C2 | 4 | adv-sentence,clauses-noun
 i Comment clauses such as "as you know," "I believe," and "to put it mildly" stand beside the main clause and comment on it.
 o Use and punctuate comment clauses; vary their position
@@ -91,6 +121,12 @@ r Sentence-relative what-clauses | register | What is more, what is worse, and s
 + He was late; what is worse, he had forgotten the documents.
 p The answer I suppose is no. | The answer, I suppose, is no. | The comment clause is set off with commas.
 k In "The bridge, it seems, is unsafe," what is "it seems"? | *a comment clause | a relative clause | an adverbial clause of time | a conditional clause | It comments on the main statement and can be removed.
+@ 1
+m Which is a comment clause? | *I'm afraid, in "It's too late, I'm afraid." | that he left, in "I know that he left." | who called, in "the man who called" | if it rains, in "Stay if it rains." | It comments on the whole statement and can move or be dropped.
+@ 2
+x She is I believe, the best candidate. => She is, I believe, the best candidate. | An inserted comment clause takes a comma on both sides.
+@ 3
+m In "What is worse, he lied," the opening clause ___. | *comments on the clause that follows | is the subject of "lied" | is a question | is a condition | It is a sentence-relative what-clause.
 # c2-with-absolutes | 26 | Phrase types | With-constructions and there being | C2 | 5 | part-dangling,phrases-verbal
 i "With" can introduce a reduced clause that has its own subject: "With the bridge closed, we took the ferry."
 o Build with-constructions; use there being and it being
@@ -110,6 +146,12 @@ r What with | register | "What with" lists several causes informally.
 + What with the rain and the traffic, we arrived late.
 t Begin with "With": The road was blocked, so we turned back. | With the road blocked, we turned back. | With + noun phrase + participle.
 m ___ no objections, the motion was passed. | *There being | There is | Being there are | It having | "There being" makes an absolute clause from "there were."
+@ 1
+x With my car is broken, I have to walk. => With my car broken, I have to walk. | "With" + noun is followed by a participle or phrase, not a finite verb.
+@ 3
+b ___ with the kids and the job, she has no free time. | What | "What with" introduces reasons, usually in informal speech.
+@ 1
+b She slept ___ the window open. | with | "With" + noun + adjective describes the circumstances.
 # c2-polarity | 53 | Quantifiers | Polarity items and existential quantifiers | C2 | 5 | quantifiers-advanced,neg-scope
 i Words such as any, ever, at all, and yet need a negative, questioning, or conditional environment. They are called negative polarity items.
 o Identify the environments that allow polarity items; contrast existential quantifiers
@@ -128,6 +170,11 @@ r Free-choice any | strict | In affirmative sentences with modals or generic mea
 + Any child can learn this.
 + You may choose any seat.
 m In which sentence is "ever" impossible? | *I have ___ seen a whale. | Have you ___ seen a whale? | I haven't ___ seen a whale. | It's the biggest whale I've ___ seen. | A plain affirmative statement does not license "ever."
+@ 1
+x She has some money, but he hasn't some. => She has some money, but he hasn't any. / She has some money, but he doesn't have any. | After a negative, use "any."
+b Hardly ___ came to the show. (one word: any...) | anyone / anybody | "Hardly" is a near-negative and licenses any-words.
+@ 3
+m In "Any child could do it," "any" means ___. | *no matter which | no | some particular | exactly one named | This is free-choice "any."
 # c2-comparison-fine | 44 | Comparison | No more than, not so much as, and metalinguistic comparison | C2 | 5 | comp-advanced
 i Some comparative patterns do not measure anything. They correct a description or deny two things together.
 o Interpret no more...than, not so much...as, and more...than
@@ -147,6 +194,10 @@ f so/as/too/how + adjective + a/an + singular noun
 + I had never seen so large a crowd.
 x I had never seen a so large crowd. => I had never seen so large a crowd. / I had never seen such a large crowd. | The adjective comes before the article after "so."
 m "It was not so much a house as a museum" means that ___. | *"museum" describes it better | it was larger than a museum | it was both in equal measure | it was neither | The pattern rejects the first label in favor of the second.
+@ 1
+x He is no more a doctor as I am. => He is no more a doctor than I am. | "No more" is completed with "than."
+@ 3
+b It was too good ___ offer to refuse. | an | The article follows the adjective after "too."
 # c2-complement-choice | 28 | Noun clauses | Factive verbs and the choice of complement | C2 | 5 | clauses-noun,verb-catenative
 i Verbs such as know, regret, and realize presuppose that their complement is true. Verbs such as think, claim, and believe do not.
 o Predict presuppositions; choose among that-, infinitive, and -ing complements
@@ -164,6 +215,12 @@ r Different complement, different meaning | strict | "I remember that I locked i
 + I consider that a mistake was made.
 x She knows him to can swim. => She knows that he can swim. | A modal requires a finite that-clause.
 m Which verb presupposes that the complement is true? | *regret | believe | claim | suspect | To regret something implies that it happened.
+@ 1
+m Which sentence does not tell us whether she won? | *He claimed that she had won. | He realized that she had won. | He regretted that she had won. | He knew that she had won. | "Claim" is non-factive.
+@ 2
+x The reason is that the shop it closed. => The reason is that the shop closed. / The reason is that the shop has closed. | The that-clause has one subject.
+@ 3
+x I would appreciate that you reply soon. => I would appreciate it if you replied soon. / I would appreciate it if you would reply soon. / I would appreciate your replying soon. | "Appreciate" does not take a that-clause as a request.
 # c2-rhetoric | 54 | Information | Periodic sentences and rhetorical patterning | C2 | 4 | info-structure,parallelism
 i Skilled writers control when the main point arrives. A loose sentence gives it first; a periodic sentence delays it to the end.
 o Compare loose and periodic sentences; use repetition and balance deliberately
@@ -180,3 +237,13 @@ r Appropriate use | style | A device is effective only when it is rare.
 + He called once, and once was enough.
 s Never, never, never, I repeat, never did he call. => He never called. | Piling up devices weakens the effect.
 m Which is a periodic sentence? | *After months of doubt, delay, and debate, they signed. | They signed after months of doubt, delay, and debate. | They signed, and that was that. | They signed; it took months. | The main clause comes last.
+@ 1
+m What is the effect of a periodic sentence? | *It holds back the main point. | It gives the main point at once. | It removes the verb. | It makes the text informal. | The reader waits for the main clause.
+@ 2
+m "Ask not what your country can do for you; ask what you can do for your country" is an example of ___. | *reversal (chiasmus) | a fragment | a comma splice | hedging | The two halves reverse "country" and "you."
+m "We cannot turn back. We cannot slow down. We cannot stop." This is ___. | *anaphora | ellipsis | inversion | a cleft | The same words open each sentence.
+m "It was the best of times, it was the worst of times" shows ___. | *antithesis | passive voice | a relative clause | nominalization | Opposites stand in parallel halves.
+@ 3
+x Rarely we see such courage. => Rarely do we see such courage. | An opening "rarely" causes inversion.
+x Not a word he said. => Not a word did he say. / He did not say a word. | A fronted negative object causes inversion.
+b "Never in my life ___ I seen such a crowd." | have | The auxiliary comes before the subject.

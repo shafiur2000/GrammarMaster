@@ -81,6 +81,12 @@ public sealed record Term(string Id, string Name, string Definition, string Exam
 public sealed record ComparisonSide(string Name, string Meaning, string Structure, List<string> Examples);
 public sealed record Comparison(string Id, string Title, string Level, string KeyDifference, List<ComparisonSide> Sides, List<string> Topics);
 
+/// <summary>A text with questions. Kind is "reading" or "cloze" (numbered gaps). Each question belongs to the lesson it practices.</summary>
+public sealed record Passage(string Id, string Kind, string Title, string Level, string Text, List<Question> Questions);
+public sealed record WritingTask(string Id, string Title, string Level, string Category, string Prompt, int MinWords, int MaxWords, List<string> Checklist, List<string> Phrases, List<string> Topics, string Model);
+/// <summary>A grammar term in the learner's language. Language is a two-letter code.</summary>
+public sealed record TermTranslation(string TermId, string Language, string Name, string Note);
+
 public sealed record ContentPack
 {
     public const int CurrentFormat = 1;
@@ -94,6 +100,9 @@ public sealed record ContentPack
     public List<Topic> Topics { get; init; } = [];
     public List<Term> Terms { get; init; } = [];
     public List<Comparison> Comparisons { get; init; } = [];
+    public List<Passage> Passages { get; init; } = [];
+    public List<WritingTask> WritingTasks { get; init; } = [];
+    public List<TermTranslation> Translations { get; init; } = [];
 }
 
 public static class Cefr

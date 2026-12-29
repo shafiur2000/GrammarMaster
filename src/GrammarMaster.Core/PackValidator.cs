@@ -99,6 +99,26 @@ public static partial class PackValidator
             foreach (var s in c.Sides) if (s.Examples.Count == 0) Err(c.Id, $"'{s.Name}' has no examples");
             foreach (var t in c.Topics) if (!topics.Contains(t)) Err(c.Id, $"Unknown topic '{t}'");
         }
+        foreach (var x in p.Passages)
+        {
+            Id(x.Id, "passage"); Text(x.Title, x.Id, "Title"); Text(x.Text, x.Id, "Text");
+            if (x.Kind is not ("reading" or "cloze")) Err(x.Id, $"Unknown passage kind '{x.Kind}'");
+            if (Cefr.Rank(x.Level) < 0) Err(x.Id, $"Unknown CEFR level '{x.Level}'");
+            if (x.Questions.Count == 0) Err(x.Id, "No questions");
+            foreach (var q in x.Questions) { Id(q.Id, "question"); if (!topics.Contains(q.TopicId)) Err(q.Id, $"Unknown topic '{q.TopicId}'"); issues.AddRange(ValidateQuestion(q)); }
+            if (x.Kind == "cloze") for (int i = 1; i <= x.Questions.Count; i++) if (!x.Text.Contains($"({i}) ____")) Err(x.Id, $"The text has no gap ({i})");
+        }
+        foreach (var w in p.WritingTasks)
+        {
+            Id(w.Id, "writing task"); Text(w.Title, w.Id, "Title"); Text(w.Prompt, w.Id, "Prompt"); Text(w.Model, w.Id, "Model");
+            if (Cefr.Rank(w.Level) < 0) Err(w.Id, $"Unknown CEFR level '{w.Level}'");
+            if (w.MinWords < 1 || w.MaxWords < w.MinWords) Err(w.Id, "Word limits are not valid");
+            if (w.Checklist.Count == 0) Err(w.Id, "No checklist");
+            foreach (var t in w.Topics) if (!topics.Contains(t)) Err(w.Id, $"Unknown topic '{t}'");
+        }
+        var terms = p.Terms.Select(t => t.Id).ToHashSet();
+        foreach (var t in p.Translations) { string w = $"{t.TermId}/{t.Language}"; Text(t.Name, w, "Name"); Text(t.Note, w, "Note"); if (!terms.Contains(t.TermId)) Err(w, "Unknown term"); }
+        if (p.Translations.DistinctBy(t => (t.TermId, t.Language)).Count() != p.Translations.Count) Err("translations", "A term is translated twice into one language");
         return issues;
     }
 

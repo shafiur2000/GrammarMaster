@@ -7,21 +7,21 @@ namespace GrammarMaster.Content;
 /// <summary>Compiles the plain-text lesson sources into validated JSON packs. See documentation/CONTENT-FORMAT.md.</summary>
 public static partial class Compiler
 {
-    const string Version = "1.0.0";
+    const string Version = "1.1.0";
     [GeneratedRegex(@"\s/\s|(?<=[.?!])/(?=[A-Z])")] private static partial Regex AltSplit();
 
     public static ContentPack Compile(string dir, NlpPipeline nlp)
     {
         var domains = new List<DomainInfo>(); var index = new List<IndexEntry>(); var topics = new List<Topic>();
         int part = 0; string partTitle = ""; int sec = 0, n = 0;
-        foreach (var l in File.ReadLines(Path.Combine(dir, "master-index.txt")))
+        foreach (var l in File.ReadLines(Path.Combine(dir, "master-index.txt")).Concat(File.ReadLines(Path.Combine(dir, "extra-index.txt"))))
         {
             var t = l.Split('|');
             if (t[0] == "P") { part = int.Parse(t[1]); partTitle = t[2]; }
             else if (t[0] == "S") { sec = int.Parse(t[1]); n = 0; domains.Add(new(Sid(sec), sec, t[2], part, partTitle)); }
             else if (t[0] == "I") index.Add(new($"{Sid(sec)}-{++n:00}", Sid(sec), t[1], CoverageStatus.Pending, []));
         }
-        foreach (var f in Directory.GetFiles(dir, "s??-??.txt").Order()) ParseTopics(f, topics, nlp);
+        foreach (var f in Directory.GetFiles(dir, "s??-??.txt").Order(StringComparer.Ordinal).Append(Path.Combine(dir, "business.txt"))) ParseTopics(f, topics, nlp);
         var terms = File.ReadLines(Path.Combine(dir, "terms.txt")).Where(l => l.Length > 0).Select(l => l.Split('|')).ToList();
         string Slug(string s) => "term-" + Regex.Replace(s.ToLowerInvariant(), "[^a-z0-9]+", "-");
         var termList = terms.Select(t => new Term(Slug(t[0]), t[0], t[1], t[2], [.. t[4].Split(',', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)], t[3])).OrderBy(t => t.Name).ToList();
@@ -43,7 +43,8 @@ public static partial class Compiler
         {
             PackId = "grammarmaster-core", Version = Version, Title = "GrammarMaster Core Content",
             Sources = [.. File.ReadLines(Path.Combine(dir, "sources.txt")).Where(l => l.Length > 0).Select(l => l.Split('|')).Select(s => new SourceInfo(s[0], s[1], s[2], s[3], s[4], s[5]))],
-            Domains = domains, Index = index, Topics = topics, Terms = termList, Comparisons = Comparisons(Path.Combine(dir, "comparisons.txt"))
+            Domains = domains, Index = index, Topics = topics, Terms = termList, Comparisons = Comparisons(Path.Combine(dir, "comparisons.txt")),
+            Passages = Passages(Path.Combine(dir, "passages.txt"), topics), WritingTasks = WritingTasks(Path.Combine(dir, "writing.txt")), Translations = Translations(Path.Combine(dir, "glossary.txt"), termList)
         };
     }
     static string Sid(int n) => $"S{n:00}";
@@ -73,11 +74,12 @@ public static partial class Compiler
                     var r = Cols(v, 3); rule = new Rule { Id = $"{cur.Id}-R{cur.Rules.Count + 1}", Title = r[0], Status = Enum.Parse<RuleStatus>(r[1], true), Statement = r[2] }; cur.Rules.Add(rule); continue;
             }
             if (rule is null) throw Bad("rule content before the first rule");
+            if (k == '@') { rule = int.TryParse(v, out int at) && at >= 1 && at <= cur.Rules.Count ? cur.Rules[at - 1] : throw Bad($"this lesson has no rule {v}"); continue; } // later additions to an earlier rule, so that question numbers never change
             switch (k)
             {
                 case 'f': case 'g': case 'v':
                     var nr = k == 'f' ? rule with { Pattern = v } : k == 'g' ? rule with { Register = v } : rule with { Variation = v };
-                    cur.Rules[^1] = rule = nr; break;
+                    cur.Rules[cur.Rules.IndexOf(rule)] = nr; rule = nr; break;
                 case 'u': rule.SubRules.Add(new($"{rule.Id}-U{rule.SubRules.Count + 1}", v)); break;
                 case 'e': rule.Exceptions.Add(new($"{rule.Id}-X{rule.Exceptions.Count + 1}", v)); break;
                 case '+': case '-': case '?': case '~':
@@ -191,13 +193,46 @@ public static partial class Compiler
         return res;
     }
 
+    static List<Passage> Passages(string file, List<Topic> topics)
+    {
+        var res = new List<Passage>(); var by = topics.ToDictionary(t => t.Id);
+        foreach (var l in File.ReadLines(file).Where(l => l.Length > 0))
+        {
+            var c = l[2..].Split(" | ").Select(x => x.Trim()).ToArray();
+            if (l[0] == '#') { res.Add(new(c[0], c[1], c[3], c[2], "", [])); continue; }
+            var p = res[^1]; if (l[0] == '>') { res[^1] = p with { Text = p.Text == "" ? l[2..].Trim() : p.Text + "\n" + l[2..].Trim() }; continue; }
+            if (!by.TryGetValue(c[0], out var t)) throw new InvalidDataException($"passage {p.Id}: unknown topic {c[0]}");
+            bool choice = l[0] == 'm'; var opts = choice ? c[2..^1] : []; string prompt = p.Kind == "cloze" ? $"Gap ({c[1]})" : c[1];
+            var answers = choice ? [opts.Single(o => o.StartsWith('*'))[1..]] : Alts(c[2]).ToList();
+            p.Questions.Add(new Question { Id = $"{p.Id}-Q{p.Questions.Count + 1}", TopicId = c[0], Format = choice ? QuestionFormat.Contextual : QuestionFormat.FillBlank, Level = p.Level, Difficulty = Math.Clamp(Cefr.Rank(p.Level), 1, 5), Prompt = prompt, Options = Shuffle(p.Id + c[1], opts.Select(o => o.TrimStart('*'))), Answers = answers, Explanation = c[^1] });
+        }
+        return res;
+    }
+    static List<string> Shuffle(string key, IEnumerable<string> o) => [.. o.OrderBy(x => LinearModel.Hash(9, key, x)).ThenBy(x => x, StringComparer.Ordinal)];
+    static List<WritingTask> WritingTasks(string file)
+    {
+        var res = new List<WritingTask>(); List<string> Items(string s) => [.. s.Split(';', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)];
+        foreach (var l in File.ReadLines(file).Where(l => l.Length > 0))
+        {
+            var v = l[2..].Trim(); var c = v.Split(" | ").Select(x => x.Trim()).ToArray();
+            if (l[0] == '#') res.Add(new(c[0], c[3], c[1], c[2], "", int.Parse(c[4]), int.Parse(c[5]), [], [], [.. c[6].Split(',')], ""));
+            else res[^1] = l[0] switch { 'p' => res[^1] with { Prompt = v }, 'c' => res[^1] with { Checklist = Items(v) }, 'h' => res[^1] with { Phrases = Items(v) }, 'z' => res[^1] with { Model = v }, _ => throw new InvalidDataException("writing.txt: " + l) };
+        }
+        return res;
+    }
+    static List<TermTranslation> Translations(string file, List<Term> terms)
+    {
+        var by = terms.ToDictionary(t => t.Name, t => t.Id); string[] lang = ["es", "bn", "zh"];
+        return [.. File.ReadLines(file).Where(l => l.Length > 0).Select(l => l.Split('|')).SelectMany(c => lang.Select((g, i) => new TermTranslation(by[c[0]], g, c[1 + 2 * i], c[2 + 2 * i])))];
+    }
+
     public static string CoverageReport(ContentPack p)
     {
         var sb = new StringBuilder(); var q = p.Topics.SelectMany(t => t.Questions).ToList(); var rules = p.Topics.SelectMany(t => t.Rules).ToList();
         int Cov(CoverageStatus s) => p.Index.Count(e => e.Status == s);
         sb.AppendLine("# Content coverage report\n\nGenerated by `gmcontent build`. Do not edit by hand.\n");
-        sb.AppendLine("## How coverage is measured\n\nEvery entry in the 80-section master index is linked by hand to the lessons that treat it. The build then checks each link:\n\n- **Covered**: every distinctive word of the entry title is discussed in the linked lessons.\n- **Partial**: a lesson treats the area, but the entry is not discussed by name, so treatment may be brief or indirect.\n- **Pending**: no lesson treats the entry yet.\n\nThis is a text check. It shows that an entry is addressed, not that its treatment is exhaustive, and no independent linguist has reviewed the content.\n");
-        sb.AppendLine($"## Totals\n\n| Item | Count |\n|---|---|\n| Master-index sections | {p.Domains.Count} |\n| Index entries | {p.Index.Count} |\n| Covered | {Cov(CoverageStatus.Covered)} ({100.0 * Cov(CoverageStatus.Covered) / p.Index.Count:F1}%) |\n| Partial | {Cov(CoverageStatus.Partial)} ({100.0 * Cov(CoverageStatus.Partial) / p.Index.Count:F1}%) |\n| Pending | {Cov(CoverageStatus.Pending)} ({100.0 * Cov(CoverageStatus.Pending) / p.Index.Count:F1}%) |\n| Lessons (topics) | {p.Topics.Count} |\n| Rules | {rules.Count} |\n| Examples | {rules.Sum(r => r.Examples.Count)} |\n| Mistake/correction pairs | {rules.Sum(r => r.Mistakes.Count)} |\n| Exceptions | {rules.Sum(r => r.Exceptions.Count)} |\n| Stored questions | {q.Count} |\n| Dictionary terms | {p.Terms.Count} |\n| Comparisons | {p.Comparisons.Count} |\n");
+        sb.AppendLine("## How coverage is measured\n\nSections 1 to 80 are the owner's master index (1,068 entries). Section 81, Business English, was added in version 1.1. Every entry is linked by hand to the lessons that treat it. The build then checks each link:\n\n- **Covered**: every distinctive word of the entry title is discussed in the linked lessons.\n- **Partial**: a lesson treats the area, but the entry is not discussed by name, so treatment may be brief or indirect.\n- **Pending**: no lesson treats the entry yet.\n\nThis is a text check. It shows that an entry is addressed, not that its treatment is exhaustive, and no independent linguist has reviewed the content.\n");
+        sb.AppendLine($"## Totals\n\n| Item | Count |\n|---|---|\n| Master-index sections | {p.Domains.Count} |\n| Index entries | {p.Index.Count} |\n| Covered | {Cov(CoverageStatus.Covered)} ({100.0 * Cov(CoverageStatus.Covered) / p.Index.Count:F1}%) |\n| Partial | {Cov(CoverageStatus.Partial)} ({100.0 * Cov(CoverageStatus.Partial) / p.Index.Count:F1}%) |\n| Pending | {Cov(CoverageStatus.Pending)} ({100.0 * Cov(CoverageStatus.Pending) / p.Index.Count:F1}%) |\n| Lessons (topics) | {p.Topics.Count} |\n| Rules | {rules.Count} |\n| Examples | {rules.Sum(r => r.Examples.Count)} |\n| Mistake/correction pairs | {rules.Sum(r => r.Mistakes.Count)} |\n| Exceptions | {rules.Sum(r => r.Exceptions.Count)} |\n| Stored questions | {q.Count} |\n| Dictionary terms | {p.Terms.Count} |\n| Comparisons | {p.Comparisons.Count} |\n| Reading and text-completion passages | {p.Passages.Count} |\n| Passage questions | {p.Passages.Sum(x => x.Questions.Count)} |\n| Writing tasks | {p.WritingTasks.Count} |\n| Translated terms (not reviewed by fluent speakers) | {p.Translations.Count} |\n");
         sb.AppendLine("## By level\n\n| Level | Lessons | Rules | Questions |\n|---|---|---|---|"); foreach (var l in Cefr.All) { var ts = p.Topics.Where(t => t.Level == l).ToList(); sb.AppendLine($"| {Cefr.Label(l)} | {ts.Count} | {ts.Sum(t => t.Rules.Count)} | {ts.Sum(t => t.Questions.Count)} |"); }
         sb.AppendLine("\n## By rule status\n\n| Status | Rules |\n|---|---|"); foreach (var s in Enum.GetValues<RuleStatus>()) sb.AppendLine($"| {s} | {rules.Count(r => r.Status == s)} |");
         sb.AppendLine("\n## By question format\n\n| Format | Stored questions |\n|---|---|"); foreach (var f in Enum.GetValues<QuestionFormat>()) sb.AppendLine($"| {f} | {q.Count(x => x.Format == f)} |");

@@ -1,0 +1,22 @@
+P|12|Professional communication
+S|81|Business English
+I|Business email structure
+I|Email subject lines
+I|Email openings and closings
+I|Polite requests
+I|Indirect questions in business
+I|Introducing a company
+I|Product descriptions
+I|Features and benefits
+I|Quotations and prices
+I|Deadlines and validity
+I|Follow-up messages
+I|Conditional offers
+I|Polite refusals
+I|Order status
+I|Trial results
+I|Complaints and apologies
+I|Meetings and calls
+I|Checking understanding
+I|Reporting trends
+I|Diplomatic language

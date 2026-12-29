@@ -1,0 +1,355 @@
+# biz-email-structure | 81 | Business email | Building a clear business email | B1 | 2 | register,punct-commas
+i A business email should tell the reader within seconds who is writing, why, and what to do next. The grammar is simple; the order of the parts does most of the work.
+o Write a useful subject line; open and close at the right level of formality; put the purpose first
+a Use this order for inquiries, offers, updates, and replies to customers.
+r Subject lines | convention | A subject line is a short noun phrase that names the topic and, if useful, the action or date.
+f Topic + detail + action or date
++ Price list for cotton fabrics // noun phrase
++ Sample order 214: delivery date
+- Not useful as a subject line: Hello, important, or Question.
+u Leave out articles where the meaning stays clear, as in a headline.
+m Which subject line is the most useful? | *Request for quotation: 500 kg silicone softener | Hello | Important!!! | A question that I have for you | It names the request, the product, and the quantity.
+m Which subject line asks for an action by a date? | *Please confirm artwork by Friday, June 5 | Artwork | About the artwork | Some news | It gives the action and the deadline.
+r Openings | register | Use "Dear" + title + family name for a first or formal contact, "Hello" or "Hi" + first name for people you know, and a neutral greeting when you have no name.
++ Dear Ms. Alvarez, // formal, ends with a comma or a colon in American style
++ Dear Purchasing Manager, // role, when no name is known
++ Hi Daniel, // friendly
+- Do not write "Dear Mr. Daniel" when Daniel is the first name.
+? How do you open an email to a stranger?
+u In American style a colon is also used after a formal greeting: Dear Ms. Alvarez:
+x Dear Mr John Smith Sir, I write about your offer. => Dear Mr. Smith, I am writing about your offer. | Use title + family name only, and the present continuous for the purpose of this message.
+r Stating the purpose | convention | Say why you are writing in the first one or two sentences with "I am writing to" + verb.
+f I am writing to + base verb
++ I am writing to ask about your delivery times.
++ I am writing to confirm our order.
++ Thank you for your email of March 3.
+? Are you writing to ask or to complain?
+x I am writing for inform you about a delay. => I am writing to inform you about a delay. | Purpose takes "to" + base verb.
+x I write you to confirm the meeting. => I am writing to confirm the meeting. | The message is in progress now, so use the present continuous.
+b I am writing ___ (request) a sample. | to request | "Am writing" is followed by "to" + base verb.
+r Closings | convention | End with the next step, a polite line, and a sign-off that matches the greeting.
++ Please let me know if you have any questions.
++ I look forward to hearing from you.
++ Best regards, // neutral and safe in most situations
+- Do not end a formal email with "Bye."
+u "Sincerely" is formal in American English. "Best regards" and "Kind regards" are neutral.
+x I look forward to receive your reply. => I look forward to receiving your reply. | In "look forward to," the word "to" is a preposition and takes -ing.
+b I look forward to ___ (meet) you next week. | meeting | A verb after the preposition "to" takes -ing.
+m Which sign-off is neutral? | *Best regards, | Love, | See ya, | Yours forever, | It fits most business emails.
+
+# biz-requests | 81 | Business email | Polite requests and inquiries | B1 | 3 | biz-email-structure,q-indirect
+i Direct commands can sound rude in business. English makes requests softer with modal verbs, indirect questions, and reasons.
+o Choose the right level of politeness; form indirect questions; ask for information, documents, and action
+a Use these patterns to ask for prices, samples, documents, and answers.
+r Could and would | register | "Could you" and "Would you" are polite and neutral. "Can you" is friendly. An imperative with "please" suits simple routine steps.
+f Could you (please) + base verb?
++ Could you please send me your price list?
++ Would you be able to ship the order this week?
+- We cannot open the file you sent.
+? Could you resend the file as a PDF?
+x Could you to send me the invoice? => Could you send me the invoice? / Could you please send me the invoice? | A modal is followed by the bare infinitive.
+s Send me the samples immediately. => Could you please send the samples as soon as possible? | A bare command sounds like an order.
+b Would you mind ___ (check) the address? | checking | "Would you mind" takes -ing.
+r Indirect questions | strict | After "Could you tell me" or "I would like to know," use statement word order.
+f Could you tell me + question word + subject + verb
++ Could you tell me what the minimum order is?
++ I would like to know whether you offer discounts.
++ Please let me know when the goods will arrive.
+x Could you tell me what is the price? => Could you tell me what the price is? | The subject comes before the verb in an indirect question.
+x Please let me know when will you ship. => Please let me know when you will ship. | An embedded question keeps statement word order.
+t Make it polite with "Could you tell me": How long is the delivery time? | Could you tell me how long the delivery time is? | The verb moves to the end.
+r Thanking before and after | convention | Thank the reader for a specific thing. Use "I would appreciate it if" for a formal request.
+f I would appreciate it if + subject + could / would + verb
++ I would appreciate it if you could reply by Thursday.
++ Thank you for sending the documents so quickly.
+x Thank you for your fast respond. => Thank you for your fast response. | "Response" is the noun; "respond" is the verb.
+x I would appreciate if you could help. => I would appreciate it if you could help. | "Appreciate" needs the object "it" before the if-clause.
+m Which request is the most formal? | *I would be grateful if you could confirm the date. | Can you confirm the date? | Confirm the date, please. | What's the date? | "I would be grateful if" is formal and polite.
+
+# biz-first-contact | 81 | Business email | Introducing your company to a new customer | B2 | 3 | biz-email-structure,clauses-relative
+i A first message to a stranger must be short and about the reader. Say who you are, why you chose this reader, what you can do, and what small step you suggest.
+o Introduce a company in one sentence; connect your offer to the reader; propose one easy next step
+a Use it for first emails to buyers, distributors, and partners.
+r One-sentence introduction | convention | Give the company, the place, and the business in one sentence with a relative clause or an appositive.
+f We are + noun phrase + in + place + that / which + verb
++ We are a manufacturer in Vietnam that makes packaging for food companies.
++ My name is Lena Ortiz, and I manage exports at Norte Tools.
+- We are not a trading company.
+? What does your company make?
+x We are company who produce tools. => We are a company that produces tools. | "Company" needs an article, and the verb agrees with "a company."
+x Our company is specialize in dyes. => Our company specializes in dyes. | "Specialize" is a verb, so it does not need "is."
+b We are a family business ___ supplies bakeries. | that / which | The relative pronoun is the subject and refers to a business.
+r Reason for writing to this reader | style | Show that the message is for this reader: mention their product, market, or need, and use only facts that you have checked.
++ I saw on your website that you finish denim, so I thought our softener range might interest you.
++ As you import from Asia, shorter delivery times may be useful to you.
+s We are the best company in the world and have the best quality. => We have supplied garment makers for twelve years. | A fact that can be checked is stronger than praise of yourself.
+m Which sentence is about the reader? | *You mentioned that you plan to open a second plant. | We were founded in 2004. | Our team is strong. | We have many products. | It connects the message to the reader's plans.
+r One easy next step | convention | End with one small question that is easy to answer.
++ Would you like me to send two free samples?
++ Would a short call next week be convenient?
+- Do not end with five different questions.
+x Would you like that I send a sample? => Would you like me to send a sample? | "Would like" takes object + to-infinitive.
+x Are you interesting in a sample? => Are you interested in a sample? | The person feels interest, so use the -ed form.
+m Which closing is the easiest to answer? | *Shall I send our price list? | What do you think about everything? | Please study our catalog and tell us your complete plan. | Why have you not answered? | It needs only yes or no.
+b Would it be convenient ___ (talk) on Tuesday? | to talk | "Convenient" is followed by a to-infinitive.
+
+# biz-products | 81 | Selling | Describing products and benefits | B1 | 3 | comp-equality,passive-basic
+i A product description answers three questions: what it is, what it does, and why that helps the customer. Make only claims that you can support.
+o Describe features and use; link a feature to a benefit; compare products fairly
+a Use it in catalogs, presentations, and product emails.
+r Describing features | strict | Use the simple present, passive forms, and "be made of," "be used for," and "come in."
+f It is used for + -ing / It is made of + material
++ This bag is made of recycled cotton.
++ The cleaner is used for removing oil.
++ The paint comes in four colors.
+- It does not contain chlorine.
+? What is it made of?
+x This tool is use for cutting glass. => This tool is used for cutting glass. | The passive needs the past participle "used."
+x The product is consist of two parts. => The product consists of two parts. | "Consist of" is an active verb.
+b The machine is used for ___ (cut) metal. | cutting | A verb after "for" takes -ing.
+r From feature to benefit | convention | Join a feature to a benefit with "so," "which means," or "allows you to."
+f feature + , which means (that) + benefit
++ It dries in ten minutes, so you can work faster.
++ The low temperature allows you to save energy.
++ The bottle is light, which means lower shipping costs.
+x This machine allows to save time. => This machine allows you to save time. / This machine saves time. | "Allow" needs a person before the to-infinitive.
+b The new filter helps you ___ (save) water. | save / to save | Both forms are correct after "help."
+r Careful comparison | style | Compare like with like, and hedge a claim when the result can vary.
++ This model uses less power than our older one.
++ Results may vary with the type of fabric.
+s Our product is perfect and never fails. => In our tests, the product worked well at 40°C. | An absolute claim is easy to attack; a limited one is believable.
+x This version is more cheaper than the old one. => This version is cheaper than the old one. | Use one comparative form only.
+m Which claim is careful and honest? | *It can reduce drying time under normal conditions. | It is the best in the universe. | It always works for everyone. | Nobody can be unhappy with it. | "Can" and the stated conditions limit the claim.
+
+# biz-quotation | 81 | Selling | Quotations, prices, and terms | B1 | 3 | numerals,prep-time-duration
+i A quotation must be exact. Small words such as "per," "by," "within," and "until" decide what you have promised.
+o Give prices and quantities correctly; state validity, payment, and delivery; avoid unclear dates
+a Use it in quotations, order confirmations, and price talks.
+r Prices and units | convention | Write the currency, the amount, and the unit: $2.40 per kilogram. "Per" takes a singular noun with no article.
+f currency + amount + per + singular unit
++ The price is $2.40 per kilogram.
++ We can offer a discount of 5% on orders over 1,000 pieces.
+- The price does not include freight.
+? What is the price per piece?
+x The price is $3 per kilograms. => The price is $3 per kilogram. | "Per" is followed by a singular unit.
+x We can give you 5% discount. => We can give you a 5% discount. | "Discount" is a count noun here and needs "a."
+b We offer a discount ___ 10% on large orders. | of | The amount follows "discount of."
+r Time limits | strict | "By" means not later than; "until" means up to that time; "within" gives a length of time.
+f by + date; until + date; within + period
++ Please pay by June 30.
++ This price is valid until June 30.
++ We ship within ten days after payment.
+x The offer is valid by the end of May. => The offer is valid until the end of May. | A state that continues up to a time takes "until."
+x We will deliver in 10 days time. => We will deliver in 10 days' time. / We will deliver in 10 days. / We will deliver within 10 days. | The possessive needs an apostrophe: ten days' time.
+b We can ship the goods ___ two weeks. (not longer than) | within / in | "Within" sets a maximum length of time.
+b Please send the signed contract ___ Monday at the latest. | by | "By" sets a deadline.
+r Terms and conditions | convention | State payment, delivery, and minimum order as short, complete facts.
++ The minimum order is 200 kilograms.
++ Payment is due 30 days after the invoice date.
++ Prices are subject to change without notice.
+u International trade often uses three-letter delivery terms such as FOB and CIF. Name the place and the rule version so that both sides mean the same thing.
+u Write months as words (4 May or May 4), because 4/5 means April 5 in the United States and 4 May in many other countries.
+x The prices are subject to changing without notice. => The prices are subject to change without notice. | The fixed phrase is "subject to change," with a noun.
+m Which date cannot be misunderstood? | *May 4, 2026 | 4/5/26 | 5-4-26 | 04.05. | The month is written as a word.
+@ 2
+u Deadlines and validity are different promises. A deadline (by June 30) is the last day for an action; a validity period (until June 30) is how long a price stays open.
+# biz-followup | 81 | Selling | Following up without pressure | B1 | 3 | tense-present-perfect,biz-email-structure
+i Many first messages get no answer. A good follow-up is short, polite, and gives the reader something new or an easy way to reply.
+o Refer to an earlier message; ask about progress politely; close a conversation in a friendly way
+a Use it after quotations, samples, meetings, and unanswered emails.
+r Referring back | convention | Use the simple past for a dated message and "following up on" for the topic.
+f I sent you + object + time; I am following up on + noun
++ I sent you a quotation last Tuesday.
++ I am following up on the samples we mailed in May.
+- We did not receive your reply.
+? Did you receive the samples?
+x I have sent you our price list last week. => I sent you our price list last week. | A finished time such as "last week" takes the simple past.
+x I am following up about to our meeting. => I am following up on our meeting. | The usual preposition is "on," and only one is needed.
+b I ___ (email) you on Monday about the order. | emailed | "On Monday" is a finished time.
+r Softening the question | register | Past forms such as "I was wondering" and "I wanted to check" are about now, but they sound less direct.
+f I was wondering if / whether + clause
++ I was wondering whether you had time to look at our offer.
++ I just wanted to check that the parcel arrived.
+s Why did you not answer my email? => I was wondering if you had a chance to read my email. | A "why" question sounds like blame.
+x I was wondering do you need more information. => I was wondering if you need more information. / I was wondering whether you need more information. / I was wondering if you needed more information. | An indirect yes/no question begins with "if" or "whether."
+m "I wanted to ask about the trial" in an email usually means ___. | *I am asking now, politely | I asked last year | I no longer want to ask | I was not allowed to ask | The past form is a politeness device.
+r Making the reply easy | style | Offer a choice, a deadline with a reason, or a polite way to say no.
++ If now is not a good time, just let me know.
++ Our price is valid until Friday, so I wanted to remind you.
++ Has anything changed since we last spoke?
+x If you will need more time, please tell me. => If you need more time, please tell me. | An if-clause about the future takes the present tense.
+x Please inform me if you are not longer interested. => Please inform me if you are no longer interested. | The phrase is "no longer."
+b Please let me know if you have ___ questions. | any | "Any" is usual in an open if-clause.
+m Which follow-up gives the reader something new? | *We now have stock and can ship this week. | Did you read my email? | I am still waiting. | This is my third email. | New information gives a reason to answer.
+
+# biz-negotiation | 81 | Selling | Negotiating with conditions | B2 | 4 | cond-real,cond-unreal
+i Negotiation is an exchange, and conditionals are its grammar: you give something only if you get something.
+o Link a concession to a condition; choose real or unreal forms; refuse and leave the door open
+a Use it for price, volume, payment, and delivery talks.
+r Firm and tentative offers | convention | The first conditional makes a real offer; the second conditional tests an idea without a promise.
+f If you + present, we will / can + verb; If you + past, we could / would + verb
++ If you order 1,000 pieces, we can reduce the price by 3%.
++ If you ordered 5,000 pieces, we could consider a better price. // only testing the idea
+- We will not lower the price unless the quantity goes up.
+? What would you say if we paid in advance?
+x If you will order today, we will ship on Friday. => If you order today, we will ship on Friday. | The if-clause takes the present tense.
+x If you would increase the order, we could lower the price. => If you increased the order, we could lower the price. | In a second conditional, the if-clause takes the past form.
+b If you ___ (pay) in advance, we could offer 4%. (tentative) | paid | A tentative offer uses the past form.
+r Conditions other than "if" | strict | "Provided that," "as long as," and "on condition that" set a strict condition; "unless" means "if not."
++ We accept the price provided that you confirm this week.
++ We can keep this price as long as the volume stays the same.
+x We cannot ship unless we don't receive payment. => We cannot ship unless we receive payment. / We cannot ship if we don't receive payment. | "Unless" already contains the negative.
+b We agree, ___ that the samples pass our tests. | provided / providing | "Provided that" introduces a condition.
+m Which sentence sets the strictest condition? | *We will sign only on condition that delivery is in May. | We might sign. | We hope delivery is in May. | We will sign if possible someday. | "Only on condition that" leaves no other option.
+r Refusing politely | register | Show understanding, refuse with a hedge, give a reason, and offer another option.
+f I understand..., but / however... + alternative
++ I understand your position, but we would find that price difficult.
++ I am afraid we cannot go below $5. What we can do is extend the payment time.
+- That would not be possible at this quantity.
+s No. Too cheap. => I'm afraid we could not accept that price. | "I'm afraid" and "could not" soften a refusal.
+x I am afraid but we cannot accept. => I am afraid we cannot accept. / I am afraid that we cannot accept. | "I am afraid" takes a clause directly, without "but."
+m Which sentence refuses but keeps the talk open? | *We can't do 10%, but we could do 5% on a larger order. | No way. | Your idea is bad. | This talk is over. | It refuses and offers an alternative.
+
+# biz-orders | 81 | Orders and service | Samples, trials, orders, and shipping | B1 | 3 | passive-basic,biz-quotation
+i Order messages tell the customer what has happened, what is happening, and what comes next. Tense and the passive carry most of the meaning.
+o Report the status of an order; confirm details; explain the next step
+a Use it for samples, trial results, order confirmations, and shipping notices.
+r Status of an order | strict | Use the present perfect passive for finished steps, the present continuous passive for steps in progress, and "will be" for future steps.
+f has been + participle; is being + participle; will be + participle
++ Your order has been packed.
++ The goods are being loaded today.
++ The documents will be sent tomorrow.
+- The invoice has not been paid yet.
+? Has the order been shipped?
+x Your order has shipped yesterday. => Your order was shipped yesterday. / Your order shipped yesterday. | "Yesterday" takes the simple past.
+x The goods will be send on Monday. => The goods will be sent on Monday. | The passive needs the participle "sent."
+b The samples ___ (send) last Friday by air. | were sent | A past event with no agent takes was/were + participle.
+r Confirming details | convention | Repeat the quantity, product, price, and date, and ask the reader to correct mistakes.
++ This is to confirm your order for 300 blankets.
++ Please check the details below and let me know if anything is wrong.
+x This is for confirm your order. => This is to confirm your order. | Purpose takes "to" + base verb.
+x Please find attached the documents that you asked. => Please find attached the documents that you asked for. / Please find attached the documents you asked for. | "Ask for" something needs its preposition.
+b Please find the invoice ___ (attach) to this email. | attached | The participle describes the invoice.
+r Trials and results | convention | Report a test with the simple past and a conclusion with the present. Say what was tested, how, and what follows.
++ We tested the sample at 60°C for 20 minutes.
++ The color stayed the same, so the product suits this fabric.
+? Did the trial meet your needs?
+x The trial result were good. => The trial results were good. / The trial result was good. | Subject and verb must agree in number.
+x We have tested it last week with success. => We tested it last week with success. / We tested it successfully last week. | "Last week" takes the simple past.
+m Which question best asks for trial feedback? | *How did the sample perform on your fabric? | Is the sample arriving? | Why no feedback? | Do you like us? | It is open and asks about results.
+
+# biz-problems | 81 | Orders and service | Complaints, apologies, and solutions | B2 | 3 | reported-statements,biz-requests
+i When something goes wrong, the customer wants to see that you understand, that you are honest, and that you will act.
+o Describe a problem without blame; apologize correctly; say what you will do and by when
+a Use it for late deliveries, wrong goods, quality claims, and unpaid invoices.
+r Describing a problem neutrally | register | Use the passive or a neutral subject, and give facts: what, when, and how much.
++ Two boxes were damaged when they arrived.
++ We noticed that the color differs from the sample.
+- We have not received the second pallet.
+? Could you check what happened?
+s You sent us bad goods! => The goods we received do not match the sample. | A neutral subject describes the problem without attacking the reader.
+x Three cartons was missing from the delivery. => Three cartons were missing from the delivery. | A plural subject takes "were."
+b The label ___ (print) incorrectly, so we cannot use the boxes. (past passive) | was printed | The passive names the problem, not a guilty person.
+r Apologizing | convention | Apologize for a thing or for doing something. Use "apologize to" for the person.
+f apologize to + person + for + noun / -ing
++ We apologize for the delay.
++ I am sorry that the parts arrived late.
++ We apologize for sending the wrong size.
+x We apologize the delay. => We apologize for the delay. | "Apologize" needs "for" before the reason.
+x I am sorry for to reply late. => I am sorry for replying late. / I am sorry to reply late. | Use either "for" + -ing or "to" + base verb.
+b We apologize for ___ (cause) this problem. | causing | A verb after "for" takes -ing.
+m Which is a real apology? | *We are sorry that we shipped the wrong color. | We are sorry if you feel upset. | Mistakes happen everywhere. | You should have checked. | It names the mistake and accepts responsibility.
+r Offering a solution | convention | Use "will" for a decision made now and give a date.
++ We will send a replacement by Wednesday.
++ I will look into this and call you tomorrow.
+? Would you prefer a refund or a replacement?
+x I will looking into this today. => I will look into this today. / I will be looking into this today. | "Will" is followed by the base form.
+x We will solve it until Friday. => We will solve it by Friday. | A deadline takes "by."
+m Which answer helps the customer most? | *A new part will leave our plant on Monday, and I will send the tracking number. | We are checking. | It will be fine. | These things take time. | It names an action, a date, and a next step.
+
+# biz-meetings | 81 | Meetings and reports | Calls, meetings, and clarification | B1 | 3 | modal-ability-permission,reported-questions
+i In a call you cannot see every signal, so say clearly what you are doing: opening, checking, disagreeing, and closing.
+o Open and close a meeting; check understanding; interrupt and disagree politely
+a Use it in phone calls, video calls, and customer visits.
+r Opening and moving on | convention | Use "Let's" + verb and "I'd like to" + verb to lead the talk.
+f Let's + base verb; I'd like to + base verb
++ Let's start with the delivery plan.
++ I'd like to move on to the next point.
+- Let's not discuss prices today.
+? Shall we begin?
+x Let's to start the meeting. => Let's start the meeting. | "Let's" takes the bare infinitive.
+x I'd like discuss the contract. => I'd like to discuss the contract. | "Would like" takes a to-infinitive.
+b We need to discuss ___ the new schedule. (type "x" if no word is needed) | x | "Discuss" takes a direct object with no preposition.
+r Checking understanding | register | Say what you did not catch, and repeat what you think you heard.
++ Sorry, could you say the last number again?
++ So you need 40 boxes by Friday. Is that right?
++ Do you mean this Monday or next Monday?
+s What? Repeat! => Sorry, I didn't catch that. Could you repeat it, please? | A single "What?" can sound rude.
+x What means this word? => What does this word mean? | A question with a main verb needs do-support.
+x Can you explain me the process? => Can you explain the process to me? / Can you explain the process? | "Explain" takes the thing as object and "to" before the person.
+m What is the safest way to check a price on the phone? | *Repeat it: "So that's fifteen dollars, one five?" | Say nothing. | Write any number. | Hang up and guess. | Repeating the digits prevents confusion between 15 and 50.
+r Agreeing, disagreeing, and closing | register | Agree directly. Disagree with a softener and a reason. Close by repeating who will do what.
++ I agree with you on the price.
++ I see your point, but I'm not sure the date is realistic.
++ To sum up, you will send the drawings, and we will prepare a quotation.
+x I am agree with this plan. => I agree with this plan. | "Agree" is a verb and takes no "am."
+x I am not agree. => I don't agree. / I do not agree. / I disagree. | The negative of "agree" uses "do."
+m Which sentence disagrees politely? | *I'm not sure that would work for us. | You are wrong. | Nonsense. | No, no, no. | It expresses doubt without attacking the person.
+
+# biz-reports | 81 | Meetings and reports | Reporting results and trends | C1 | 4 | written-grammar,prep-dependent
+i A report turns numbers into sentences. Exact prepositions and careful verbs keep the reader from drawing the wrong conclusion.
+o Describe changes with verbs and nouns; use by, to, from, and in correctly; separate facts from interpretation
+a Use it in sales reports, market reviews, and presentations.
+r Verbs and nouns of change | strict | Verbs of change take adverbs (sales rose sharply). Nouns of change take adjectives and "in" (a sharp rise in sales).
+f subject + rose / fell + adverb; there was a + adjective + rise / fall + in + noun
++ Exports rose slightly in May.
++ There was a sharp fall in cotton prices.
+- Costs did not change.
+? Did sales increase last year?
+x Sales increased sharp in March. => Sales increased sharply in March. | A verb is described by an adverb.
+x There was an increase of the demand. => There was an increase in demand. | The noun "increase" takes "in" before the thing that grows.
+b There was a slight fall ___ profits. | in | Nouns of change take "in" before the thing that changes.
+r By, to, from | strict | "By" gives the size of the change; "to" gives the final level; "from" gives the starting level.
+f rose by + difference; rose from + start + to + end
++ The price rose by $2, from $8 to $10.
++ Orders fell to 300 a month.
+x Sales grew with 10% last year. => Sales grew by 10% last year. / Sales grew 10% last year. | The size of a change takes "by" or no preposition.
+b Revenue rose from $4 million ___ $5 million. | to | "To" gives the final level.
+m Output went from 100 to 150. Which sentence is true? | *Output rose by 50. | Output rose to 50. | Output rose by 150. | Output fell by 50. | "By" gives the difference.
+r Fact and interpretation | style | State the fact directly and hedge the cause: may, seems to, is likely to, probably because.
++ Sales fell by 4%. This may be due to the longer holiday.
++ The figures suggest that small customers buy more often.
+s Sales fell because customers hate the new design. => Sales fell after the new design was introduced. | "After" states the order in time; "because" claims a cause that needs proof.
+x The decline is probable due to the season. => The decline is probably due to the season. | An adverb is needed to modify "is due to."
+m Which sentence separates fact from interpretation? | *Orders fell by 6%, possibly because of the strike. | Orders fell, and the strike is guilty. | Everyone knows why orders fell. | Orders fell, period, strike. | The number is stated directly, and the cause is hedged.
+
+# biz-diplomacy | 81 | Meetings and reports | Diplomatic and tactful language | C1 | 4 | biz-requests,written-grammar
+i Diplomatic English says the same thing with less force. It uses modals, negated positive adjectives, "seem," and "quite" so that both sides can keep face.
+o Soften criticism and bad news; choose between direct and tactful wording; avoid sounding vague
+a Use it for bad news, feedback, and disagreement across cultures.
+r Modals and seem | register | "Would," "could," "might," and "seem" present a statement as a view and not as a fact.
++ That might be difficult for us.
++ There seems to be a misunderstanding.
+- This would not seem to match the contract.
+? Could there be another reason?
+s There is a mistake in your invoice. => There seems to be a mistake in the invoice. | "Seems" and "the" instead of "your" remove the blame.
+x There seems be a problem with the file. => There seems to be a problem with the file. | "Seem" takes a to-infinitive.
+b It ___ appear that the payment is late. (modal that softens) | would | "It would appear that" is more tentative than "it appears that."
+r Negated positives | style | "Not very convenient" sounds milder than "inconvenient," and "not entirely sure" milder than "doubtful."
++ The second date is not very convenient for us.
++ I am not entirely sure that this is correct.
+s Your schedule is bad. => The schedule is not ideal for us. | A negated positive word is softer than a negative word.
+x I am not entire sure about this point. => I am not entirely sure about this point. | An adverb modifies the adjective "sure."
+m Which is the softest criticism? | *The report could be a little clearer. | The report is confusing. | The report is terrible. | Nobody understands the report. | "Could be" and "a little" reduce the force.
+r Bad news | convention | Prepare the reader, give the news clearly once, and add a reason or an option.
+f Unfortunately / I'm afraid + news + reason or option
++ Unfortunately, we are unable to extend the deadline, but we can deliver in two parts.
++ I regret to inform you that the position has been filled.
+u Softening must not hide the message. The reader must still know that the answer is no.
+x I regret to informing you that the item is sold out. => I regret to inform you that the item is sold out. | In this formal phrase, "regret" takes a to-infinitive.
+x Unfortunately we are not able extending the contract. => Unfortunately, we are not able to extend the contract. / Unfortunately, we aren't able to extend the contract. | "Able" takes a to-infinitive.
+m What is wrong with "It may perhaps be somewhat challenging in some ways"? | *It is so vague that the reader cannot tell what is decided. | It is too direct. | It is rude. | It has no verb. | Too many hedges hide the message.
+b I'm ___ we can't accept returns after 30 days. (polite bad news) | afraid | "I'm afraid" introduces unwelcome news politely.
+@ 3
+u Polite refusals often have three steps: thanks, a clear no with a reason, and another option.
++ Thank you for the invitation, but I'm afraid I can't attend; could we speak on Thursday instead?

@@ -108,6 +108,10 @@ public static class ContentImporter
         }
         foreach (var x in p.Comparisons)
             c.Exec("INSERT INTO Comparisons VALUES($i,$t,$l,$k,$b) ON CONFLICT(Id) DO UPDATE SET Title=excluded.Title,Level=excluded.Level,KeyDifference=excluded.KeyDifference,Body=excluded.Body", ("$i", x.Id), ("$t", x.Title), ("$l", x.Level), ("$k", x.KeyDifference), ("$b", JsonSerializer.Serialize(x, PackJson.Options)));
+        ord = 0;
+        foreach (var x in p.Passages) c.Exec("INSERT INTO Passages VALUES($i,$k,$l,$o,$b) ON CONFLICT(Id) DO UPDATE SET Kind=excluded.Kind,Level=excluded.Level,SortOrder=excluded.SortOrder,Body=excluded.Body", ("$i", x.Id), ("$k", x.Kind), ("$l", x.Level), ("$o", ord++), ("$b", JsonSerializer.Serialize(x, PackJson.Options)));
+        foreach (var x in p.WritingTasks) c.Exec("INSERT INTO WritingTasks VALUES($i,$l,$o,$b) ON CONFLICT(Id) DO UPDATE SET Level=excluded.Level,SortOrder=excluded.SortOrder,Body=excluded.Body", ("$i", x.Id), ("$l", x.Level), ("$o", ord++), ("$b", JsonSerializer.Serialize(x, PackJson.Options)));
+        foreach (var x in p.Translations) c.Exec("INSERT INTO TermTranslations VALUES($t,$l,$n,$d) ON CONFLICT(TermId,Language) DO UPDATE SET Name=excluded.Name,Note=excluded.Note", ("$t", x.TermId), ("$l", x.Language), ("$n", x.Name), ("$d", x.Note));
     }
     static void Index(SqliteConnection c, string kind, string id, Topic t, string title, string body) =>
         c.Exec("INSERT INTO SearchIndex VALUES($k,$i,$t,$l,$d,$n,$b)", ("$k", kind), ("$i", id), ("$t", t.Id), ("$l", t.Level), ("$d", t.DomainId), ("$n", title), ("$b", body));

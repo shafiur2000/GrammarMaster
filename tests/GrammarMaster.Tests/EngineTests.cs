@@ -44,6 +44,17 @@ public class NlpTests
 public class CorrectorTests
 {
     [Theory]
+    [InlineData("The car costs twenty thousands dollars.", "The car costs twenty thousand dollars.")] [InlineData("I slept during eight hours.", "I slept for eight hours.")] [InlineData("I must finish this until Friday.", "I must finish this by Friday.")] [InlineData("When I arrived, she can to swim.", "When I arrived, she can swim.")]
+    [InlineData("I would appreciate if you could help.", "I would appreciate it if you could help.")] [InlineData("I'll call you when I will get home.", "I'll call you when I get home.")] [InlineData("One of my friends live in Paris.", "One of my friends lives in Paris.")] [InlineData("We apologize the delay.", "We apologize for the delay.")]
+    [InlineData("I am living here since 2012.", "I have been living here since 2012.")] [InlineData("What means this word?", "What does this word mean?")] [InlineData("Would you like go with us?", "Would you like to go with us?")] [InlineData("The problem was dealt quickly.", "The problem was dealt with quickly.")]
+    public void Common_patterns_are_fixed(string bad, string good) => Assert.Equal(good, Shared.Corrector.Check(bad).Corrected);
+    [Theory]
+    [InlineData("We offer a 5% discount.")] [InlineData("It being a cold day, we lit the fire.")] [InlineData("We are doing everything we can to help.")] [InlineData("Do you know when he will arrive?")] [InlineData("This is what we believe is the best plan.")] [InlineData("I was told that the shop was closed.")] [InlineData("It is a two-day course.")]
+    [InlineData("He is afraid that it may rain.")] [InlineData("Which of these two songs is better?")] [InlineData("She has a red car and a small house.")] [InlineData("I don't have some of the books that you need.")] [InlineData("They are looking forward, not back.")] [InlineData("I didn't go because he was too busy.")]
+    public void Similar_correct_sentences_stay_untouched(string good) => Assert.DoesNotContain(Shared.Corrector.Check(good).Issues, i => i.Kind == IssueKind.Error);
+    [Fact] public void Pattern_table_links_to_real_lessons() { var ids = Shared.Pack.Topics.Select(t => t.Id).ToHashSet(); Assert.All(Patterns.Topics, t => Assert.Contains(t, ids)); }
+    [Fact] public void Most_curriculum_mistakes_are_found() { var bad = GrammarMaster.Content.CorrectorCorpus.Bad(Shared.Pack).ToList(); int found = bad.Count(b => Shared.Corrector.Check(b.Wrong).Issues.Any(i => i.Kind != IssueKind.Style)); Assert.True(found >= 0.7 * bad.Count, $"{found} of {bad.Count}"); }
+    [Theory]
     [InlineData("She don't like coffee.", "She doesn't like coffee.")] [InlineData("He go to school every day.", "He goes to school every day.")] [InlineData("I am agree with you.", "I agree with you.")] [InlineData("She is a honest person.", "She is an honest person.")] [InlineData("Many informations is wrong.", "Much information is wrong.")] [InlineData("I have seen him yesterday.", "I saw him yesterday.")]
     public void Fixes(string bad, string good) => Assert.Equal(good, Shared.Corrector.Check(bad).Corrected);
     [Fact] public void Correct_curriculum_sentences_are_left_alone() { var good = GrammarMaster.Content.CorrectorCorpus.Good(Shared.Pack).ToList(); var hit = good.Where(g => Shared.Corrector.Check(g).Issues.Any(i => i.Kind == IssueKind.Error)).ToList(); Assert.True(good.Count > 1500); Assert.True(hit.Count <= 3, string.Join("\n", hit)); }

@@ -61,6 +61,14 @@ public class UserStoreTests
     [Fact] public void Reset_keeps_notes_bookmarks_and_settings() { using var h = new TempHome(); var u = h.Home.User; u.SaveSession(h.Take("np-structure", true), "Practice", TimeSpan.Zero); u.ToggleBookmark("np-structure"); u.SetSetting("Theme", "Dark"); u.ResetProgress(); Assert.Equal(0, u.Stats().Attempts); Assert.Empty(u.Reviews(false)); Assert.Single(u.Bookmarks()); Assert.Equal("Dark", u.Setting("Theme")); }
 }
 
+public class PracticeStoreTests
+{
+    [Fact] public void Practice_material_is_readable() { using var h = new TempHome(); var c = h.Home.Content; Assert.Equal(Shared.Pack.Passages.Count, c.Passages().Count); Assert.All(c.Passages("cloze"), p => Assert.True(p.Questions.Count > 3)); Assert.Equal(Shared.Pack.WritingTasks.Count, c.WritingTasks().Count); Assert.True(c.Translations("bn").Count >= 40); Assert.Empty(c.Translations("xx")); }
+    [Fact] public void Dictation_sentences_are_short_and_complete() { using var h = new TempHome(); var s = h.Home.Content.Sentences("A2", 15); Assert.Equal(15, s.Count); Assert.All(s, x => { Assert.True(x.Split(' ').Length <= 14, x); Assert.True(char.IsUpper(x[0]) && x[^1] is '.' or '?' or '!', x); }); }
+    [Fact] public void Reviews_are_saved_changed_and_removed() { using var h = new TempHome(); var u = h.Home.User; u.SetReview("np-structure", "changes", "Example 2 is odd.", "A. Teacher"); u.SetReview("np-structure", "checked", "", "A. Teacher"); var r = Assert.Single(u.LessonReviews()); Assert.Equal(("checked", ""), (r.Status, r.Comment)); u.SetReview("np-structure", "", "", ""); Assert.Empty(u.LessonReviews()); }
+    [Fact] public void Drafts_survive_restart_and_reset() { using var h = new TempHome(); h.Home.User.SaveDraft("write-x", "Hello.\nSecond line; 'quoted'", [0, 2], true); h.Start(); h.Home.User.ResetProgress(); var d = h.Home.User.Drafts()["write-x"]; Assert.Equal([0, 2], d.Checked); Assert.True(d.Finished); Assert.Contains("quoted", d.Body); }
+}
+
 public class SearchTests(SearchTests.Fixture f) : IClassFixture<SearchTests.Fixture>
 {
     public sealed class Fixture : IDisposable { public TempHome H { get; } = new(); public void Dispose() => H.Dispose(); }

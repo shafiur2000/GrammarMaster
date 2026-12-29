@@ -2,4 +2,5 @@
   <PropertyGroup><TargetFramework>net10.0</TargetFramework></PropertyGroup>
   <ItemGroup><ProjectReference Include="../GrammarMaster.Core/GrammarMaster.Core.csproj" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="Models/*.*" LogicalName="%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="GrammarMaster.Tests" /></ItemGroup>
 </Project>

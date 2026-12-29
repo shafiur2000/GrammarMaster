@@ -41,7 +41,22 @@ public class ContentTests
     [Fact] public void Every_distractor_is_graded_wrong() => Assert.All(Questions.Where(q => q.IsChoice), q => { Assert.Single(q.Options, q.Answers[0]); Assert.All(q.Options.Where(o => o != q.Answers[0]), o => Assert.False(Grader.Grade(q, o).Correct, $"{q.Id}: {o}")); });
     [Fact] public void Every_question_explains_its_answer() => Assert.All(Questions, q => Assert.True(q.Explanation.Length > 8, q.Id));
     [Fact] public void All_question_formats_are_present() => Assert.Equal(Enum.GetValues<QuestionFormat>().Length, Questions.Concat(QuestionGenerator.Generate(400, 1)).Select(q => q.Format).Distinct().Count());
-    [Fact] public void Index_covers_80_sections_and_every_link_resolves() { Assert.Equal(80, Shared.Pack.Domains.Count); Assert.Equal(1068, Shared.Pack.Index.Count); var ids = Shared.Pack.Topics.Select(t => t.Id).ToHashSet(); Assert.All(Shared.Pack.Index, e => { Assert.All(e.Topics, t => Assert.Contains(t, ids)); Assert.True(e.Status == CoverageStatus.Pending || e.Topics.Count > 0); }); }
+    [Fact] public void Index_covers_81_sections_and_every_link_resolves() { Assert.Equal(81, Shared.Pack.Domains.Count); Assert.Equal(1088, Shared.Pack.Index.Count); Assert.Equal(1068, File.ReadLines(Path.Combine(Shared.Root, "content/source/master-index.txt")).Count(l => l.StartsWith("I|"))); var ids = Shared.Pack.Topics.Select(t => t.Id).ToHashSet(); Assert.All(Shared.Pack.Index, e => { Assert.All(e.Topics, t => Assert.Contains(t, ids)); Assert.True(e.Status == CoverageStatus.Pending || e.Topics.Count > 0); }); }
+    [Fact] public void Every_lesson_has_ten_questions() => Assert.All(Shared.Pack.Topics, t => Assert.True(t.Questions.Count >= 10, $"{t.Id} has {t.Questions.Count}"));
+    [Fact] public void Business_section_has_its_lessons() => Assert.Equal(12, Shared.Pack.Topics.Count(t => t.Id.StartsWith("biz-")));
+    [Fact] public void Passages_have_gradable_questions_from_real_lessons()
+    {
+        var ids = Shared.Pack.Topics.Select(t => t.Id).ToHashSet(); Assert.True(Shared.Pack.Passages.Count(p => p.Kind == "reading") >= 12); Assert.True(Shared.Pack.Passages.Count(p => p.Kind == "cloze") >= 6);
+        Assert.All(Shared.Pack.Passages.SelectMany(p => p.Questions), q => { Assert.Contains(q.TopicId, ids); Assert.True(Grader.Grade(q, Answers.Right(q)).Correct, q.Id); });
+    }
+    [Fact] public void Writing_models_respect_their_word_limits() => Assert.All(Shared.Pack.WritingTasks, w => { int n = w.Model.Split([' ', '\n'], StringSplitOptions.RemoveEmptyEntries).Length; Assert.True(n >= w.MinWords && n <= w.MaxWords, $"{w.Id}: {n} words, limits {w.MinWords}-{w.MaxWords}"); });
+    [Fact] public void Translations_cover_the_same_terms_in_each_language() { var by = Shared.Pack.Translations.GroupBy(t => t.Language).ToDictionary(g => g.Key, g => g.Select(t => t.TermId).Order().ToList()); Assert.Equal(["bn", "es", "zh"], by.Keys.Order()); Assert.Equal(by["es"], by["bn"]); Assert.Equal(by["es"], by["zh"]); Assert.True(by["es"].Count >= 40); }
+    [Theory] [InlineData("passage")] [InlineData("task")] [InlineData("translation")]
+    public void Validator_catches_broken_practice_material(string kind)
+    {
+        var p = Shared.FreshPack(); switch (kind) { case "passage": p.Passages[0] = p.Passages[0] with { Text = "" }; break; case "task": p.WritingTasks[0] = p.WritingTasks[0] with { Topics = ["no-such-lesson"] }; break; case "translation": p.Translations[0] = p.Translations[0] with { TermId = "no-such-term" }; break; }
+        Assert.Contains(PackValidator.Validate(p), i => i.IsError);
+    }
     [Fact] public void Json_round_trip_is_lossless() => Assert.Equal(File.ReadAllText(Shared.Json).Trim(), System.Text.Json.JsonSerializer.Serialize(Shared.Pack, PackJson.Options).Trim());
     [Fact] public void Source_files_compile_to_the_shipped_pack() => Assert.Equal(System.Text.Json.JsonSerializer.Serialize(Shared.Pack, PackJson.Options), System.Text.Json.JsonSerializer.Serialize(GrammarMaster.Content.Compiler.Compile(Path.Combine(Shared.Root, "content/source"), Shared.Nlp), PackJson.Options));
     [Theory]

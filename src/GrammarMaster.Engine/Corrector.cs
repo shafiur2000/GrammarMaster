@@ -15,7 +15,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
     public CorrectionResult Check(string text)
     {
         if (text.Length > MaxCharacters) text = text[..MaxCharacters];
-        var issues = new List<Issue>();
+        var issues = new List<Issue>(); Patterns.Run(text, issues);
         foreach (var s in nlp.Analyze(text)) { var c = new Pass(s, text, issues); c.Run(); }
         Spacing(text, issues);
         // Errors win over weaker findings at the same place; the earliest-added rule wins among equals.
@@ -133,7 +133,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             if (T(i) == "CD" && !x.Contains('/') && L(i + 1) != "/" && x is not ("one" or "1") && !x.Contains('.') && !x.Contains(':') && T(i - 1) is not ("CD" or "NNP" or "NN" or "SYM" or "$") && !Punct(i + 1))
             {
                 int k = i + 1; while (T(k) == "JJ") k++;
-                if (T(k) == "NN" && ZeroNext(k) && L(k + 1) is not ("+" or "/") && w[k].Text == L(k) && Sure(k, 3) && Morphology.IsNounBase(L(k)) && !Collective.Contains(L(k)) && !Uncountable.Contains(L(k)) && L(k) is not ("million" or "billion" or "hundred" or "thousand" or "am" or "pm" or "a.m." or "p.m." or "year-old" or "tomorrow" or "today" or "tonight" or "yesterday" or "percent" or "sharp") && !(x.Length == 4 && char.IsDigit(x[0]))) Err("number-plural", k, k, Morphology.Plural(L(k)), "Use a plural noun after a number greater than one.", "nouns-plurals");
+                if (T(k) == "NN" && ZeroNext(k) && L(k + 1) is not ("+" or "/") && !w.Skip(i).Take(k - i).Any(q => q.Lower is "%" or "last" or "next" or "per" || q.Lower.EndsWith('%')) && w[k].Text == L(k) && Sure(k, 3) && Morphology.IsNounBase(L(k)) && !Collective.Contains(L(k)) && !Uncountable.Contains(L(k)) && L(k) is not ("million" or "billion" or "hundred" or "thousand" or "am" or "pm" or "a.m." or "p.m." or "year-old" or "tomorrow" or "today" or "tonight" or "yesterday" or "percent" or "sharp") && !(x.Length == 4 && char.IsDigit(x[0]))) Err("number-plural", k, k, Morphology.Plural(L(k)), "Use a plural noun after a number greater than one.", "nouns-plurals");
             }
             if (x is "several" or "many" or "both" && T(i + 1) == "NN" && !Punct(i + 2) | x != "both" && Morphology.Count(y, "NN") > 0 && L(i + 2) is not ("and" or "&") && ZeroNext(i + 1) && Sure(i + 1, 4) && !Uncountable.Contains(y) && !Collective.Contains(y) && y is not ("a" or "way")) Err("many-plural", i + 1, i + 1, Morphology.Plural(y), $"Use a plural noun after “{x}.”", "quantifiers");
             if (People.Contains(x) && y == "which" && T(i + 2) is "VBZ" or "VBP" or "VBD" or "MD" or "PRP") Err("who", i + 1, i + 1, "who", "Use “who” for people.", "pron-relative");
@@ -298,7 +298,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
             string x = L(i); int k = i + 1; if (T(i) == "MD" && x is not ("ought" or "used") && !(x == "will" && T(i - 1) is "JJ" or "DT" or "PRP$"))
             {
                 while (Not(k) || T(k) == "RB" || L(k) is "also") k++; bool inv = false; if (k == i + 1 && T(k) == "PRP" && SubjPron.Contains(L(k)) && i < 3) { k++; inv = true; while (Not(k)) k++; }
-                if (L(k) == "to" && T(k) == "TO" && k == i + 1 + (k - i - 1) && T(k + 1) == "VB" && x is "can" or "could" or "must" or "should" or "may" or "might" or "will" or "would" && L(k) == "to" && T(k + 1) == "VB") Err("modal-to", k, k, "", $"Do not use “to” after the modal verb “{x}.”", "modal-basics");
+                if (L(i - 2) is not ("all" or "everything" or "anything" or "whatever" or "what" or "that" or "best") && L(k) == "to" && T(k) == "TO" && k == i + 1 + (k - i - 1) && T(k + 1) == "VB" && x is "can" or "could" or "must" or "should" or "may" or "might" or "will" or "would" && L(k) == "to" && T(k + 1) == "VB") Err("modal-to", k, k, "", $"Do not use “to” after the modal verb “{x}.”", "modal-basics");
                 else if (T(k) is "VBZ" or "VBD" or "VBN" or "VBG" or "VBP" && k < N && (k - i <= 3))
                     if (!(L(k) is "have" or "be" or "do") && Morphology.VerbLemma(L(k)) is var b && b != L(k) && !(T(k) == "VBN" && (x == "'d" || Noun(i - 1) && L(k) is "signed" or "finished" or "completed" or "done" or "paid" or "made" or "sent")) && !(T(k) == "VBG" && (inv || !Sure(k, 3))) && Sure(k, 1)) Err("modal-base", k, k, b, $"Use the base form after the modal verb “{(x == "ca" ? "can" : x == "wo" ? "will" : x)}”: “{b}.”", "modal-basics");
             }
@@ -325,7 +325,7 @@ public sealed partial class Corrector(NlpPipeline nlp)
                 if (f == "interesting" && L(k + 1) == "in") Err("ed-ing", k, k, "interested", "The -ed form describes how a person feels.", "part-basics");
             }
             if (T(i) == "TO" && T(i + 1) is "VBZ" or "VBD" && T(i) == "TO" && Sure(i + 1, 2) && Lem(L(i + 1)) is var tb && tb != L(i + 1)) Err("to-base", i + 1, i + 1, tb, "Use the base form after “to.”", "inf-basics");
-            if (i == 0 && T(0) == "PRP" && SubjPron.Contains(x) && T(1) == "VBG" && Sure(1, 3)) { string be = x == "i" ? "am" : x is "he" or "she" or "it" ? "is" : "are"; Err("missing-be", 1, 1, be + " " + L(1), "The progressive needs a form of “be” before the -ing verb.", "tense-present-continuous"); }
+            if (i == 0 && T(0) == "PRP" && SubjPron.Contains(x) && T(1) == "VBG" && L(1) != "being" && Sure(1, 3)) { string be = x == "i" ? "am" : x is "he" or "she" or "it" ? "is" : "are"; Err("missing-be", 1, 1, be + " " + L(1), "The progressive needs a form of “be” before the -ing verb.", "tense-present-continuous"); }
             if (i == 0 && x is "he" or "she" or "they" or "we" && T(1) == "JJ" && (Punct(2) || T(2) is "IN" or "RB") && Sure(1, 3)) Err("missing-be", 1, 1, (x is "he" or "she" ? "is " : "are ") + L(1), "An English sentence needs a verb. Use “be” before an adjective.", "sent-elements");
         }
 

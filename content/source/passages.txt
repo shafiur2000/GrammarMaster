@@ -1,0 +1,169 @@
+# read-a1-morning | reading | A1 | Sam's morning
+> Sam lives in a small apartment in Denver. He gets up at six thirty every day. He drinks a glass of water, and then he makes coffee. His sister Mia doesn't like coffee. She drinks tea.
+> Today is Saturday, and Sam isn't at work. He is making pancakes, and Mia is setting the table. There are two plates, two cups, and a bowl of strawberries on it. "Are they fresh?" Mia asks. "Yes, they are," says Sam. "They're from the market."
+m tense-present-simple | What does Mia drink? | *tea | coffee | water | milk | The text says "She drinks tea."
+m tense-present-continuous | Why does the text say "He is making pancakes," not "He makes pancakes"? | *It is happening now. | He does it every day. | It happened yesterday. | It is a rule. | The present continuous shows an action in progress today.
+m agree-basic | "There are two plates" uses "are" because ___. | *"two plates" is plural | "there" is plural | it is a question | Sam and Mia are two people | The verb agrees with the noun after it.
+b neg-basics | Complete the sentence from the text: Mia ___ like coffee. | doesn't / does not | "Doesn't" makes a negative with "she."
+m pron-personal | In "They're from the market," "they" means ___. | *the strawberries | Sam and Mia | the plates | the cups | Mia asked whether the strawberries were fresh.
+# read-a1-shop | reading | A1 | At the shoe store
+> Clerk: Good afternoon. Can I help you?
+> Rosa: Yes, please. How much are those black shoes?
+> Clerk: They're sixty dollars. What size do you wear?
+> Rosa: Size seven. Do you have them in brown?
+> Clerk: I'm sorry, we don't. We have brown boots, but they're more expensive.
+> Rosa: That's OK. I'll take the black ones.
+m pron-demonstrative | Rosa says "those black shoes." The shoes are probably ___. | *not close to her | in her hand | on her feet | in her bag | "Those" points to plural things that are farther away.
+m substitution | In "the black ones," "ones" means ___. | *shoes | boots | dollars | sizes | "Ones" replaces the plural noun "shoes."
+m comp-basic | "They're more expensive" means that the boots cost ___. | *more than the shoes | less than the shoes | sixty dollars | nothing | The comparative compares the boots with the shoes.
+b q-wh | Write the missing word: ___ size do you wear? | What | The clerk asks for information about a size.
+m modal-ability-permission | "Can I help you?" is ___. | *an offer | an order | a question about the past | a refusal | A clerk uses it to offer help.
+# read-a2-trip | reading | A2 | A weekend by the lake
+> Last weekend, Nora and her cousins went to a lake in Minnesota. They left early on Friday because they wanted to avoid the traffic. The drive took four hours.
+> On Saturday the weather was beautiful, so they swam and rented a boat. While they were eating lunch, a duck jumped onto the table and stole a sandwich. Everyone laughed except Nora. It was her sandwich!
+> On Sunday it rained all day. They stayed in the cabin, played cards, and cooked soup. Nora has already decided to go back next year, but this time she is going to bring more sandwiches.
+m tense-past-continuous | What was happening when the duck came? | *They were eating lunch. | They were swimming. | They were driving. | They were cooking soup. | The past continuous gives the background action.
+m tense-past-simple | Which verb in the text is irregular? | *stole | rented | laughed | cooked | "Steal" becomes "stole."
+m future-forms | "She is going to bring more sandwiches" expresses ___. | *a plan | a habit | a past action | a rule | "Be going to" is used for intentions.
+b conj-subordinating | They left early ___ they wanted to avoid the traffic. | because | The clause gives the reason.
+m conj-coordinating | "The weather was beautiful, so they swam." "So" introduces ___. | *a result | a contrast | a choice | a time | Good weather caused the swim.
+# read-a2-notice | reading | A2 | Library notice
+> Welcome to Oak Street Library. The library is open from nine to six, Monday through Saturday. It is closed on Sunday.
+> You can borrow up to ten books for three weeks. You must show your library card at the desk. If you lose your card, you have to pay two dollars for a new one.
+> You may bring water, but you can't bring food into the reading room. Please turn off your phone. Children under eight must be with an adult.
+m modal-obligation | What must you show at the desk? | *a library card | a phone | two dollars | a book | The notice says "You must show your library card."
+m modal-ability-permission | Which is allowed? | *water in the reading room | food in the reading room | phone calls | twelve books at once | "You may bring water" gives permission.
+b cond-real | If you lose your card, you ___ to pay two dollars. | have | The result clause states an obligation.
+m prep-time | The library is closed ___ Sunday. | *on | in | at | by | Days take "on."
+m sent-types-purpose | "Please turn off your phone" is ___. | *an imperative | a question | an exclamation | a past form | It has no subject and gives an instruction.
+# read-b1-job | reading | B1 | A change of plan
+> Omar has worked at the same bakery since he left school. For years he thought he would stay there forever, but last spring everything changed. The owner, who was planning to retire, asked him whether he wanted to buy the business.
+> Omar didn't have enough money. If he had saved more, he could have said yes at once. Instead, he talked to his friends, and three of them offered to join him. They have been running the bakery together for six months now.
+> "We work harder than ever," says Omar, "but nobody tells us what to do. I should have done this years ago."
+m tense-present-perfect | "Omar has worked at the same bakery since he left school" means that he ___. | *still works there | worked there once | has just started | stopped working there | "Since" + present perfect shows a situation that continues.
+m cond-unreal | "If he had saved more, he could have said yes at once." What is true? | *He had not saved enough. | He had saved a lot. | He said yes at once. | He will save more. | The third conditional describes the opposite of the past fact.
+m clauses-restrictive | Why are there commas around "who was planning to retire"? | *The bakery has one owner, and the clause adds information. | There are several owners. | It is a question. | The clause is the main point. | A non-restrictive clause is set off by commas.
+b reported-questions | The owner's words: "___ you want to buy the business?" | Do | "Asked him whether he wanted" reports a yes/no question in the simple present.
+m modal-perfect | "I should have done this years ago" expresses ___. | *regret | permission | a plan | ability | "Should have" + participle criticizes a past choice.
+# read-b1-email | reading | B1 | An email about samples
+> Dear Mr. Haddad,
+> Thank you for your message of May 12. I am happy to tell you that your samples were sent this morning. They should arrive within five days, and I will send you the tracking number as soon as I receive it.
+> You asked whether we could supply 2,000 meters by the end of June. If you confirm the order before May 25, we can meet that date. Otherwise, delivery would probably be in the second week of July.
+> Please let me know which color you prefer. I look forward to hearing from you.
+> Best regards,
+> Julia Stein
+m passive-tenses | Who sent the samples? | *The email doesn't say. | Mr. Haddad | the post office | the customer's team | The passive "were sent" leaves the agent out.
+m cond-real | What must happen for delivery in June? | *The order must be confirmed before May 25. | The samples must be returned. | Mr. Haddad must call Julia. | The price must change. | The if-clause states the condition.
+m clauses-adverbial | "As soon as I receive it" refers to ___. | *the future | the past | a habit | a finished action | Time clauses use the present for the future.
+b reported-questions | Mr. Haddad's question: "___ you supply 2,000 meters by the end of June?" | Could / Can | "Asked whether we could" reports a "can" or "could" question.
+m prep-time-duration | "By the end of June" means ___. | *not later than June 30 | after June 30 | only on June 30 | during all of July | "By" sets a deadline.
+# read-b2-cities | reading | B2 | Quieter streets
+> When the city of Lindholm closed six central streets to cars, many shop owners were furious. They were convinced that customers would disappear. A year later, the same owners are being asked by neighboring towns to explain their success.
+> It was not the ban itself that made the difference, according to planner Greta Holm, but what replaced the traffic. Benches, trees, and small markets were added, giving people a reason to stay. Visitors now spend longer in the center than they used to, and sales in most shops have risen.
+> Not everyone is satisfied. Some residents say that parking has become harder on nearby streets, and delivery companies would rather the closing hours were shorter. Holm agrees that mistakes were made. "Had we spoken to the drivers earlier," she says, "we would have saved ourselves a lot of trouble."
+m cleft-it | "It was not the ban itself that made the difference" emphasizes that ___. | *something else was more important | the ban never happened | the ban was illegal | nobody noticed | The it-cleft puts "not the ban" in focus and contrasts it with what replaced the cars.
+m cond-mixed | "Had we spoken to the drivers earlier" means ___. | *If we had spoken to them earlier | We had spoken to them earlier | We will speak to them | We spoke to them too early | Inversion replaces "if."
+m part-clauses | "Giving people a reason to stay" shows ___. | *a result of the new benches, trees, and markets | a question | an earlier action | the reason for the cars | The participle clause states what the additions caused.
+b passive-tenses | The owners are ___ asked to explain their success. | being | This is the present continuous passive.
+m aspect-lexical | "Longer than they used to" compares now with ___. | *a past habit | the future | another town | a rule | "Used to" refers to the situation before.
+# read-b2-memory | reading | B2 | Why we forget names
+> You are introduced to someone at a party. Ten seconds later, the name has gone. Most people have had this experience, and it is often taken as a sign of a poor memory. It usually isn't.
+> A name, unlike a job or a hometown, carries almost no meaning. If you are told that a man is a baker, you can imagine an oven, bread, and early mornings. If you are told that his name is Baker, there is nothing to picture. In addition, many people are so busy thinking of what to say next that they never really hear the name.
+> The remedy is simple, though it takes some effort. Say the name aloud, connect it with something you can see, and use it again before you leave. The more links you create, the easier the name will be to find.
+m comp-advanced | "The more links you create, the easier the name will be to find" means that ___. | *two changes happen together | links are hard to create | names are easy | you need one link | The double comparative links two increasing amounts.
+m det-order | What is the difference between "a baker" and "Baker" in the text? | *One is a job, and the other is a name. | Both are jobs. | Both are names. | One is plural. | The article marks the count noun; the capital letter marks the name.
+m conj-meaning | "So busy ... that they never really hear the name" shows ___. | *cause and result | contrast | purpose | time | "So...that" links a degree with its result.
+b passive-basic | Complete with one word: You ___ introduced to someone. | are | The present passive is are + participle.
+m emphasis | In "It usually isn't," what is left out? | *a sign of a poor memory | an experience | a party | a name | The complement is understood from the sentence before.
+# read-c1-remote | reading | C1 | The empty office
+> Rarely has a change in working life been adopted so quickly, or argued about for so long, as working from home. Supporters point to the hours saved by not commuting. Critics maintain that something harder to measure is being lost: the accidental conversation, the question asked across a desk.
+> What the debate tends to overlook is that "remote work" is not one thing. A programmer with a quiet study and a clear task may well be more productive alone; a new employee trying to learn the unwritten rules of a company almost certainly is not. To ask whether remote work is good is therefore a little like asking whether medicine is good.
+> A more useful question would be which tasks suffer from distance and which benefit from it. Several firms have begun to organize the week accordingly, reserving shared days for planning and training. Whether this compromise will last remains to be seen.
+m inversion-negative | Why does the auxiliary come before the subject in the first sentence? | *It follows the opening word "rarely." | The sentence is a question. | It is a condition. | "Change" is plural. | An opening near-negative causes inversion.
+m written-grammar | "May well be more productive" is an example of ___. | *hedging | an order | a promise | reported speech | "May well" presents the claim as probable, not certain.
+m cleft-wh | "What the debate tends to overlook is that..." is used to ___. | *introduce the writer's main point with emphasis | ask a question | give an example | report someone's words | A wh-cleft puts the important information at the end.
+m c2-ellipsis | "...almost certainly is not." What is understood? | *more productive alone | a programmer | quiet | unwritten | The complement is recovered from the first half of the sentence.
+b clauses-noun | "___ this compromise will last remains to be seen." | Whether | A noun clause used as a subject begins with "whether," not "if."
+# read-c1-maps | reading | C1 | Every map leaves something out
+> A map that showed everything would be as large as the land itself and of no use to anyone. Making a map therefore means choosing what to leave out, and those choices are seldom neutral.
+> Consider the size of countries on a classroom wall. Because the surface of a ball cannot be flattened without being stretched, every flat map distorts something: area, shape, distance, or direction. The most familiar design keeps directions accurate, which made it invaluable to sailors, but it enlarges regions far from the equator. Generations of students have consequently grown up believing that Greenland is comparable in size to Africa, which is in fact about fourteen times larger.
+> None of this makes maps dishonest. It does mean that a map ought to be read as one would read an argument, with an eye to who made it and what for.
+m subjunctive | "A map that showed everything would be as large as the land" describes ___. | *an imagined situation | a real map | a past event | a plan | The past form with "would" marks it as unreal.
+m clauses-restrictive | In "which made it invaluable to sailors," "which" refers to ___. | *the fact that the design keeps directions accurate | the sailors | the equator | the regions | A sentential "which" refers to the whole idea before it.
+m emphasis | "It does mean that..." uses "does" to ___. | *emphasize a contrast with the sentence before | ask a question | form the past | show a habit | Emphatic "do" contrasts "this doesn't make maps dishonest" with what is true.
+m passive-tenses | "Cannot be flattened without being stretched" contains ___. | *a modal passive and a passive gerund | two active verbs | two infinitives | a past tense | "Be flattened" follows a modal, and "being stretched" follows a preposition.
+b adv-sentence | One word in paragraph 2 means "as a result": "Generations of students have ___ grown up believing..." | consequently | The adverb links cause and result.
+# read-c2-plain | reading | C2 | In defense of the long sentence
+> We are forever being told to keep our sentences short, and the advice, so far as it goes, is sound: few readers have ever complained that a contract was too easy to follow. Yet it does not go very far. Short sentences are easy to read one at a time; it is only when twenty of them arrive in a row, each as flat as the last, that the reader begins to feel that he or she is being addressed by a machine, or, worse, by someone who takes the reader for one.
+> A long sentence, properly built, can do what no string of short ones can. It can hold two ideas in balance, grant an objection before it is raised, and postpone its point until the reader wants it. Be it in a judge's opinion or a love letter, length is a fault only when the structure gives way beneath it.
+> None of which is to say that long is better. It is to say that the question "How long?" matters a good deal less than the question "Held together by what?"
+m c2-concession | "Be it in a judge's opinion or a love letter" means ___. | *whether it is in one or in the other | because it is in both | if it is in neither | until it is in one | The fronted subjunctive lists alternatives that make no difference.
+m c2-comment-clauses | "So far as it goes" tells the reader that the advice is ___. | *correct but limited | completely wrong | very long | old | The writer prepares the contrast "Yet it does not go very far."
+m reference-types | In "someone who takes the reader for one," "one" refers to ___. | *a machine | a sentence | a reader | an idea | "One" substitutes for "a machine."
+m cleft-it | "It is only when twenty of them arrive in a row ... that the reader begins to feel" puts the focus on ___. | *the condition that causes the feeling | the reader's name | the number of pages | the machine | The it-cleft isolates the when-clause.
+m sent-minor | "None of which is to say that long is better" is unusual because it ___. | *stands alone, although it is a relative construction | has no verb | is a question | uses slang | It is a deliberate fragment linked to the paragraph before.
+# read-c2-silence | reading | C2 | What the refusal said
+> The minister was asked whether the report had been altered before publication. She replied that she had every confidence in the officials concerned. Pressed further, she observed that no one had suggested that the figures themselves were wrong.
+> Strictly speaking, neither answer was false. But a listener assumes that a speaker who could give the simple answer would give it, and that a "no" withheld is a "yes" implied. By the evening, the headlines had supplied what the minister had not.
+> She may not have lied; she may, for that matter, have been trying to protect somebody else. Nevertheless, had she simply said that two paragraphs were removed on legal advice, which, as it later emerged, was all that had happened, the story would have been over by lunch.
+m pragmatics-implicature | "A 'no' withheld is a 'yes' implied" describes ___. | *an implicature drawn from what is not said | a grammatical error | a direct statement | a presupposition of names | Listeners infer meaning when an expected answer is missing.
+m c2-modal-negation | "She may not have lied" means that ___. | *it is possible that she did not lie | she was not allowed to lie | she certainly lied | she will not lie | "Not" applies to the lying, and "may" shows possibility.
+m cond-mixed | "Had she simply said that..., the story would have been over by lunch." What happened? | *She did not say it, and the story continued. | She said it, and the story ended. | She will say it tomorrow. | Nobody asked her. | The inverted third conditional describes an unreal past.
+m part-clauses | "Pressed further" means ___. | *when she was asked again and again | when she pressed someone | because she was late | although she left | The past participle has a passive meaning.
+b reporting-verbs | One verb in paragraph 1 means "said as a comment": she ___ that no one had suggested... | observed | "Observe" is a more formal and distant reporting verb than "say."
+# cloze-a1-family | cloze | A1 | My family
+> My name (1) ____ Luis. I have two sisters and (2) ____ older brother. My brother (3) ____ in a hospital. He is a nurse. My sisters are students, and (4) ____ live with our parents. We usually eat together (5) ____ Sunday. My father cooks very (6) ____!
+m agree-basic | 1 | *is | are | am | be | "My name" is singular.
+m art-indefinite | 2 | *an | a | the two | some | "Older" begins with a vowel sound.
+m tense-present-simple | 3 | *works | work | working | is work | "My brother" is third-person singular.
+m pron-personal | 4 | *they | them | their | she | The subject refers to "my sisters."
+m prep-time | 5 | *on | in | at | for | Days take "on."
+m adv-basics | 6 | *well | good | goodly | better than | An adverb describes "cooks."
+# cloze-a2-message | cloze | A2 | A message from a friend
+> Hi Ella! I (1) ____ to the new café yesterday. It was (2) ____ than the old one, but the coffee was more expensive. While I (3) ____ there, I met your cousin. She (4) ____ me that you're moving next month. Is that true? If you (5) ____ any help, call me. I'm not doing (6) ____ this weekend.
+m tense-past-simple | 1 | *went | have gone | go | was go | "Yesterday" takes the simple past.
+m comp-basic | 2 | *nicer | more nicer | nicest | nice | A comparative comes before "than."
+m tense-past-continuous | 3 | *was sitting | sit | am sitting | have sat | It is the background to "I met."
+m conf-pairs-2 | 4 | *told | said | spoke | talked | "Tell" takes a person as object.
+m cond-real | 5 | *need | will need | needed to | needing | An if-clause about the future takes the present.
+m neg-words | 6 | *anything | nothing | something | nobody | After "not," use an any-word.
+# cloze-b1-cooking | cloze | B1 | Learning to cook
+> I have been learning to cook (1) ____ about two years. My first meal was a disaster because I (2) ____ to turn on the oven! Luckily, my neighbor, (3) ____ is a chef, offered to help me. She made me (4) ____ the same soup five times. If she (5) ____ so patient, I would have given up. Now I really enjoy (6) ____ for friends, and I'm looking forward to (7) ____ bread next. It isn't as difficult (8) ____ it looks.
+m prep-time-duration | 1 | *for | since | during | from | "For" goes before a length of time.
+m tense-past-perfect | 2 | *had forgotten | have forgotten | forget | was forgetting | The forgetting came before the disaster.
+m clauses-restrictive | 3 | *who | that | which | whose | A non-restrictive clause about a person takes "who."
+m verbs-causative | 4 | *cook | to cook | cooking | cooked | "Make" + person takes the bare infinitive.
+m cond-unreal | 5 | *hadn't been | wasn't | wouldn't be | hasn't been | A third conditional takes the past perfect in the if-clause.
+m verb-patterns | 6 | *cooking | to cook | cook | cooked | "Enjoy" takes -ing.
+m gerund-basics | 7 | *baking | bake | baked | be baking | "To" is a preposition in "look forward to."
+m comp-equality | 8 | *as | than | like | so | Equality is completed with "as."
+# cloze-b2-coffee | cloze | B2 | Where the coffee goes
+> Every year, millions of tons of used coffee grounds (1) ____ away. (2) ____ they look worthless, they still contain oil that can (3) ____ into fuel. A small company in the north is one of several firms (4) ____ to make use of them. It took the founders four years to develop a machine (5) ____ the grounds could be dried cheaply. "(6) ____ we known how hard it would be, we might never have started," says one of them. So far, neither the oil nor the solid fuel (7) ____ made the company rich, but interest is growing. What customers like most, she says, (8) ____ the smell.
+m passive-tenses | 1 | *are thrown | throw | are throwing | have thrown | The grounds receive the action.
+m conj-meaning | 2 | *Although | Despite | However | Because | "Although" introduces a contrasting clause.
+m passive-tenses | 3 | *be turned | turn it | turned | being turned | A modal passive is modal + be + participle.
+m part-clauses | 4 | *trying | tried | which tries | are trying | The reduced clause means "that are trying."
+m prep-stranding | 5 | *with which | which | that with | with that | A preposition can come before "which," not "that."
+m cond-mixed | 6 | *Had | If | Have | Did | "Had we known" is an inverted condition.
+m agree-complex | 7 | *has | have | are | having | With "neither...nor," the verb agrees with the nearer noun, "fuel."
+m cleft-wh | 8 | *is | are | it is | being | The wh-clause is singular, and so is "the smell."
+# cloze-c1-expert | cloze | C1 | Trusting the expert
+> Seldom (1) ____ experts agree completely, and it is a mistake to expect them to. (2) ____ matters is how they disagree. A good expert will tell you (3) ____ evidence would change her mind; a poor one will insist that the question (4) ____ closed. It is therefore worth (5) ____ not only what is claimed but also how. The more certain a speaker sounds, (6) ____ careful we should be, (7) ____ the evidence is unusually strong. (8) ____ as this may sound, doubt is often a sign of knowledge.
+m inversion-negative | 1 | *do | the | have been | are | An opening "seldom" causes inversion with "do."
+m cleft-wh | 2 | *What | That | It | Which | A wh-cleft begins with "what."
+m clauses-noun | 3 | *what | that | if | whether | "What evidence" is an embedded question.
+m subjunctive | 4 | *is | be | were be | been | "Insist" states a claimed fact here, so the indicative is used, not the subjunctive.
+m gerund-basics | 5 | *considering | to consider | consider | considered | "Worth" takes -ing.
+m comp-advanced | 6 | *the more | more | the most | much | Both halves of the pattern begin with "the."
+m cond-alternatives | 7 | *unless | provided | if only | in case | It means "except if the evidence is unusually strong."
+m c2-concession | 8 | *Strange | Strangely | Strangeness | Stranger than | The pattern is adjective + as + subject + verb.
+# cloze-b2-business | cloze | B2 | A reply to a customer
+> Dear Ms. Okafor, Thank you for your email of June 2. We are sorry (1) ____ that two of the boxes arrived damaged. We apologize (2) ____ any inconvenience this has caused. Replacements (3) ____ today, and you should receive them (4) ____ Friday at the latest. (5) ____ you tell us whether the other boxes were also wet? If they were, we (6) ____ replace those as well, free of charge. I would appreciate it (7) ____ you could send us two or three photos. I look forward to (8) ____ from you.
+m biz-problems | 1 | *to hear | hearing it | for hear | heard | "Sorry to hear" reacts to news.
+m biz-problems | 2 | *for | about of | to | on | "Apologize for" introduces the reason.
+m biz-orders | 3 | *are being sent | are sending | send | have sending | The present continuous passive shows an action in progress today.
+m biz-quotation | 4 | *by | until | within | since | "By" sets a deadline.
+m biz-requests | 5 | *Could | May | Must | Shall | "Could you" makes a polite request.
+m cond-real | 6 | *will | would have | had | did | A real condition takes "will" in the result.
+m biz-requests | 7 | *if | that | for | when that | The pattern is "I would appreciate it if you could."
+m biz-email-structure | 8 | *hearing | hear | be hearing | heard | "To" is a preposition here and takes -ing.

@@ -132,6 +132,16 @@ public sealed class ContentStore(Database db)
 
     public List<Term> Terms() { using var c = db.Open(); return c.Query("SELECT Id,Name,Definition,Example,SeeAlso,TopicId FROM Terms ORDER BY Name COLLATE NOCASE", r => new Term(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3), [.. r.GetString(4).Split('\n', StringSplitOptions.RemoveEmptyEntries)], r.Str(5))); }
     public List<Comparison> Comparisons() { using var c = db.Open(); return c.Query("SELECT Body FROM Comparisons ORDER BY Title", r => JsonSerializer.Deserialize<Comparison>(r.GetString(0), PackJson.Options)!); }
+    public List<Passage> Passages(string? kind = null) { using var c = db.Open(); return c.Query("SELECT Body FROM Passages WHERE $k IS NULL OR Kind=$k ORDER BY SortOrder", r => JsonSerializer.Deserialize<Passage>(r.GetString(0), PackJson.Options)!, ("$k", kind)); }
+    public List<WritingTask> WritingTasks() { using var c = db.Open(); return c.Query("SELECT Body FROM WritingTasks ORDER BY SortOrder", r => JsonSerializer.Deserialize<WritingTask>(r.GetString(0), PackJson.Options)!); }
+    public List<TermTranslation> Translations(string language) { using var c = db.Open(); return c.Query("SELECT TermId,Language,Name,Note FROM TermTranslations WHERE Language=$l", r => new TermTranslation(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3)), ("$l", language)); }
+    /// <summary>Correct example sentences, for listening and dictation.</summary>
+    public List<string> Sentences(string? level, int count, int maxWords = 14)
+    {
+        using var c = db.Open();
+        return [.. c.Query("SELECT DISTINCT e.Text FROM GrammarExamples e JOIN GrammarRules r ON r.Id=e.RuleId JOIN GrammarTopics t ON t.Id=r.TopicId WHERE t.Level=coalesce($l,t.Level) AND t.Level<>'SP' AND e.Note IS NULL AND r.Status IN ('Strict','Convention') AND length(e.Text) BETWEEN 12 AND 90 AND e.Text NOT GLOB '*[^A-Za-z ,.?!'']*' AND (e.Text GLOB '[A-Z]*.' OR e.Text GLOB '[A-Z]*?' OR e.Text GLOB '[A-Z]*!') ORDER BY random()", r => r.GetString(0), ("$l", level))
+            .Where(s => s.Split(' ').Length is >= 3 and var n && n <= maxWords && s.Count(ch => ch is '.' or '?' or '!') == 1).Take(count)];
+    }
     public List<SourceInfo> Sources() { using var c = db.Open(); return c.Query("SELECT Id,Title,Kind,License,Url,UsageNote FROM GrammarSources ORDER BY Id", r => new SourceInfo(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4), r.GetString(5))); }
     public (int Topics, int Rules, int Questions, int Entries, int Covered, string Build) Stats()
     {

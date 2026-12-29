@@ -7,6 +7,9 @@ public sealed record TopicProgress(string TopicId, bool Completed, double Master
 public sealed record SessionSummary(long Id, string Title, string Kind, DateTime FinishedUtc, int QuestionCount, double Score, double MaxScore, int DurationSeconds) { public double Percent => MaxScore <= 0 ? 0 : 100 * Score / MaxScore; }
 public sealed record AttemptRecord(string QuestionId, string TopicId, string Level, bool Correct, string? Response, Question Question, DateTime AnsweredUtc);
 public sealed record Note(long Id, string? TopicId, string Title, string Body, bool InRevisionList, DateTime UpdatedUtc);
+/// <summary>Status is "checked" or "changes".</summary>
+public sealed record LessonReview(string TopicId, string Status, string Comment, string Reviewer, DateTime UpdatedUtc);
+public sealed record WritingDraft(string TaskId, string Body, List<int> Checked, bool Finished, DateTime UpdatedUtc);
 public sealed record LearningStats(int CompletedLessons, int Streak, int StudySeconds, int Attempts, int Correct, int Sessions, IReadOnlyDictionary<DateOnly, int> SecondsByDay, IReadOnlyDictionary<string, (int Total, int Correct)> ByLevel);
 
 /// <summary>Everything that belongs to the learner. Lives in its own file so content updates cannot affect it.</summary>
@@ -91,6 +94,16 @@ public sealed class UserStore(Database db, TimeProvider clock)
         c.Exec("INSERT INTO UserNotes(TopicId,Title,Body,InRevisionList,UpdatedUtc) VALUES($t,$h,$b,$r,$n)", p); return c.Scalar<long>("SELECT last_insert_rowid()");
     }
     public void DeleteNote(long id) { using var c = db.Open(); c.Exec("DELETE FROM UserNotes WHERE Id=$i", ("$i", id)); }
+
+    public List<LessonReview> LessonReviews() { using var c = db.Open(); return c.Query("SELECT TopicId,Status,Comment,Reviewer,UpdatedUtc FROM LessonReviews ORDER BY UpdatedUtc DESC", r => new LessonReview(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3), r.Utc(4))); }
+    /// <summary>Stores a teacher's verdict on a lesson. An empty status removes it.</summary>
+    public void SetReview(string topicId, string status, string comment, string reviewer)
+    {
+        using var c = db.Open(); if (status == "") { c.Exec("DELETE FROM LessonReviews WHERE TopicId=$t", ("$t", topicId)); return; }
+        c.Exec("INSERT INTO LessonReviews VALUES($t,$s,$c,$r,$n) ON CONFLICT(TopicId) DO UPDATE SET Status=excluded.Status,Comment=excluded.Comment,Reviewer=excluded.Reviewer,UpdatedUtc=excluded.UpdatedUtc", ("$t", topicId), ("$s", status), ("$c", comment), ("$r", reviewer), ("$n", S(Now)));
+    }
+    public Dictionary<string, WritingDraft> Drafts() { using var c = db.Open(); return c.Query("SELECT TaskId,Body,Checked,Finished,UpdatedUtc FROM WritingDrafts", r => new WritingDraft(r.GetString(0), r.GetString(1), [.. r.GetString(2).Split(',', StringSplitOptions.RemoveEmptyEntries).Select(x => int.Parse(x, CultureInfo.InvariantCulture))], r.GetInt32(3) == 1, r.Utc(4))).ToDictionary(d => d.TaskId); }
+    public void SaveDraft(string taskId, string body, IEnumerable<int> ticked, bool finished) { using var c = db.Open(); c.Exec("INSERT INTO WritingDrafts VALUES($t,$b,$c,$f,$n) ON CONFLICT(TaskId) DO UPDATE SET Body=excluded.Body,Checked=excluded.Checked,Finished=excluded.Finished,UpdatedUtc=excluded.UpdatedUtc", ("$t", taskId), ("$b", body), ("$c", string.Join(',', ticked)), ("$f", finished ? 1 : 0), ("$n", S(Now))); }
 
     public void AddStudyTime(int seconds) { if (seconds <= 0) return; using var c = db.Open(); c.Exec("INSERT INTO StudyTime VALUES($d,$s) ON CONFLICT(Day) DO UPDATE SET Seconds=Seconds+excluded.Seconds", ("$d", Today.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)), ("$s", seconds)); }
     public LearningStats Stats()

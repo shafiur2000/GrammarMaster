@@ -17,6 +17,14 @@ r Complements | strict | A subject complement follows a linking verb and describ
 r Adverbials | strict | Adverbials (adjuncts) add time, place, manner, or reason. Most can be left out or moved.
 + We ate lunch in the park yesterday.
 m In "They named the baby Oliver," what is "Oliver"? | *object complement | direct object | indirect object | adverbial | "Oliver" renames the object "the baby."
+@ 1
+x Is raining. => It is raining. / It's raining. | English needs a subject, even an empty one.
+@ 2
+m In "She sent her brother a card," the indirect object is ___. | *her brother | a card | she | sent | He receives the card.
+@ 3
+m In "The room became quiet," "quiet" is ___. | *a subject complement | a direct object | an adverbial | an indirect object | It describes the subject after a linking verb.
+@ 4
+m In "We met at noon," "at noon" is ___. | *an adverbial | an object | a complement | a subject | It tells when.
 # sent-patterns | 25 | Patterns | Basic sentence patterns and word order | A2 | 2 | sent-elements
 i English statements follow a small set of patterns, all beginning with subject + verb.
 o Build sentences on the basic patterns
@@ -36,6 +44,12 @@ r Fixed order | strict | Because English has few endings, word order shows who d
 + I like this song very much.
 x I like very much this song. => I like this song very much. | Do not separate the verb from its object.
 m Which pattern is "The soup smells good"? | *subject + verb + complement | subject + verb + object | subject + verb | subject + verb + adverbial | "Good" describes the subject.
+@ 1
+u The main patterns are: Subject + Verb; Subject + Verb + Object; Subject + Verb + Complement; Subject + Verb + Adverbial; Subject + Verb + Indirect Object + Direct Object; and Subject + Verb + Object + Complement.
+m Which sentence follows the pattern Subject + Verb + Indirect Object + Direct Object? | *He told us a story. | He told a story. | He was a storyteller. | He made us happy. | "Us" is the indirect object and "a story" the direct object.
+@ 1
+m Which pattern is "They elected her president"? | *Subject + Verb + Object + Complement | Subject + Verb + Indirect Object + Direct Object | Subject + Verb + Complement | Subject + Verb + Object | "Her" and "president" refer to the same person.
+m Which pattern is "The keys are in the drawer"? | *Subject + Verb + Adverbial | Subject + Verb + Object | Subject + Verb | Subject + Verb + Object + Complement | "In the drawer" tells where and is needed to complete the sentence.
 # sent-types-purpose | 24 | Sentence types | Statements, questions, commands, exclamations | A1 | 1 | pos-overview
 i By form, sentences are declarative, interrogative, imperative, or exclamative.
 o Recognize and form the four sentence types
@@ -55,6 +69,10 @@ f What (a/an) + noun phrase + S + V! | How + adjective + S + V!
 + How kind you are!
 x How is she kind! => How kind she is! | The adjective follows "how," and there is no inversion.
 m "Please sit down" is ___. | *an imperative | a declarative | an interrogative | an exclamative | It uses the base verb to give an instruction.
+@ 1
+u Affirmative sentences say that something is true (She works here). Negative sentences say that it is not (She doesn't work here).
+@ 3
+x What beautiful day! => What a beautiful day! | "What" + singular count noun needs "a/an."
 # sent-types-structure | 24 | Sentence types | Simple, compound, complex, and compound-complex sentences | B1 | 3 | conj-subordinating
 i By structure, sentences differ in the number and kind of clauses they contain.
 o Classify sentences by structure; vary sentence types
@@ -71,6 +89,10 @@ r A long sentence can be simple | strict | A compound subject or verb does not m
 + My brother and his best friend from college drove to the coast and rented a boat.
 k What type is "I stayed home because I was sick"? | *complex | simple | compound | compound-complex | It has one independent clause and one dependent clause.
 k What type is "She called, but nobody answered"? | *compound | simple | complex | compound-complex | Two independent clauses are joined by "but."
+@ 1
+u Clause combinations: independent + independent makes a compound sentence; independent + dependent makes a complex one; both together make a compound-complex one.
+x She cooked, he washed the dishes. => She cooked, and he washed the dishes. / She cooked; he washed the dishes. / She cooked. He washed the dishes. | Two independent clauses need a conjunction, a semicolon, or a period.
+m "When it got dark, we stopped, but they kept walking" is ___. | *compound-complex | compound | complex | simple | It has two independent clauses and one dependent clause.
 # sent-minor | 24 | Sentence types | Minor, elliptical, and fragment sentences | B2 | 3 | sent-types-structure
 i Not every complete message is a full sentence. Minor sentences and ellipsis are normal in speech, signs, and creative writing.
 o Distinguish acceptable short forms from unintended fragments
@@ -86,6 +108,13 @@ r Unintended fragments | convention | In formal writing, a dependent clause or p
 + Because the store was closed, we went home.
 x Because the store was closed. We went home. => Because the store was closed, we went home. / We went home because the store was closed. | The first part is a dependent clause.
 k Which is a sentence fragment in formal writing? | *Although the results were promising. | The results were promising. | Stop. | Were the results promising? | "Although" makes the clause dependent.
+@ 1
+m Which is a normal minor sentence in conversation? | *No problem. | He no problem. | Is no problem it. | Problem the no. | Fixed phrases work without a verb.
+@ 3
+x She stayed home. Being tired. => She stayed home, being tired. / Being tired, she stayed home. / She stayed home because she was tired. | A participle phrase cannot stand alone as a sentence.
+x My friend who lives in Ohio. => My friend lives in Ohio. | The relative clause leaves "my friend" without a main verb.
+@ 2
+m In "Coffee?" what is left out? | *Would you like some | I dislike | He bought | There was | The situation makes the offer clear.
 # sent-inversion-fronting | 25 | Rearranging | Fronting, dislocation, and extraposition | C1 | 4 | sent-patterns,clauses-noun
 i English can move elements from their usual places to manage emphasis and flow.
 o Recognize marked word orders; use extraposition
@@ -108,6 +137,16 @@ r Expansion and reduction | convention | Expand a sentence with modifiers and cl
 + The man who was wearing a hat smiled.
 + The man in the hat smiled.
 t Begin with "It": That she won is amazing. | It is amazing that she won./It's amazing that she won. | "It" replaces the clause in subject position.
+@ 2
+u Extraposed noun clauses move to the end, and "it" fills the subject position: It is clear that she knows.
+x It is a pity you to leave so soon. => It is a pity that you are leaving so soon. / It's a pity you're leaving so soon. / It is a pity you are leaving so soon. | The extraposed clause here needs a subject and a finite verb.
+b ___ surprised me that he spoke French. | It | "It" holds the place of the extraposed clause.
+@ 1
+m Which sentence shows fronting? | *This one I like. | I like this one. | It is this one. | Do you like this? | The object has moved to the front for emphasis.
+@ 3
+m In "They're lovely, your children," the phrase "your children" is ___. | *a right dislocation | the object | an extraposed clause | an adverbial | It repeats and explains "they" at the end.
+@ 4
+b Reduce the sentence: "When you are in doubt, ask." → "When ___ doubt, ask." | in | The subject and "be" can be left out.
 # phrases-overview | 26 | Phrase types | Phrases, heads, and constituents | B1 | 3 | np-structure
 i A phrase is a word or group of words that works as one unit and is built around a head. It has no subject-verb pair of its own.
 o Identify phrase types and their heads
@@ -127,6 +166,12 @@ r Test for a phrase | strict | A real phrase can usually be replaced by one word
 + The boy with red hair laughed. // He laughed.
 k What kind of phrase is "in the old kitchen"? | *prepositional phrase | noun phrase | verb phrase | adverb phrase | Its head is the preposition "in."
 k What is the head of "remarkably clever for his age"? | *clever | remarkably | age | for | It is an adjective phrase built around "clever."
+@ 1
+m What kind of phrase is "very slowly"? | *adverb phrase | noun phrase | adjective phrase | verb phrase | Its head is the adverb "slowly."
+@ 2
+x He is afraid spiders. => He is afraid of spiders. | The complement of "afraid" needs the preposition "of."
+@ 4
+m Which test shows that "my old car" is one phrase? | *It can be replaced by "it." | It has three words. | It comes first. | It has no verb. | Words that one pronoun can replace form a unit.
 # phrases-verbal | 26 | Phrase types | Infinitive, gerund, participial, and absolute phrases | B2 | 4 | gerund-basics,inf-basics,part-basics
 i Verbal phrases are built on a non-finite verb and work as nouns, adjectives, or adverbs. Modern grammars often call them non-finite clauses.
 o Identify verbal phrases and their functions
@@ -141,6 +186,11 @@ x To driving at night is tiring. => Driving at night is tiring. / To drive at ni
 r Absolute phrases | strict | A noun + participle or other modifier comments on the whole clause.
 + His work done, he went home.
 k In "Reading in bed helps me sleep," what is "Reading in bed"? | *a gerund phrase | a participial phrase | an infinitive phrase | an absolute phrase | It is the subject of "helps."
+@ 1
+x Learn a language takes time. => Learning a language takes time. / To learn a language takes time. | A verb used as a subject needs -ing or "to."
+m In "She has a train to catch," "to catch" is ___. | *an infinitive phrase that modifies "train" | a gerund | the main verb | a prepositional phrase | It tells what kind of train she has: one that she must catch.
+@ 2
+m Which phrase is absolute? | *Her hands shaking, she opened it. (Her hands shaking) | Walking home, she sang. (Walking home) | She likes singing. (singing) | She left to eat. (to eat) | It has its own subject, "her hands."
 # phrases-appositive | 26 | Phrase types | Appositives | B2 | 3 | np-structure
 i An appositive is a noun phrase placed next to another noun phrase to rename or explain it.
 o Use and punctuate appositives
@@ -153,6 +203,13 @@ r Essential or not | convention | Use commas when the appositive only adds infor
 ? Do you know my neighbor, Mr. Hill?
 x Lima the capital of Peru is on the coast. => Lima, the capital of Peru, is on the coast. | Extra information needs commas on both sides.
 t Combine with an appositive: Mount Whitney is a peak in California. It is very popular with hikers. | Mount Whitney, a peak in California, is very popular with hikers. | The first statement becomes a renaming noun phrase.
+@ 1
+x My boss, Ms. Lee is very kind. => My boss, Ms. Lee, is very kind. | A non-essential appositive takes a comma on both sides.
+m Which sentence says that the speaker has more than one sister? | *My sister Ana lives here. | My sister, Ana, lives here. | Ana, my only sister, lives here. | My only sister, Ana, lives here. | Without commas, the name tells which sister.
+p Dr. Patel a heart surgeon spoke first. | Dr. Patel, a heart surgeon, spoke first. | The extra information goes between two commas.
+@ 1
+b Combine: Lima is a large city. It is the capital of Peru. → Lima, the ___ of Peru, is a large city. | capital | The appositive renames "Lima."
+m In "My friend Rosa called today," which word is an appositive? | *Rosa | friend | called | today | "Rosa" renames "my friend."
 # clauses-overview | 27 | Clause types | Independent, dependent, finite, and non-finite clauses | B1 | 3 | sent-types-structure
 i A clause contains a verb and usually a subject. An independent (main) clause can stand alone; a dependent (subordinate) clause cannot.
 o Distinguish clause types; find clause boundaries
@@ -170,6 +227,13 @@ r Verbless clauses | strict | Some clauses lack a verb that is easily understood
 + If possible, call me tonight.
 + When in doubt, ask.
 k In "If it rains, we'll stay home," which clause is independent? | *we'll stay home | if it rains | it rains, we'll | both clauses | It can stand alone as a sentence.
+@ 1
+x Because the door was open. => The door was open. / Because the door was open, I went in. | "Because" makes the clause dependent, so it cannot stand alone.
+k Which clause is dependent in "She smiled when she saw us"? | *when she saw us | she smiled | she saw | saw us | "When" introduces the dependent clause.
+@ 2
+m Which sentence contains a non-finite clause? | *I want to go home. | I know that you left. | She left because she was ill. | He is here, and she isn't. | "To go home" has no tense.
+@ 3
+m Which part is a verbless clause in "Although tired, she went on"? | *although tired | she went on | went on | she | It means "although she was tired."
 # clauses-noun | 28 | Noun clauses | Noun clauses: that, whether, if, and wh- | B2 | 3 | clauses-overview
 i A noun clause does the job of a noun phrase: subject, object, complement, or object of a preposition.
 o Use noun clauses in every noun position; choose whether or if
@@ -191,6 +255,13 @@ r Whether and if | convention | Both work as objects. Use only "whether" as a su
 + We talked about whether to go.
 x We talked about if to go. => We talked about whether to go. | Use "whether" after a preposition and before "to."
 m I'm not sure ___. | *what time it is | what time is it | what is the time it | what it is time | Embedded questions have statement order.
+@ 2
+u Wh-interrogative clauses can be embedded in a sentence: I wonder where she is. These embedded interrogatives keep statement word order.
+@ 3
+u If-clauses can act as interrogative complements: I don't know if he is coming. Here "if" means "whether," not a condition.
+@ 1
+u Noun clauses work as complements after be and after adjectives: The problem is that we are late. I am sure that he knows.
+x I think is a good idea. => I think it is a good idea. / I think that it is a good idea. / I think it's a good idea. | The noun clause needs its own subject.
 # clauses-relative | 29 | Relative clauses | Relative clauses | B1 | 3 | pron-relative,clauses-overview
 i A relative (adjective) clause modifies a noun. The relative pronoun can be the subject, object, or possessor in its own clause.
 o Build subject, object, and possessive relative clauses
@@ -207,6 +278,12 @@ r Agreement and position | strict | Put the clause next to the noun it modifies.
 + The house that has a red roof is ours.
 + She is the woman whose car was stolen.
 t Combine with "who": The girl is my sister. She is singing. | The girl who is singing is my sister. | "Who" replaces "she" and follows the noun.
+@ 1
+u Relative clause formation: replace the repeated noun with who, which, or that, and move that word to the front of its clause.
+x The car which I bought it is red. => The car which I bought is red. / The car that I bought is red. / The car I bought is red. | The relative pronoun already stands for the object.
+b The woman ___ lives upstairs plays the piano. | who / that | The relative pronoun is the subject and refers to a person.
+@ 2
+x I met a man who speak five languages. => I met a man who speaks five languages. | The verb agrees with "man."
 # clauses-restrictive | 29 | Relative clauses | Restrictive and non-restrictive clauses | B2 | 3 | clauses-relative
 i A restrictive (defining) clause identifies which one; a non-restrictive (non-defining) clause adds extra information and is set off by commas.
 o Punctuate relative clauses; choose that or which
@@ -224,6 +301,12 @@ r Which in restrictive clauses | regional | Many American style guides recommend
 r Sentential which | strict | "Which" can refer to a whole clause.
 + He passed the exam, which surprised everyone.
 p My mother who is 70 still works. (I have one mother.) | My mother, who is 70, still works. | Extra information needs a pair of commas.
+@ 1
+m "My brother, who lives in Texas, is a pilot" suggests that the speaker has ___. | *one brother | several brothers | no brothers in Texas | two pilots in the family | The commas show that the clause only adds information.
+@ 2
+x My car, that is ten years old, still runs well. => My car, which is ten years old, still runs well. | Use "which," not "that," after a comma.
+@ 4
+x He was late again, what annoyed everyone. => He was late again, which annoyed everyone. | "Which" can refer to the whole clause before it; "what" cannot.
 # clauses-relative-advanced | 29 | Relative clauses | Free relatives, quantified relatives, and reduced forms | C1 | 4 | clauses-restrictive,prep-stranding
 i Advanced relative structures include clauses with no antecedent (what, whoever), clauses with "of which," and reduced clauses.
 o Use fused relatives and quantifier + of whom/which
@@ -258,6 +341,11 @@ r Purpose and result | strict | "So that" + modal expresses purpose; "so...that"
 r Reason | strict | Because, since, and as introduce reasons.
 + As it was late, we took a taxi.
 m Take a map ___ you don't get lost. | *so that | so as | because of | in order | "So that" introduces a purpose clause.
+@ 1
+x When I will get home, I will call you. => When I get home, I will call you. / When I get home, I'll call you. | A future time clause takes the present tense.
+@ 2
+x She spoke slowly so that we can understood. => She spoke slowly so that we could understand. | "So that" is followed here by could + base form.
+b It was ___ cold that the lake froze. | so | "So" + adjective + "that" shows a result.
 # clauses-adverbial-advanced | 30 | Adverbial clauses | Concession, manner, proportion, and reduced adverbial clauses | C1 | 4 | clauses-adverbial,conj-meaning
 i These clauses express finer relationships and can often be shortened.
 o Use concession, manner, and proportion clauses; reduce adverbial clauses
@@ -279,6 +367,13 @@ r Reduction | strict | When both clauses share a subject, drop the subject and "
 ? When traveling, do you keep a journal?
 x While waited for the bus, I read a book. => While waiting for the bus, I read a book. | The reduced active clause takes an -ing form.
 t Reduce the first clause: When I was walking home, I met Joe. | When walking home, I met Joe./Walking home, I met Joe./While walking home, I met Joe. | Drop the subject and "was."
+@ 1
+x Even though he is rich, but he works every day. => Even though he is rich, he works every day. / He is rich, but he works every day. | Use one linking word, not two.
+b ___ his brother is quiet, Leo talks all day. (contrast) | While / Whereas / Although / Though | "While" and "whereas" set two facts against each other.
+@ 3
+b ___ we climbed higher, the air became thinner. | As | "As" shows that two changes happen together.
+@ 2
+b You look as ___ you've seen a ghost. | if / though | "As if" and "as though" compare with an imagined situation.
 # coordination | 31 | Joining | Coordination and subordination | B2 | 3 | sent-types-structure
 i Coordination joins equal units; subordination makes one unit depend on another. Choosing between them shows which idea matters more.
 o Choose coordination or subordination; avoid ambiguity
@@ -297,3 +392,13 @@ r Nor and inversion | strict | After "nor" joining clauses, use question word or
 - He didn't call, nor did he write.
 x He didn't call, nor he wrote. => He didn't call, nor did he write. | "Nor" triggers inversion.
 m Which sentence gives more importance to the arrival? | *While we were eating, the police arrived. | While the police were arriving, we ate. | We ate, and the police arrived. | We were eating when it happened. | The main clause carries the main idea.
+@ 1
+x He opened the window and to let in some air. => He opened the window to let in some air. | A purpose is subordinate and is not joined with "and."
+@ 2
+m "He came, he saw, he conquered" is an example of ___. | *coordination without conjunctions | subordination | a fragment | a relative clause | Three equal clauses are joined by commas alone for effect.
+@ 3
+m Which version says clearly that only the men are old? | *women and old men | old men and women | old men and old women | old people | With "women" first, "old" can only describe "men."
+@ 4
+b She doesn't smoke, nor ___ she drink. | does | After "nor," the auxiliary comes before the subject.
+@ 4
+x He can't sing, nor he can dance. => He can't sing, nor can he dance. | After "nor," the auxiliary comes before the subject.

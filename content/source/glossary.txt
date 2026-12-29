@@ -1,0 +1,45 @@
+Noun|sustantivo|Palabra que nombra a una persona, un lugar, una cosa o una idea.|বিশেষ্য|যে শব্দ ব্যক্তি, স্থান, বস্তু বা ধারণার নাম বোঝায়।|名词|表示人、地点、事物或概念的词。
+Pronoun|pronombre|Palabra que sustituye a un sustantivo.|সর্বনাম|যে শব্দ বিশেষ্যের পরিবর্তে বসে।|代词|用来代替名词的词。
+Verb|verbo|Palabra que expresa una acción o un estado.|ক্রিয়া|যে শব্দ কাজ বা অবস্থা বোঝায়।|动词|表示动作或状态的词。
+Adjective|adjetivo|Palabra que describe a un sustantivo.|বিশেষণ|যে শব্দ বিশেষ্যের গুণ বা অবস্থা বোঝায়।|形容词|用来修饰名词的词。
+Adverb|adverbio|Palabra que modifica a un verbo, un adjetivo u otro adverbio.|ক্রিয়া বিশেষণ|যে শব্দ ক্রিয়া, বিশেষণ বা অন্য ক্রিয়া বিশেষণকে বিশেষিত করে।|副词|修饰动词、形容词或其他副词的词。
+Preposition|preposición|Palabra que une un sustantivo con el resto de la oración: in, on, at.|পদান্বয়ী অব্যয়|যে শব্দ বিশেষ্যকে বাক্যের অন্য অংশের সঙ্গে যুক্ত করে, যেমন in, on, at।|介词|把名词与句子其他部分联系起来的词，如 in、on、at。
+Conjunction|conjunción|Palabra que une palabras, frases u oraciones: and, but, because.|সংযোজক অব্যয়|যে শব্দ অন্য শব্দ বা বাক্যকে যুক্ত করে, যেমন and, but, because।|连词|连接单词、短语或分句的词，如 and、but、because。
+Interjection|interjección|Palabra que expresa una emoción repentina: oh, wow.|আবেগসূচক অব্যয়|যে শব্দ হঠাৎ আবেগ প্রকাশ করে, যেমন oh, wow।|感叹词|表示突然情感的词，如 oh、wow。
+Article|artículo|Las palabras a, an y the, que van antes de un sustantivo.|আর্টিকেল|বিশেষ্যের আগে বসা a, an ও the।|冠词|放在名词前的 a、an 和 the。
+Definite article|artículo definido|The: se usa cuando el oyente sabe de qué cosa se habla.|নির্দিষ্ট আর্টিকেল|The: শ্রোতা যখন জানেন কোন জিনিসটির কথা বলা হচ্ছে।|定冠词|the：听者知道所指的是哪一个时使用。
+Indefinite article|artículo indefinido|A o an: se usa con una cosa no identificada, en singular.|অনির্দিষ্ট আর্টিকেল|A বা an: অনির্দিষ্ট একটি জিনিস বোঝাতে ব্যবহৃত হয়।|不定冠词|a 或 an：用于未特指的单数可数名词。
+Determiner|determinante|Palabra que va antes del sustantivo y lo delimita: this, my, some.|নির্ধারক|বিশেষ্যের আগে বসে তাকে নির্দিষ্ট করে, যেমন this, my, some।|限定词|放在名词前起限定作用的词，如 this、my、some。
+Quantifier|cuantificador|Palabra que indica cantidad: many, much, few.|পরিমাণবাচক শব্দ|যে শব্দ পরিমাণ বা সংখ্যা বোঝায়, যেমন many, much, few।|数量词|表示数量的词，如 many、much、few。
+Count noun|sustantivo contable|Sustantivo que se puede contar: one book, two books.|গণনাযোগ্য বিশেষ্য|যে বিশেষ্য গোনা যায়, যেমন one book, two books।|可数名词|可以计数的名词，如 one book、two books。
+Uncountable noun|sustantivo incontable|Sustantivo que no se cuenta ni tiene plural normal: water, advice.|অগণনাযোগ্য বিশেষ্য|যে বিশেষ্য গোনা যায় না এবং সাধারণত বহুবচন হয় না, যেমন water, advice।|不可数名词|不能直接计数、通常没有复数的名词，如 water、advice。
+Subject|sujeto|La persona o cosa con la que concuerda el verbo.|কর্তা|যে ব্যক্তি বা বস্তুর সঙ্গে ক্রিয়ার মিল থাকে।|主语|与动词保持一致的人或事物。
+Object|objeto (complemento)|La persona o cosa que recibe la acción del verbo.|কর্ম|যে ব্যক্তি বা বস্তুর ওপর ক্রিয়ার কাজ হয়।|宾语|承受动作的人或事物。
+Direct object|objeto directo|Lo que recibe la acción directamente: She bought a car.|প্রত্যক্ষ কর্ম|যার ওপর কাজটি সরাসরি হয়: She bought a car.|直接宾语|直接承受动作的对象：She bought a car.
+Indirect object|objeto indirecto|La persona que recibe algo: She gave me a pen.|পরোক্ষ কর্ম|যে ব্যক্তি কিছু পায়: She gave me a pen.|间接宾语|得到某物的人：She gave me a pen.
+Auxiliary verb|verbo auxiliar|Verbo que ayuda al verbo principal: be, have, do.|সাহায্যকারী ক্রিয়া|যে ক্রিয়া মূল ক্রিয়াকে সাহায্য করে, যেমন be, have, do।|助动词|帮助主要动词的动词，如 be、have、do。
+Modal verb|verbo modal|Verbo como can, must o should, seguido de la forma base.|মোডাল ক্রিয়া|can, must, should-এর মতো ক্রিয়া, যার পরে মূল রূপ বসে।|情态动词|can、must、should 等，后接动词原形。
+Main verb|verbo principal|El verbo que da el significado central.|মূল ক্রিয়া|যে ক্রিয়া মূল অর্থ প্রকাশ করে।|主要动词|表达核心意义的动词。
+Tense|tiempo verbal|Forma del verbo que indica tiempo presente o pasado.|ক্রিয়ার কাল|ক্রিয়ার যে রূপ বর্তমান বা অতীত সময় বোঝায়।|时态|表示现在或过去时间的动词形式。
+Aspect|aspecto|Muestra si la acción está completa, en curso o ligada a otro momento.|ক্রিয়ার প্রকার|কাজটি সম্পূর্ণ, চলমান, নাকি অন্য সময়ের সঙ্গে যুক্ত তা বোঝায়।|体|表示动作是完成、进行，还是与另一时间相关。
+Infinitive|infinitivo|Forma base del verbo, con o sin to: (to) go.|অসমাপিকা মূল রূপ|ক্রিয়ার মূল রূপ, to-সহ বা to ছাড়া: (to) go.|不定式|动词原形，带或不带 to：(to) go。
+Gerund|gerundio inglés (-ing)|Forma en -ing que funciona como sustantivo; en español suele traducirse con el infinitivo.|জেরান্ড|-ing যুক্ত রূপ, যা বিশেষ্যের মতো কাজ করে: Swimming is fun.|动名词|起名词作用的 -ing 形式：Swimming is fun.
+Participle|participio|Forma en -ing o -ed/-en usada en tiempos compuestos o como adjetivo.|পার্টিসিপল|-ing বা -ed/-en যুক্ত রূপ, যা যৌগিক কাল গঠনে বা বিশেষণ হিসেবে ব্যবহৃত হয়।|分词|用于复合时态或作形容词的 -ing 或 -ed/-en 形式。
+Phrasal verb|verbo con partícula|Verbo + partícula con un significado propio: give up.|ফ্রেজাল ভার্ব|ক্রিয়া + পার্টিকল, যার নিজস্ব অর্থ আছে: give up।|短语动词|动词加小品词，构成新的意义：give up。
+Active voice|voz activa|El sujeto realiza la acción.|কর্তৃবাচ্য|কর্তা নিজে কাজটি করে।|主动语态|主语执行动作。
+Passive voice|voz pasiva|El sujeto recibe la acción: The house was built.|কর্মবাচ্য|কর্তার ওপর কাজটি হয়: The house was built.|被动语态|主语承受动作：The house was built.
+Clause|cláusula (proposición)|Grupo de palabras con sujeto y verbo.|খণ্ডবাক্য|যে শব্দগুচ্ছে কর্তা ও ক্রিয়া থাকে।|分句（从句）|含有主语和动词的一组词。
+Phrase|sintagma (frase)|Grupo de palabras que funciona como unidad, sin sujeto y verbo propios.|বাক্যাংশ|যে শব্দগুচ্ছ একটি একক হিসেবে কাজ করে, কিন্তু নিজস্ব কর্তা ও ক্রিয়া থাকে না।|短语|作为一个单位使用、没有自己主谓结构的一组词。
+Independent clause|oración principal o independiente|Puede ser una oración completa por sí sola.|স্বাধীন খণ্ডবাক্য|একা একটি পূর্ণ বাক্য হতে পারে।|独立分句|可以单独成句的分句。
+Dependent clause|oración subordinada|No puede estar sola; depende de otra.|অধীন খণ্ডবাক্য|একা বসতে পারে না; অন্য খণ্ডবাক্যের ওপর নির্ভর করে।|从属分句|不能单独成句、依附于另一分句的分句。
+Relative clause|oración de relativo|Describe un sustantivo: the man who called.|সম্বন্ধবাচক খণ্ডবাক্য|বিশেষ্যকে বর্ণনা করে: the man who called।|关系从句（定语从句）|修饰名词：the man who called。
+Conditional|condicional|Oración con una condición, a menudo con if.|শর্তমূলক বাক্য|যে বাক্যে শর্ত থাকে, সাধারণত if দিয়ে।|条件句|包含条件的句子，常用 if。
+Reported speech|estilo indirecto|Cuenta lo que alguien dijo sin citar sus palabras exactas.|পরোক্ষ উক্তি|কারও কথা হুবহু উদ্ধৃত না করে জানানো।|间接引语|转述别人的话而不直接引用原话。
+Agreement|concordancia|El verbo cambia según el sujeto: she works, they work.|সঙ্গতি|কর্তা অনুযায়ী ক্রিয়ার রূপ বদলায়: she works, they work।|一致|动词随主语变化：she works，they work。
+Comparative|comparativo|Forma que compara dos cosas: bigger, more useful.|তুলনামূলক রূপ|দুটি জিনিসের তুলনা করে: bigger, more useful।|比较级|比较两个事物：bigger、more useful。
+Superlative|superlativo|Forma que compara tres o más cosas: the biggest.|সর্বোচ্চ রূপ|তিন বা তার বেশি জিনিসের মধ্যে তুলনা করে: the biggest।|最高级|比较三个或更多事物：the biggest。
+Possessive|posesivo|Forma que muestra pertenencia: my, Ana's.|সম্বন্ধসূচক রূপ|মালিকানা বা সম্পর্ক বোঝায়: my, Ana's।|所有格|表示所属关系：my、Ana's。
+Tag question|pregunta de confirmación|Pregunta corta al final: isn't it?|ট্যাগ প্রশ্ন|বাক্যের শেষে ছোট প্রশ্ন: isn't it?|附加疑问句|句尾的简短问句：isn't it?
+Register|registro|Nivel de formalidad del lenguaje.|ভাষার আনুষ্ঠানিকতার স্তর|ভাষা কতটা আনুষ্ঠানিক বা ঘরোয়া তার মাত্রা।|语域|语言的正式程度。
+Comma splice|coma en lugar de punto o conjunción|Error: unir dos oraciones completas solo con una coma.|কমা স্প্লাইস|ভুল: শুধু কমা দিয়ে দুটি পূর্ণ বাক্য জোড়া দেওয়া।|逗号粘连|错误：仅用逗号连接两个完整句子。
+Collocation|colocación|Palabras que suelen ir juntas: make a mistake.|শব্দসহাবস্থান|যেসব শব্দ সাধারণত একসঙ্গে বসে: make a mistake।|搭配|常在一起使用的词：make a mistake。

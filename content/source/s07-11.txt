@@ -17,6 +17,9 @@ r After linking verbs | strict | Use an adjective, not an adverb, after be, beco
 + The flowers smell wonderful.
 x This soup tastes deliciously. => This soup tastes delicious. | "Tastes" links the subject to an adjective.
 m Which sentence is correct? | *The baby is asleep. | It is an asleep baby. | The baby is asleeping. | The asleep baby is cute. | "Asleep" is used after a linking verb, not before a noun.
+@ 1
+u Descriptive adjectives name a quality such as size, color, or opinion: a small, green, lovely garden.
+x She is a girl very smart. => She is a very smart girl. | The adjective and its adverb come before the noun.
 # adj-order | 7 | Using adjectives | Order of adjectives | B1 | 3 | adj-basics
 i When several adjectives come before a noun, speakers follow a typical order from opinion to purpose.
 o Order several adjectives naturally; use commas between equal adjectives
@@ -32,6 +35,12 @@ r Commas | convention | Separate adjectives of equal rank with a comma or "and."
 + It was a long, boring speech.
 + He lives in a big old house.
 m Choose the natural order. | *a lovely old Spanish town | an old lovely Spanish town | a Spanish lovely old town | a Spanish old lovely town | Opinion, then age, then origin.
+@ 1
+x She has blue big eyes. => She has big blue eyes. | Size comes before color.
+x It is a wooden old table. => It is an old wooden table. | Age comes before material.
+b Order the adjectives: a (Italian / small / lovely) restaurant → a ___ restaurant | lovely small Italian | Opinion comes first, then size, then origin.
+@ 2
+m Which sentence uses commas correctly? | *It was a long, boring speech. | It was a long, boring, speech. | It was a, long boring speech. | It was, a long boring speech. | Use a comma between equal adjectives, never before the noun.
 # adj-types | 7 | Kinds of adjectives | Compound, proper, postpositive, and noun-like adjectives | B2 | 3 | adj-order
 i Beyond simple describing words, English has compound adjectives (well-known), proper adjectives (Mexican), and a few that follow the noun.
 o Form compound adjectives; recognize postpositive positions
@@ -51,6 +60,8 @@ r Postpositive adjectives | strict | Adjectives follow indefinite pronouns, some
 - There was nothing interesting on TV.
 ? Is there anything new?
 m Choose the correct sentence. | *She has a six-month-old baby. | She has a six-months-old baby. | She has a six-month-olds baby. | She has a baby six-month-old. | The measuring noun stays singular in a compound adjective.
+@ 1
+x She wrote a two-pages letter. => She wrote a two-page letter. | The noun inside a compound adjective stays singular.
 # adj-gradable | 7 | Degree | Gradable and non-gradable adjectives | B1 | 3 | adj-basics
 i Gradable adjectives (cold, big) can be stronger or weaker. Non-gradable adjectives name an extreme (freezing) or an either-or quality (dead, wooden).
 o Choose very, absolutely, and other intensifiers correctly
@@ -70,6 +81,12 @@ f too + adjective + to-infinitive | adjective + enough + to-infinitive
 + She is old enough to vote.
 x He is too much tired. => He is too tired. | Use "too," not "too much," before an adjective.
 b It was ___ hot to sleep, so we turned on the fan. | too | "Too" shows an excess that prevents something.
+@ 1
+x The soup was very freezing. => The soup was freezing. / The soup was absolutely freezing. | "Freezing" already means very cold, so use "absolutely" or no adverb.
+m Which adverb fits "The answer is ___ impossible"? | *absolutely | very | fairly | extremely | "Impossible" is an extreme adjective and takes "absolutely."
+@ 3
+x She is enough old to vote. => She is old enough to vote. | "Enough" follows the adjective.
+b This coffee is ___ hot to drink. | too | "Too" + adjective + to-infinitive means more than is possible or good.
 # adj-complements | 7 | Kinds of adjectives | Adjective complements | B2 | 3 | adj-basics
 i Many adjectives are completed by a prepositional phrase, a to-infinitive, or a that-clause: proud of her, easy to use, sure that it works.
 o Complete adjectives with the right structure
@@ -86,6 +103,8 @@ r Adjective + to-infinitive or that-clause | strict | Use a to-infinitive after 
 + I'm sure that he will come.
 x This phone is easy to use it. => This phone is easy to use. | The subject is already understood as the object of "use."
 b He is very proud ___ his daughter. | of | "Proud" takes "of."
+@ 1
+x She is good in math. => She is good at math. | The adjective "good" takes "at" for a skill.
 # adv-basics | 8 | Forming and using adverbs | Adverbs of manner and adverb formation | A2 | 2 | adj-basics
 i Adverbs describe verbs, adjectives, other adverbs, or whole sentences. Many are formed by adding -ly to an adjective.
 o Form adverbs; choose between adjective and adverb
@@ -126,6 +145,9 @@ e A long, heavy object may follow the adverb: "He explained clearly the reasons 
 r Manner, place, time | convention | At the end of a clause, the usual order is manner, then place, then time.
 + The children played happily in the park yesterday.
 b Put "never" in the right place: He has ___ eaten sushi. | never | The adverb comes between the auxiliary and the main verb.
+@ 1
+u Adverbial modification means that an adverb, phrase, or clause adds time, place, manner, or degree to a verb, adjective, or sentence.
+x He speaks always quietly. => He always speaks quietly. | A frequency adverb comes before the main verb.
 # adv-degree-focus | 8 | Kinds of adverbs | Degree and focusing adverbs | B1 | 3 | adv-placement
 i Degree adverbs (very, quite, almost) say how much. Focusing adverbs (only, even, also, just) point to one part of the sentence.
 o Position only and even for clear meaning; use so and such
@@ -145,6 +167,11 @@ r Also, too, either | strict | "Also" goes in mid-position; "too" goes at the en
 - I don't like jazz either.
 x I don't like jazz too. => I don't like jazz either. | Use "either" after a negative.
 m Which sentence means that Ben ate nothing except salad? | *Ben ate only salad. | Only Ben ate salad. | Even Ben ate salad. | Ben also ate salad. | "Only" limits the words that follow it.
+@ 1
+u Focus particles such as only, even, just, and also point to the part of the sentence that matters most.
+x She is so good player. => She is such a good player. | "Such a" goes before an adjective + singular noun.
+@ 3
+b I've never been to Peru, and my sister hasn't ___. | either | "Either" follows a negative verb.
 # adv-sentence | 8 | Kinds of adverbs | Sentence adverbs and probability adverbs | B2 | 3 | adv-placement
 i Sentence adverbs comment on a whole statement: fortunately, obviously, probably, frankly.
 o Use sentence adverbs; place probability adverbs
@@ -161,6 +188,14 @@ x He won't probably come. => He probably won't come. | "Probably" comes before a
 r Hopefully | debated | "Hopefully" meaning "I hope" was long criticized but is now accepted by most dictionaries and style guides. Some formal readers still avoid it.
 + Hopefully, the rain will stop soon.
 c The road was icy. ___, nobody was injured. | *Luckily | Unluckily | Angrily | Slowly | The adverb comments on the fact as good news.
+@ 2
+u Adverbs of certainty show how sure the speaker is: definitely, certainly, probably, perhaps, maybe.
+x Probably she isn't not at home. => She probably isn't at home. / She is probably not at home. | Use one negative, and put "probably" before the negative auxiliary.
+b Rewrite with "probably": I think he will come. → He will ___ come. | probably | The adverb follows the first auxiliary in a positive sentence.
+@ 1
+x Fortunately nobody, was hurt. => Fortunately, nobody was hurt. | A comma follows the sentence adverb, not the subject.
+@ 3
+m In "Hopefully, the rain will stop," "hopefully" means ___. | *I hope that | in a hopeful way | without hope | probably not | It expresses the speaker's attitude. The use is now standard, though some editors avoid it.
 # adv-relative-interrogative | 8 | Kinds of adverbs | Interrogative and relative adverbs | B1 | 2 | adv-basics
 i When, where, why, and how ask about circumstances. When, where, and why can also introduce relative clauses.
 o Use relative adverbs in place of preposition + which
@@ -176,6 +211,11 @@ r Relative adverbs | strict | Where follows a place, when a time, and why the no
 x This is the house where I live in. => This is the house where I live. / This is the house I live in. / This is the house that I live in. | "Where" already includes "in."
 g Some guides object to "the reason why," but it is long established.
 b That is the café ___ we first met. | where | "Where" stands for "in which."
+@ 1
+x Where you live? => Where do you live? | A question with a main verb needs do-support after the question adverb.
+b "___ do you get to work?" "By bus." | How | "How" asks about the way or means.
+@ 2
+b I'll never forget the day ___ we met. | when / that | "When" refers to a time noun.
 # prep-basics | 9 | Prepositional system | Prepositions and prepositional phrases | A2 | 2 | pos-overview
 i A preposition links a noun phrase to the rest of the sentence and shows a relationship such as time, place, cause, or means. The preposition and its object form a prepositional phrase.
 o Identify prepositional phrases; use the right form after a preposition
@@ -195,6 +235,11 @@ r Function of the phrase | strict | A prepositional phrase can modify a noun or 
 + The woman with the red hat is my boss. // modifies a noun
 + We met at noon. // adverbial of time
 y What part of speech is "during" in "She slept during the flight"? | *preposition | adverb | conjunction | verb | "During" is followed by the noun phrase "the flight."
+@ 1
+u Prepositional complements are the words that complete a preposition. Most are noun phrases, but -ing clauses and wh-clauses are possible: about what you said.
+x She is interested in learn Korean. => She is interested in learning Korean. | A verb after a preposition takes -ing.
+@ 2
+u Compound prepositions contain two or more words, such as because of, in front of, and according to.
 # prep-time | 9 | Meanings | Prepositions of time | A1 | 2 | pos-overview
 i At, on, and in are the main prepositions of time. They move from the most exact time to the longest period.
 o Use at, on, and in; choose for, since, during, by, and until
@@ -231,6 +276,8 @@ r By and until | strict | "By" means no later than; "until" means up to that tim
 + The office is open until six.
 x I must finish this until Friday. => I must finish this by Friday. | A deadline takes "by."
 m She has been a nurse ___ 2010. | *since | for | during | by | 2010 is a starting point.
+@ 2
+b I fell asleep ___ the movie. | during | "During" goes before a noun and tells when something happened.
 # prep-place | 9 | Meanings | Prepositions of place and position | A1 | 2 | pos-overview
 i At, on, and in also describe place: at a point, on a surface, in an enclosed space.
 o Describe location with at, on, in, and other position words
@@ -249,6 +296,12 @@ v American English: "on Main Street"; British English: "in the High Street."
 r Among and between | convention | "Between" is also correct with more than two when the items are seen individually.
 + There is a treaty between the four countries.
 b There's a spider ___ the ceiling! | on | The spider touches the surface.
+@ 1
+x She lives on New York. => She lives in New York. | Cities take "in."
+x I'll meet you in the bus stop. => I'll meet you at the bus stop. | A bus stop is seen as a point, so use "at."
+b The picture is ___ the wall. | on | "On" shows contact with a surface.
+@ 3
+b The bank is ___ the post office and the library. | between | Use "between" for two separate places.
 # prep-movement | 9 | Meanings | Direction and movement | A2 | 2 | prep-place
 i To, into, onto, through, across, along, and past describe movement.
 o Contrast position and movement
@@ -267,6 +320,8 @@ r Arrive | strict | Arrive takes "in" with cities and countries and "at" with sm
 + We arrived in Denver at midnight.
 x We arrived to the airport. => We arrived at the airport. | "Arrive" takes "at" or "in."
 m The dog ran ___ the street and into the park. | *across | between | among | at | "Across" means from one side to the other.
+@ 1
+u Prepositions of movement tell the path (through, across, along), and prepositions of direction tell the goal or line (to, toward, into).
 # prep-relations | 9 | Meanings | Cause, purpose, means, instrument, and agent | B1 | 3 | prep-basics
 i Prepositions also show why, how, and by whom something happens.
 o Choose by, with, for, from, and because of
@@ -289,6 +344,8 @@ r In spite of and despite | strict | Both are followed by a noun or -ing form. "
 + Despite the rain, we had fun.
 x Despite of the rain, we had fun. => Despite the rain, we had fun. / In spite of the rain, we had fun. | "Despite" takes no "of."
 b She wrote the letter ___ a pencil. | with | A pencil is an instrument.
+@ 1
+u Prepositions of manner tell how something is done: with care, in silence, by hand.
 # prep-dependent | 9 | Prepositional system | Dependent prepositions | B1 | 3 | prep-basics
 i Many verbs, adjectives, and nouns require a particular preposition. These combinations must be learned as units.
 o Use common verb, adjective, and noun + preposition combinations
@@ -309,6 +366,8 @@ r Noun + preposition | strict | Reason for, solution to, increase in, interest i
 + There was an increase in prices.
 b This house belongs ___ my aunt. | to | "Belong" takes "to."
 m Smoking has a serious effect ___ your health. | *on | to | at | for | The noun "effect" takes "on."
+@ 1
+u Preposition selection is often fixed by the verb, noun, or adjective, so learn the whole combination: depend on, reason for, afraid of.
 # prep-stranding | 9 | Prepositional system | Preposition stranding and placement | B2 | 3 | prep-dependent,pron-relative
 i In questions, relative clauses, passives, and infinitives, a preposition can be left at the end: "Who did you talk to?"
 o Choose between a final preposition and a fronted one by register
@@ -326,6 +385,11 @@ r Do not double | strict | Use the preposition once.
 + This is the house in which I live.
 x This is the house in which I live in. => This is the house in which I live. / This is the house which I live in. | The preposition appears twice.
 m Which sentence is the most formal? | *To whom should I address the letter? | Who should I address the letter to? | Who do I send it to? | Who's it to? | A fronted preposition with "whom" is formal.
+@ 1
+x What are you looking? => What are you looking at? | The preposition "at" belongs to "look" and must stay.
+b Which company do you work ___? | for | The preposition stays at the end in normal speech.
+@ 3
+x To whom did you give it to? => To whom did you give it? / Who did you give it to? / Whom did you give it to? | Use the preposition once, either in front or at the end.
 # conj-coordinating | 10 | Conjunction types | Coordinating conjunctions | A1 | 1 | pos-overview
 i And, but, or, so, for, nor, and yet join words, phrases, or clauses of equal rank.
 o Join equal elements; use a comma between independent clauses
@@ -343,6 +407,10 @@ r Starting with and or but | debated | Beginning a sentence with "and" or "but" 
 + But that was not the end of the story.
 b She was hungry, ___ she made a sandwich. | so / and | "So" introduces the result.
 m He studied hard, ___ he failed the test. | *but | so | or | for | The second clause is unexpected.
+@ 1
+u Phrase coordination joins equal phrases: in the car or on the bus. "And" is additive (it adds); "but" and "yet" are adversative (they contrast).
+x She sings and to dance well. => She sings and dances well. | "And" joins equal forms.
+x I was tired but, I kept working. => I was tired, but I kept working. | The comma goes before the conjunction.
 # conj-correlative | 10 | Conjunction types | Correlative conjunctions | B1 | 3 | conj-coordinating
 i Correlative conjunctions work in pairs: both...and, either...or, neither...nor, not only...but also, whether...or.
 o Use pairs with parallel structure; choose the verb
@@ -358,6 +426,9 @@ r Neither...nor and either...or | strict | "Neither" pairs with "nor," and "eith
 + Neither the teacher nor the students were ready.
 x Neither Ana or Ben came. => Neither Ana nor Ben came. | "Neither" pairs with "nor."
 b I like ___ tea and coffee. I drink them every day. | both | "Both...and" joins two items.
+@ 1
+u Correlative coordination uses a pair of words, such as both...and, either...or, and not only...but also.
+x He is not only smart but also has kindness. => He is not only smart but also kind. | The two halves need the same form.
 # conj-subordinating | 10 | Conjunction types | Subordinating conjunctions | A2 | 2 | conj-coordinating
 i Because, when, if, although, while, since, until, and similar words introduce a dependent clause and connect it to a main clause.
 o Combine clauses by time, reason, contrast, and condition
@@ -375,6 +446,12 @@ x We left early because of the baby was tired. => We left early because the baby
 r Compound conjunctions | strict | Some conjunctions have more than one word: as soon as, even though, as long as, in order that, so that.
 + Call me as soon as you arrive.
 m ___ she was tired, she finished the work. | *Although | Because | So | Despite | The clauses contrast, and a full clause follows.
+@ 1
+u Conjunction placement: a subordinating conjunction stands at the start of its own clause. Subordinate clause placement is flexible: the clause may come first (with a comma) or last.
+u Temporal conjunctions show time: when, while, before, after, until, since, as soon as.
+x I went to bed when finished I my work. => I went to bed when I finished my work. | The conjunction is followed by subject + verb.
+@ 3
+b Take an umbrella in ___ it rains. | case | "In case" means "because it might happen."
 # conj-adverbs | 10 | Linking ideas | Conjunctive adverbs and linking expressions | B2 | 3 | conj-subordinating
 i However, therefore, moreover, and similar words link sentences but are not conjunctions. They need stronger punctuation.
 o Punctuate conjunctive adverbs; choose linkers by meaning
@@ -390,6 +467,14 @@ r Choosing by meaning | convention | Addition: moreover, in addition. Contrast: 
 ? The room is small. Even so, isn't it comfortable?
 c The flight was delayed by three hours. ___, we missed our connection. | *As a result | However | In addition | For instance | The second event is a consequence.
 p The food was cold however the service was good. | The food was cold; however, the service was good./The food was cold. However, the service was good. | Use a semicolon or period before "however" and a comma after it.
+@ 1
+u Discourse connectors such as however, therefore, and moreover link whole sentences or ideas. They do not join two clauses grammatically, so a period or semicolon is needed.
+x It was raining, therefore we stayed in. => It was raining; therefore, we stayed in. / It was raining. Therefore, we stayed in. / It was raining, so we stayed in. | "Therefore" is an adverb and cannot join clauses with only a comma.
+x She was tired. However she kept going. => She was tired. However, she kept going. | A comma follows an opening "however."
+@ 2
+m The hotel was cheap. ___, it was very clean. (adding a second good point) | *Moreover | However | Otherwise | Instead | "Moreover" adds a point in the same direction.
+@ 2
+b You must leave now; ___, you'll miss the train. (= if not) | otherwise | "Otherwise" means "if you don't."
 # conj-meaning | 10 | Linking ideas | Concession, contrast, reason, and result | B2 | 3 | conj-subordinating,prep-relations
 i English offers several structures for each logical relationship. They differ in grammar as well as style.
 o Express contrast, cause, and result with clauses, phrases, and linkers
@@ -409,6 +494,10 @@ r Result | strict | So + adjective + that and such + noun phrase + that express 
 x The box was very heavy that I couldn't lift it. => The box was so heavy that I couldn't lift it. | Result clauses need "so...that."
 s The reason is because he was ill. => The reason is that he was ill. | "The reason is because" is common in speech but criticized in formal writing.
 t Combine with "despite": She was ill. She went to work. | Despite being ill, she went to work./She went to work despite being ill./Despite her illness, she went to work./She went to work despite her illness. | "Despite" takes a noun or -ing form.
+@ 1
+x Although the rain, we went out. => Despite the rain, we went out. / In spite of the rain, we went out. / Although it was raining, we went out. | "Although" needs a clause; "despite" takes a noun.
+@ 2
+b ___ it was late, we took a taxi. (reason) | As / Since / Because | All three can introduce a reason.
 # interjections | 11 | Small words | Interjections | A2 | 1 | pos-overview
 i Interjections such as oh, wow, ouch, hello, and yes express a reaction, greeting, or response. They stand outside the grammar of the sentence.
 o Recognize interjections; punctuate them
@@ -423,6 +512,15 @@ r Punctuation | convention | Use a comma after a mild interjection and an exclam
 x Ouch that hurt! => Ouch, that hurt! / Ouch! That hurt! | Separate the interjection from the sentence.
 g Avoid interjections in formal reports.
 y What part of speech is "ouch" in "Ouch! That's hot"? | *interjection | adverb | noun | conjunction | "Ouch" expresses a reaction and is not part of the clause.
+@ 1
+u Emotional interjections express a sudden feeling: wow (surprise), ouch (pain), yuck (disgust), hooray (joy).
+m Which interjection shows disgust? | *Yuck! | Hooray! | Oops! | Wow! | "Yuck" shows disgust.
+m Which interjection fits a small accident? | *Oops! | Hooray! | Shh! | Yum! | "Oops" admits a small mistake.
+@ 2
+x Wow you look great! => Wow! You look great! / Wow, you look great! | Separate the interjection with an exclamation point or a comma.
+@ 2
+p Hey wait for me | Hey, wait for me! / Hey! Wait for me! / Hey, wait for me. | The interjection is set off, and a call takes an exclamation point.
+y What part of speech is "well" in "Well, let's start"? | *interjection | adverb | adjective | noun | It opens the turn and does not describe a verb.
 # particles | 11 | Small words | Particles | B1 | 3 | pos-overview
 i Particles are short words that work with another word: the infinitive marker "to," the negative particle "not," and the adverb-like particles in phrasal verbs (turn off).
 o Distinguish particles from prepositions; recognize the infinitive marker
@@ -440,3 +538,5 @@ r Two kinds of "to" | strict | "To" before a base verb marks an infinitive. The 
 + I look forward to meeting you. // preposition
 x I look forward to meet you. => I look forward to meeting you. | Here "to" is a preposition and takes -ing.
 m Which sentence contains a preposition, not a particle? | *She waited for the bus. | He gave up smoking. | They called off the game. | Please turn down the music. | "For" introduces "the bus" and cannot move after it.
+@ 1
+u Adverbial particles such as up, out, and away combine with verbs and often change the meaning: give up, find out, run away.
