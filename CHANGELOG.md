@@ -1,5 +1,9 @@
 # Changelog
 
+## Android app 1.2.0
+
+The first version for phones and tablets with Android 8.0 or newer. It has the same lessons, questions, and Bangla explanations as the Windows app 1.2.0, and its backups work in both. See `documentation/ANDROID.md`.
+
 ## 1.2.0
 
 New

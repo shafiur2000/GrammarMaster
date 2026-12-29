@@ -22,6 +22,10 @@ Settings > Backup and restore > **Restore a backup**. The file is checked first;
 
 Install GrammarMaster on the new computer, copy your `.gmbackup` file to it, and restore it there. The new computer needs the same version of the app or a newer one.
 
+## Between a phone and a computer
+
+The Windows app and the Android app use the same backup file, so the steps are the same. On the phone, uninstalling the app also deletes its automatic backups.
+
 ## After damage
 
 At each start the app checks its databases. If the progress file is damaged, the app puts the newest good backup in its place, keeps the damaged file as `user-damaged-….db`, and tells you. If the lesson database is damaged, the app reinstalls it from the program folder.

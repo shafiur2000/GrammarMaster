@@ -23,11 +23,18 @@ The unit, UI, and installer tests run on GitHub's Windows Server machine; see `T
 - The corrector covers common learner errors and finds about three quarters of the mistakes in the lessons' own examples, which also guided its rules, so expect less on other text. It does not check general spelling or facts.
 - Free-text answers are compared with a list of accepted answers. A correct answer can be rejected; the learner can overrule this.
 
+## Android app
+
+- It was tested on emulators and in a browser at phone size, not on a real phone; see `TEST-REPORT.md`. The sound of the voices was not listened to.
+- Speaking practice, printing, worksheets, the lesson editor, teacher review, and the daily reminder exist only on Windows.
+- It is not in the Play Store, so Android shows a warning when you install it, and it does not update by itself.
+- There is no synchronization with the Windows app. Restoring a backup replaces the progress on the device.
+- There is no iPhone version.
+
 ## App
 
 - Speaking practice is experimental. It shows what Windows recognized, not how good your pronunciation is, and it needs Windows speech recognition for English.
 - Menus and buttons are in English only; the Bangla panel explains each page.
-- There is no phone version.
 - The installer is not digitally signed, so Windows shows a warning.
 - With text at 175% in the smallest window, the notebook's text box is hidden. Enlarge the window or reduce the text size.
 - Learners on the same Windows account can open each other's data; there are no passwords. There is no synchronization between computers.

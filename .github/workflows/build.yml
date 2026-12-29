@@ -58,8 +58,10 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with: { dotnet-version: 10.0.x }
       - run: dotnet build tests/GrammarMaster.MobileTests -c Release
-      - run: npm install --prefix tests/GrammarMaster.MobileTests playwright@1.56.1 && npx --prefix tests/GrammarMaster.MobileTests playwright install --with-deps chromium
-      - run: |
+      - run: npm install --prefix tests/GrammarMaster.MobileTests playwright@1.56.1
+        env: { PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: 1 }
+      - env: { BROWSER_CHANNEL: chrome }
+        run: |
           dotnet tests/GrammarMaster.MobileTests/bin/Release/net10.0/GrammarMaster.MobileTests.dll . "$RUNNER_TEMP/data" & sleep 5
           node tests/GrammarMaster.MobileTests/test.js http://127.0.0.1:5077 TestResults/phone
       - if: always()
@@ -75,14 +77,15 @@ jobs:
       - run: dotnet workload install maui-android
       - run: dotnet build src/GrammarMaster.Android -t:InstallAndroidDependencies -p:AndroidSdkDirectory=$ANDROID_HOME -p:AcceptAndroidSDKLicenses=True
       - run: |
-          mkdir apk; scripts/build-android.sh && mv releases/*.apk apk/release.apk
-          scripts/build-android.sh -p:RuntimeIdentifiers=android-x64 -p:UiTest=true && mv releases/*.apk apk/test.apk
-          scripts/build-android.sh -p:RuntimeIdentifiers=android-x64 && mv releases/*.apk apk/release-x64.apk; ls -l apk
+          set -e; mkdir apk; scripts/build-android.sh; mv releases/*.apk apk/release.apk
+          scripts/build-android.sh -p:ForEmulator=true -p:UiTest=true; mv releases/*.apk apk/test.apk
+          scripts/build-android.sh -p:ForEmulator=true; mv releases/*.apk apk/release-x64.apk; ls -l apk
       - uses: actions/upload-artifact@v4
         with: { name: apk, path: apk }
   android:
     needs: android-build
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     strategy: { fail-fast: false, matrix: { api: [29, 34, 36] } }
     steps:
       - uses: actions/checkout@v4
@@ -99,6 +102,11 @@ jobs:
           profile: pixel_5
           disable-animations: true
           script: tests/GrammarMaster.MobileTests/emulator.sh $PWD/apk/test.apk $PWD/apk/release-x64.apk $PWD/TestResults
+      # Prints a contact sheet as text, for people who can read the log but not download files.
+      - if: always() && contains(github.event.head_commit.message, '[pictures]')
+        run: |
+          sudo apt-get install -y imagemagick > /dev/null; cd TestResults; ls
+          montage *.png -tile 8x -geometry 270x+4+4 -quality 60 /tmp/all.jpg; echo PICTURE; base64 -w 1000 /tmp/all.jpg; echo END
       - if: always()
         uses: actions/upload-artifact@v4
         with:

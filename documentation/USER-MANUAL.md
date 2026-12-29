@@ -2,6 +2,8 @@
 
 GrammarMaster teaches American English grammar from beginner (A1) to proficient (C2). Everything runs on your computer. It needs no internet connection and no account, and nothing you write leaves your PC.
 
+This manual describes the Windows app. The Android app works the same way; [ANDROID.md](ANDROID.md) lists the differences.
+
 ## Start
 
 When you open the app for the first time, choose how to begin:

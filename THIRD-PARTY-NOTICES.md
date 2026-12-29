@@ -31,13 +31,23 @@ Changes made: the annotated sentences were reduced to model weights and word cou
 
 The installer is made with NSIS (zlib/libpng license).
 
+### Only in the Android app
+
+| Component | License | Copyright |
+|---|---|---|
+| .NET MAUI, .NET for Android, ASP.NET Core Components (Blazor) | MIT | .NET Foundation and Contributors |
+| AndroidX and Material Components, with their .NET bindings | Apache License 2.0 (text below); bindings MIT | The Android Open Source Project, Google LLC; .NET Foundation and Contributors |
+| Kotlin standard library and coroutines | Apache License 2.0 (text below) | JetBrains s.r.o. and Kotlin contributors |
+
+The Android app contains no Windows Presentation Foundation and no System.Speech.
+
 ## Used only to build and test (not distributed)
 
 xUnit (Apache 2.0), Microsoft.NET.Test.Sdk (MIT), Microsoft.Extensions.TimeProvider.Testing (MIT).
 
 ## Fonts
 
-GrammarMaster contains no fonts. It uses the fonts that are installed with Windows.
+GrammarMaster contains no fonts. It uses the fonts of the device.
 
 ## The MIT License (applies to the components marked MIT)
 

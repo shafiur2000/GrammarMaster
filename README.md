@@ -1,17 +1,19 @@
 # GrammarMaster
 
-A free, offline desktop app for learning American English grammar, from A1 to C2, on Windows 11 (x64). It has no accounts, no telemetry, no ads, and no online services.
+A free, offline app for learning American English grammar, from A1 to C2, on Windows 11 (x64) and on Android phones. It has no accounts, no telemetry, no ads, and no online services.
 
 - **Learn:** 226 lessons, 681 rules, each marked as strict, convention, style, register, regional, or debated
 - **Practice:** 2,388 stored questions and a local generator, exams, placement test, spaced repetition; reading, listening, dictation, speaking (experimental), and writing
 - **In Bangla:** one button on every page opens an explanation in Bangla (not yet checked by a fluent speaker)
 - **Look up:** an 81-section encyclopedia, dictionary, comparisons, and search
 - **Teach:** printable lessons and worksheets, a lesson editor, separate learners, and a teacher review of every lesson
+- **On a phone:** the same lessons, practice, exams, reading, writing, and Bangla explanations; teaching, printing, and speaking stay on Windows
 - **Analyze:** an offline sentence analyzer and corrector that show how sure they are
 
 | Document | |
 |---|---|
 | [Installation](documentation/INSTALLATION.md) | Install, update, uninstall |
+| [Android app](documentation/ANDROID.md) | Install and use it on a phone, and what is different there |
 | [User manual](documentation/USER-MANUAL.md) | How to use the app |
 | [Backup and restore](documentation/BACKUP-RESTORE.md) | Protect and move your progress |
 | [Known limitations](documentation/KNOWN-LIMITATIONS.md) | **Read this first**: what is not verified or not perfect |

@@ -8,11 +8,11 @@ start() { adb shell monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/
 adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
 
 # The release build, as people install it, with the network switched off.
-adb shell cmd connectivity airplane-mode enable || true; check "the release app installs" adb install "$2"; adb logcat -c; start
+adb shell cmd connectivity airplane-mode enable || true; adb install "$2" || { echo "FAIL: the release app does not install"; exit 1; }; adb logcat -c; start
 check "it starts and shows the first page" dump release 'Start learning'; adb exec-out screencap -p > "$out/release.png"
 check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3)"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
 adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
 
 # The test build, operated like a learner would.
-check "the test build installs" adb install "$1"; adb logcat -c; node test.js emulator "$out" || bad=1
+adb install "$1" || { echo "FAIL: the test build does not install"; exit 1; }; adb logcat -c; node test.js emulator "$out" || bad=1
 adb logcat -d > "$out/test.log"; grep -E "FATAL EXCEPTION|Fatal signal|Unhandled error" "$out/test.log" | head; exit $bad

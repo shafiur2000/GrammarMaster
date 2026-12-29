@@ -9,6 +9,8 @@
 | `src/GrammarMaster.Engine` | Tokenizer, tagger, parser, analyzer, corrector, question generator, morphology, local model bridge |
 | `src/GrammarMaster.Content` | `gmcontent` command: compiles lessons, trains and evaluates the language models |
 | `src/GrammarMaster.App` | WPF app (MVVM, dependency injection) |
+| `src/GrammarMaster.Mobile.Ui` | The phone interface (Razor components). It compiles the view models of `GrammarMaster.App` and `Services/Shared.cs` directly; what only Windows has is inside `#if WINDOWS` |
+| `src/GrammarMaster.Android` | The Android app: a .NET MAUI frame around the phone interface, with files, voices, and the Back button. Not in the solution, because it needs the Android workload |
 | `content/source` | The lessons, as text. **Edit these** |
 | `content/json`, `database` | Generated from the source by `gmcontent build` |
 | `tests` | `GrammarMaster.Tests` (xUnit) and `GrammarMaster.UiTests` (drives the real app) |
@@ -29,7 +31,25 @@ The UI tests open real windows, so run them in a signed-in Windows session. They
 dotnet run --project tests/GrammarMaster.UiTests -- TestResults
 ```
 
-Release files (needs NSIS and `zip`):
+The phone interface can run in a browser, so you can work on it without a phone. Start the test host, and open http://127.0.0.1:5077 in a browser or run the test script (needs Node.js and Playwright):
+
+```bash
+dotnet run --project tests/GrammarMaster.MobileTests -c Release -- . /tmp/phone-data
+```
+
+```bash
+node tests/GrammarMaster.MobileTests/test.js http://127.0.0.1:5077 TestResults/phone
+```
+
+`tests/GrammarMaster.MobileTests/emulator.sh` tests the real app on a running emulator; the build with `-p:UiTest=true` is only for that. The Android app needs `dotnet workload install maui-android`, a JDK, and the Android SDK:
+
+```bash
+scripts/build-android.sh
+```
+
+Android accepts an update only if it has the same signature as the installed app. The real key is not in the repository; the script explains how to use it. Raise `ApplicationVersion` in `GrammarMaster.Android.csproj` for every release.
+
+Windows release files (needs NSIS and `zip`):
 
 ```bash
 scripts/build-release.sh

@@ -1,5 +1,7 @@
 # Installation
 
+This page is about Windows. For a phone, see [ANDROID.md](ANDROID.md).
+
 ## What you need
 
 - Windows 11, 64-bit (x64). Windows 10 (64-bit) should also work but is not the target.
