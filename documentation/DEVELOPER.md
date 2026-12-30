@@ -86,3 +86,5 @@ Nullable reference types are on and warnings are errors. Database and language w
 2. Run the unit tests and UI tests.
 3. Commit, and then run `scripts/build-release.sh`.
 4. Install over the previous version and check that progress is still there.
+
+The files for learners are in the `downloads` branch, apart from the source code. After a release, replace them there and change the links in `README.md`.

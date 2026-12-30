@@ -2,6 +2,10 @@
 
 A free, offline app for learning American English grammar, from A1 to C2, on Windows 11 (x64) and on Android phones. It has no accounts, no telemetry, no ads, and no online services.
 
+**Download version 1.3.0:** [Windows setup](https://github.com/shafiur2000/GrammarMaster/raw/downloads/GrammarMaster-1.3.0-win-x64-setup.exe) · [Android app](https://github.com/shafiur2000/GrammarMaster/raw/downloads/GrammarMaster-1.3.0-android.apk) · [all files](https://github.com/shafiur2000/GrammarMaster/tree/downloads)
+
+Windows and Android show a warning when you install it; see [Installation](documentation/INSTALLATION.md) and [Android app](documentation/ANDROID.md).
+
 - **Learn:** 226 lessons, 681 rules, each marked as strict, convention, style, register, regional, or debated
 - **Practice:** 2,388 stored questions and a local generator, exams, placement test, spaced repetition; reading, listening, dictation, speaking (experimental), and writing
 - **Remember:** practice chosen from your own results, flashcards, and unfinished tests that wait for you
