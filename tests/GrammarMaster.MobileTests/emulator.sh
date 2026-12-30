@@ -9,6 +9,8 @@ calm() {
 }
 dump() { for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do sleep 4; calm; adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 && adb shell cat /sdcard/ui.xml > "$out/$1.xml" && grep -q "$2" "$out/$1.xml" && return 0; done; return 1; }
 check() { if "${@:2}"; then echo "ok: $1"; else echo "FAIL: $1"; bad=1; fi; }
+# Android's own tools can crash too, such as the one that reads the screen. The lines after a crash name the process.
+crashes() { adb logcat -d | grep -E -A2 "FATAL EXCEPTION|Fatal signal"; }
 start() { adb shell monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; }
 adb shell getprop ro.build.version.release; adb shell dumpsys webviewupdate | grep -i 'current webview' ; adb shell settings put global hide_error_dialogs 1; adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
 
@@ -23,7 +25,7 @@ if [ "$(adb shell dumpsys webviewupdate | sed -n 's/.*Current WebView package.*,
   check "it explains that the WebView is too old" dump release 'needs a newer Android System WebView'; adb exec-out screencap -p > "$out/release.png"; exit $bad
 fi
 check "it starts and shows the first page" dump release 'Start learning'; adb exec-out screencap -p > "$out/release.png"
-check "it does not crash" test -z "$(adb logcat -d | grep -E "FATAL EXCEPTION|Fatal signal" | head -3)"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
+crashes > "$out/crashes.txt"; cat "$out/crashes.txt"; check "it does not crash" sh -c '! grep -q "$1" "$2"' - grammarmaster "$out/crashes.txt"; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'TotalTime|Status'
 adb shell am force-stop $app; adb shell am start -W -n "$(adb shell cmd package resolve-activity --brief $app | tail -1 | tr -d '\r')" | grep -E 'LaunchState|TotalTime'; check "it starts a second time" dump release2 'Start learning'; adb shell dumpsys meminfo $app | grep 'TOTAL PSS'; for n in 1 2 3 4 5; do adb shell pm clear $app > /dev/null; start; check "fresh start $n" dump "fresh$n" 'Start learning'; done
 adb logcat -d > "$out/release.log"; adb uninstall $app > /dev/null
 
