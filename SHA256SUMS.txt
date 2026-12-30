@@ -1,0 +1,4 @@
+57f7eabf81a7cbf21e6ea109b503cb10148c66162b1cee3f3b279a2dcb1c5145  GrammarMaster-1.3.0-source.zip
+93c76ee19382a5fb1cde171693f3c3235d6541edc2489df0a36da59928596f7e  GrammarMaster-1.3.0-win-x64-portable.zip
+9552b2c9216d25274ff533ef3d9f4f061b9cf4f263da951d4a5b6a2ded08bfad  GrammarMaster-1.3.0-win-x64-setup.exe
+543c0c17c3999971b162360b94bde62aea73ac10bc4a395dcd39a80254e95827  GrammarMaster-1.3.0-android.apk
